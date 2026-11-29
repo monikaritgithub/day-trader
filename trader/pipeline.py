@@ -918,8 +918,8 @@ def run_day_trader_pipeline(
             },
             {
                 "gate": "4. Time Machine Odds",
-                "status": "PASS" if target_win_pct >= 50 else "WARN",
-                "passed": target_win_pct >= 50,
+                "status": "PASS" if (avg_expectancy_r > 0 or target_win_pct >= 50.0) else "WARN",
+                "passed": (avg_expectancy_r > 0 or target_win_pct >= 50.0),
                 "detail": f"{target_win_pct:.1f}% Target First ({target_r_label}) vs {stop_loss_pct:.1f}% Stop"
             },
             {
@@ -958,24 +958,24 @@ def run_day_trader_pipeline(
         {
             "id": "trader-exit",
             "name": "trader-exit",
-            "title": "Midpoint Stop & 1R Target",
+            "title": f"Midpoint Stop & {target_r_label} Target",
             "status": "PASS",
             "badge": "PASS",
             "badge_color": "jade",
-            "metric": f"Stop: ${stop_price:.2f} | 1R: ${target_price:.2f} | 2R: ${round(entry_price + (risk_per_share * 2), 2):.2f}",
+            "metric": f"Stop: ${stop_price:.2f} | {target_r_label} Target: ${target_price:.2f} | Flat: {flat_by_str} ET",
             "verdict": f"{reward_risk_ratio:.2f}:1 REWARD-TO-RISK RATIO",
-            "details": f"Midpoint stop fixed at (${or_high:.2f} + ${or_low:.2f})/2 = ${stop_price:.2f}. Mandatory Flat-by-Close rule enforced at 09:55 AM NZDT (15:55 ET) with zero overnight holding."
+            "details": f"Midpoint stop fixed at (${or_high:.2f} + ${or_low:.2f})/2 = ${stop_price:.2f}. Mandatory Flat-by-Close rule enforced at 09:55 AM NZDT ({flat_by_str} ET) with zero overnight holding."
         },
         {
             "id": "trader-timemachine",
             "name": "trader-timemachine",
             "title": "Monte Carlo Odds Replay",
-            "status": "PASS" if target_win_pct >= 50.0 else "WARN",
+            "status": "PASS" if (avg_expectancy_r > 0 or target_win_pct >= 50.0) else "WARN",
             "badge": f"{target_win_pct:.1f}% ODDS",
-            "badge_color": "jade" if target_win_pct >= 50.0 else "amber",
+            "badge_color": "jade" if (avg_expectancy_r > 0 or target_win_pct >= 50.0) else "amber",
             "metric": f"Target First: {target_win_pct:.1f}% vs Stop: {stop_loss_pct:.1f}%",
             "verdict": f"EXPECTANCY: {avg_expectancy_r:+.3f}R PER TRADE",
-            "details": f"10,000 historical market replays simulated on 5m intraday bars. Probability of reaching target before stop is {target_win_pct:.1f}% (2.0x higher than stop hit)."
+            "details": f"{replays_count:,} simulated intraday replays up to {flat_by_str} ET: Target first {target_win_pct:.1f}% vs Stop {stop_loss_pct:.1f}% (Expectancy {avg_expectancy_r:+.3f}R)."
         },
         {
             "id": "trader-budget",
@@ -986,7 +986,7 @@ def run_day_trader_pipeline(
             "badge_color": "jade",
             "metric": f"Size: {shares:.4f} Shares | Order Cost: ${order_cost:.2f}",
             "verdict": f"CAP: ${budget:.2f} DEMO CASH",
-            "details": f"Fractional share engine allocates exact ${usd_deploy:.2f} USD deployment. Max risk at stop is ${max_loss_order:.2f} USD, safely within capital limits."
+            "details": f"Fractional share engine allocates exact ${usd_deploy:.2f} USD deployment. Max risk at stop is ${max_loss_order:.2f} USD (${stop_total_loss:.2f} incl. Tiger NZ fees)."
         },
         {
             "id": "trader-risk",
@@ -995,9 +995,9 @@ def run_day_trader_pipeline(
             "status": "PASS" if pass_all_risk else "BLOCKED",
             "badge": "PASS (7/7)" if pass_all_risk else "BLOCKED",
             "badge_color": "jade" if pass_all_risk else "crimson",
-            "metric": f"Max Loss: ${max_loss_order:.2f} USD (Cap: ${max_loss:.2f})",
+            "metric": f"Max Loss: ${stop_total_loss:.2f} USD incl. fees (Cap: ${max_loss:.2f})",
             "verdict": "ALL 7 RISK GATES VERIFIED" if pass_all_risk else "RISK GUARDRAIL FAILED",
-            "details": f"Risk strictly <= 2% equity, 1R profit target enforced, midpoint stop-loss fixed, and overnight exposure completely eliminated."
+            "details": f"Max loss strictly <= ${max_loss:.2f} USD per trade, {reward_risk_ratio:.1f}:1 R:R, midpoint stop-loss fixed, and overnight exposure completely eliminated."
         },
         {
             "id": "trader-analyst",
@@ -1071,6 +1071,9 @@ def run_day_trader_pipeline(
     result = {
         "symbol": symbol,
         "curr_price": curr_price,
+        "prev_close": round(prev_close, 2) if prev_close > 0 else round(curr_price, 2),
+        "change_usd": round(curr_price - prev_close, 2) if prev_close > 0 else 0.0,
+        "change_pct": change_pct,
         "verdict": final_verdict,
         "verdict_color": verdict_color,
         "verdict_action": verdict_action,

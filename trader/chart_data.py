@@ -78,13 +78,17 @@ def fetch_chart_data(symbol: str, timeframe: str = "1D") -> Dict[str, Any]:
                 if o is None or h is None or l is None or c is None:
                     continue
 
-                # Format time label
+                # Format time label using real Pacific/Auckland DST/NZST rules
                 dt = datetime.datetime.fromtimestamp(t, tz=datetime.timezone.utc)
+                try:
+                    import zoneinfo
+                    nz_dt = dt.astimezone(zoneinfo.ZoneInfo("Pacific/Auckland"))
+                except Exception:
+                    nz_dt = dt + datetime.timedelta(hours=13)
                 if timeframe == "1D":
-                    # NY local time roughly UTC-5 / NZDT roughly UTC+13
-                    label = (dt + datetime.timedelta(hours=13)).strftime("%I:%M %p")
+                    label = nz_dt.strftime("%I:%M %p")
                 elif timeframe == "1W":
-                    label = (dt + datetime.timedelta(hours=13)).strftime("%a %I:%M %p")
+                    label = nz_dt.strftime("%a %I:%M %p")
                 else:
                     label = dt.strftime("%b %d")
 

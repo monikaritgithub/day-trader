@@ -364,15 +364,32 @@ function renderPipeline(p, forceChart = false) {
 
   if (priceEl) priceEl.textContent = `$${Number(p.curr_price).toFixed(2)}`;
   if (changeEl) {
-    const chgPct = p.gemini_news && p.gemini_news.premarket_change !== undefined ? p.gemini_news.premarket_change : 2.5;
-    changeEl.textContent = `${chgPct >= 0 ? '+' : ''}${chgPct.toFixed(2)}%`;
-    changeEl.className = `live-change ${chgPct >= 0 ? 'positive' : 'negative'}`;
+    const chgPct = (p.change_pct !== undefined && p.change_pct !== null)
+      ? Number(p.change_pct)
+      : ((p.gemini_news && p.gemini_news.premarket_change !== undefined) ? Number(p.gemini_news.premarket_change) : 0);
+    const chgUsd = (p.change_usd !== undefined && p.change_usd !== null)
+      ? Number(p.change_usd)
+      : ((p.prev_close && Number(p.prev_close) > 0) ? (Number(p.curr_price) - Number(p.prev_close)) : ((Number(p.curr_price) * chgPct) / (100 + chgPct)));
+    const isPos = chgPct >= 0;
+    const signUsd = isPos ? "+" : "-";
+    const signPct = isPos ? "+" : "";
+    const arrowSvg = isPos
+      ? `<svg class="rh-svg-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 18 9 12 9"/><line x1="6" y1="18" x2="18" y2="9"/></svg>`
+      : `<svg class="rh-svg-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 9 18 15 12 15"/><line x1="6" y1="6" x2="18" y2="15"/></svg>`;
+    changeEl.innerHTML = `${arrowSvg} ${signUsd}$${Math.abs(chgUsd).toFixed(2)} (${signPct}${chgPct.toFixed(2)}%) <span class="rh-dim">Today</span>`;
+    changeEl.className = `rh-change-pill ${isPos ? 'positive' : 'negative'} tabular`;
   }
 
   if (entryBadge) {
     const status = (p.entry && p.entry.status) ? p.entry.status.toUpperCase() : "ORB TRIGGERED";
-    entryBadge.textContent = status.includes("TRIGGER") ? "ORB TRIGGERED" : status;
-    entryBadge.className = status.includes("TRIGGER") ? "entry-pill triggered" : "entry-pill waiting";
+    const isPreview = Boolean(p.entry && p.entry.session_preview);
+    if (isPreview && status.includes("TRIGGER")) {
+      entryBadge.textContent = "LAST SESSION ORB (CLOSED)";
+      entryBadge.className = "entry-pill triggered";
+    } else {
+      entryBadge.textContent = status.includes("TRIGGER") ? "ORB TRIGGERED" : status;
+      entryBadge.className = status.includes("TRIGGER") ? "entry-pill triggered" : "entry-pill waiting";
+    }
   }
 
   // Update Ticket Approval Banner
@@ -513,9 +530,20 @@ function renderPipeline(p, forceChart = false) {
   }
   const consensusGreen = document.getElementById("rh-consensus-green");
   const consensusHold = document.getElementById("rh-consensus-hold");
-  const cVal = p.confidence || 88;
-  if (consensusGreen) consensusGreen.style.width = `${p.is_approved ? cVal : 20}%`;
-  if (consensusHold) consensusHold.style.width = `${p.is_approved ? (100 - cVal) : 80}%`;
+  const cVal = Number(p.confidence || 85);
+  const buyPct = verdict === "BUY" ? cVal : (verdict === "HOLD" ? Math.min(45, Math.round(cVal * 0.6)) : 10);
+  const sellPct = verdict === "SELL" ? Math.max(55, cVal) : 0;
+  const holdPct = Math.max(0, 100 - buyPct - sellPct);
+  if (consensusGreen) consensusGreen.style.width = `${buyPct}%`;
+  if (consensusHold) consensusHold.style.width = `${holdPct}%`;
+  const legBuy = document.getElementById("leg-buy-pct");
+  const legHold = document.getElementById("leg-hold-pct");
+  const legSell = document.getElementById("leg-sell-pct");
+  if (legBuy) legBuy.innerHTML = `<span class="leg-dot"></span> ${buyPct}% Buy`;
+  if (legHold) legHold.innerHTML = `<span class="leg-dot"></span> ${holdPct}% Hold`;
+  if (legSell) legSell.innerHTML = `<span class="leg-dot"></span> ${sellPct}% Sell`;
+  const mcTargetLbl = document.getElementById("mc-target-label");
+  if (mcTargetLbl) mcTargetLbl.textContent = `Target First (+${rMultVal}R)`;
   if (actionTag) {
     actionTag.textContent = p.verdict_action || "ACTIONABLE BUY";
   }
@@ -664,9 +692,12 @@ function renderPipeline(p, forceChart = false) {
     specNetProfit.className = `spec-val font-bold ${netProfit > 0 ? 'text-rh-green' : 'text-coral'}`;
   }
   if (p.sizing) {
-    if (specMaxLoss) specMaxLoss.textContent = `-$${Number(p.sizing.max_loss).toFixed(2)} USD`;
+    if (specMaxLoss) {
+      const stopIncl = Number(econ.net_loss_at_stop !== undefined ? econ.net_loss_at_stop : p.sizing.max_loss);
+      specMaxLoss.textContent = `-$${Number(p.sizing.max_loss).toFixed(2)} (-$${stopIncl.toFixed(2)} w/ fee)`;
+    }
     if (calcShares) calcShares.textContent = `${Number(p.sizing.shares).toFixed(4)} shares of ${p.symbol}`;
-    const rem = Number(p.sizing.available_cash) - Number(p.sizing.usd_amount);
+    const rem = Number(p.sizing.available_cash) - Number(p.sizing.cost || p.sizing.usd_amount);
     if (remUsd) {
       remUsd.textContent = `$${Math.max(0, rem).toFixed(2)} USD`;
       remUsd.style.color = (rem < 0) ? "var(--accent-crimson)" : "var(--accent-jade)";
@@ -1305,46 +1336,71 @@ function updateDemoTradeMath() {
   }
   state.usdAmount = usd;
 
-  let price = 100.0;
-  if (state.pipelineData && state.pipelineData.curr_price) {
-    price = Number(state.pipelineData.curr_price);
-  } else if (snap && snap.entry && snap.entry.price) {
-    price = Number(snap.entry.price);
+  const p = state.pipelineData;
+  let price = (p && p.curr_price) ? Number(p.curr_price) : ((snap && snap.entry && snap.entry.price) ? Number(snap.entry.price) : 0);
+  if (!price || price <= 0) {
+    const mapPx = state.prices && state.prices[state.activeSymbol];
+    price = Number(mapPx || 0);
+  }
+  if (!price || price <= 0) return;
+
+  const entryPx = (p && p.plan && p.plan.entry) ? Number(p.plan.entry) : price;
+  const stopPx = (p && p.plan && p.plan.stop) ? Number(p.plan.stop) : Math.floor(entryPx * 0.985 * 100) / 100;
+  const targetPx = (p && p.plan && p.plan.target) ? Number(p.plan.target) : Math.round((entryPx + 2 * Math.max(0.01, entryPx - stopPx)) * 100) / 100;
+
+  // Use exact backend/skill calculation when matching pipeline USD, else mirror trader-budget floor + Tiger NZ fractional rule
+  let sh, actualCost, buyFee, sellFee, stopSellFee, rtFee, netProfit, grossStopLoss, netStopLoss;
+  if (p && p.sizing && p.tiger_economics && Math.abs(usd - Number(p.sizing.usd_amount || usd)) <= 0.15 && Math.abs(usd - Number(p.sizing.usd_amount || 0)) < 0.05) {
+    sh = Number(p.sizing.shares);
+    actualCost = Number(p.sizing.cost || p.sizing.usd_amount);
+    buyFee = Number(p.tiger_economics.buy_fee || 0);
+    sellFee = Number(p.tiger_economics.sell_fee || 0);
+    rtFee = Number(p.tiger_economics.round_trip_fee || (buyFee + sellFee));
+    netProfit = Number(p.tiger_economics.expected_net_profit || 0);
+    grossStopLoss = Number(p.sizing.max_loss || 0);
+    netStopLoss = Number(p.tiger_economics.net_loss_at_stop || (grossStopLoss + rtFee));
+  } else {
+    sh = Math.floor((usd / entryPx) * 10000 + 1e-9) / 10000;
+    if (sh >= 1.0 && 0.999 * entryPx >= 1.0) {
+      sh = 0.999;
+    }
+    actualCost = Math.round(sh * entryPx * 100) / 100;
+    const isFrac = sh < 0.9999;
+    buyFee = isFrac
+      ? Math.round(Math.min(1.0, Math.max(0.01, actualCost * 0.01)) * 100) / 100
+      : Math.round((Math.max(0.99, sh * 0.005) + Math.max(1.0, sh * 0.005) + Math.min(actualCost * 0.07, sh * 0.003)) * 100) / 100;
+    const exitVal = sh * targetPx;
+    const stopVal = sh * stopPx;
+    const sellReg = (!isFrac && exitVal > 0) ? Math.max(0.01, Math.round(exitVal * 0.0000206 * 100) / 100) : 0;
+    const stopReg = (!isFrac && stopVal > 0) ? Math.max(0.01, Math.round(stopVal * 0.0000206 * 100) / 100) : 0;
+    sellFee = isFrac
+      ? Math.round(Math.min(1.0, Math.max(0.01, exitVal * 0.01)) * 100) / 100
+      : Math.round((Math.max(0.99, sh * 0.005) + Math.max(1.0, sh * 0.005) + Math.min(exitVal * 0.07, sh * 0.003) + sellReg) * 100) / 100;
+    stopSellFee = isFrac
+      ? Math.round(Math.min(1.0, Math.max(0.01, stopVal * 0.01)) * 100) / 100
+      : Math.round((Math.max(0.99, sh * 0.005) + Math.max(1.0, sh * 0.005) + Math.min(stopVal * 0.07, sh * 0.003) + stopReg) * 100) / 100;
+    rtFee = Math.round((buyFee + sellFee) * 100) / 100;
+    netProfit = Math.round((exitVal - actualCost - rtFee) * 100) / 100;
+    grossStopLoss = Math.round(sh * Math.max(0, entryPx - stopPx) * 100) / 100;
+    netStopLoss = Math.round((grossStopLoss + buyFee + stopSellFee) * 100) / 100;
   }
 
-  const calcShares = usd / price;
-  const remCash = currCash - usd;
-
-  const isFrac = calcShares < 1.0 - 1e-6;
-  const buyFee = isFrac
-    ? Math.round(Math.min(1.0, Math.max(0.01, usd * 0.01)) * 100) / 100
-    : Math.round((Math.max(0.99, calcShares * 0.005) + Math.max(1.0, calcShares * 0.005) + Math.min(usd * 0.07, calcShares * 0.003)) * 100) / 100;
-  const entryPx = (state.pipelineData && state.pipelineData.plan && state.pipelineData.plan.entry)
-    ? Number(state.pipelineData.plan.entry)
-    : price;
-  const targetPx = (state.pipelineData && state.pipelineData.plan && state.pipelineData.plan.target)
-    ? Number(state.pipelineData.plan.target)
-    : price * 1.02;
-  const shAtEntry = entryPx > 0 ? usd / entryPx : calcShares;
-  const exitVal = shAtEntry * targetPx;
-  const sellReg = (!isFrac && exitVal > 0) ? Math.max(0.01, Math.round(exitVal * 0.0000206 * 100) / 100) : 0;
-  const sellFee = isFrac
-    ? Math.round(Math.min(1.0, Math.max(0.01, exitVal * 0.01)) * 100) / 100
-    : Math.round((Math.max(0.99, shAtEntry * 0.005) + Math.max(1.0, shAtEntry * 0.005) + Math.min(exitVal * 0.07, shAtEntry * 0.003) + sellReg) * 100) / 100;
-  const rtFee = Math.round((buyFee + sellFee) * 100) / 100;
-  const netProfit = Math.round((exitVal - usd - rtFee) * 100) / 100;
-
+  const remCash = currCash - actualCost;
   const calcSharesEl = document.getElementById("demo-calc-shares");
   const remUsdEl = document.getElementById("demo-usd-remaining");
   const buyBtnLbl = document.getElementById("demo-buy-label");
   const specFee = document.getElementById("order-spec-fee");
   const specNetProfit = document.getElementById("order-spec-net-profit");
+  const specMaxLoss = document.getElementById("order-spec-maxloss");
 
   if (calcSharesEl) {
-    calcSharesEl.textContent = `${calcShares.toFixed(4)} shares`;
+    calcSharesEl.textContent = `${sh.toFixed(4)} shares of ${state.activeSymbol}`;
+  }
+  if (specMaxLoss) {
+    specMaxLoss.textContent = `-$${grossStopLoss.toFixed(2)} (-$${netStopLoss.toFixed(2)} w/ fee)`;
   }
   if (remUsdEl) {
-    remUsdEl.textContent = `$${remCash.toFixed(2)} USD`;
+    remUsdEl.textContent = `$${Math.max(0, remCash).toFixed(2)} USD`;
     remUsdEl.style.color = (remCash < 0) ? "var(--accent-crimson)" : "var(--accent-jade)";
   }
   if (specFee) {
@@ -1806,6 +1862,10 @@ function renderTelemetry(clock, telemetry) {
     if (riskSummary) {
       riskSummary.textContent = `Risk used: $${Number(telemetry.risk_today || 0).toFixed(2)} / $${maxDailyLoss.toFixed(2)} USD max`;
     }
+    const tapeRisk = document.getElementById("tape-risk");
+    if (tapeRisk) {
+      tapeRisk.textContent = `(Max Daily Loss: $${maxDailyLoss.toFixed(2)})`;
+    }
 
     if (telemetry.auto_scan_enabled !== undefined) {
       updateAutoScanUI(telemetry.auto_scan_enabled);
@@ -1866,6 +1926,30 @@ function renderTickerTapeQuotes(pricesRaw, watchlist) {
       el.innerHTML = `<strong>${sym}</strong> $${px.toFixed(2)} <span class="tape-pct ${cls}">${sign}${chg.toFixed(2)}%</span>`;
     } else {
       el.innerHTML = `<strong>${sym}</strong> $${px.toFixed(2)} <span class="tape-pct pos">LIVE</span>`;
+    }
+  });
+
+  // Update the quick-select pill bar above the main stock card dynamically too
+  const pillBtns = document.querySelectorAll("#stock-pills-carousel .stock-pill-btn");
+  pillBtns.forEach((btn) => {
+    const sym = (btn.dataset.symbol || "").trim().toUpperCase();
+    if (!sym) return;
+    const px = Number(pricesMap[sym]);
+    if (!Number.isFinite(px) || px <= 0) return;
+    const prcEl = btn.querySelector(".sp-prc");
+    const pctEl = btn.querySelector(".sp-pct");
+    if (prcEl) prcEl.textContent = `$${px.toFixed(2)}`;
+    const chg = pctMap[sym];
+    if (pctEl) {
+      if (Number.isFinite(chg)) {
+        const cls = chg >= 0 ? "pos" : "neg";
+        const sign = chg >= 0 ? "+" : "";
+        pctEl.className = `sp-pct ${cls}`;
+        pctEl.textContent = `${sign}${chg.toFixed(2)}%`;
+      } else {
+        pctEl.className = "sp-pct pos";
+        pctEl.textContent = "LIVE";
+      }
     }
   });
 }

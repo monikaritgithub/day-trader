@@ -768,16 +768,30 @@
       if (Math.abs(usd - 25) > 0.01) {
         const tigerCustom = evaluateTigerPlan(sym, entryP, stopP, targetP, usd, 1.5, 0.05);
         const econCustom = tigerCustom.economics;
+        const maxLossOrder = Math.round(tigerCustom.shares * riskSh * 100) / 100;
+        const passRisk = econCustom.net_loss_at_stop <= 1.55 && econCustom.approved;
         livePip.sizing = {
           ...(livePip.sizing || {}),
           usd_amount: Math.round(tigerCustom.shares * entryP * 100) / 100,
           shares: tigerCustom.shares,
           cost: Math.round(tigerCustom.shares * entryP * 100) / 100,
-          max_loss: Math.round(tigerCustom.shares * riskSh * 100) / 100,
+          max_loss: maxLossOrder,
           available_cash: store.cash,
           is_fractional: tigerCustom.is_fractional,
         };
         livePip.tiger_economics = econCustom;
+        livePip.is_approved = Boolean(tigerCustom.approved && passRisk && !held && !livePip.gemini_news?.danger_flag);
+        livePip.verdict = held ? "HOLD" : (livePip.is_approved ? "BUY" : "HOLD");
+        livePip.verdict_color = livePip.is_approved ? "jade" : "amber";
+        livePip.approved_reason = livePip.is_approved
+          ? `Approved by Day Trader Skills: ${tigerCustom.shares.toFixed(4)} sh, net $${econCustom.expected_net_profit.toFixed(2)} after $${econCustom.round_trip_fee.toFixed(2)} fees.`
+          : `Stand Aside / Risk Cap: ${econCustom.net_loss_at_stop > 1.55 ? `Max loss $${econCustom.net_loss_at_stop.toFixed(2)} exceeds $1.50 limit` : econCustom.reason}`;
+        if (livePip.tiger_broker_spec) {
+          livePip.tiger_broker_spec.shares = tigerCustom.shares;
+          livePip.tiger_broker_spec.usd_amount = livePip.sizing.usd_amount;
+          livePip.tiger_broker_spec.round_trip_fee = econCustom.round_trip_fee;
+          livePip.tiger_broker_spec.expected_net_profit = econCustom.expected_net_profit;
+        }
       } else if (livePip.sizing) {
         livePip.sizing.available_cash = store.cash;
       }
@@ -843,9 +857,16 @@
       : ((LIVE_NEWS_CACHE.get(sym) || {}).items || getLiveStockHeadlines(sym));
     const acc = summarizeLiveNewsAccurately(sym, liveItems, px, PRICE_PCT[sym] || 0, effVerdict, stop, target, orHigh, orLow);
 
+    const chgP = Number(PRICE_PCT[sym] || 0);
+    const prevC = chgP !== -100 ? Math.round((px / (1 + chgP / 100)) * 100) / 100 : px;
+    const chgU = Math.round((px - prevC) * 100) / 100;
+
     return {
       symbol: sym,
       curr_price: px,
+      prev_close: prevC,
+      change_usd: chgU,
+      change_pct: chgP,
       verdict: effVerdict,
       verdict_color: held ? "amber" : tiger.approved ? "jade" : "amber",
       verdict_action: held ? "MAINTAIN POSITION" : tiger.approved ? `ACTIONABLE BUY (${rMult}R FRACTIONAL)` : "STAND ASIDE (FEE GATE)",

@@ -738,12 +738,13 @@ async def handle_post_demo_buy(request: web.Request) -> web.Response:
     min_net_profit = float(cfg.get("min_net_profit_usd", 0.05))
     fractional_pref = bool(cfg.get("fractional", True))
 
-    # Fractional share calculation if buying by USD amount
+    # Fractional share calculation (strictly floored to 4 decimals matching trader-budget skill)
+    import math
     if usd_amount > 0 and qty <= 0:
         frac_chk = check_fractional_support(symbol, price, usd_amount)
         if not frac_chk["supported"]:
             return web.json_response({"success": False, "error": frac_chk["reason"]}, status=400)
-        qty = round(usd_amount / price, 4)
+        qty = math.floor((usd_amount / price) * 10000.0 + 1e-9) / 10000.0
         # Tiger NZ rule: prefer <1 share when >=1 share would trigger $1.99/leg minimums
         if fractional_pref and qty >= 1.0 and (0.999 * price) >= 1.0:
             qty = 0.999
@@ -756,7 +757,8 @@ async def handle_post_demo_buy(request: web.Request) -> web.Response:
         # Default 2R (+4% for 2% stop) so expected profit clears Tiger NZ round-trip fees
         target = round(price + 2.0 * (price - stop), 2)
 
-    # Preview round-trip Tiger NZ fees and reject if expected net profit < threshold
+    max_loss_cap = float(cfg.get("max_loss_per_trade_usd", 1.50))
+    # Preview round-trip Tiger NZ fees and reject if expected net profit < threshold or loss exceeds cap
     econ = preview_round_trip_economics(
         symbol=symbol,
         shares=qty,
@@ -770,6 +772,12 @@ async def handle_post_demo_buy(request: web.Request) -> web.Response:
         return web.json_response({
             "success": False,
             "error": econ.get("reason", "Trade rejected: expected profit does not cover Tiger Brokers NZ round-trip fees."),
+            "economics": econ
+        }, status=400)
+    if float(econ.get("net_loss_at_stop", 0.0)) > max_loss_cap + 0.05:
+        return web.json_response({
+            "success": False,
+            "error": f"Risk Limit Blocked: max loss ${float(econ['net_loss_at_stop']):.2f} USD incl. fees exceeds ${max_loss_cap:.2f} cap.",
             "economics": econ
         }, status=400)
 

@@ -229,7 +229,7 @@ def publish_live_state(run_auto_trade: bool = True, scan_batch: int = 300) -> Di
             sym_news = fetch_symbol_news(sym)
         except Exception:
             sym_news = []
-        for tf in ("1D", "1W", "1M", "1Y"):
+        for tf in ("1D", "1W", "1M", "3M", "1Y"):
             try:
                 chart = fetch_chart_data(sym, tf)
                 if chart and chart.get("candles"):
