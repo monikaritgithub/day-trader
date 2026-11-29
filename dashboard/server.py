@@ -22,7 +22,7 @@ from aiohttp import web, WSMsgType
 REPO_DIR = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_DIR))
 from trader.signals import evaluate_stock_signal, enrich_watchlist_with_signals
-from trader.gemini_news import analyze_news_with_gemini, fetch_live_headlines, fetch_combined_news
+from trader.gemini_news import analyze_news_with_gemini, fetch_live_headlines, fetch_combined_news, _score_and_rank_news
 from trader.pipeline import run_day_trader_pipeline, resolve_real_market_price, get_all_11_skills_approved_stocks
 from trader.tiger_fees import calculate_tiger_nz_fee, preview_round_trip_economics, check_fractional_support
 from trader.chart_data import fetch_chart_data
@@ -591,6 +591,8 @@ async def handle_get_news(request: web.Request) -> web.Response:
             live_items = await asyncio.to_thread(fetch_combined_news, sym)
             for it in live_items:
                 raw_items.append(it)
+    elif sym_list:
+        raw_items = _score_and_rank_news(sym_list[0], raw_items)
 
     # Normalize every news item so fields are always defined and uniform
     normalized_items = []

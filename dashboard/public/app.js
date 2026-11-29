@@ -616,17 +616,17 @@ function renderPipeline(p, forceChart = false) {
     if (!cleanWhat || cleanWhat.includes("Static GitHub Pages") || cleanWhat.includes("Connect PocketServer") || cleanWhat.includes("simulated with live Tiger")) {
       const orH = p.entry ? (p.entry.or_high || p.curr_price * 1.01) : (p.curr_price * 1.01);
       if (verdict === "BUY") {
-        cleanHeadline = `${p.symbol}: BUY — Confirmed 15m Opening Range breakout with clean news runway.`;
-        cleanWhat = `${p.symbol} is showing strong upward momentum and has cleanly broken above its 15m Opening Range high ($${Number(orH).toFixed(2)}). News and SEC 8-K filings are clear with zero adverse dilution or halt risk. Action: BUY.`;
-        cleanSummary = `${p.symbol}: BUY — Bullish momentum backed by institutional volume; confirmed breakout above 15m Opening Range with positive net expectancy after Tiger NZ fees.`;
+        cleanHeadline = `${p.symbol}: BUY — Price broke higher cleanly and news checks are clear.`;
+        cleanWhat = `${p.symbol} moved above its morning opening range ($${Number(orH).toFixed(2)}) with no trading halts or risky share dilution found. Action: BUY.`;
+        cleanSummary = `${p.symbol}: BUY — Clean upward price breakout with enough profit room after Tiger NZ fees.`;
       } else if (verdict === "SELL") {
-        cleanHeadline = `${p.symbol}: SELL — Downside breakdown below 15m Opening Range low.`;
-        cleanWhat = `${p.symbol} has slipped below morning support with downside selling pressure. Avoid long entries and defend capital. Action: SELL / AVOID.`;
-        cleanSummary = `${p.symbol}: SELL — Downside momentum below opening range; avoid long exposure.`;
+        cleanHeadline = `${p.symbol}: SELL — Price dropped below morning support; avoid buying.`;
+        cleanWhat = `${p.symbol} slipped below morning support under selling pressure. Protect your cash and avoid buying right now.`;
+        cleanSummary = `${p.symbol}: SELL — Downward price pressure below morning support; avoid buying.`;
       } else {
-        cleanHeadline = `${p.symbol}: HOLD — Price consolidating inside opening range; standing aside.`;
-        cleanWhat = `${p.symbol} is trading sideways between morning support and resistance. Expected profit does not comfortably exceed round-trip transaction costs. Action: HOLD on sidelines until a high-volume breakout occurs.`;
-        cleanSummary = `${p.symbol}: HOLD — Consolidation mode; standing aside to protect capital until confirmed breakout.`;
+        cleanHeadline = `${p.symbol}: HOLD — Price is moving sideways; waiting for a clearer breakout.`;
+        cleanWhat = `${p.symbol} is staying inside its morning range without a strong breakout move yet. Waiting keeps your cash safe until potential profit clears Tiger NZ fees.`;
+        cleanSummary = `${p.symbol}: HOLD — No clear breakout yet; holding cash on the sidelines.`;
       }
     }
 

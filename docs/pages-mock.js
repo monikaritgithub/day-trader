@@ -62,208 +62,282 @@
     SMCI: "Super Micro Computer",
   };
 
-  const STOCK_NEWS_SUMMARIES = {
-    NVDA: {
-      BUY: {
-        headline: "NVIDIA: BUY — Strong AI data center demand with clean news horizon.",
-        what: "NVIDIA is seeing aggressive institutional buying as cloud providers expand AI accelerator orders. Price action broke cleanly above the 15m Opening Range high with zero adverse SEC filings or regulatory halts. Verdict: BUY.",
-        summary: "NVDA: BUY — Bullish momentum backed by AI GPU demand; confirmed breakout above 15m Opening Range.",
-      },
-      HOLD: {
-        headline: "NVIDIA: HOLD — Price is consolidating inside morning opening range.",
-        what: "NVIDIA is trading sideways between morning support and resistance. With Tiger NZ transaction fees considered, the current volatility band lacks sufficient net breakout margin. Verdict: HOLD on sidelines until high-volume breakout.",
-        summary: "NVDA: HOLD — Consolidation mode; standing aside until volume-confirmed breakout occurs.",
-      },
-    },
-    TSLA: {
-      BUY: {
-        headline: "Tesla: BUY — Bullish momentum on autonomous AI & delivery optimism.",
-        what: "Tesla is gaining strong upward momentum following positive analyst updates on full self-driving technology and steady delivery momentum. Price action confirmed a clean 15m breakout above range high. Verdict: BUY.",
-        summary: "TSLA: BUY — Bullish momentum with clear catalyst runway; confirmed 15m ORB breakout.",
-      },
-      HOLD: {
-        headline: "Tesla: HOLD — Price holding inside morning opening range.",
-        what: "Tesla is chopping sideways without a clean breakout above the 15m Opening Range high. Capital is protected on the sidelines until clear upward momentum confirms. Verdict: HOLD.",
-        summary: "TSLA: HOLD — Rangebound price action; holding cash until confirmed breakout.",
-      },
-    },
-    AAPL: {
-      BUY: {
-        headline: "Apple: BUY — Resilient services revenue driving steady upward breakout.",
-        what: "Apple is attracting steady institutional capital into mega-cap tech. Price has pushed cleanly above morning resistance with very tight downside risk. Verdict: BUY.",
-        summary: "AAPL: BUY — Steady upward momentum with minimal downside volatility.",
-      },
-      HOLD: {
-        headline: "Apple: HOLD — Narrow trading range offering limited upside room.",
-        what: "Apple is moving within a very tight intraday channel. Stand aside as current upside potential does not comfortably clear fee hurdles. Verdict: HOLD.",
-        summary: "AAPL: HOLD — Tight trading band; standing aside to protect capital.",
-      },
-    },
-    AMD: {
-      BUY: {
-        headline: "AMD: BUY — Enterprise server chip demand driving morning breakout.",
-        what: "AMD is advancing on positive enterprise data center momentum and market share gains. Price has triggered a confirmed breakout above the 15m Opening Range high. Verdict: BUY.",
-        summary: "AMD: BUY — High reward-to-risk breakout supported by enterprise hardware demand.",
-      },
-      HOLD: {
-        headline: "AMD: HOLD — Choppy intraday price action near resistance.",
-        what: "AMD is testing resistance without confirmed volume follow-through. Hold capital safely until a decisive breakout occurs. Verdict: HOLD.",
-        summary: "AMD: HOLD — Sideways price action; awaiting directional volume.",
-      },
-    },
-    PLTR: {
-      BUY: {
-        headline: "Palantir: BUY — Commercial enterprise AI adoption accelerating.",
-        what: "Palantir is surging on expanding US commercial customer counts and government defense contracts. Strong morning volume is confirming an upward breakout. Verdict: BUY.",
-        summary: "PLTR: BUY — High-momentum enterprise AI breakout above morning range high.",
-      },
-      HOLD: {
-        headline: "Palantir: HOLD — Pausing after recent run-up.",
-        what: "Palantir is consolidating intraday near previous close. Standing aside until new buying volume triggers a fresh breakout. Verdict: HOLD.",
-        summary: "PLTR: HOLD — Consolidating recent gains; holding off on new entries.",
-      },
-    },
-    SOFI: {
-      BUY: {
-        headline: "SoFi: BUY — Loan origination growth & member deposit inflows rising.",
-        what: "SoFi is displaying brisk retail and institutional momentum. Price has cleared morning range resistance with high fractional share liquidity. Verdict: BUY.",
-        summary: "SOFI: BUY — Bullish FinTech momentum with confirmed breakout.",
-      },
-      HOLD: {
-        headline: "SoFi: HOLD — Narrow percentage margins; stand aside.",
-        what: "SoFi is trading in a tight penny band. Hold off until volume expansion confirms a clean directional impulse. Verdict: HOLD.",
-        summary: "SOFI: HOLD — Low volatility; awaiting volume trigger.",
-      },
-    },
-    GME: {
-      BUY: {
-        headline: "GameStop: BUY — High-volume morning retail momentum breakout.",
-        what: "GameStop is experiencing aggressive morning buying above opening range highs. Catalyst slate is clean of dilution; stop losses remain tightly engaged. Verdict: BUY.",
-        summary: "GME: BUY — Momentum breakout above 15m range high with active risk cap.",
-      },
-      HOLD: {
-        headline: "GameStop: HOLD — Erratic spreads and unconfirmed direction.",
-        what: "GameStop is oscillating without clear trend confirmation. Stand aside on the sidelines to preserve capital from spread drag. Verdict: HOLD.",
-        summary: "GME: HOLD — Wide volatility without edge; holding cash on sidelines.",
-      },
-    },
-    MSFT: {
-      BUY: {
-        headline: "Microsoft: BUY — Cloud infrastructure growth and AI adoption strong.",
-        what: "Microsoft is pushing upward on Azure enterprise momentum and Copilot monetization. Clean technical breakout above morning high. Verdict: BUY.",
-        summary: "MSFT: BUY — Institutional accumulation in mega-cap cloud and AI.",
-      },
-      HOLD: {
-        headline: "Microsoft: HOLD — Trading flat inside morning window.",
-        what: "Microsoft is moving in a tight consolidation range with minimal intraday volatility. Standing aside to defend capital. Verdict: HOLD.",
-        summary: "MSFT: HOLD — Low intraday range; awaiting catalyst.",
-      },
-    },
-    AMZN: {
-      BUY: {
-        headline: "Amazon: BUY — E-commerce operating efficiency & AWS cloud expansion.",
-        what: "Amazon is seeing steady buying following positive retail margin trends and cloud demand. Price is pushing through the 15m Opening Range high. Verdict: BUY.",
-        summary: "AMZN: BUY — Steady upward breakout backed by cloud and retail strength.",
-      },
-      HOLD: {
-        headline: "Amazon: HOLD — Rangebound near morning opening levels.",
-        what: "Amazon is hovering near its open without clear breakout conviction. Hold capital until directional momentum triggers. Verdict: HOLD.",
-        summary: "AMZN: HOLD — Consolidation near open; standing aside.",
-      },
-    },
-    META: {
-      BUY: {
-        headline: "Meta: BUY — Digital ad revenue acceleration & AI efficiency gains.",
-        what: "Meta is rallying with strong advertising impressions and engagement metrics. Intraday price action has broken above morning resistance. Verdict: BUY.",
-        summary: "META: BUY — High-conviction breakout with solid fundamentals.",
-      },
-      HOLD: {
-        headline: "Meta: HOLD — Consolidating near highs; waiting for breakout.",
-        what: "Meta is resting after morning gains. Standing aside until new volume drives price through the next resistance level. Verdict: HOLD.",
-        summary: "META: HOLD — Resting near resistance; awaiting volume follow-through.",
-      },
-    },
-    GOOGL: {
-      BUY: {
-        headline: "Alphabet: BUY — Search revenue resilience & Google Cloud adoption.",
-        what: "Alphabet is advancing with positive institutional flows and Gemini enterprise API growth. Clean technical breakout. Verdict: BUY.",
-        summary: "GOOGL: BUY — Tech leadership breakout with clean news runway.",
-      },
-      HOLD: {
-        headline: "Alphabet: HOLD — Flat price action inside opening range.",
-        what: "Alphabet is trading flat without decisive directional volume. Holding off until range expansion occurs. Verdict: HOLD.",
-        summary: "GOOGL: HOLD — Flat intraday action; preserving cash.",
-      },
-    },
+  const COMPANY_ALIASES = {
+    TSLA: ["tesla"],
+    NVDA: ["nvidia"],
+    AAPL: ["apple"],
+    AMD: ["advanced micro"],
+    PLTR: ["palantir"],
+    SOFI: ["sofi"],
+    GME: ["gamestop", "game stop"],
+    MSFT: ["microsoft"],
+    AMZN: ["amazon"],
+    META: ["meta platforms", "facebook", "instagram", "whatsapp"],
+    GOOGL: ["alphabet", "google"],
+    GOOG: ["alphabet", "google"],
+    COIN: ["coinbase"],
+    MARA: ["mara holdings", "marathon digital"],
+    INTC: ["intel"],
+    SMCI: ["super micro", "supermicro"],
+    NFLX: ["netflix"],
+    SHOP: ["shopify"],
+    CRM: ["salesforce"],
+    AVGO: ["broadcom"],
+    MU: ["micron"],
+    UBER: ["uber"],
+    HOOD: ["robinhood"],
+    RIVN: ["rivian"],
+    LCID: ["lucid"],
+    NIO: ["nio"],
+    BABA: ["alibaba"],
+    PYPL: ["paypal"],
+    ACME: ["acme"],
+    BIOT: ["biot"],
   };
 
+  const NOISE_CLICKBAIT_PATTERNS = [
+    /^\s*(?:the\s+)?(?:best|top)\s+\d+\b/i,
+    /^\s*\d+\s+(?:ev|ai|tech|dividend|growth|cheap|hot|best|top)?\s*stocks?\b/i,
+    /\bstocks?\s+to\s+(?:buy|own|watch|sell|avoid|hold)\b/i,
+    /\bdividend\s+etfs?\b/i,
+    /\bprice\s+prediction\b/i,
+    /^\s*prediction\s*:/i,
+    /\bif\s+you\s+invested\b/i,
+    /\bworth\s+this\s+much\b/i,
+    /\(\s*hint\s*:/i,
+    /\bcould\s+(?:soar|rally|fall|drop|plunge|double|triple|hit|reach|be\s+worth|surge)\b/i,
+    /\bis\s+a\s+\d+%\s+(?:rally|gain|drop|surge)\s+possible\b/i,
+    /\bvs\.?\b.*\bbetter\s+buy\b/i,
+    /\bshould\s+you\s+(?:buy|sell|pick|own|invest)\b/i,
+    /\bcan\s+it\s+do\s+it\s+again\b/i,
+    /\bhere(?:'s| is)\s+(?:why|how|what)\b/i,
+    /\bwhat\s+to\s+do\b/i,
+    /\bselling\s+it\s+all\s+at\s+once\b/i,
+    /\b\d+-year-old\b/i,
+    /\bfederal\s+tax\b/i,
+    /\bstreet\s+calls\s+of\s+the\s+week\b/i,
+    /\bmagnificent\s+seven\b/i,
+    /^\s*dow\s+jones\s+futures\b/i,
+    /\bstock\s+market\s+today\b/i,
+    /\bbear\s+market\s+fears\b/i,
+    /\bnext\s+downturn\b/i,
+    /\bwarren\s+buffett\b/i,
+    /\bmichael\s+burry\b/i,
+    /\bbillionaire\b.*\bcut(?:s)?\s+its\b/i,
+    /\ba\s+\$[\d,]+\s+investment\b/i,
+    /\bbiggest\s+trap\b|\bgenerational\s+buying\b/i,
+    /\bknock-out\s+punch\b/i,
+    /\bsurprising\s+catch\b|\bno\s+room\s+for\s+error\b/i,
+    /(?:^|[;:\-\u2014])\s*(?:is|are|can|could|should|will|why|how|what)\b.*\?\s*$/i,
+  ];
+
+  const CONCRETE_CATALYST_RX = /\b(?:earnings|revenue|eps|guidance|forecast|outlook|quarter(?:ly)?|results|beats?|miss(?:es|ed)?|upgrade[sd]?|downgrade[sd]?|price\s+target|rating|acqui(?:re|res|red|sition)|files?\s+to\s+(?:buy|sell)|merger|buyback|contract|agreement|partner(?:ship)?|deal|rollout|launch(?:es|ed)?|release[sd]?|lawsuit|sued|countersues?|countersuit|probe|investigation|subpoena|recall|halt(?:ed)?|bankrupt(?:cy)?|delist|offering|fda|approv(?:al|ed|es)|sec\b|8-k|10-q|10-k|edgar|record\s+high|ceo|coo|cfo|insider)\b/i;
+
+  const STOPWORDS_DEDUP = new Set([
+    "the", "a", "an", "and", "or", "for", "of", "to", "in", "on", "at", "by",
+    "with", "from", "as", "is", "are", "was", "were", "has", "have", "had",
+    "its", "it", "after", "over", "into", "new", "now", "inc", "corp", "stock",
+    "shares", "says", "saying", "say", "report", "reports",
+  ]);
+
+  function normalizeAsciiPunct(text) {
+    return String(text || "")
+      .replace(/[\u2018\u2019]/g, "'")
+      .replace(/[\u201c\u201d]/g, '"')
+      .replace(/\u2013/g, "-")
+      .replace(/\u2014/g, " - ");
+  }
+
   function cleanTitleText(title, source = "") {
-    let t = String(title || "").replace(/\s+/g, " ").trim();
+    let t = normalizeAsciiPunct(title).replace(/\s+/g, " ").trim();
     if (source && t.endsWith(` - ${source}`)) {
       t = t.slice(0, -(` - ${source}`).length).trim();
     } else if (t.includes(" - ")) {
-      const tail = t.split(" - ").pop();
-      if (tail && tail.length <= 36) t = t.slice(0, -(tail.length + 3)).trim();
+      const tail = t.split(" - ").pop().trim();
+      if (tail && tail.length <= 36 && /(reuters|bloomberg|cnbc|yahoo|marketwatch|wsj|barron|fool|seeking alpha|benzinga|investor|news)/i.test(tail)) {
+        t = t.slice(0, -(tail.length + 3)).trim();
+      }
     }
     return t;
   }
 
+  function escapeRx(s) {
+    return String(s || "").replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  }
+
+  function mentionsCompany(title, sym) {
+    const s = String(sym || "").toUpperCase().trim();
+    if (!s) return true;
+    const norm = normalizeAsciiPunct(title);
+    if (new RegExp(`(^|[^A-Z])${escapeRx(s)}(?![A-Z])`).test(norm)) return true;
+    const aliases = COMPANY_ALIASES[s] || [];
+    const low = norm.toLowerCase();
+    if (aliases.length > 0) {
+      return aliases.some((a) => new RegExp(`\\b${escapeRx(a)}(?:'s)?\\b`, "i").test(low));
+    }
+    if (s.length >= 3) {
+      return new RegExp(`\\b${escapeRx(s.toLowerCase())}(?:'s)?\\b`, "i").test(low);
+    }
+    return false;
+  }
+
+  function isClickbaitOrNoise(title, source, kind, sym) {
+    if (String(kind || "").toLowerCase() === "filing" || String(source || "").toLowerCase().includes("sec")) {
+      return false;
+    }
+    const cleanT = cleanTitleText(title, source);
+    if (!cleanT || !mentionsCompany(cleanT, sym)) return true;
+    return NOISE_CLICKBAIT_PATTERNS.some((rx) => rx.test(cleanT));
+  }
+
+  function distillHeadlineFact(title, source = "", sym = "") {
+    let t = cleanTitleText(title, source);
+    if (!t) return "";
+    const s = String(sym || "").toUpperCase().trim();
+    if (s) {
+      t = t.replace(new RegExp(`\\s*\\(\\s*${escapeRx(s)}\\s*\\)`, "g"), "");
+    }
+    const teaserPatterns = [
+      /\s*:\s*(?:what|here's|here is|why)\b.*$/i,
+      /\s*\.\s*(?:here's|here is|the \d+\s+shares|selling it all|a \$[\d,]+\s+investment|what investors)\b.*$/i,
+      /\s*\(\s*hint\s*:[^)]*\)\s*$/i,
+      /\s*-\s*or\s+the\s+ai\s+trade.*$/i,
+    ];
+    for (const rx of teaserPatterns) {
+      const stripped = t.replace(rx, "").replace(/[ .:-]+$/, "").trim();
+      if (stripped.length >= 18) t = stripped;
+    }
+    t = t.replace(/\s{2,}/g, " ").replace(/[ .]+$/, "").trim();
+    if (t.length > 155) {
+      t = t.slice(0, 152).replace(/\s+\S*$/, "").replace(/[,;:\- ]+$/, "") + "...";
+    }
+    return t;
+  }
+
+  function factTokens(text, sym = "") {
+    const raw = String(text || "").toLowerCase().match(/[a-z0-9]{3,}/g) || [];
+    const s = String(sym || "").toUpperCase().trim();
+    const aliases = new Set((COMPANY_ALIASES[s] || []).map((x) => x.toLowerCase()));
+    const symLow = s.toLowerCase();
+    const out = new Set();
+    for (const w of raw) {
+      if (STOPWORDS_DEDUP.has(w) || aliases.has(w) || (symLow && w === symLow)) continue;
+      out.add(w.length >= 5 ? w.slice(0, 5) : w);
+    }
+    return out;
+  }
+
+  function isDuplicateFact(candidate, existingFacts, sym = "") {
+    const cand = factTokens(candidate, sym);
+    if (cand.size === 0) return false;
+    for (const ex of existingFacts) {
+      const exTok = factTokens(ex, sym);
+      if (exTok.size === 0) continue;
+      let shared = 0;
+      for (const t of cand) if (exTok.has(t)) shared += 1;
+      const overlap = shared / Math.max(1, Math.min(cand.size, exTok.size));
+      if (overlap >= 0.33) return true;
+    }
+    return false;
+  }
+
+  const SEVERE_RISK_RX = /\b(trading\s+(?:halt|halted|pause|suspended)|halt|halted|bankrupt(?:cy)?|chapter\s+11|delist(?:ing|ed)?|sec\s+(?:investigation|probe|charges|subpoena)|subpoena|restatement|secondary\s+(?:stock\s+)?offering|dilutive\s+(?:stock\s+)?offering|public\s+offering\s+of\s+(?:common\s+)?stock|reverse\s+(?:stock\s+)?split|fda\s+(?:reject|complete response))\b/i;
+
+  function scoreAndRankNews(sym, items) {
+    const nowMs = Date.now();
+    const scored = [];
+    for (const it of (Array.isArray(items) ? items : [])) {
+      const title = String(it.title || it.headline || "").trim();
+      if (!title) continue;
+      const src = String(it.source || "Market News").trim();
+      const kind = String(it.kind || "").toLowerCase();
+      const tagsStr = Array.isArray(it.tags) ? it.tags.join(" ") : "";
+      const isSec = kind === "filing" || src.toUpperCase().includes("SEC") || /\b8-K\b/i.test(tagsStr);
+      const dangerHay = normalizeAsciiPunct(`${title} ${tagsStr}`);
+      const hasDanger = SEVERE_RISK_RX.test(dangerHay);
+      const noise = isClickbaitOrNoise(title, src, kind, sym);
+      const mentions = mentionsCompany(title, sym);
+      const cleaned = cleanTitleText(title, src);
+      const hasCatalyst = CONCRETE_CATALYST_RX.test(cleaned);
+      const hasFigures = /(?:\$[\d,.]+|\b\d+(?:\.\d+)?%|\bv\d+\b)/i.test(cleaned);
+      const isDrama = /\b(?:drama|paying the price|investors ask|worth buying|better buy)\b/i.test(cleaned);
+
+      let score = 0;
+      if (isSec) score += 10;
+      if (hasDanger) score += 9;
+      if (mentions) score += 5; else score -= 8;
+      if (hasCatalyst) score += 4;
+      if (hasFigures) score += 2;
+      if (isDrama) score -= 3;
+      if (noise) score -= 10;
+
+      const ts = Date.parse(it.time || "");
+      scored.push({ score, ts: Number.isFinite(ts) ? ts : nowMs, it });
+    }
+    scored.sort((a, b) => (b.score - a.score) || (b.ts - a.ts));
+    return scored.map((r) => r.it);
+  }
+
+  function formatMovePhrase(chgPct) {
+    const pct = Number(chgPct || 0);
+    if (pct >= 0.25) return `up ${pct.toFixed(2)}% today`;
+    if (pct <= -0.25) return `down ${Math.abs(pct).toFixed(2)}% today`;
+    return `nearly flat today (${pct >= 0 ? "+" : ""}${pct.toFixed(2)}%)`;
+  }
+
   function summarizeLiveNewsAccurately(sym, newsItems, px, chgPct, verdict, stop, target, orHigh, orLow) {
     const v = (verdict || "HOLD").toUpperCase();
-    const items = Array.isArray(newsItems) ? newsItems.slice(0, 8) : [];
+    const rankedItems = scoreAndRankNews(sym, newsItems).slice(0, 8);
+    const rawTotal = rankedItems.length;
     const nowMs = Date.now();
-    const severeRe = /\b(halt|halted|bankrupt|chapter 11|delist|subpoena|fraud|restatement|secondary offering|dilutive|public offering|reverse split)\b/i;
     const bullRules = [
-      [/\b(beat|beats|topping estimates)\b/i, 2.0],
+      [/\b(beat|beats|topping estimates|better[- ]than[- ]expected)\b/i, 2.0],
       [/\b(upgrade|raises? target|outperform|overweight|buy rating)\b/i, 1.8],
-      [/\b(surge|rally|soar|jump|breakout|record)\b/i, 1.4],
-      [/\b(contract|partnership|collaboration|deal|acqui|approv|buyback|repurchase)\b/i, 1.3],
+      [/\b(surge|rally|soar|jump|breakout|record (?:high|revenue|quarter))\b/i, 1.5],
+      [/\b(contract|partnership|collaboration|deal|acqui|files? to buy|agreement|approv|rollout|deployment|buyback|repurchase)\b/i, 1.3],
       [/\b(strong demand|raises? guidance|gain|climb|advance|bullish)\b/i, 1.0],
     ];
     const bearRules = [
       [/\b(miss|misses|below estimates|shortfall|disappoint)\b/i, 2.0],
-      [/\b(downgrade|cuts? target|cuts? guidance|lowers? outlook|underperform|underweight)\b/i, 1.9],
-      [/\b(plunge|slump|tumble|crash|selloff|drop|fall|slides?)\b/i, 1.3],
-      [/\b(lawsuit|sued|antitrust|probe|investigation|recall|layoff|warning|loss)\b/i, 1.3],
-    ];
-    const themeRules = [
-      ["Earnings & Guidance", /\b(earnings|eps|guidance|revenue|results|2\.02)\b/i],
-      ["Analyst Ratings", /\b(upgrade|downgrade|target|analyst|overweight|outperform|rating)\b/i],
-      ["SEC 8-K Filings", /\b(sec|8-k|10-q|edgar|filed)\b/i],
-      ["Contracts & AI", /\b(contract|partner|ai|chip|cloud|delivery|launch|expansion)\b/i],
-      ["Legal & Risk", /\b(lawsuit|sued|probe|investigation|halt|recall|tariff)\b/i],
+      [/\b(downgrade|cuts? target|cuts? guidance|lowers? outlook|underperform|underweight|sell rating)\b/i, 1.9],
+      [/\b(plunge|slump|tumble|crash|sell[- ]?off|drop|fall|slides?)\b/i, 1.3],
+      [/\b(lawsuit|sued|countersues?|countersuit|antitrust|probe|investigation|recall|layoffs?|warning|loss)\b/i, 1.3],
+      [/\bfiled to sell \$[\d,.]+\s*(?:million|m\b|billion|b\b)\b/i, 1.0],
     ];
 
     let bull = 0;
     let bear = 0;
     let hasDanger = false;
-    let dangerTitle = "";
-    const themes = [];
-    const highlights = [];
+    let dangerFact = "";
+    const relevantFacts = [];
     let secCount = 0;
 
-    for (const it of items) {
+    for (const it of rankedItems) {
       const title = String(it.title || it.headline || "").trim();
       const src = String(it.source || "Market News").trim();
       if (!title) continue;
+      const kind = String(it.kind || "").toLowerCase();
       const tagsStr = Array.isArray(it.tags) ? it.tags.join(" ") : "";
-      const hay = `${title} ${tagsStr}`;
+      const hay = normalizeAsciiPunct(`${title} ${tagsStr}`);
       const ts = Date.parse(it.time || "");
       const ageHrs = Number.isFinite(ts) ? Math.max(0, (nowMs - ts) / 3600000) : 24;
       const w = ageHrs <= 48 ? 1.5 : ageHrs <= 168 ? 1.0 : ageHrs <= 720 ? 0.5 : 0.2;
+      const isSec = kind === "filing" || src.toUpperCase().includes("SEC") || /\b8-K\b/i.test(tagsStr);
 
-      if (src.toUpperCase().includes("SEC") || /\b8-K\b/i.test(tagsStr)) secCount += 1;
-      if (ageHrs <= 168 && severeRe.test(hay)) {
+      if (isSec) secCount += 1;
+      if (ageHrs <= 168 && SEVERE_RISK_RX.test(hay)) {
         hasDanger = true;
-        if (!dangerTitle) dangerTitle = cleanTitleText(title, src);
+        if (!dangerFact) dangerFact = distillHeadlineFact(title, src, sym);
       }
+
+      if (isClickbaitOrNoise(title, src, kind, sym) && !isSec) continue;
+
       for (const [rx, pts] of bullRules) if (rx.test(hay)) bull += pts * w;
       for (const [rx, pts] of bearRules) if (rx.test(hay)) bear += pts * w;
-      for (const [label, rx] of themeRules) if (rx.test(hay) && !themes.includes(label)) themes.push(label);
 
-      const cleaned = cleanTitleText(title, src);
-      if (cleaned && highlights.length < 2) {
-        highlights.push(src && src !== "Market News" ? `"${cleaned}" (${src})` : `"${cleaned}"`);
+      const fact = distillHeadlineFact(title, src, sym);
+      if (fact && relevantFacts.length < 2 && !isDuplicateFact(fact, relevantFacts, sym)) {
+        relevantFacts.push(fact);
       }
     }
 
@@ -288,38 +362,74 @@
     }
 
     const effV = hasDanger && v === "BUY" ? "HOLD" : v;
-    const themeTxt = themes.slice(0, 3).join(", ") || "intraday price action";
-    const secTxt = secCount > 0 ? `${secCount} recent SEC filing(s) audited` : "Zero adverse SEC 8-K halts or dilution filings";
+    const movePhrase = formatMovePhrase(chgPct);
+    const secPlain = secCount > 0
+      ? `${secCount} recent SEC filing(s) reviewed with no trading halts or dilution alerts.`
+      : "No trading halts, SEC warnings, or risky share dilution found.";
 
-    if (hasDanger && dangerTitle) {
+    if (hasDanger && dangerFact) {
       return {
         sentiment,
         verdict: effV,
         catalyst_status,
         danger_flag: true,
         confidence,
-        headline: `${sym}: HOLD / CAUTION — Material risk alert: ${dangerTitle}.`,
-        what: `Risk radar flagged ${dangerTitle} for ${sym} ($${px.toFixed(2)}, ${chgPct >= 0 ? "+" : ""}${chgPct.toFixed(2)}%). Stand aside until risk clears.`,
-        summary: `${sym}: ${effV} (CAUTION) — Risk alert detected: ${dangerTitle}.`,
+        rankedItems,
+        headline: `${sym}: HOLD (Risk Alert) — ${dangerFact}.`,
+        what: `Avoid buying ${sym} ($${px.toFixed(2)}, ${movePhrase}) right now. News/SEC check flagged a major risk: ${dangerFact}. Wait until this issue clears before putting money at risk.`,
+        summary: `${sym}: HOLD (Risk Alert) — Major warning: ${dangerFact}.`,
       };
     }
-    if (highlights.length > 0) {
-      const headline = effV === "BUY"
-        ? `${sym}: BUY — ${sentiment} news (${themeTxt}) aligns with ORB breakout.`
-        : `${sym}: ${effV} — ${sentiment} catalyst backdrop (${themeTxt}).`;
-      const what = `Latest news for ${sym} ($${px.toFixed(2)}, ${chgPct >= 0 ? "+" : ""}${chgPct.toFixed(2)}%) highlights ${highlights.join("; ")}. Catalyst tone scores ${sentiment} (${themeTxt}); ${secTxt}.`;
-      const summary = `${sym}: ${effV} — ${sentiment} catalyst (${themeTxt}) led by ${highlights[0]}. ${secTxt}.`;
-      return { sentiment, verdict: effV, catalyst_status, danger_flag: false, confidence, headline, what, summary };
+
+    if (relevantFacts.length > 0) {
+      const leadFact = relevantFacts[0];
+      const eventsSentence = relevantFacts.length === 1
+        ? `Today's main news: ${leadFact}.`
+        : `Today's main news: ${relevantFacts[0]}. Also: ${relevantFacts[1]}.`;
+      let headline = `${sym}: ${effV} — Mixed company updates; wait for a cleaner breakout setup.`;
+      if (effV === "BUY") {
+        headline = sentiment === "Bullish"
+          ? `${sym}: BUY — Positive company news backs up today's upward breakout.`
+          : `${sym}: BUY — Price broke higher cleanly and SEC risk checks are clear.`;
+      } else if (effV === "SELL") {
+        headline = `${sym}: SELL — Negative company news is weighing on the stock.`;
+      } else if (sentiment === "Bearish") {
+        headline = `${sym}: HOLD — Cautious headlines on ${sym}; stay on the sidelines.`;
+      } else if (sentiment === "Bullish") {
+        headline = `${sym}: HOLD — Positive company news, waiting for a confirmed price breakout.`;
+      }
+      const what = `${sym} is at $${px.toFixed(2)} (${movePhrase}). ${eventsSentence} ${secPlain}`;
+      const summary = `${sym}: ${effV} — ${leadFact}. ${secPlain}`;
+      return { sentiment, verdict: effV, catalyst_status, danger_flag: false, confidence, rankedItems, headline, what, summary };
     }
+
+    if (rawTotal > 0) {
+      let headline = `${sym}: HOLD — No major ${sym} company news today; wait for a clear breakout.`;
+      if (effV === "BUY") headline = `${sym}: BUY — Price broke higher on strong volume with no risky company news.`;
+      else if (effV === "SELL") headline = `${sym}: SELL — Downside selling pressure; avoid buying.`;
+      return {
+        sentiment,
+        verdict: effV,
+        catalyst_status: "PASS",
+        danger_flag: false,
+        confidence,
+        rankedItems,
+        headline,
+        what: `${sym} is at $${px.toFixed(2)} (${movePhrase}). Only general market opinion articles appeared today with no major ${sym} announcements. ${secPlain}`,
+        summary: `${sym}: ${effV} — No company-specific breaking news or SEC warnings; decision is driven by price levels and fee math.`,
+      };
+    }
+
     return {
       sentiment,
       verdict: effV,
       catalyst_status: "PASS",
       danger_flag: false,
       confidence,
-      headline: `${sym}: ${effV} — Clean 72h news slate; OR ($${orLow.toFixed(2)}-$${orHigh.toFixed(2)}).`,
-      what: `${sym} trades near $${px.toFixed(2)} (${chgPct >= 0 ? "+" : ""}${chgPct.toFixed(2)}%) with no fresh breaking headlines or adverse SEC 8-K filings.`,
-      summary: `${sym}: ${effV} — Quiet news tape; guided strictly by ORB stop ($${stop.toFixed(2)}) & target ($${target.toFixed(2)}).`,
+      rankedItems,
+      headline: `${sym}: ${effV} — No breaking news in the last 72h; guided by price levels.`,
+      what: `${sym} is at $${px.toFixed(2)} (${movePhrase}) with no breaking company news in the last 72 hours. ${secPlain}`,
+      summary: `${sym}: ${effV} — Quiet news tape with no SEC warnings; guided by opening range levels.`,
     };
   }
 
@@ -708,7 +818,8 @@
         }
       }
     } catch (e) {}
-    const out = items.length > 0 ? items.slice(0, 8) : getLiveStockHeadlines(sym);
+    const rawOut = items.length > 0 ? items : getLiveStockHeadlines(sym);
+    const out = scoreAndRankNews(sym, rawOut).slice(0, 8);
     LIVE_NEWS_CACHE.set(sym, { ts: now, items: out });
     return out;
   }
@@ -814,7 +925,12 @@
           mergedItems.push(it);
         }
       }
-      if (mergedItems.length > 0) {
+      const hasNewExternalRss = cachedRss.some((it) => {
+        const k = String(it.title || "").trim().toLowerCase();
+        return k && !baseNews.some((b) => String(b.title || "").trim().toLowerCase() === k);
+      });
+      const alreadyGemini = livePip.gemini_news && livePip.gemini_news.source === "Gemini AI" && livePip.gemini_news.summary && !hasNewExternalRss;
+      if (mergedItems.length > 0 && !alreadyGemini) {
         const orLowV = Number((livePip.entry && livePip.entry.or_low) || stopP);
         const orHighV = Number((livePip.entry && livePip.entry.or_high) || entryP);
         const pxV = Number(livePip.curr_price || PRICES[sym] || entryP);
@@ -830,15 +946,15 @@
           confidence: acc.confidence,
           premarket_change: pctV,
           summary: acc.summary,
-          news_items: mergedItems.slice(0, 8),
+          news_items: (acc.rankedItems || mergedItems).slice(0, 8),
           plain_english: {
             headline: acc.headline,
             what_happened: acc.what,
-            risk_explained: `Max loss capped at $${Number(econV.net_loss_at_stop || 0.8).toFixed(2)} USD via midpoint stop ($${stopP.toFixed(2)}). Mandatory flat-by-close before 09:55 AM NZDT.`,
-            target_explained: `Targeting +$${Number(econV.expected_net_profit || 0.25).toFixed(2)} USD net profit at target ($${targetP.toFixed(2)}) after all Tiger NZ fees.`,
+            risk_explained: `Midpoint stop at $${stopP.toFixed(2)} caps your loss at $${Number(econV.net_loss_at_stop || 0.8).toFixed(2)} USD, and positions auto-close before 09:55 AM NZDT with zero overnight risk.`,
+            target_explained: `Profit target at $${targetP.toFixed(2)} leaves +$${Number(econV.expected_net_profit || 0.25).toFixed(2)} USD net profit after Tiger NZ fees.`,
             action_plan: livePip.verdict === "BUY"
-              ? `Action: BUY $${usd} USD of ${sym} @ $${entryP.toFixed(2)} (Stop $${stopP.toFixed(2)}, Target $${targetP.toFixed(2)}).`
-              : `Action: HOLD / Stand aside on ${sym} (${livePip.verdict_action || "awaiting verified entry"}).`,
+              ? `Action: BUY $${usd} USD of ${sym} at $${entryP.toFixed(2)} above stop ($${stopP.toFixed(2)}) aiming for $${targetP.toFixed(2)}.`
+              : `Action: HOLD / Wait on ${sym} until a clear breakout gives enough profit after fees.`,
           },
         };
       }
@@ -892,14 +1008,14 @@
         plain_english: {
           headline: acc.headline,
           what_happened: acc.what,
-          risk_explained: `Max loss capped at $${econ.net_loss_at_stop.toFixed(2)} USD via midpoint stop. Mandatory flat-by-close before 09:55 AM NZDT eliminates overnight risk.`,
-          target_explained: `Targeting +$${econ.expected_net_profit.toFixed(2)} USD net profit at the ${rMult}R target ($${target.toFixed(2)}) after all Tiger NZ fees.`,
+          risk_explained: `Midpoint stop at $${stop.toFixed(2)} caps your loss at $${econ.net_loss_at_stop.toFixed(2)} USD, and positions auto-close before 09:55 AM NZDT with zero overnight risk.`,
+          target_explained: `Profit target at $${target.toFixed(2)} leaves +$${econ.expected_net_profit.toFixed(2)} USD net profit after Tiger NZ fees.`,
           action_plan: acc.verdict === "BUY" && tiger.approved
-            ? `Action: BUY $${usd} USD of ${sym}. Midpoint stop ($${stop.toFixed(2)}) and ${rMult}R target ($${target.toFixed(2)}) pre-configured.`
-            : `Action: HOLD. Stand aside on ${sym} until price breaks out cleanly with positive net expectancy.`,
+            ? `Action: BUY $${usd} USD of ${sym} above stop ($${stop.toFixed(2)}) aiming for $${target.toFixed(2)}.`
+            : `Action: HOLD / Wait on ${sym} until a clear breakout gives enough profit after fees.`,
         },
         model_used: "Catalyst NLP + RSS Radar",
-        news_items: liveItems,
+        news_items: (acc.rankedItems || liveItems).slice(0, 8),
       },
       tiger_broker_spec: {
         symbol: sym,
