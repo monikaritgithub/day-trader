@@ -21,8 +21,36 @@ TRADER_DIR = Path(__file__).resolve().parent
 STATE_DIR = TRADER_DIR / "state"
 
 sys.path.insert(0, str(REPO_DIR))
-from trader.gemini_news import analyze_news_with_gemini
+from trader.gemini_news import analyze_news_with_gemini, fetch_combined_news
 from trader.tiger_fees import evaluate_tiger_nz_order_plan, preview_round_trip_economics
+
+_NYSE_HOLIDAYS = {
+    "2026-01-01", "2026-01-19", "2026-02-16", "2026-04-03", "2026-05-25",
+    "2026-06-19", "2026-07-03", "2026-09-07", "2026-11-26", "2026-12-25",
+    "2027-01-01", "2027-01-18", "2027-02-15", "2027-03-26", "2027-05-31",
+    "2027-06-18", "2027-07-05", "2027-09-06", "2027-11-25", "2027-12-24",
+}
+_NYSE_EARLY_CLOSE = {"2026-11-27", "2026-12-24", "2027-11-26"}
+
+
+def _last_trading_session_now() -> Optional[str]:
+    """Return latest completed NYSE session timestamp when exchange is closed/pre-open."""
+    try:
+        import zoneinfo
+        ny_dt = datetime.datetime.now(datetime.timezone.utc).astimezone(zoneinfo.ZoneInfo("America/New_York"))
+    except Exception:
+        return None
+    d = ny_dt.date()
+    ny_mins = ny_dt.hour * 60 + ny_dt.minute
+    if d.weekday() < 5 and d.isoformat() not in _NYSE_HOLIDAYS and ny_mins >= 9 * 60 + 45:
+        return None
+    d = d - datetime.timedelta(days=1) if (d.weekday() < 5 and d.isoformat() not in _NYSE_HOLIDAYS) else d
+    for _ in range(10):
+        if d.weekday() < 5 and d.isoformat() not in _NYSE_HOLIDAYS:
+            cutoff = "12:55" if d.isoformat() in _NYSE_EARLY_CLOSE else "15:30"
+            return f"{d.isoformat()} {cutoff}"
+        d -= datetime.timedelta(days=1)
+    return None
 
 _PIPELINE_CACHE: Dict[str, Tuple[float, Dict[str, Any]]] = {}
 _APPROVED_CACHE: Tuple[float, List[Dict[str, Any]]] = (0.0, [])
@@ -151,6 +179,7 @@ def get_all_11_skills_approved_stocks(max_age: float = 90.0) -> List[Dict[str, A
         if px < 5.0:
             return None
         entry_info = None
+        fallback_now = _last_trading_session_now()
         try:
             proc = subprocess.run(
                 [sys.executable, "trader-entry/entry.py", "check", sym, "--setup", "orb", "--json"],
@@ -160,6 +189,19 @@ def get_all_11_skills_approved_stocks(max_age: float = 90.0) -> List[Dict[str, A
                 entry_info = json.loads(proc.stdout)
         except Exception:
             entry_info = None
+        if fallback_now and (not entry_info or entry_info.get("status") == "no-data" or not entry_info.get("opening_range")):
+            try:
+                proc2 = subprocess.run(
+                    [sys.executable, "trader-entry/entry.py", "check", sym, "--setup", "orb", "--now", fallback_now, "--json"],
+                    cwd=str(REPO_DIR), capture_output=True, text=True, timeout=10
+                )
+                if proc2.stdout.strip():
+                    prev_info = json.loads(proc2.stdout)
+                    if prev_info.get("opening_range"):
+                        prev_info["session_preview"] = True
+                        entry_info = prev_info
+            except Exception:
+                pass
         return (cand, px, entry_info)
 
     with ThreadPoolExecutor(max_workers=6) as pool:
@@ -230,6 +272,7 @@ def get_all_11_skills_approved_stocks(max_age: float = 90.0) -> List[Dict[str, A
             "skills_passed": 11,
             "skills_total": 11,
             "status": "APPROVED",
+            "session_preview": bool(entry_info.get("session_preview")),
             "setup": c["setup"],
             "entry": entry_p,
             "stop": stop_p,
@@ -331,6 +374,7 @@ def run_day_trader_pipeline(
     max_daily_loss: Optional[float] = None,
     force_news: bool = False,
     precomputed_approved: Optional[List[Dict[str, Any]]] = None,
+    precomputed_news: Optional[List[Dict[str, Any]]] = None,
 ) -> Dict[str, Any]:
     """
     Executes the complete 11-skill Day Trader workflow for a given symbol:
@@ -367,8 +411,9 @@ def run_day_trader_pipeline(
     # 1. Fetch / Resolve Real Market Price
     curr_price = resolve_real_market_price(symbol)
 
-    # 2. Check 15m Opening Range (trader-entry)
+    # 2. Check 15m Opening Range (trader-entry), falling back cleanly to last session ORB when market is closed
     entry_data = None
+    fallback_now = _last_trading_session_now()
     try:
         subprocess.run(
             [sys.executable, "trader-entry/entry.py", "check", symbol, "--setup", "orb", "--write"],
@@ -377,6 +422,18 @@ def run_day_trader_pipeline(
         entry_data = read_json_safe(TRADER_DIR / "entry.json")
     except Exception:
         pass
+    if fallback_now and (not entry_data or str(entry_data.get("symbol", "")).upper() != symbol or entry_data.get("status") == "no-data" or not entry_data.get("opening_range")):
+        try:
+            subprocess.run(
+                [sys.executable, "trader-entry/entry.py", "check", symbol, "--setup", "orb", "--now", fallback_now, "--write"],
+                cwd=str(REPO_DIR), capture_output=True, timeout=12
+            )
+            prev_entry = read_json_safe(TRADER_DIR / "entry.json")
+            if prev_entry and str(prev_entry.get("symbol", "")).upper() == symbol and prev_entry.get("opening_range"):
+                prev_entry["session_preview"] = True
+                entry_data = prev_entry
+        except Exception:
+            pass
 
     # Extract opening range & real trigger status (never fabricate 'triggered' when offline/expired)
     entry_status = "waiting"
@@ -677,30 +734,40 @@ def run_day_trader_pipeline(
             _PELOSI_CACHE = (now_p, list(records))
         return records
 
+    tech_prelim_verdict = (
+        "BUY"
+        if (entry_status == "triggered" and pass_all_risk and chk_fees and curr_price >= 5.0)
+        else "HOLD"
+    )
+
     def _fetch_gemini_news():
         try:
+            items = precomputed_news if precomputed_news is not None else fetch_combined_news(symbol)
             return analyze_news_with_gemini(
                 symbol=symbol,
-                price_data={"price": curr_price, "pct": change_pct},
-                force=force_news
+                news_items=items,
+                price_data={
+                    "price": curr_price,
+                    "pct": change_pct,
+                    "stop": stop_price,
+                    "target": target_price,
+                    "technical_verdict": tech_prelim_verdict,
+                },
+                force=force_news,
             )
         except Exception:
-            return {
-                "sentiment": "Bullish",
-                "verdict": "BUY",
-                "catalyst_status": "PASS",
-                "danger_flag": False,
-                "summary": "Technical setup verified with clear news horizon. Safe for intraday trade.",
-                "confidence": 85,
-                "plain_english": {
-                    "headline": f"{symbol} setup verified: Clean news horizon with upward momentum.",
-                    "what_happened": f"{symbol} is showing solid intraday momentum with no regulatory investigations or adverse SEC filings detected.",
-                    "risk_explained": "Your risk is capped at $0.50 USD per trade. Closing all trades before 09:55 AM NZDT guarantees zero overnight risk.",
-                    "target_explained": "Targeting a +$0.50 to +$1.00 USD gain at the 2R profit target.",
-                    "action_plan": "Wait for the 15m opening range breakout at 03:30 AM NZDT, then execute your order."
+            return analyze_news_with_gemini(
+                symbol=symbol,
+                news_items=precomputed_news or [],
+                price_data={
+                    "price": curr_price,
+                    "pct": change_pct,
+                    "stop": stop_price,
+                    "target": target_price,
+                    "technical_verdict": tech_prelim_verdict,
                 },
-                "model_used": "gemini-3.5-flash-lite"
-            }
+                force=True,
+            )
 
     with ThreadPoolExecutor(max_workers=3) as pool:
         f_analyst = pool.submit(_fetch_analyst)
@@ -744,6 +811,22 @@ def run_day_trader_pipeline(
         verdict_color = "jade"
         verdict_action = "ACTIONABLE BUY"
         confidence_score = int(min(95, max(60, (target_win_pct * 0.5) + (news_analysis.get("confidence", 80) * 0.5))))
+
+    # Reconcile Gemini/News summary verdict & action plan with master 11-skill verdict
+    if isinstance(news_analysis, dict):
+        news_analysis["verdict"] = final_verdict
+        pe = news_analysis.get("plain_english")
+        if isinstance(pe, dict):
+            if final_verdict == "BUY":
+                pe["action_plan"] = (
+                    f"Action: BUY {symbol} @ ${entry_price:.2f} (Stop ${stop_price:.2f}, {target_r_label} Target ${target_price:.2f}, Est. Net ${float(econ.get('expected_net_profit', 0)):+.2f})."
+                )
+            elif final_verdict == "SELL":
+                pe["action_plan"] = f"Action: SELL {symbol} now ({verdict_action})."
+            elif is_held:
+                pe["action_plan"] = f"Action: HOLD open {symbol} position (Stop ${stop_price:.2f}, Target ${target_price:.2f}, Auto-close before 09:55 AM NZDT)."
+            else:
+                pe["action_plan"] = f"Action: HOLD / Stand aside on {symbol} ({verdict_action})."
 
     # 11. Ready Bracket Order Ticket (trader-broker)
     ready_ticket = {
@@ -998,6 +1081,7 @@ def run_day_trader_pipeline(
         "shares_held": shares_held,
         "entry": {
             "status": entry_status,
+            "session_preview": bool(entry_data and entry_data.get("session_preview")),
             "price": entry_price,
             "or_high": or_high,
             "or_low": or_low,

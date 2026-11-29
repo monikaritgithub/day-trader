@@ -147,25 +147,95 @@ class TestAutoTrader(unittest.TestCase):
                  mock.patch("trader.auto_trader.AUTOTRADER_STATE_FILE", p / "autotrader_state.json"), \
                  mock.patch("trader.auto_trader.CONFIG_FILE", p / "config.json"), \
                  mock.patch("trader.auto_trader.subprocess.run", side_effect=fake_subproc), \
-                 mock.patch("trader.auto_trader.resolve_real_market_price", return_value=400.36), \
+                 mock.patch("trader.auto_trader.resolve_real_market_price", return_value=396.25), \
                  mock.patch("trader.auto_trader.send_daily_market_close_report", return_value={"status": "mocked"}), \
+                 mock.patch("trader.auto_trader.fetch_combined_news", return_value=[]), \
+                 mock.patch("trader.auto_trader.analyze_news_with_gemini", return_value={"danger_flag": False, "sentiment": "Bullish"}), \
                  mock.patch("trader.auto_trader.get_all_11_skills_approved_stocks", return_value=[{
-                     "symbol": "TSLA", "status": "APPROVED", "entry": 396.01, "stop": 389.95, "target": 408.13, "price": 400.36
+                     "symbol": "TSLA", "status": "APPROVED", "entry": 396.01, "stop": 389.95, "target": 408.13, "price": 396.25
                  }]):
                 with mock.patch.object(self.engine, "get_market_times", return_value=open_orb_times):
                     buy_cycle = self.engine.run_cycle()
                 self.assertEqual(buy_cycle["status"], "cycle_completed")
                 self.assertEqual(buy_cycle["open_positions"], 1)
                 self.assertLess(buy_cycle["cash"], 200.0)
+                self.assertEqual(len(buy_cycle["trades_executed"]), 1)
 
                 with mock.patch.object(self.engine, "get_market_times", return_value=flat_times):
                     flat_cycle = self.engine.run_cycle()
                 self.assertEqual(flat_cycle["open_positions"], 0)
+                self.assertEqual(len(flat_cycle["exits_executed"]), 1)
                 hist = _json.loads((p / "trade_history.json").read_text(encoding="utf-8"))
                 self.assertEqual(len(hist["trades"]), 2)
                 self.assertEqual(set(t["side"] for t in hist["trades"]), {"BUY", "SELL"})
                 sell_trade = next(t for t in hist["trades"] if t["side"] == "SELL")
                 self.assertIn("Flat-by-Close", sell_trade.get("exit_reason", ""))
+
+    def test_run_cycle_skips_preview_and_continues_past_blocked_first_pick(self):
+        import json as _json
+        import zoneinfo
+        ny_tz = zoneinfo.ZoneInfo("America/New_York")
+        nz_tz = zoneinfo.ZoneInfo("Pacific/Auckland")
+        open_utc = datetime.datetime(2026, 11, 25, 15, 30, tzinfo=datetime.timezone.utc)
+        open_orb_times = {
+            "utc_now": open_utc,
+            "ny_dt": open_utc.astimezone(ny_tz),
+            "nz_dt": open_utc.astimezone(nz_tz),
+            "nz_time_str": "2026-11-26 04:30:00 AM NZDT",
+            "nz_date_str": "2026-11-26",
+            "ny_time_str": "2026-11-25 10:30:00 AM ET",
+            "is_weekday_ny": True,
+            "is_market_open": True,
+            "is_orb_trading_active": True,
+            "is_flat_by_time": False,
+            "is_close_reporting_time": False,
+            "flat_by_str": "15:55",
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp)
+            watchlist_p = p / "watchlist.json"
+            watchlist_p.write_text('{"mode":"orb","count":2,"results":[{"symbol":"PLTR","price":172.25}]}', encoding="utf-8")
+
+            def fake_subproc(cmd, *args, **kwargs):
+                script = " ".join(str(x) for x in cmd)
+                if "entry.py" in script:
+                    # First pick fails entry trigger, second pick (PLTR) triggers cleanly
+                    rc = 1 if "TSLA" in cmd else 0
+                    payload = {"symbol": "PLTR" if rc == 0 else "TSLA", "triggered": rc == 0, "trigger": {"price": 171.07}}
+                    return mock.Mock(returncode=rc, stdout=_json.dumps(payload), stderr="")
+                elif "exit.py" in script:
+                    payload = {"symbol": "PLTR", "stop": 167.92, "target": 177.37, "reward_risk": 2.0}
+                elif "size.py" in script:
+                    payload = {"symbol": "PLTR", "shares": 0.1461, "usd": 24.99, "passed": True}
+                elif "check.py" in script:
+                    payload = {"passed": 1, "blocked": 0, "orders": [{"symbol": "PLTR", "status": "PASS"}]}
+                else:
+                    payload = {}
+                return mock.Mock(returncode=0, stdout=_json.dumps(payload), stderr="")
+
+            picks = [
+                {"symbol": "NVDA", "status": "APPROVED", "session_preview": True, "entry": 150.0, "stop": 148.0, "target": 154.0, "price": 150.5},
+                {"symbol": "TSLA", "status": "APPROVED", "session_preview": False, "entry": 396.01, "stop": 389.95, "target": 408.13, "price": 400.36},
+                {"symbol": "PLTR", "status": "APPROVED", "session_preview": False, "entry": 171.07, "stop": 167.92, "target": 177.37, "price": 172.25},
+            ]
+            with mock.patch("trader.auto_trader.PORTFOLIO_FILE", p / "portfolio.json"), \
+                 mock.patch("trader.auto_trader.HISTORY_FILE", p / "trade_history.json"), \
+                 mock.patch("trader.auto_trader.ALERTS_FILE", p / "alerts.json"), \
+                 mock.patch("trader.auto_trader.WATCHLIST_FILE", watchlist_p), \
+                 mock.patch("trader.auto_trader.AUTOTRADER_STATE_FILE", p / "autotrader_state.json"), \
+                 mock.patch("trader.auto_trader.CONFIG_FILE", p / "config.json"), \
+                 mock.patch("trader.auto_trader.subprocess.run", side_effect=fake_subproc), \
+                 mock.patch("trader.auto_trader.resolve_real_market_price", return_value=172.25), \
+                 mock.patch("trader.auto_trader.fetch_combined_news", return_value=[]), \
+                 mock.patch("trader.auto_trader.analyze_news_with_gemini", return_value={"danger_flag": False, "sentiment": "Bullish"}), \
+                 mock.patch("trader.auto_trader.get_all_11_skills_approved_stocks", return_value=picks):
+                with mock.patch.object(self.engine, "get_market_times", return_value=open_orb_times):
+                    cycle = self.engine.run_cycle()
+            self.assertEqual(cycle["open_positions"], 1)
+            self.assertIn("PLTR", cycle["trades_executed"][0])
+            self.assertIn("TSLA:entry_not_triggered", cycle["skipped"])
+            pf = _json.loads((p / "portfolio.json").read_text(encoding="utf-8"))
+            self.assertEqual(pf["positions"][0]["ticker"], "PLTR")
 
 
 if __name__ == "__main__":

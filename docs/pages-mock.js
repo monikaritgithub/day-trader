@@ -197,31 +197,134 @@
     },
   };
 
-  function getSimplifiedStockNews(sym, verdict, px, orHigh, orLow) {
+  function cleanTitleText(title, source = "") {
+    let t = String(title || "").replace(/\s+/g, " ").trim();
+    if (source && t.endsWith(` - ${source}`)) {
+      t = t.slice(0, -(` - ${source}`).length).trim();
+    } else if (t.includes(" - ")) {
+      const tail = t.split(" - ").pop();
+      if (tail && tail.length <= 36) t = t.slice(0, -(tail.length + 3)).trim();
+    }
+    return t;
+  }
+
+  function summarizeLiveNewsAccurately(sym, newsItems, px, chgPct, verdict, stop, target, orHigh, orLow) {
     const v = (verdict || "HOLD").toUpperCase();
-    const stockMap = STOCK_NEWS_SUMMARIES[sym];
-    if (stockMap && stockMap[v]) {
-      return stockMap[v];
+    const items = Array.isArray(newsItems) ? newsItems.slice(0, 8) : [];
+    const nowMs = Date.now();
+    const severeRe = /\b(halt|halted|bankrupt|chapter 11|delist|subpoena|fraud|restatement|secondary offering|dilutive|public offering|reverse split)\b/i;
+    const bullRules = [
+      [/\b(beat|beats|topping estimates)\b/i, 2.0],
+      [/\b(upgrade|raises? target|outperform|overweight|buy rating)\b/i, 1.8],
+      [/\b(surge|rally|soar|jump|breakout|record)\b/i, 1.4],
+      [/\b(contract|partnership|collaboration|deal|acqui|approv|buyback|repurchase)\b/i, 1.3],
+      [/\b(strong demand|raises? guidance|gain|climb|advance|bullish)\b/i, 1.0],
+    ];
+    const bearRules = [
+      [/\b(miss|misses|below estimates|shortfall|disappoint)\b/i, 2.0],
+      [/\b(downgrade|cuts? target|cuts? guidance|lowers? outlook|underperform|underweight)\b/i, 1.9],
+      [/\b(plunge|slump|tumble|crash|selloff|drop|fall|slides?)\b/i, 1.3],
+      [/\b(lawsuit|sued|antitrust|probe|investigation|recall|layoff|warning|loss)\b/i, 1.3],
+    ];
+    const themeRules = [
+      ["Earnings & Guidance", /\b(earnings|eps|guidance|revenue|results|2\.02)\b/i],
+      ["Analyst Ratings", /\b(upgrade|downgrade|target|analyst|overweight|outperform|rating)\b/i],
+      ["SEC 8-K Filings", /\b(sec|8-k|10-q|edgar|filed)\b/i],
+      ["Contracts & AI", /\b(contract|partner|ai|chip|cloud|delivery|launch|expansion)\b/i],
+      ["Legal & Risk", /\b(lawsuit|sued|probe|investigation|halt|recall|tariff)\b/i],
+    ];
+
+    let bull = 0;
+    let bear = 0;
+    let hasDanger = false;
+    let dangerTitle = "";
+    const themes = [];
+    const highlights = [];
+    let secCount = 0;
+
+    for (const it of items) {
+      const title = String(it.title || it.headline || "").trim();
+      const src = String(it.source || "Market News").trim();
+      if (!title) continue;
+      const tagsStr = Array.isArray(it.tags) ? it.tags.join(" ") : "";
+      const hay = `${title} ${tagsStr}`;
+      const ts = Date.parse(it.time || "");
+      const ageHrs = Number.isFinite(ts) ? Math.max(0, (nowMs - ts) / 3600000) : 24;
+      const w = ageHrs <= 48 ? 1.5 : ageHrs <= 168 ? 1.0 : ageHrs <= 720 ? 0.5 : 0.2;
+
+      if (src.toUpperCase().includes("SEC") || /\b8-K\b/i.test(tagsStr)) secCount += 1;
+      if (ageHrs <= 168 && severeRe.test(hay)) {
+        hasDanger = true;
+        if (!dangerTitle) dangerTitle = cleanTitleText(title, src);
+      }
+      for (const [rx, pts] of bullRules) if (rx.test(hay)) bull += pts * w;
+      for (const [rx, pts] of bearRules) if (rx.test(hay)) bear += pts * w;
+      for (const [label, rx] of themeRules) if (rx.test(hay) && !themes.includes(label)) themes.push(label);
+
+      const cleaned = cleanTitleText(title, src);
+      if (cleaned && highlights.length < 2) {
+        highlights.push(src && src !== "Market News" ? `"${cleaned}" (${src})` : `"${cleaned}"`);
+      }
     }
-    if (v === "BUY") {
+
+    if (chgPct >= 1.2) bull += 1.2;
+    else if (chgPct <= -1.2) bear += 1.2;
+
+    const net = bull - bear;
+    let sentiment = "Neutral";
+    let catalyst_status = "PASS";
+    let confidence = 62;
+    if (hasDanger) {
+      sentiment = "Bearish";
+      catalyst_status = "WARN";
+      confidence = Math.min(90, Math.round(74 + bear * 3));
+    } else if (net >= 1.2) {
+      sentiment = "Bullish";
+      confidence = Math.min(92, Math.round(72 + net * 4));
+    } else if (net <= -1.2) {
+      sentiment = "Bearish";
+      catalyst_status = bear >= 2.5 ? "WARN" : "PASS";
+      confidence = Math.min(88, Math.round(68 + (-net) * 4));
+    }
+
+    const effV = hasDanger && v === "BUY" ? "HOLD" : v;
+    const themeTxt = themes.slice(0, 3).join(", ") || "intraday price action";
+    const secTxt = secCount > 0 ? `${secCount} recent SEC filing(s) audited` : "Zero adverse SEC 8-K halts or dilution filings";
+
+    if (hasDanger && dangerTitle) {
       return {
-        headline: `${sym}: BUY — Confirmed 15m Opening Range breakout with clean news runway.`,
-        what: `${sym} is trading with strong upward volume and has cleanly broken above its 15m Opening Range high ($${orHigh.toFixed(2)}). SEC filings are clean with zero dilution or regulatory halt risk. Verdict: BUY.`,
-        summary: `${sym}: BUY — Intraday breakout confirmed above 15m Opening Range with positive net expectancy after Tiger NZ fees.`,
+        sentiment,
+        verdict: effV,
+        catalyst_status,
+        danger_flag: true,
+        confidence,
+        headline: `${sym}: HOLD / CAUTION — Material risk alert: ${dangerTitle}.`,
+        what: `Risk radar flagged ${dangerTitle} for ${sym} ($${px.toFixed(2)}, ${chgPct >= 0 ? "+" : ""}${chgPct.toFixed(2)}%). Stand aside until risk clears.`,
+        summary: `${sym}: ${effV} (CAUTION) — Risk alert detected: ${dangerTitle}.`,
       };
     }
-    if (v === "SELL") {
-      return {
-        headline: `${sym}: SELL — Downside breakdown below 15m Opening Range low.`,
-        what: `${sym} has slipped below morning support ($${orLow.toFixed(2)}) with downside selling pressure. Avoid long entries and defend capital. Verdict: SELL / AVOID.`,
-        summary: `${sym}: SELL — Downside pressure below range; avoid long exposure.`,
-      };
+    if (highlights.length > 0) {
+      const headline = effV === "BUY"
+        ? `${sym}: BUY — ${sentiment} news (${themeTxt}) aligns with ORB breakout.`
+        : `${sym}: ${effV} — ${sentiment} catalyst backdrop (${themeTxt}).`;
+      const what = `Latest news for ${sym} ($${px.toFixed(2)}, ${chgPct >= 0 ? "+" : ""}${chgPct.toFixed(2)}%) highlights ${highlights.join("; ")}. Catalyst tone scores ${sentiment} (${themeTxt}); ${secTxt}.`;
+      const summary = `${sym}: ${effV} — ${sentiment} catalyst (${themeTxt}) led by ${highlights[0]}. ${secTxt}.`;
+      return { sentiment, verdict: effV, catalyst_status, danger_flag: false, confidence, headline, what, summary };
     }
     return {
-      headline: `${sym}: HOLD — Price consolidating inside opening range; standing aside.`,
-      what: `${sym} is trading sideways between morning support and resistance ($${orLow.toFixed(2)} - $${orHigh.toFixed(2)}). Current volatility band does not provide a safe edge after transaction fees. Verdict: HOLD on sidelines.`,
-      summary: `${sym}: HOLD — Consolidation mode; capital defended until clean breakout occurs.`,
+      sentiment,
+      verdict: effV,
+      catalyst_status: "PASS",
+      danger_flag: false,
+      confidence,
+      headline: `${sym}: ${effV} — Clean 72h news slate; OR ($${orLow.toFixed(2)}-$${orHigh.toFixed(2)}).`,
+      what: `${sym} trades near $${px.toFixed(2)} (${chgPct >= 0 ? "+" : ""}${chgPct.toFixed(2)}%) with no fresh breaking headlines or adverse SEC 8-K filings.`,
+      summary: `${sym}: ${effV} — Quiet news tape; guided strictly by ORB stop ($${stop.toFixed(2)}) & target ($${target.toFixed(2)}).`,
     };
+  }
+
+  function getSimplifiedStockNews(sym, verdict, px, orHigh, orLow) {
+    return summarizeLiveNewsAccurately(sym, getLiveStockHeadlines(sym), px, PRICE_PCT[sym] || 0, verdict, px * 0.985, px * 1.03, orHigh, orLow);
   }
 
   function getLiveStockHeadlines(sym) {
@@ -616,6 +719,20 @@
     const wins = closed.filter((t) => Number(t.realized_pnl || 0) > 0).length;
     const losses = closed.filter((t) => Number(t.realized_pnl || 0) < 0).length;
     const fees = Math.round(store.trades.reduce((a, t) => a + Number(t.tiger_fee || 0), 0) * 100) / 100;
+    let openMarketVal = 0;
+    let openCostBasis = 0;
+    for (const pos of store.positions || []) {
+      const sh = Number(pos.shares || 0);
+      if (sh <= 0) continue;
+      const lots = Array.isArray(pos.lots) ? pos.lots : [];
+      const costSum = lots.length > 0 ? lots.reduce((acc, l) => acc + Number(l.cost || 0), 0) : sh * Number(pos.entry || 100);
+      const mark = Number(PRICES[pos.ticker] || (sh > 0 ? costSum / sh : 100));
+      openMarketVal += sh * mark;
+      openCostBasis += costSum;
+    }
+    openMarketVal = Math.round(openMarketVal * 100) / 100;
+    const unrealizedPnl = Math.round((openMarketVal - openCostBasis) * 100) / 100;
+    const netEquity = Math.round((store.cash + openMarketVal) * 100) / 100;
     return {
       success: true,
       trades: store.trades,
@@ -627,11 +744,15 @@
         losses_count: losses,
         total_tiger_fees: fees,
         current_cash: store.cash,
+        starting_cash: store.starting_cash,
+        open_market_value: openMarketVal,
+        unrealized_pnl: unrealizedPnl,
+        net_equity: netEquity,
       },
     };
   }
 
-  function buildPipeline(symbol, usdAmount, effectiveStore = null) {
+  function buildPipeline(symbol, usdAmount, effectiveStore = null, freshNewsOverride = null) {
     const sym = (symbol || "TSLA").toUpperCase();
     const usd = Math.min(200, Math.max(1, Number(usdAmount || 25)));
     const store = effectiveStore || loadStore();
@@ -662,6 +783,51 @@
       }
       livePip.is_held = Boolean(held);
       livePip.shares_held = held ? held.shares : 0;
+      if (held && livePip.verdict === "BUY") {
+        livePip.verdict = "HOLD";
+        livePip.verdict_color = "amber";
+        livePip.verdict_action = "MAINTAIN POSITION";
+      }
+      // Merge live browser RSS news + recompute accurate headline-grounded summary
+      const baseNews = (livePip.gemini_news && Array.isArray(livePip.gemini_news.news_items)) ? livePip.gemini_news.news_items : [];
+      const cachedRss = Array.isArray(freshNewsOverride) ? freshNewsOverride : ((LIVE_NEWS_CACHE.get(sym) || {}).items || []);
+      const mergedItems = [];
+      const seenT = new Set();
+      for (const it of [...cachedRss, ...baseNews]) {
+        const key = String(it.title || "").trim().toLowerCase();
+        if (key && !seenT.has(key)) {
+          seenT.add(key);
+          mergedItems.push(it);
+        }
+      }
+      if (mergedItems.length > 0) {
+        const orLowV = Number((livePip.entry && livePip.entry.or_low) || stopP);
+        const orHighV = Number((livePip.entry && livePip.entry.or_high) || entryP);
+        const pxV = Number(livePip.curr_price || PRICES[sym] || entryP);
+        const pctV = Number((livePip.gemini_news && livePip.gemini_news.premarket_change) || PRICE_PCT[sym] || 0);
+        const acc = summarizeLiveNewsAccurately(sym, mergedItems, pxV, pctV, livePip.verdict, stopP, targetP, orHighV, orLowV);
+        const econV = livePip.tiger_economics || {};
+        livePip.gemini_news = {
+          ...(livePip.gemini_news || {}),
+          sentiment: acc.sentiment,
+          verdict: acc.verdict,
+          catalyst_status: acc.catalyst_status,
+          danger_flag: acc.danger_flag,
+          confidence: acc.confidence,
+          premarket_change: pctV,
+          summary: acc.summary,
+          news_items: mergedItems.slice(0, 8),
+          plain_english: {
+            headline: acc.headline,
+            what_happened: acc.what,
+            risk_explained: `Max loss capped at $${Number(econV.net_loss_at_stop || 0.8).toFixed(2)} USD via midpoint stop ($${stopP.toFixed(2)}). Mandatory flat-by-close before 09:55 AM NZDT.`,
+            target_explained: `Targeting +$${Number(econV.expected_net_profit || 0.25).toFixed(2)} USD net profit at target ($${targetP.toFixed(2)}) after all Tiger NZ fees.`,
+            action_plan: livePip.verdict === "BUY"
+              ? `Action: BUY $${usd} USD of ${sym} @ $${entryP.toFixed(2)} (Stop $${stopP.toFixed(2)}, Target $${targetP.toFixed(2)}).`
+              : `Action: HOLD / Stand aside on ${sym} (${livePip.verdict_action || "awaiting verified entry"}).`,
+          },
+        };
+      }
       if (Array.isArray(liveState.approved_stocks)) {
         livePip.approved_stocks = liveState.approved_stocks;
       }
@@ -672,7 +838,10 @@
     const { rMult, target, tiger } = selectViableTarget(sym, entry, stop, risk, usd);
     const econ = tiger.economics;
     const effVerdict = held ? "HOLD" : (tiger.approved ? "BUY" : "HOLD");
-    const newsInfo = getSimplifiedStockNews(sym, effVerdict, px, orHigh, orLow);
+    const liveItems = (Array.isArray(freshNewsOverride) && freshNewsOverride.length > 0)
+      ? freshNewsOverride
+      : ((LIVE_NEWS_CACHE.get(sym) || {}).items || getLiveStockHeadlines(sym));
+    const acc = summarizeLiveNewsAccurately(sym, liveItems, px, PRICE_PCT[sym] || 0, effVerdict, stop, target, orHigh, orLow);
 
     return {
       symbol: sym,
@@ -692,24 +861,24 @@
       tiger_economics: econ,
       risk_gate: { passed: tiger.approved, checks: [{ rule: "Tiger NZ Net Profit >= $0.05", passed: tiger.approved, detail: econ.reason }] },
       gemini_news: {
-        sentiment: tiger.approved ? "Bullish" : "Neutral",
-        verdict: effVerdict,
-        catalyst_status: "PASS",
-        danger_flag: false,
-        confidence: tiger.approved ? 85 : 62,
-        premarket_change: 1.85,
-        summary: newsInfo.summary,
+        sentiment: acc.sentiment,
+        verdict: acc.verdict,
+        catalyst_status: acc.catalyst_status,
+        danger_flag: acc.danger_flag,
+        confidence: acc.confidence,
+        premarket_change: PRICE_PCT[sym] || 0,
+        summary: acc.summary,
         plain_english: {
-          headline: newsInfo.headline,
-          what_happened: newsInfo.what,
+          headline: acc.headline,
+          what_happened: acc.what,
           risk_explained: `Max loss capped at $${econ.net_loss_at_stop.toFixed(2)} USD via midpoint stop. Mandatory flat-by-close before 09:55 AM NZDT eliminates overnight risk.`,
           target_explained: `Targeting +$${econ.expected_net_profit.toFixed(2)} USD net profit at the ${rMult}R target ($${target.toFixed(2)}) after all Tiger NZ fees.`,
-          action_plan: tiger.approved
+          action_plan: acc.verdict === "BUY" && tiger.approved
             ? `Action: BUY $${usd} USD of ${sym}. Midpoint stop ($${stop.toFixed(2)}) and ${rMult}R target ($${target.toFixed(2)}) pre-configured.`
-            : `Action: HOLD. Stand aside on ${sym} until price breaks out with sufficient margin over transaction fees.`,
+            : `Action: HOLD. Stand aside on ${sym} until price breaks out cleanly with positive net expectancy.`,
         },
-        model_used: "Gemini 3.5 Flash-Lite Radar",
-        news_items: getLiveStockHeadlines(sym),
+        model_used: "Catalyst NLP + RSS Radar",
+        news_items: liveItems,
       },
       tiger_broker_spec: {
         symbol: sym,
@@ -746,6 +915,7 @@
           })),
         };
     return {
+      generated_at: (liveState && liveState.generated_at) || new Date().toISOString(),
       clock,
       telemetry: {
         cash: store.cash,
@@ -756,12 +926,14 @@
         open_positions_count: store.positions.length,
         paper_mode: true,
         auto_scan_enabled: store.autoScan,
-        universe_count: (liveState && liveState.universe_count) || 5925,
+        universe_count: (liveState && liveState.universe_count) || 5902,
       },
       portfolio: { cash: store.cash, positions: store.positions },
       prices: { prices: PRICES, detail: (liveState && liveState.prices && liveState.prices.detail) || {} },
       watchlist: realWatchlist,
       alerts: { rules: [] },
+      approved_stocks: (liveState && Array.isArray(liveState.approved_stocks)) ? liveState.approved_stocks : [],
+      autotrader: (liveState && liveState.cycle) || { auto_trading_enabled: true },
       trades_summary: buildTradesSummary(store),
     };
   }
@@ -832,7 +1004,9 @@
       return jsonResponse(buildSnapshot(store));
     }
     if (path === "/api/pipeline") {
-      return jsonResponse({ success: true, pipeline: buildPipeline(url.searchParams.get("symbol"), url.searchParams.get("usd"), store) });
+      const symP = url.searchParams.get("symbol") || "TSLA";
+      const freshItems = await fetchLiveBrowserNews(symP);
+      return jsonResponse({ success: true, pipeline: buildPipeline(symP, url.searchParams.get("usd"), store, freshItems) });
     }
     if (path === "/api/pipeline/approved") {
       const apprv = (liveState && Array.isArray(liveState.approved_stocks) && liveState.approved_stocks.length > 0)

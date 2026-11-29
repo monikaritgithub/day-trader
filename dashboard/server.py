@@ -22,12 +22,12 @@ from aiohttp import web, WSMsgType
 REPO_DIR = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_DIR))
 from trader.signals import evaluate_stock_signal, enrich_watchlist_with_signals
-from trader.gemini_news import analyze_news_with_gemini, fetch_live_headlines
+from trader.gemini_news import analyze_news_with_gemini, fetch_live_headlines, fetch_combined_news
 from trader.pipeline import run_day_trader_pipeline, resolve_real_market_price, get_all_11_skills_approved_stocks
 from trader.tiger_fees import calculate_tiger_nz_fee, preview_round_trip_economics, check_fractional_support
 from trader.chart_data import fetch_chart_data
 from trader.daily_reporter import send_daily_market_close_report
-from trader.auto_trader import run_auto_trader_cycle, get_auto_trader
+from trader.auto_trader import run_auto_trader_cycle, get_auto_trader, NYSE_HOLIDAYS, NYSE_EARLY_CLOSE
 
 REPO_DIR = Path(__file__).resolve().parent.parent
 TRADER_DIR = REPO_DIR / "trader"
@@ -110,11 +110,11 @@ def get_market_clock_summary() -> Dict[str, Any]:
         lines = [line.strip() for line in res.stdout.strip().split("\n") if line.strip()]
         is_open = (res.returncode == 0)
 
-        # Compute exact countdown until next NYSE open in NZDT
+        # Compute exact countdown until next NYSE open in NZDT (skipping weekends & NYSE holidays)
         candidate = ny_dt.replace(hour=9, minute=30, second=0, microsecond=0)
         if candidate <= ny_dt:
             candidate += datetime.timedelta(days=1)
-        while candidate.weekday() >= 5:  # 5 = Saturday, 6 = Sunday
+        while candidate.weekday() >= 5 or candidate.date().isoformat() in NYSE_HOLIDAYS:
             candidate += datetime.timedelta(days=1)
         next_open_nz = candidate.astimezone(nz_tz)
         delta_sec = max(0, int((candidate - ny_dt).total_seconds()))
@@ -169,16 +169,39 @@ def get_trades_summary() -> Dict[str, Any]:
     # Tiger Brokers NZ total fees
     total_tiger_fees = round(sum(float(t.get("tiger_fee", 0.0)) for t in trades), 2)
 
-    # Today's trades (NZDT date)
+    # Today's trades (Auckland NZDT/NZST date)
     now_utc = datetime.datetime.now(datetime.timezone.utc)
-    nz_today = (now_utc + datetime.timedelta(hours=13)).strftime("%Y-%m-%d")
+    nz_today = now_utc.astimezone(zoneinfo.ZoneInfo("Pacific/Auckland")).strftime("%Y-%m-%d")
     today_trades = [t for t in trades if t.get("timestamp_nzdt", "").startswith(nz_today)]
     today_closed = [t for t in today_trades if t.get("status") == "CLOSED" or t.get("side") == "SELL"]
     today_pnl = round(sum(float(t.get("realized_pnl", 0.0)) for t in today_closed), 2)
     today_fees = round(sum(float(t.get("tiger_fee", 0.0)) for t in today_trades), 2)
 
+    config = read_json_safe(TRADER_DIR / "config.json") or {}
     portfolio = read_json_safe(TRADER_DIR / "portfolio.json") or {"cash": 200.0, "positions": []}
+    prices_doc = read_json_safe(TRADER_DIR / "prices.json") or {}
+    p_map = prices_doc.get("prices", {}) if isinstance(prices_doc, dict) else {}
     current_cash = float(portfolio.get("cash", 200.0))
+
+    open_market_value = 0.0
+    open_cost_basis = 0.0
+    for pos in portfolio.get("positions", []):
+        sym = str(pos.get("ticker", "")).upper()
+        sh = float(pos.get("shares", 0.0))
+        if sh <= 0:
+            continue
+        lots = pos.get("lots") or []
+        cost_sum = sum(float(l.get("cost", 0.0)) for l in lots) if lots else (sh * float(pos.get("entry", 100.0)))
+        avg_px = (cost_sum / sh) if sh > 0 else 0.0
+        raw_px = p_map.get(sym, avg_px)
+        mark_px = float(raw_px.get("price", avg_px)) if isinstance(raw_px, dict) else float(raw_px or avg_px)
+        open_market_value += sh * mark_px
+        open_cost_basis += cost_sum
+
+    open_market_value = round(open_market_value, 2)
+    unrealized_pnl = round(open_market_value - open_cost_basis, 2)
+    net_equity = round(current_cash + open_market_value, 2)
+    realized_loss_today = round(sum(max(0.0, -float(t.get("realized_pnl", 0.0))) for t in today_closed), 2)
 
     return {
         "trades": trades,
@@ -196,8 +219,11 @@ def get_trades_summary() -> Dict[str, Any]:
             "profit_factor": profit_factor,
             "current_cash": current_cash,
             "starting_cash": starting_cash,
-            "max_daily_loss": 6.0,
-            "today_risk_used": 0.0
+            "open_market_value": open_market_value,
+            "unrealized_pnl": unrealized_pnl,
+            "net_equity": net_equity,
+            "max_daily_loss": float(config.get("max_daily_loss_usd", 6.0)),
+            "today_risk_used": realized_loss_today,
         }
     }
 
@@ -239,7 +265,9 @@ def get_full_state_snapshot() -> Dict[str, Any]:
     if watchlist and watchlist.get("hits"):
         watchlist = enrich_watchlist_with_signals(watchlist, portfolio, prices)
 
+    at_state = read_json_safe(STATE_DIR / "autotrader_state.json") or {}
     return {
+        "generated_at": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "clock": clock,
         "config": config,
         "portfolio": portfolio,
@@ -256,6 +284,7 @@ def get_full_state_snapshot() -> Dict[str, Any]:
         "signal": active_signal,
         "trades_summary": get_trades_summary(),
         "approved_stocks": get_all_11_skills_approved_stocks(),
+        "autotrader": at_state.get("last_cycle") or {},
         "telemetry": {
             "cash": portfolio.get("cash", 0),
             "trades_today": trades_today,
@@ -557,9 +586,9 @@ async def handle_get_news(request: web.Request) -> web.Response:
     raw_items = data.get("items", [])
     moves = data.get("moves", [])
     if not raw_items:
-        # Fallback to live headlines via Google News RSS
+        # Merge Yahoo RSS, SEC 8-K, and Google News RSS cleanly
         for sym in sym_list[:3]:
-            live_items = await asyncio.to_thread(fetch_live_headlines, sym)
+            live_items = await asyncio.to_thread(fetch_combined_news, sym)
             for it in live_items:
                 raw_items.append(it)
 
@@ -599,7 +628,18 @@ async def handle_get_news(request: web.Request) -> web.Response:
 
     data["items"] = normalized_items
     if not moves:
-        data["moves"] = [{"ticker": s, "price": resolve_real_market_price(s), "pct": 2.50, "moving": True} for s in sym_list]
+        px_doc = read_json_safe(TRADER_DIR / "prices.json") or {}
+        det_map = px_doc.get("detail") or {}
+        moves_out = []
+        for s in sym_list:
+            px_val = resolve_real_market_price(s)
+            d = det_map.get(s) or {}
+            prev_c = float(d.get("prev_close") or 0.0)
+            pct_val = float(d.get("pct")) if d.get("pct") is not None else (
+                round(((px_val - prev_c) / prev_c) * 100.0, 2) if prev_c > 0 else 0.0
+            )
+            moves_out.append({"ticker": s, "price": px_val, "pct": pct_val, "moving": abs(pct_val) >= 3.0})
+        data["moves"] = moves_out
 
     _NEWS_CACHE[cache_key] = (now, data)
     return web.json_response({"success": True, "data": data, "cached": False})
@@ -1171,7 +1211,9 @@ async def handle_websocket(request: web.Request) -> web.WebSocketResponse:
 # --- Background Telemetry & Alert Poller ---
 
 async def background_poller():
-    """Polls quotes, alerts, and market clock periodically in background."""
+    """Polls quotes, alerts, AutoTrader execution, and broadcasts state updates across all UI clients."""
+    last_sig = None
+    last_quote_refresh = 0.0
     while True:
         try:
             await asyncio.sleep(8)
@@ -1185,14 +1227,31 @@ async def background_poller():
                         "output": stdout,
                         "fired": read_json_safe(STATE_DIR / "alerts.json")
                     })
+
+            # Keep active priority + held quotes fresh every 60s
+            now_ts = time.time()
+            if now_ts - last_quote_refresh >= 60.0:
+                last_quote_refresh = now_ts
+                def _refresh_quotes_sync():
+                    pf_q = read_json_safe(TRADER_DIR / "portfolio.json") or {}
+                    syms_q = ["TSLA", "NVDA", "AAPL", "AMD", "PLTR", "META", "AMZN", "MSFT"] + [
+                        str(p.get("ticker", "")).upper() for p in pf_q.get("positions", []) if p.get("ticker")
+                    ]
+                    for s in list(dict.fromkeys(syms_q))[:10]:
+                        resolve_real_market_price(s, max_age_sec=45.0)
+                try:
+                    await asyncio.to_thread(_refresh_quotes_sync)
+                except Exception:
+                    pass
             
             # 24/7 Autonomous Trading Loop Execution (non-blocking thread)
+            cycle_res = {}
             try:
-                await asyncio.to_thread(run_auto_trader_cycle)
+                cycle_res = await asyncio.to_thread(run_auto_trader_cycle)
             except Exception:
-                pass
+                cycle_res = {}
 
-            # Autonomous Continuous All-US-Stock Scanner Loop (rolling 100-stock batches across all ~5,925 tickers in universe.txt)
+            # Autonomous Continuous All-US-Stock Scanner Loop
             global last_auto_scan_time, auto_scan_enabled
             now_ts = time.time()
             if auto_scan_enabled and (now_ts - last_auto_scan_time >= 30.0):
@@ -1210,7 +1269,6 @@ async def background_poller():
                         timeout=45.0
                     )
                     wl = read_json_safe(TRADER_DIR / "watchlist.json") or {}
-                    # Merge hits across rolling universe batches so earlier US stock hits are preserved
                     for h in wl.get("hits", []):
                         if h.get("symbol"):
                             prev_hits[h["symbol"]] = h
@@ -1231,9 +1289,38 @@ async def background_poller():
                             "stdout": sout
                         })
 
+            # Detect any state/trade/price change and push synchronized init_state across all tabs
+            portfolio = read_json_safe(TRADER_DIR / "portfolio.json") or {}
+            th_data = read_json_safe(TRADER_DIR / "trade_history.json") or {}
+            px_doc = read_json_safe(TRADER_DIR / "prices.json") or {}
+            wl_doc = read_json_safe(TRADER_DIR / "watchlist.json") or {}
+            curr_sig = (
+                round(float(portfolio.get("cash", 0.0)), 2),
+                len(portfolio.get("positions", [])),
+                len(th_data.get("trades", [])),
+                px_doc.get("as_of"),
+                wl_doc.get("as_of"),
+                len(wl_doc.get("hits", [])),
+            )
+            traded_now = bool(cycle_res.get("trades_executed") or cycle_res.get("exits_executed"))
+            if traded_now or (last_sig is not None and curr_sig != last_sig):
+                snapshot = get_full_state_snapshot()
+                await broadcast_ws({
+                    "type": "init_state",
+                    "state": snapshot,
+                    "cycle": cycle_res,
+                })
+                if traded_now:
+                    summary_msgs = (cycle_res.get("trades_executed") or []) + (cycle_res.get("exits_executed") or [])
+                    await broadcast_ws({
+                        "type": "autotrader_trade",
+                        "message": "AutoTrader Executed: " + " | ".join(summary_msgs),
+                        "state": snapshot,
+                    })
+            last_sig = curr_sig
+
             # Periodically broadcast clock & telemetry
             clock = get_market_clock_summary()
-            portfolio = read_json_safe(TRADER_DIR / "portfolio.json") or {}
             config = read_json_safe(TRADER_DIR / "config.json") or {}
             broker_log = read_json_safe(STATE_DIR / "broker.json") or {"decisions": []}
             

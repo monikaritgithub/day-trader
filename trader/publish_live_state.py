@@ -25,7 +25,7 @@ LIVE_STATE_FILE = DOCS_DIR / "live_state.json"
 sys.path.insert(0, str(REPO_DIR))
 from trader.auto_trader import get_auto_trader, read_json_safe, write_json_safe
 from trader.chart_data import fetch_chart_data
-from trader.gemini_news import fetch_live_headlines
+from trader.gemini_news import fetch_combined_news
 from trader.pipeline import (
     get_all_11_skills_approved_stocks,
     resolve_real_market_price,
@@ -171,40 +171,8 @@ def run_market_scan(engine, scan_batch: int = 300) -> Dict[str, Any]:
 
 
 def fetch_symbol_news(symbol: str) -> List[Dict[str, Any]]:
-    """Collect real news + SEC 8-K filings via trader-news and Google News RSS."""
-    items: List[Dict[str, Any]] = []
-    try:
-        proc = subprocess.run(
-            [
-                sys.executable, "trader-news/news.py",
-                "--tickers", symbol, "--hours", "72", "--all",
-                "--config", str(TRADER_DIR / "config.json"), "--json"
-            ],
-            cwd=str(REPO_DIR), capture_output=True, text=True, timeout=15
-        )
-        if proc.stdout.strip():
-            doc = json.loads(proc.stdout)
-            for it in doc.get("items", []):
-                if it.get("title"):
-                    items.append({
-                        "title": it.get("title"),
-                        "headline": it.get("title"),
-                        "link": it.get("link") or it.get("url") or "#",
-                        "url": it.get("link") or it.get("url") or "#",
-                        "ticker": symbol,
-                        "tickers": [symbol],
-                        "time": it.get("time"),
-                        "source": it.get("source") or "Market News",
-                        "tags": it.get("tags") or ["live-feed", symbol],
-                    })
-    except Exception:
-        pass
-
-    if len(items) < 3:
-        for it in fetch_live_headlines(symbol):
-            if it.get("title") and not any(x["title"] == it["title"] for x in items):
-                items.append(it)
-    return items[:8]
+    """Collect real combined Yahoo Finance, SEC 8-K, and Google News RSS items."""
+    return fetch_combined_news(symbol)
 
 
 def publish_live_state(run_auto_trade: bool = True, scan_batch: int = 300) -> Dict[str, Any]:
@@ -279,7 +247,11 @@ def publish_live_state(run_auto_trade: bool = True, scan_batch: int = 300) -> Di
     for sym in publish_syms:
         try:
             sym_pip = run_day_trader_pipeline(
-                symbol=sym, usd_amount=25.0, force_news=True, precomputed_approved=approved_stocks
+                symbol=sym,
+                usd_amount=25.0,
+                force_news=True,
+                precomputed_approved=approved_stocks,
+                precomputed_news=news_map.get(sym),
             )
             if isinstance(sym_pip.get("gemini_news"), dict) and news_map.get(sym):
                 sym_pip["gemini_news"]["news_items"] = news_map[sym]

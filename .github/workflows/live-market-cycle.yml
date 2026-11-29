@@ -4,6 +4,8 @@ on:
   schedule:
     # Every 15 minutes during US market hours Mon-Fri (13:00-22:59 UTC covers EDT & EST 09:00-17:59 ET)
     - cron: '*/15 13-22 * * 1-5'
+    # Exact flat-by-close triggers (15:55 EDT/EST and 12:55 half-days)
+    - cron: '55 16,17,19,20 * * 1-5'
     # Pre-market / overnight sync once daily at 03:00 UTC
     - cron: '0 3 * * *'
   workflow_dispatch:

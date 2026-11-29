@@ -18,6 +18,9 @@ const state = {
   prices: {},
   usdAmount: 25.0,
   chartCandles: [],
+  chartCache: {},
+  activeTimeframe: "1D",
+  lastDataSignature: null,
   chartType: "line", // "line" (Robinhood smooth curve) or "candles"
   nzTimer: null
 };
@@ -268,15 +271,28 @@ function handleIncomingWsMessage(msg) {
       state.snapshot = msg.state;
       renderAll(msg.state);
       break;
+    case "autotrader_trade":
+      playChime("trigger");
+      showToast(msg.message || "AutoTrader executed verified system trade", "success");
+      if (msg.state) {
+        renderAll(msg.state);
+      } else {
+        fetchTrades();
+      }
+      break;
     case "telemetry":
       renderTelemetry(msg.clock, msg.telemetry);
       break;
     case "quote_update":
       updatePrices(msg.prices);
+      renderTickerTapeQuotes(msg.prices, state.snapshot ? state.snapshot.watchlist : null);
       break;
     case "scan_complete":
+      if (state.snapshot) state.snapshot.watchlist = msg.watchlist;
       renderScanResults(msg.watchlist);
-      showToast(`Scan complete: ${msg.watchlist.hits ? msg.watchlist.hits.length : 0} setups found`, "success");
+      renderTickerTapeQuotes(state.snapshot ? state.snapshot.prices : state.prices, msg.watchlist);
+      showToast(`Scan complete: ${msg.watchlist && msg.watchlist.hits ? msg.watchlist.hits.length : 0} setups found`, "success");
+      loadPipelineData(state.activeSymbol, state.usdAmount, true, true);
       break;
     case "demo_buy_filled":
       playChime("win");
@@ -313,7 +329,7 @@ function updatePrices(pricesData) {
 }
 
 // --- Master Pipeline Data Loader ---
-async function loadPipelineData(symbol, usdAmount, force = false) {
+async function loadPipelineData(symbol, usdAmount, force = false, silent = false) {
   symbol = (symbol || state.activeSymbol || "TSLA").trim().toUpperCase();
   state.activeSymbol = symbol;
   state.usdAmount = Math.min(200.0, Math.max(1.0, parseFloat(usdAmount || state.usdAmount || 25.0)));
@@ -330,15 +346,15 @@ async function loadPipelineData(symbol, usdAmount, force = false) {
 
     if (data.success && data.pipeline) {
       state.pipelineData = data.pipeline;
-      renderPipeline(data.pipeline);
+      renderPipeline(data.pipeline, force);
       fetchNews(force, symbol);
     }
   } catch (err) {
-    console.error("Pipeline fetch error:", err);
+    if (!silent) console.error("Pipeline fetch error:", err);
   }
 }
 
-function renderPipeline(p) {
+function renderPipeline(p, forceChart = false) {
   if (!p) return;
 
   // 1. Ticker Header Pod
@@ -746,26 +762,26 @@ function renderPipeline(p) {
   }
 
   // 7. Draw Candlestick / Line Chart & Time Machine Fan Chart
-  drawExchangeChart(p.symbol, p.plan, p.entry, p);
+  drawExchangeChart(p.symbol, p.plan, p.entry, p, forceChart);
   drawFanChart(p.timemachine, p.plan);
 }
 
 // --- High-Performance Dynamic Chart Engine (Robinhood Line & Institutional Candles) ---
-async function loadAndDrawChart(symbol, tf = (state.activeTimeframe || "1D"), plan = null, entry = null, pipeline = null) {
+async function loadAndDrawChart(symbol, tf = (state.activeTimeframe || "1D"), plan = null, entry = null, pipeline = null, forceRefresh = false) {
   state.activeTimeframe = tf;
   symbol = (symbol || state.activeSymbol || "TSLA").toUpperCase();
   const cacheKey = `${symbol}_${tf}`;
 
-  // Render cached chart immediately if within 45s TTL so intraday live bars stay fresh
+  // Render cached chart immediately if within 45s TTL unless explicit refresh forced
   const nowMs = Date.now();
-  if (state.chartCache && state.chartCache[cacheKey] && (nowMs - (state.chartCache[cacheKey]._fetchedAt || 0)) < 45000) {
+  if (!forceRefresh && state.chartCache && state.chartCache[cacheKey] && (nowMs - (state.chartCache[cacheKey]._fetchedAt || 0)) < 45000) {
     renderDynamicChart(state.chartCache[cacheKey], plan, entry, pipeline);
     return;
   }
 
   // Fetch real/calibrated candle series from server
   try {
-    const res = await fetch(`/api/chart/data?symbol=${encodeURIComponent(symbol)}&tf=${encodeURIComponent(tf)}`);
+    const res = await fetch(`/api/chart/data?symbol=${encodeURIComponent(symbol)}&tf=${encodeURIComponent(tf)}${forceRefresh ? '&force=true' : ''}`);
     const data = await res.json();
     if (data.success) {
       if (!state.chartCache) state.chartCache = {};
@@ -778,8 +794,8 @@ async function loadAndDrawChart(symbol, tf = (state.activeTimeframe || "1D"), pl
   }
 }
 
-function drawExchangeChart(symbol, plan, entry, pipeline) {
-  loadAndDrawChart(symbol, state.activeTimeframe || "1D", plan, entry, pipeline);
+function drawExchangeChart(symbol, plan, entry, pipeline, forceRefresh = false) {
+  loadAndDrawChart(symbol, state.activeTimeframe || "1D", plan, entry, pipeline, forceRefresh);
 }
 
 function renderDynamicChart(data, plan = null, entry = null, pipeline = null, hoverIdx = -1) {
@@ -1489,10 +1505,13 @@ function renderScanResults(watchlist) {
     const sig = (hit.signal || "BUY").toUpperCase();
     const sigClass = (sig === "BUY" || hit.signal_color === "jade") ? "buy" : ((sig === "SELL" || hit.signal_color === "crimson") ? "sell" : "hold");
     const name = SYMBOL_NAMES[hit.symbol] || `${hit.symbol} Stock`;
-    const isBull = sig === "BUY";
-    const strokeCol = isBull ? "#00c805" : "#ff5000";
-    const chgPct = hit.rsi ? ((hit.rsi - 50) * 0.1).toFixed(2) : "2.50";
-    const sign = Number(chgPct) >= 0 ? "+" : "";
+    const detailMap = (state.snapshot && state.snapshot.prices && state.snapshot.prices.detail) ? state.snapshot.prices.detail : {};
+    const rawPct = hit.change_pct !== undefined ? hit.change_pct : (hit.pct !== undefined ? hit.pct : (detailMap[hit.symbol] && detailMap[hit.symbol].pct !== undefined ? detailMap[hit.symbol].pct : (hit.rsi ? (hit.rsi - 50) * 0.1 : 0)));
+    const chgNum = Number(rawPct || 0);
+    const chgPct = chgNum.toFixed(2);
+    const isBull = sig === "BUY" && chgNum >= 0;
+    const strokeCol = chgNum >= 0 ? "#00c805" : "#ff5000";
+    const sign = chgNum >= 0 ? "+" : "";
 
     card.innerHTML = `
       <div class="rh-watch-left">
@@ -1605,7 +1624,8 @@ function renderPositions(portfolio, priceMap) {
 
   if (!portfolio || !portfolio.positions || portfolio.positions.length === 0) {
     if (badge) badge.textContent = "0";
-    container.innerHTML = `<div class="empty-feed compact"><p>No open positions in portfolio. 100% in Demo Cash ($100 USD).</p></div>`;
+    const cashVal = Number((portfolio && portfolio.cash !== undefined) ? portfolio.cash : 200.0);
+    container.innerHTML = `<div class="empty-feed compact"><p>No open positions in portfolio. 100% in Demo Cash ($${cashVal.toFixed(2)} USD).</p></div>`;
     return;
   }
 
@@ -1850,8 +1870,53 @@ function renderTickerTapeQuotes(pricesRaw, watchlist) {
   });
 }
 
+function renderAutoTraderBanner(snapshot) {
+  const badge = document.getElementById("at-status-badge");
+  const detail = document.getElementById("at-status-detail");
+  const pill = document.getElementById("at-last-sync-pill");
+  if (!badge && !detail && !pill) return;
+
+  const at = (snapshot && snapshot.autotrader) || {};
+  const clk = (snapshot && snapshot.clock) || {};
+  const apprvCount = (snapshot && Array.isArray(snapshot.approved_stocks))
+    ? snapshot.approved_stocks.length
+    : (state.pipelineData && Array.isArray(state.pipelineData.approved_stocks) ? state.pipelineData.approved_stocks.length : 0);
+  const enabled = at.auto_trading_enabled !== false;
+
+  if (badge) {
+    badge.textContent = enabled
+      ? `Auto-Trader ON • ${at.is_orb_active ? "Executing Live ORB Picks" : "Monitoring Next Open"}`
+      : "Auto-Trader PAUSED";
+    badge.style.color = enabled ? "var(--rh-green)" : "var(--accent-amber)";
+  }
+  if (detail) {
+    const execs = Array.isArray(at.trades_executed) && at.trades_executed.length > 0
+      ? `Last fills: ${at.trades_executed.join(", ")}.`
+      : `Monitoring ${apprvCount} skill-approved system setups for auto-buy & 09:55 AM NZDT flat close.`;
+    const nextLbl = clk.next_open ? ` (${clk.next_open})` : "";
+    detail.textContent = `${execs}${nextLbl}`;
+  }
+  if (pill) {
+    const ts = at.nz_time || (snapshot && snapshot.clock && snapshot.clock.nz_time_str) || "Synced";
+    pill.textContent = String(ts).replace(/^\d{4}-\d{2}-\d{2}\s*/, "");
+  }
+}
+
 function renderAll(snapshot) {
   if (!snapshot) return;
+  const nextSig = [
+    snapshot.generated_at || "",
+    (snapshot.prices && snapshot.prices.as_of) || "",
+    snapshot.portfolio ? snapshot.portfolio.cash : "",
+    (snapshot.portfolio && Array.isArray(snapshot.portfolio.positions)) ? snapshot.portfolio.positions.length : 0,
+    (snapshot.trades_summary && Array.isArray(snapshot.trades_summary.trades)) ? snapshot.trades_summary.trades.length : 0,
+    (snapshot.watchlist && Array.isArray(snapshot.watchlist.hits)) ? snapshot.watchlist.hits.length : 0,
+    Array.isArray(snapshot.approved_stocks) ? snapshot.approved_stocks.length : "",
+    (snapshot.autotrader && snapshot.autotrader.last_cycle_at) || "",
+  ].join("|");
+  const dataChanged = state.lastDataSignature !== null && nextSig !== state.lastDataSignature;
+  state.lastDataSignature = nextSig;
+
   state.snapshot = snapshot;
   if (snapshot.prices) {
     state.prices = (snapshot.prices.prices) ? snapshot.prices.prices : snapshot.prices;
@@ -1862,10 +1927,17 @@ function renderAll(snapshot) {
   renderPositions(snapshot.portfolio, state.prices);
   renderAlerts(snapshot.alerts);
   updateDemoTradeMath();
+  renderAutoTraderBanner(snapshot);
   if (snapshot.trades_summary) {
     renderTrades(snapshot.trades_summary);
   } else {
     fetchTrades();
+  }
+
+  // Cascade data updates across pipeline, charts, Tiger NZ payout, Approved Setups & AI Copilot
+  if (dataChanged) {
+    state.chartCache = {};
+    loadPipelineData(state.activeSymbol, state.usdAmount, true, true);
   }
 }
 
@@ -1904,13 +1976,20 @@ function renderTrades(data) {
   if (pnlWinRate) pnlWinRate.textContent = `${Number(summary.win_rate || 0).toFixed(1)}%`;
   if (pnlWinLoss) pnlWinLoss.textContent = `${summary.wins_count || 0} Wins • ${summary.losses_count || 0} Losses`;
   if (pnlTotalFees) pnlTotalFees.textContent = `$${Number(summary.total_tiger_fees || 0).toFixed(2)}`;
-  if (pnlCurrentCash) pnlCurrentCash.textContent = `$${Number(summary.current_cash || 200).toFixed(2)}`;
+  const cashNow = Number(summary.current_cash !== undefined ? summary.current_cash : 200);
+  const netEq = Number(summary.net_equity !== undefined ? summary.net_equity : cashNow);
+  const unrl = Number(summary.unrealized_pnl || 0);
+  if (pnlCurrentCash) pnlCurrentCash.textContent = `$${netEq.toFixed(2)}`;
+  const pnlEqSub = document.getElementById("pnl-equity-sub");
+  if (pnlEqSub) {
+    pnlEqSub.textContent = `Cash: $${cashNow.toFixed(2)} • Unrealized: ${unrl >= 0 ? '+' : '-'}$${Math.abs(unrl).toFixed(2)}`;
+  }
 
   const tbody = document.getElementById("trades-table-body");
   if (!tbody) return;
 
   if (trades.length === 0) {
-    tbody.innerHTML = `<tr><td colspan="8" class="text-center text-subtle" style="padding: 24px; color: var(--rh-text-subtle);">No trades executed yet. Account initialized with $200.00 USD cash. Ready for next session.</td></tr>`;
+    tbody.innerHTML = `<tr><td colspan="8" class="text-center text-subtle" style="padding: 24px; color: var(--rh-text-subtle);">No trades executed yet. Auto-Trader will automatically execute verified BUY setups at market open ($${cashNow.toFixed(2)} USD ready).</td></tr>`;
     return;
   }
 
