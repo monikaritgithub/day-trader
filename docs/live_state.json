@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-01T03:27:45Z",
-  "generated_nzdt": "2026-12-01 04:27:45 PM NZDT",
-  "generated_et": "2026-11-30 10:27:45 PM ET",
+  "generated_at": "2026-12-01T07:22:02Z",
+  "generated_nzdt": "2026-12-01 08:22:02 PM NZDT",
+  "generated_et": "2026-12-01 02:22:02 AM ET",
   "universe_count": 5902,
   "cycle": {
     "status": "cycle_completed",
-    "last_cycle_at": "2026-12-01T03:27:08Z",
-    "nz_time": "2026-12-01 04:27:08 PM NZDT",
-    "ny_time": "2026-11-30 10:27:08 PM ET",
+    "last_cycle_at": "2026-12-01T07:21:31Z",
+    "nz_time": "2026-12-01 08:21:31 PM NZDT",
+    "ny_time": "2026-12-01 02:21:31 AM ET",
     "is_open": false,
     "is_orb_active": false,
     "auto_trading_enabled": true,
@@ -19,7 +19,7 @@
     "cash": 200.0
   },
   "prices": {
-    "as_of": "2026-12-01T03:27:07Z",
+    "as_of": "2026-12-01T07:21:29Z",
     "source": "yahoo",
     "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
     "prices": {
@@ -58,61 +58,62 @@
       "SNAP": 5.35,
       "ACM": 83.07,
       "ADPT": 30.89,
-      "ACMR": 45.62
+      "ACMR": 45.62,
+      "AESI": 5.17
     },
     "detail": {
       "SOFI": {
         "prev_close": 13.37,
         "pct": 0.82,
-        "fetched": "2026-12-01T03:27:07Z",
+        "fetched": "2026-12-01T07:21:29Z",
         "source": "yahoo"
       },
       "NVDA": {
         "prev_close": 150.49,
         "pct": 1.37,
-        "fetched": "2026-12-01T03:27:07Z",
+        "fetched": "2026-12-01T07:21:29Z",
         "source": "yahoo"
       },
       "AAPL": {
         "prev_close": 358.54,
         "pct": -1.27,
-        "fetched": "2026-12-01T03:27:07Z",
+        "fetched": "2026-12-01T07:21:29Z",
         "source": "yahoo"
       },
       "TSLA": {
         "prev_close": 400.0,
         "pct": 3.43,
-        "fetched": "2026-12-01T03:27:07Z",
+        "fetched": "2026-12-01T07:21:29Z",
         "source": "yahoo"
       },
       "PLTR": {
         "prev_close": 172.17,
         "pct": -2.2,
-        "fetched": "2026-12-01T03:27:07Z",
+        "fetched": "2026-12-01T07:21:29Z",
         "source": "yahoo"
       },
       "INTC": {
         "prev_close": 57.4,
         "pct": 3.14,
-        "fetched": "2026-12-01T03:27:07Z",
+        "fetched": "2026-12-01T07:21:29Z",
         "source": "yahoo"
       },
       "GME": {
         "prev_close": 26.34,
         "pct": -2.92,
-        "fetched": "2026-12-01T03:27:07Z",
+        "fetched": "2026-12-01T07:21:29Z",
         "source": "yahoo"
       },
       "SMCI": {
         "prev_close": 23.76,
         "pct": 0.08,
-        "fetched": "2026-12-01T03:27:07Z",
+        "fetched": "2026-12-01T07:21:29Z",
         "source": "yahoo"
       },
       "COIN": {
         "prev_close": 107.04,
         "pct": -2.92,
-        "fetched": "2026-12-01T03:27:07Z",
+        "fetched": "2026-12-01T07:21:29Z",
         "source": "yahoo"
       },
       "RIVN": {
@@ -136,37 +137,37 @@
       "AMD": {
         "prev_close": 424.54,
         "pct": 0.76,
-        "fetched": "2026-12-01T03:27:07Z",
+        "fetched": "2026-12-01T07:21:29Z",
         "source": "yahoo"
       },
       "MSFT": {
         "prev_close": 492.85,
         "pct": -1.15,
-        "fetched": "2026-12-01T03:27:07Z",
+        "fetched": "2026-12-01T07:21:29Z",
         "source": "yahoo"
       },
       "AMZN": {
         "prev_close": 254.12,
         "pct": 1.82,
-        "fetched": "2026-12-01T03:27:07Z",
+        "fetched": "2026-12-01T07:21:29Z",
         "source": "yahoo"
       },
       "META": {
         "prev_close": 628.96,
         "pct": 0.72,
-        "fetched": "2026-12-01T03:27:07Z",
+        "fetched": "2026-12-01T07:21:29Z",
         "source": "yahoo"
       },
       "GOOGL": {
         "prev_close": 274.96,
         "pct": 7.35,
-        "fetched": "2026-12-01T03:27:07Z",
+        "fetched": "2026-12-01T07:21:29Z",
         "source": "yahoo"
       },
       "MARA": {
         "prev_close": 5.59,
         "pct": 3.22,
-        "fetched": "2026-12-01T03:27:07Z",
+        "fetched": "2026-12-01T07:21:29Z",
         "source": "yahoo"
       },
       "ANT": {
@@ -324,32 +325,37 @@
       "SNAP": {
         "prev_close": 5.19,
         "pct": 3.08,
-        "fetched": "2026-12-01T03:27:07Z",
+        "fetched": "2026-12-01T07:21:29Z",
         "source": "yahoo"
       },
       "ACM": {
         "prev_close": 84.19,
         "pct": -1.33,
-        "fetched": "2026-12-01T03:27:07Z",
+        "fetched": "2026-12-01T07:21:29Z",
         "source": "yahoo"
       },
       "ADPT": {
         "prev_close": 28.86,
         "pct": 7.03,
-        "fetched": "2026-12-01T03:27:07Z",
+        "fetched": "2026-12-01T07:21:29Z",
         "source": "yahoo"
       },
       "ACMR": {
         "prev_close": 43.42,
         "pct": 5.07,
-        "fetched": "2026-12-01T03:27:07Z",
+        "fetched": "2026-12-01T07:21:29Z",
+        "source": "yahoo"
+      },
+      "AESI": {
+        "prev_close": 4.89,
+        "fetched": "2026-12-01T03:27:08Z",
         "source": "yahoo"
       }
     }
   },
   "watchlist": {
     "created_by": "trader-scanner",
-    "created_at": "2026-12-01T03:27:03Z",
+    "created_at": "2026-12-01T07:21:24Z",
     "mode": "daily",
     "as_of": "2026-11-30 close",
     "universe": 5902,
@@ -534,13 +540,13 @@
     {
       "symbol": "GOOGL",
       "name": "GOOGL",
-      "price": 294.78,
-      "change_pct": 7.21,
+      "price": 292.12,
+      "change_pct": 6.24,
       "verdict": "BUY",
       "skills_passed": 11,
       "skills_total": 11,
       "status": "APPROVED",
-      "session_preview": false,
+      "session_preview": true,
       "setup": "reclaim_ma20",
       "entry": 284.23,
       "stop": 281.06,
@@ -557,13 +563,13 @@
     {
       "symbol": "INTC",
       "name": "INTC",
-      "price": 59.12,
-      "change_pct": 3.0,
+      "price": 58.73,
+      "change_pct": 2.32,
       "verdict": "BUY",
       "skills_passed": 11,
       "skills_total": 11,
       "status": "APPROVED",
-      "session_preview": false,
+      "session_preview": true,
       "setup": "reclaim_ma20",
       "entry": 59.04,
       "stop": 58.23,
@@ -580,13 +586,13 @@
     {
       "symbol": "SNAP",
       "name": "SNAP",
-      "price": 5.34,
-      "change_pct": 2.89,
+      "price": 5.36,
+      "change_pct": 3.28,
       "verdict": "BUY",
       "skills_passed": 11,
       "skills_total": 11,
       "status": "APPROVED",
-      "session_preview": false,
+      "session_preview": true,
       "setup": "reclaim_ma20",
       "entry": 5.28,
       "stop": 5.19,
@@ -603,13 +609,13 @@
     {
       "symbol": "ADPT",
       "name": "ADPT",
-      "price": 30.86,
-      "change_pct": 6.93,
+      "price": 30.42,
+      "change_pct": 5.41,
       "verdict": "BUY",
       "skills_passed": 11,
       "skills_total": 11,
       "status": "APPROVED",
-      "session_preview": false,
+      "session_preview": true,
       "setup": "breakout_20d",
       "entry": 30.22,
       "stop": 29.55,
@@ -626,13 +632,13 @@
     {
       "symbol": "ACMR",
       "name": "ACMR",
-      "price": 45.55,
-      "change_pct": 4.91,
+      "price": 45.24,
+      "change_pct": 4.19,
       "verdict": "BUY",
       "skills_passed": 11,
       "skills_total": 11,
       "status": "APPROVED",
-      "session_preview": false,
+      "session_preview": true,
       "setup": "reclaim_ma20",
       "entry": 46.65,
       "stop": 46.13,
@@ -649,13 +655,13 @@
     {
       "symbol": "AGLT",
       "name": "AGLT",
-      "price": 8.11,
-      "change_pct": 21.95,
+      "price": 8.3,
+      "change_pct": 24.81,
       "verdict": "BUY",
       "skills_passed": 11,
       "skills_total": 11,
       "status": "APPROVED",
-      "session_preview": false,
+      "session_preview": true,
       "setup": "reclaim_ma20",
       "entry": 7.93,
       "stop": 7.48,
@@ -672,13 +678,13 @@
     {
       "symbol": "AESI",
       "name": "AESI",
-      "price": 5.18,
-      "change_pct": 5.93,
+      "price": 5.05,
+      "change_pct": 3.27,
       "verdict": "BUY",
       "skills_passed": 11,
       "skills_total": 11,
       "status": "APPROVED",
-      "session_preview": false,
+      "session_preview": true,
       "setup": "oversold_bounce",
       "entry": 5.05,
       "stop": 4.93,
@@ -695,13 +701,13 @@
     {
       "symbol": "ACCV",
       "name": "ACCV",
-      "price": 11.53,
-      "change_pct": 10.23,
+      "price": 11.43,
+      "change_pct": 9.27,
       "verdict": "BUY",
       "skills_passed": 11,
       "skills_total": 11,
       "status": "APPROVED",
-      "session_preview": false,
+      "session_preview": true,
       "setup": "reclaim_ma20",
       "entry": 11.19,
       "stop": 10.69,
@@ -718,13 +724,13 @@
     {
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
-      "price": 152.37,
-      "change_pct": 1.25,
+      "price": 150.1,
+      "change_pct": -0.26,
       "verdict": "BUY",
       "skills_passed": 11,
       "skills_total": 11,
       "status": "APPROVED",
-      "session_preview": false,
+      "session_preview": true,
       "setup": "15m Opening Range Breakout",
       "entry": 150.74,
       "stop": 148.61,
@@ -773,7 +779,7 @@
       "shares_held": 0,
       "entry": {
         "status": "expired",
-        "session_preview": false,
+        "session_preview": true,
         "price": 417.01,
         "or_high": 417.0,
         "or_low": 406.89,
@@ -783,7 +789,7 @@
         "created_by": "trader-exit",
         "symbol": "TSLA",
         "side": "buy",
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "setup": "orb",
         "entry": 417.01,
         "entry_time": "10:00 AM",
@@ -804,7 +810,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($417.00 + $406.89) / 2 = $411.945, rounded down",
-        "created_at": "2026-12-01T03:27:18Z",
+        "created_at": "2026-12-01T07:21:40Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -906,22 +912,41 @@
         "danger_flag": false,
         "confidence": 92,
         "themes": [
-          "Earnings & Guidance",
           "Deals & Insider Moves",
+          "Earnings & Guidance",
           "Analyst Ratings"
         ],
-        "summary": "TSLA: HOLD \u2014 Tesla's Bitcoin holding loses 98% of last quarter's gain. No trading halts, SEC warnings, or risky share dilution found.",
+        "summary": "TSLA: HOLD \u2014 Elon Musk's $3.5 Trillion SpaceX-Tesla Merger Gets a Five-Director Team - But They Face a Tough Test: Report. No trading halts, SEC warnings, or risky share dilution found.",
         "plain_english": {
           "headline": "TSLA: HOLD \u2014 Positive company news, waiting for a confirmed price breakout.",
-          "what_happened": "TSLA is at $413.73 (up 3.43% today). Today's main news: Tesla's Bitcoin holding loses 98% of last quarter's gain. Also: Tesla jumps 16% as SpaceX merger rushes toward January. No trading halts, SEC warnings, or risky share dilution found.",
+          "what_happened": "TSLA is at $413.73 (up 3.43% today). Today's main news: Elon Musk's $3.5 Trillion SpaceX-Tesla Merger Gets a Five-Director Team - But They Face a Tough Test: Report. Also: Tesla's Bitcoin holding loses 98% of last quarter's gain. No trading halts, SEC warnings, or risky share dilution found.",
           "risk_explained": "Midpoint stop at $411.94 caps your loss inside the $1.50 limit, and positions auto-close before 09:55 AM NZDT with zero overnight risk.",
           "target_explained": "Profit target at $427.15 leaves net profit after paying Tiger NZ fees.",
           "action_plan": "Action: HOLD / Stand aside on TSLA (WAIT FOR TRIGGER (EXPIRED))."
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-01T03:27:19.550308+00:00",
+        "timestamp": "2026-12-01T07:21:40.916711+00:00",
         "news_items": [
+          {
+            "title": "Elon Musk's $3.5 Trillion SpaceX-Tesla Merger Gets a Five-Director Team \u2014 But They Face a Tough Test: Report",
+            "headline": "Elon Musk's $3.5 Trillion SpaceX-Tesla Merger Gets a Five-Director Team \u2014 But They Face a Tough Test: Report",
+            "summary": "A group of five directors is reportedly overseeing discussions on a possible $3.5 trillion merger between Elon Musk\u2018s Space Exploration Technologies Corp. and Tesla Inc., a deal that could become the largest corporate combination ever. The two companies are pushing...",
+            "time": "2026-12-01T03:30:18+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-3-5-trillion-033018391.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-3-5-trillion-033018391.html?.tsrc=rss",
+            "ticker": "TSLA",
+            "tickers": [
+              "TSLA"
+            ],
+            "tags": [
+              "deal"
+            ]
+          },
           {
             "title": "Tesla's Bitcoin holding loses 98% of last quarter's gain",
             "headline": "Tesla's Bitcoin holding loses 98% of last quarter's gain",
@@ -933,22 +958,6 @@
             "important": false,
             "url": "https://www.thestreet.com/crypto/markets/teslas-bitcoin-holding-loses-98-of-last-quarters-gain?.tsrc=rss",
             "link": "https://www.thestreet.com/crypto/markets/teslas-bitcoin-holding-loses-98-of-last-quarters-gain?.tsrc=rss",
-            "ticker": "TSLA",
-            "tickers": [
-              "TSLA"
-            ],
-            "tags": [
-              "live-news",
-              "TSLA"
-            ]
-          },
-          {
-            "title": "Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January - Electrek",
-            "headline": "Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January - Electrek",
-            "time": "Mon, 30 Nov 2026 14:42:00 GMT",
-            "source": "Electrek",
-            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOHVqMXRSajdOekFFOFNocUItUnoxT21CN0dJbk8wTzFkSnplU1QyVkFIN0hNTVJ5cXVfNlVEbVhvbE5pWE01LUdSQkJEck4xbmpvQTl2OTNUQ09JZVVOYlFBYTB5Y0M5QUtRSS1EZmpTQ0lvV3pLd19rc3A2elFZdQ?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOHVqMXRSajdOekFFOFNocUItUnoxT21CN0dJbk8wTzFkSnplU1QyVkFIN0hNTVJ5cXVfNlVEbVhvbE5pWE01LUdSQkJEck4xbmpvQTl2OTNUQ09JZVVOYlFBYTB5Y0M5QUtRSS1EZmpTQ0lvV3pLd19rc3A2elFZdQ?oc=5",
             "ticker": "TSLA",
             "tickers": [
               "TSLA"
@@ -1445,7 +1454,7 @@
           "badge_color": "jade",
           "metric": "Sentiment: Bullish (Confidence: 92%)",
           "verdict": "GEMINI 3.5 AI RADAR: CLEARED",
-          "details": "TSLA: HOLD \u2014 Tesla's Bitcoin holding loses 98% of last quarter's gain. No trading halts, SEC warnings, or risky share dilution found."
+          "details": "TSLA: HOLD \u2014 Elon Musk's $3.5 Trillion SpaceX-Tesla Merger Gets a Five-Director Team - But They Face a Tough Test: Report. No trading halts, SEC warnings, or risky share dilution found."
         },
         {
           "id": "trader-broker",
@@ -1474,13 +1483,13 @@
         {
           "symbol": "GOOGL",
           "name": "GOOGL",
-          "price": 294.78,
-          "change_pct": 7.21,
+          "price": 292.12,
+          "change_pct": 6.24,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 284.23,
           "stop": 281.06,
@@ -1497,13 +1506,13 @@
         {
           "symbol": "INTC",
           "name": "INTC",
-          "price": 59.12,
-          "change_pct": 3.0,
+          "price": 58.73,
+          "change_pct": 2.32,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 59.04,
           "stop": 58.23,
@@ -1520,13 +1529,13 @@
         {
           "symbol": "SNAP",
           "name": "SNAP",
-          "price": 5.34,
-          "change_pct": 2.89,
+          "price": 5.36,
+          "change_pct": 3.28,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 5.28,
           "stop": 5.19,
@@ -1543,13 +1552,13 @@
         {
           "symbol": "ADPT",
           "name": "ADPT",
-          "price": 30.86,
-          "change_pct": 6.93,
+          "price": 30.42,
+          "change_pct": 5.41,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 30.22,
           "stop": 29.55,
@@ -1566,13 +1575,13 @@
         {
           "symbol": "ACMR",
           "name": "ACMR",
-          "price": 45.55,
-          "change_pct": 4.91,
+          "price": 45.24,
+          "change_pct": 4.19,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 46.65,
           "stop": 46.13,
@@ -1589,13 +1598,13 @@
         {
           "symbol": "AGLT",
           "name": "AGLT",
-          "price": 8.11,
-          "change_pct": 21.95,
+          "price": 8.3,
+          "change_pct": 24.81,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 7.93,
           "stop": 7.48,
@@ -1612,13 +1621,13 @@
         {
           "symbol": "AESI",
           "name": "AESI",
-          "price": 5.18,
-          "change_pct": 5.93,
+          "price": 5.05,
+          "change_pct": 3.27,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "oversold_bounce",
           "entry": 5.05,
           "stop": 4.93,
@@ -1635,13 +1644,13 @@
         {
           "symbol": "ACCV",
           "name": "ACCV",
-          "price": 11.53,
-          "change_pct": 10.23,
+          "price": 11.43,
+          "change_pct": 9.27,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 11.19,
           "stop": 10.69,
@@ -1658,13 +1667,13 @@
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corporation",
-          "price": 152.37,
-          "change_pct": 1.25,
+          "price": 150.1,
+          "change_pct": -0.26,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "15m Opening Range Breakout",
           "entry": 150.74,
           "stop": 148.61,
@@ -1680,7 +1689,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796095640.6053896,
+      "cached_at": 1796109701.5825677,
       "cache_age_seconds": 0.0
     },
     "NVDA": {
@@ -1692,14 +1701,14 @@
       "verdict": "BUY",
       "verdict_color": "jade",
       "verdict_action": "ACTIONABLE BUY",
-      "confidence": 72,
+      "confidence": 68,
       "is_approved": true,
       "approved_reason": "Approved by Day Trader Skills: Confirmed ORB trigger, 0.1658 sh (fractional), net profit $+0.20 after $0.51 Tiger NZ fees.",
       "is_held": false,
       "shares_held": 0,
       "entry": {
         "status": "triggered",
-        "session_preview": false,
+        "session_preview": true,
         "price": 150.74,
         "or_high": 150.34,
         "or_low": 146.88,
@@ -1709,7 +1718,7 @@
         "created_by": "trader-exit",
         "symbol": "NVDA",
         "side": "buy",
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "setup": "orb",
         "entry": 150.74,
         "entry_time": "10:00 AM",
@@ -1730,7 +1739,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($150.34 + $146.88) / 2 = $148.61",
-        "created_at": "2026-12-01T03:27:20Z",
+        "created_at": "2026-12-01T07:21:42Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -1830,22 +1839,22 @@
         "news_verdict": "BUY",
         "catalyst_status": "PASS",
         "danger_flag": false,
-        "confidence": 92,
+        "confidence": 85,
         "themes": [
-          "Product & Contracts",
-          "Earnings & Guidance"
+          "Analyst Ratings",
+          "Product & Contracts"
         ],
         "summary": "NVDA: BUY \u2014 Learn Why The Bull Case For Nvidia Stock Could Change Following CEO Reinstatement. No trading halts, SEC warnings, or risky share dilution found.",
         "plain_english": {
           "headline": "NVDA: BUY \u2014 Positive company news backs up today's upward breakout.",
-          "what_happened": "NVDA is at $152.55 (up 1.37% today). Today's main news: Learn Why The Bull Case For Nvidia Stock Could Change Following CEO Reinstatement. Also: Jim Cramer Says Anthropic, Not Nvidia, Is 'the Key to this Market': ANT Stock Jumps Nearly 16% After Rocky IPO Start. No trading halts, SEC warnings, or risky share dilution found.",
+          "what_happened": "NVDA is at $152.55 (up 1.37% today). Today's main news: Learn Why The Bull Case For Nvidia Stock Could Change Following CEO Reinstatement. Also: NVDA Stock Faces A $150 Test, Analyst Warns - Here Are The Key Levels To Watch As Jensen Huang Heads To Congress. No trading halts, SEC warnings, or risky share dilution found.",
           "risk_explained": "Midpoint stop at $148.61 caps your loss inside the $1.50 limit, and positions auto-close before 09:55 AM NZDT with zero overnight risk.",
           "target_explained": "Profit target at $155.00 leaves net profit after paying Tiger NZ fees.",
           "action_plan": "Action: BUY NVDA @ $150.74 (Stop $148.61, 2R Target $155.00, Est. Net $+0.20)."
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-01T03:27:21.728178+00:00",
+        "timestamp": "2026-12-01T07:21:42.605935+00:00",
         "news_items": [
           {
             "title": "Learn Why The Bull Case For Nvidia Stock Could Change Following CEO Reinstatement - Yahoo Finance",
@@ -1864,22 +1873,23 @@
             ]
           },
           {
-            "title": "Jim Cramer Says Anthropic, Not Nvidia, Is \u2018the Key to this Market\u2019: ANT Stock Jumps Nearly 16% After Rocky IPO Start",
-            "headline": "Jim Cramer Says Anthropic, Not Nvidia, Is \u2018the Key to this Market\u2019: ANT Stock Jumps Nearly 16% After Rocky IPO Start",
-            "summary": "Anthropic PBC\u2018s (NASDAQ:ANT) shares moved above $100 for the first time since its debut, and CNBC\u2019s Jim Cramer believes the stock has become the key to the AI trade. In after-hours trading, the stock is down 1.89%. ANT \u2018The Key to This Market\u2019 \u201cThis stock, not Nvidia Corp., has become the key to this market,\u201d Cramer said Monday on his show \u201cMad Money.\u201d He claimed that many investors see artificial intelligence as one big hoax, but argued that the \u201castounding success\u201d of the Anthropic deal \u201cchang",
-            "time": "2026-12-01T01:31:36+00:00",
+            "title": "NVDA Stock Faces A $150 Test, Analyst Warns \u2014 Here Are The Key Levels To Watch As Jensen Huang Heads To Congress",
+            "headline": "NVDA Stock Faces A $150 Test, Analyst Warns \u2014 Here Are The Key Levels To Watch As Jensen Huang Heads To Congress",
+            "summary": "Strategist Jay Woods sees $150 as the test for the rally and $125 as the recent floor.",
+            "time": "2026-12-01T05:06:57+00:00",
             "source": "Yahoo Finance",
             "kind": "headline",
             "items": [],
             "important": false,
-            "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-says-anthropic-not-013136279.html?.tsrc=rss",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-says-anthropic-not-013136279.html?.tsrc=rss",
+            "url": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-test-analyst-key-levels-to-watch-jensen-huang-congress/cNPC6QDR98r?.tsrc=rss",
+            "link": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-test-analyst-key-levels-to-watch-jensen-huang-congress/cNPC6QDR98r?.tsrc=rss",
             "ticker": "NVDA",
             "tickers": [
               "NVDA"
             ],
             "tags": [
-              "deal"
+              "live-news",
+              "NVDA"
             ]
           },
           {
@@ -1915,36 +1925,16 @@
             ]
           },
           {
-            "title": "3 Software Stocks Riding AI Demand Beyond Nvidia Stock",
-            "headline": "3 Software Stocks Riding AI Demand Beyond Nvidia Stock",
-            "summary": "Artificial intelligence went from story to scoreboard when Nvidia\u2019s AI chip business reached roughly 78% market share and annual revenue around US$216b, yet the stock still swung from a US$5tn peak to about US$3.6tn. That kind of whiplash can reward investors who separate lasting trends from short lived hype. This article breaks down how that same news ripples through three individual stocks from our AI Platform & Cloud Computing Leaders screener. The three stocks covered below are only a...",
-            "time": "2026-12-01T02:09:00+00:00",
+            "title": "Did Nvidia\u2019s AI Chips Reach China? Jensen Huang Faces Lawmakers Under Oath",
+            "headline": "Did Nvidia\u2019s AI Chips Reach China? Jensen Huang Faces Lawmakers Under Oath",
+            "summary": "Nvidia Corp. (NASDAQ:NVDA) CEO Jensen Huang is set to face congressional questioning under oath on Tuesday as lawmakers investigate whether the company\u2019s advanced AI chips reached China despite U.S. export restrictions. Jensen Huang to Face Congress Under Oath Huang will participate in a closed-door, transcribed interview at 9 a.m. ET with the chairman and ranking member of the House Foreign Affairs Committee and the House Select Committee on China, according to a committee announcement Monday.",
+            "time": "2026-12-01T04:26:44+00:00",
             "source": "Yahoo Finance",
             "kind": "headline",
             "items": [],
             "important": false,
-            "url": "https://finance.yahoo.com/technology/ai/articles/3-software-stocks-riding-ai-020900933.html?.tsrc=rss",
-            "link": "https://finance.yahoo.com/technology/ai/articles/3-software-stocks-riding-ai-020900933.html?.tsrc=rss",
-            "ticker": "NVDA",
-            "tickers": [
-              "NVDA"
-            ],
-            "tags": [
-              "live-news",
-              "NVDA"
-            ]
-          },
-          {
-            "title": "Robert Reich Blasts Trump\u2019s Nvidia Intervention as \u2018Rotten,\u2019 Says Jensen Huang Has Become \u2018Too Big to Fail\u2019 \u2014 but Elon Musk Celebrates",
-            "headline": "Robert Reich Blasts Trump\u2019s Nvidia Intervention as \u2018Rotten,\u2019 Says Jensen Huang Has Become \u2018Too Big to Fail\u2019 \u2014 but Elon Musk Celebrates",
-            "summary": "Economist Robert Reich criticized President Donald Trump on Monday following Nvidia Corp. co-founder Jensen Huang\u2019s reinstatement as CEO, days after the board removed him amid revelations about his personal relationships and scrutiny involving a Chinese businesswoman suspected of having intelligence...",
-            "time": "2026-12-01T01:30:06+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://finance.yahoo.com/markets/stocks/articles/robert-reich-blasts-trump-nvidia-013006119.html?.tsrc=rss",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/robert-reich-blasts-trump-nvidia-013006119.html?.tsrc=rss",
+            "url": "https://finance.yahoo.com/technology/ai/articles/did-nvidia-ai-chips-reach-042644341.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/technology/ai/articles/did-nvidia-ai-chips-reach-042644341.html?.tsrc=rss",
             "ticker": "NVDA",
             "tickers": [
               "NVDA"
@@ -1954,12 +1944,16 @@
             ]
           },
           {
-            "title": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance UK",
-            "headline": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance UK",
-            "time": "Mon, 30 Nov 2026 20:16:49 GMT",
-            "source": "Yahoo Finance UK",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81OEFKQTktenlhclpBTlVtWEJqNVpKOVNWNlRaNlRDRnR0dHRielpfZXdtR0pXcUcyNDN1WTlzOWVrWXZTNVhTbEVIOUxEaklxVWc?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81OEFKQTktenlhclpBTlVtWEJqNVpKOVNWNlRaNlRDRnR0dHRielpfZXdtR0pXcUcyNDN1WTlzOWVrWXZTNVhTbEVIOUxEaklxVWc?oc=5",
+            "title": "Nvidia Just Had Its Best Day Since 2003. History Says This Is What Happens Next.",
+            "headline": "Nvidia Just Had Its Best Day Since 2003. History Says This Is What Happens Next.",
+            "summary": "Nvidia is still undervalued from a historical standpoint.",
+            "time": "2026-12-01T04:25:02+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://www.fool.com/investing/2026/11/30/nvidia-just-had-its-best-day-since-2003-history-says-this-is-what-happens-next/?.tsrc=rss",
+            "link": "https://www.fool.com/investing/2026/11/30/nvidia-just-had-its-best-day-since-2003-history-says-this-is-what-happens-next/?.tsrc=rss",
             "ticker": "NVDA",
             "tickers": [
               "NVDA"
@@ -1970,12 +1964,32 @@
             ]
           },
           {
-            "title": "Why Nvidia's Stock Is Still Struggling Even After Jensen Huang's Return - The Motley Fool",
-            "headline": "Why Nvidia's Stock Is Still Struggling Even After Jensen Huang's Return - The Motley Fool",
-            "time": "Mon, 30 Nov 2026 12:10:02 GMT",
-            "source": "The Motley Fool",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTFh3aVNRcW0xbXgwMXNxTmlsS0QtczVrVFUzY25sd0hKY3hzNnBrTldLTzlmOTR5VmVnUklOTzlPUGVhM2p0cWhaS2N0WkNXUDBOVjg3Q0ZRcTZUenktMDJhZTRmYWxrMzRBdG5GVklhTXdnd3VFTEZxYmhjSmRRZEIyLTQ0R3pBWlMzdEhPUUZTdnBSeTB4XzM2Y1NONWUtM2tBdGhwYlNib2k1YWp6eFNfVGw?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTFh3aVNRcW0xbXgwMXNxTmlsS0QtczVrVFUzY25sd0hKY3hzNnBrTldLTzlmOTR5VmVnUklOTzlPUGVhM2p0cWhaS2N0WkNXUDBOVjg3Q0ZRcTZUenktMDJhZTRmYWxrMzRBdG5GVklhTXdnd3VFTEZxYmhjSmRRZEIyLTQ0R3pBWlMzdEhPUUZTdnBSeTB4XzM2Y1NONWUtM2tBdGhwYlNib2k1YWp6eFNfVGw?oc=5",
+            "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
+            "headline": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
+            "summary": "One day makes a huge difference, but the real story is a bit more subtle.",
+            "time": "2026-12-01T03:20:02+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://www.fool.com/investing/2026/11/30/how-amazon-alphabet-microsoft-and-nvidia-stock-has-moved-since-the-anthropic-ipo/?.tsrc=rss",
+            "link": "https://www.fool.com/investing/2026/11/30/how-amazon-alphabet-microsoft-and-nvidia-stock-has-moved-since-the-anthropic-ipo/?.tsrc=rss",
+            "ticker": "NVDA",
+            "tickers": [
+              "NVDA"
+            ],
+            "tags": [
+              "live-news",
+              "NVDA"
+            ]
+          },
+          {
+            "title": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance UK",
+            "headline": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance UK",
+            "time": "Mon, 30 Nov 2026 22:20:31 GMT",
+            "source": "Yahoo Finance UK",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81OEFKQTktenlhclpBTlVtWEJqNVpKOVNWNlRaNlRDRnR0dHRielpfZXdtR0pXcUcyNDN1WTlzOWVrWXZTNVhTbEVIOUxEaklxVWc?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81OEFKQTktenlhclpBTlVtWEJqNVpKOVNWNlRaNlRDRnR0dHRielpfZXdtR0pXcUcyNDN1WTlzOWVrWXZTNVhTbEVIOUxEaklxVWc?oc=5",
             "ticker": "NVDA",
             "tickers": [
               "NVDA"
@@ -2360,7 +2374,7 @@
           "status": "PASS",
           "badge": "CATALYST: PASS",
           "badge_color": "jade",
-          "metric": "Sentiment: Bullish (Confidence: 92%)",
+          "metric": "Sentiment: Bullish (Confidence: 85%)",
           "verdict": "GEMINI 3.5 AI RADAR: CLEARED",
           "details": "NVDA: BUY \u2014 Learn Why The Bull Case For Nvidia Stock Could Change Following CEO Reinstatement. No trading halts, SEC warnings, or risky share dilution found."
         },
@@ -2391,13 +2405,13 @@
         {
           "symbol": "GOOGL",
           "name": "GOOGL",
-          "price": 294.78,
-          "change_pct": 7.21,
+          "price": 292.12,
+          "change_pct": 6.24,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 284.23,
           "stop": 281.06,
@@ -2414,13 +2428,13 @@
         {
           "symbol": "INTC",
           "name": "INTC",
-          "price": 59.12,
-          "change_pct": 3.0,
+          "price": 58.73,
+          "change_pct": 2.32,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 59.04,
           "stop": 58.23,
@@ -2437,13 +2451,13 @@
         {
           "symbol": "SNAP",
           "name": "SNAP",
-          "price": 5.34,
-          "change_pct": 2.89,
+          "price": 5.36,
+          "change_pct": 3.28,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 5.28,
           "stop": 5.19,
@@ -2460,13 +2474,13 @@
         {
           "symbol": "ADPT",
           "name": "ADPT",
-          "price": 30.86,
-          "change_pct": 6.93,
+          "price": 30.42,
+          "change_pct": 5.41,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 30.22,
           "stop": 29.55,
@@ -2483,13 +2497,13 @@
         {
           "symbol": "ACMR",
           "name": "ACMR",
-          "price": 45.55,
-          "change_pct": 4.91,
+          "price": 45.24,
+          "change_pct": 4.19,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 46.65,
           "stop": 46.13,
@@ -2506,13 +2520,13 @@
         {
           "symbol": "AGLT",
           "name": "AGLT",
-          "price": 8.11,
-          "change_pct": 21.95,
+          "price": 8.3,
+          "change_pct": 24.81,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 7.93,
           "stop": 7.48,
@@ -2529,13 +2543,13 @@
         {
           "symbol": "AESI",
           "name": "AESI",
-          "price": 5.18,
-          "change_pct": 5.93,
+          "price": 5.05,
+          "change_pct": 3.27,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "oversold_bounce",
           "entry": 5.05,
           "stop": 4.93,
@@ -2552,13 +2566,13 @@
         {
           "symbol": "ACCV",
           "name": "ACCV",
-          "price": 11.53,
-          "change_pct": 10.23,
+          "price": 11.43,
+          "change_pct": 9.27,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 11.19,
           "stop": 10.69,
@@ -2575,13 +2589,13 @@
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corporation",
-          "price": 152.37,
-          "change_pct": 1.25,
+          "price": 150.1,
+          "change_pct": -0.26,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "15m Opening Range Breakout",
           "entry": 150.74,
           "stop": 148.61,
@@ -2597,7 +2611,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796095642.8992538,
+      "cached_at": 1796109703.1993039,
       "cache_age_seconds": 0.0
     },
     "AAPL": {
@@ -2616,7 +2630,7 @@
       "shares_held": 0,
       "entry": {
         "status": "expired",
-        "session_preview": false,
+        "session_preview": true,
         "price": 359.45,
         "or_high": 359.44,
         "or_low": 357.0,
@@ -2626,7 +2640,7 @@
         "created_by": "trader-exit",
         "symbol": "AAPL",
         "side": "buy",
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "setup": "orb",
         "entry": 359.45,
         "entry_time": "10:00 AM",
@@ -2647,7 +2661,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($359.44 + $357.00) / 2 = $358.22",
-        "created_at": "2026-12-01T03:27:23Z",
+        "created_at": "2026-12-01T07:21:43Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -2747,7 +2761,7 @@
         "news_verdict": "BUY",
         "catalyst_status": "PASS",
         "danger_flag": false,
-        "confidence": 85,
+        "confidence": 78,
         "themes": [
           "Analyst Ratings",
           "Product & Contracts",
@@ -2764,7 +2778,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-01T03:27:24.064823+00:00",
+        "timestamp": "2026-12-01T07:21:44.392667+00:00",
         "news_items": [
           {
             "title": "Apple Partners With CNN, BBC and AP to Upgrade Siri AI",
@@ -2783,26 +2797,6 @@
             ],
             "tags": [
               "analyst"
-            ]
-          },
-          {
-            "title": "Postmedia Announces Partnership with Apple for Siri AI",
-            "headline": "Postmedia Announces Partnership with Apple for Siri AI",
-            "summary": "TORONTO, November 30, 2026--Postmedia Network Inc. (\"Postmedia\" or the \"Company\") is pleased to announce a commercial partnership with Apple which enables access to news content from Postmedia\u2019s trusted journalism for Siri AI.",
-            "time": "2026-11-30T14:55:00+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://finance.yahoo.com/technology/ai/articles/postmedia-announces-partnership-apple-siri-145500112.html?.tsrc=rss",
-            "link": "https://finance.yahoo.com/technology/ai/articles/postmedia-announces-partnership-apple-siri-145500112.html?.tsrc=rss",
-            "ticker": "AAPL",
-            "tickers": [
-              "AAPL"
-            ],
-            "tags": [
-              "live-news",
-              "AAPL"
             ]
           },
           {
@@ -2909,6 +2903,22 @@
             "important": false,
             "url": "https://finance.yahoo.com/m/b0aceaba-ba67-31c1-ae38-35e1ddf65e44/apple%2C-amgen-lead-5-dow-jones.html?.tsrc=rss",
             "link": "https://finance.yahoo.com/m/b0aceaba-ba67-31c1-ae38-35e1ddf65e44/apple%2C-amgen-lead-5-dow-jones.html?.tsrc=rss",
+            "ticker": "AAPL",
+            "tickers": [
+              "AAPL"
+            ],
+            "tags": [
+              "live-news",
+              "AAPL"
+            ]
+          },
+          {
+            "title": "Apple Stock Isn\u2019t Just an Anti-AI Haven. It\u2019s an All-Purpose Winner. - Barron's",
+            "headline": "Apple Stock Isn\u2019t Just an Anti-AI Haven. It\u2019s an All-Purpose Winner. - Barron's",
+            "time": "Fri, 27 Nov 2026 15:18:00 GMT",
+            "source": "Barron's",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoY0J3MkhkZHA3dUJ4TmZscXl1MEVzRkhiNkROXzR4NkpyVTl6V3ZlTERJa2pJcVdnTE91YnhQRHhUbHRtRHdsTTlqMzUtVjRzRThwQ1ZKMVBfTENybVh2dnRNZUVWQTBNR1FBUEdxcHFjRkZWaEZGZA?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoY0J3MkhkZHA3dUJ4TmZscXl1MEVzRkhiNkROXzR4NkpyVTl6V3ZlTERJa2pJcVdnTE91YnhQRHhUbHRtRHdsTTlqMzUtVjRzRThwQ1ZKMVBfTENybVh2dnRNZUVWQTBNR1FBUEdxcHFjRkZWaEZGZA?oc=5",
             "ticker": "AAPL",
             "tickers": [
               "AAPL"
@@ -3293,7 +3303,7 @@
           "status": "PASS",
           "badge": "CATALYST: PASS",
           "badge_color": "jade",
-          "metric": "Sentiment: Bullish (Confidence: 85%)",
+          "metric": "Sentiment: Bullish (Confidence: 78%)",
           "verdict": "GEMINI 3.5 AI RADAR: CLEARED",
           "details": "AAPL: HOLD \u2014 Apple Partners With CNN, BBC and AP to Upgrade Siri AI. No trading halts, SEC warnings, or risky share dilution found."
         },
@@ -3324,13 +3334,13 @@
         {
           "symbol": "GOOGL",
           "name": "GOOGL",
-          "price": 294.78,
-          "change_pct": 7.21,
+          "price": 292.12,
+          "change_pct": 6.24,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 284.23,
           "stop": 281.06,
@@ -3347,13 +3357,13 @@
         {
           "symbol": "INTC",
           "name": "INTC",
-          "price": 59.12,
-          "change_pct": 3.0,
+          "price": 58.73,
+          "change_pct": 2.32,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 59.04,
           "stop": 58.23,
@@ -3370,13 +3380,13 @@
         {
           "symbol": "SNAP",
           "name": "SNAP",
-          "price": 5.34,
-          "change_pct": 2.89,
+          "price": 5.36,
+          "change_pct": 3.28,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 5.28,
           "stop": 5.19,
@@ -3393,13 +3403,13 @@
         {
           "symbol": "ADPT",
           "name": "ADPT",
-          "price": 30.86,
-          "change_pct": 6.93,
+          "price": 30.42,
+          "change_pct": 5.41,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 30.22,
           "stop": 29.55,
@@ -3416,13 +3426,13 @@
         {
           "symbol": "ACMR",
           "name": "ACMR",
-          "price": 45.55,
-          "change_pct": 4.91,
+          "price": 45.24,
+          "change_pct": 4.19,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 46.65,
           "stop": 46.13,
@@ -3439,13 +3449,13 @@
         {
           "symbol": "AGLT",
           "name": "AGLT",
-          "price": 8.11,
-          "change_pct": 21.95,
+          "price": 8.3,
+          "change_pct": 24.81,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 7.93,
           "stop": 7.48,
@@ -3462,13 +3472,13 @@
         {
           "symbol": "AESI",
           "name": "AESI",
-          "price": 5.18,
-          "change_pct": 5.93,
+          "price": 5.05,
+          "change_pct": 3.27,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "oversold_bounce",
           "entry": 5.05,
           "stop": 4.93,
@@ -3485,13 +3495,13 @@
         {
           "symbol": "ACCV",
           "name": "ACCV",
-          "price": 11.53,
-          "change_pct": 10.23,
+          "price": 11.43,
+          "change_pct": 9.27,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 11.19,
           "stop": 10.69,
@@ -3508,13 +3518,13 @@
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corporation",
-          "price": 152.37,
-          "change_pct": 1.25,
+          "price": 150.1,
+          "change_pct": -0.26,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "15m Opening Range Breakout",
           "entry": 150.74,
           "stop": 148.61,
@@ -3530,7 +3540,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796095645.1244187,
+      "cached_at": 1796109705.0690494,
       "cache_age_seconds": 0.0
     },
     "AMD": {
@@ -3549,7 +3559,7 @@
       "shares_held": 0,
       "entry": {
         "status": "expired",
-        "session_preview": false,
+        "session_preview": true,
         "price": 437.33,
         "or_high": 437.32,
         "or_low": 428.34,
@@ -3559,7 +3569,7 @@
         "created_by": "trader-exit",
         "symbol": "AMD",
         "side": "buy",
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "setup": "orb",
         "entry": 437.33,
         "entry_time": "10:00 AM",
@@ -3580,7 +3590,7 @@
         "reward_risk": 3.0,
         "flat_by": "15:55",
         "stop_detail": "($437.32 + $428.34) / 2 = $432.83",
-        "created_at": "2026-12-01T03:27:25Z",
+        "created_at": "2026-12-01T07:21:45Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -3680,22 +3690,23 @@
         "news_verdict": "BUY",
         "catalyst_status": "PASS",
         "danger_flag": false,
-        "confidence": 81,
+        "confidence": 92,
         "themes": [
-          "Earnings & Guidance",
-          "Product & Contracts"
+          "SEC Filings",
+          "Product & Contracts",
+          "Earnings & Guidance"
         ],
         "summary": "AMD: HOLD \u2014 Nvidia CEO Jensen Huang heads to D.C. to face lawmakers. AMD's Lisa Su posts her Thanksgiving turkey. No trading halts, SEC warnings, or risky share dilution found.",
         "plain_english": {
           "headline": "AMD: HOLD \u2014 Positive company news, waiting for a confirmed price breakout.",
-          "what_happened": "AMD is at $427.78 (up 0.76% today). Today's main news: Nvidia CEO Jensen Huang heads to D.C. to face lawmakers. AMD's Lisa Su posts her Thanksgiving turkey. Also: AMD Stock Would Need to Rise About 57% to Get Back to Its Record. History Says How Long Past Comebacks Took. No trading halts, SEC warnings, or risky share dilution found.",
+          "what_happened": "AMD is at $427.78 (up 0.76% today). Today's main news: Nvidia CEO Jensen Huang heads to D.C. to face lawmakers. AMD's Lisa Su posts her Thanksgiving turkey. Also: How AI Design Gains Will Impact AMD Stock Investors. No trading halts, SEC warnings, or risky share dilution found.",
           "risk_explained": "Midpoint stop at $432.83 caps your loss inside the $1.50 limit, and positions auto-close before 09:55 AM NZDT with zero overnight risk.",
           "target_explained": "Profit target at $450.83 leaves net profit after paying Tiger NZ fees.",
           "action_plan": "Action: HOLD / Stand aside on AMD (WAIT FOR TRIGGER (EXPIRED))."
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-01T03:27:26.259733+00:00",
+        "timestamp": "2026-12-01T07:21:46.189381+00:00",
         "news_items": [
           {
             "title": "Nvidia CEO Jensen Huang heads to D.C. to face lawmakers. AMD's Lisa Su posts her Thanksgiving turkey.",
@@ -3717,12 +3728,16 @@
             ]
           },
           {
-            "title": "AMD Stock Would Need to Rise About 57% to Get Back to Its Record. History Says How Long Past Comebacks Took. - Yahoo Finance",
-            "headline": "AMD Stock Would Need to Rise About 57% to Get Back to Its Record. History Says How Long Past Comebacks Took. - Yahoo Finance",
-            "time": "Wed, 25 Nov 2026 13:57:02 GMT",
+            "title": "How AI Design Gains Will Impact AMD Stock Investors",
+            "headline": "How AI Design Gains Will Impact AMD Stock Investors",
+            "summary": "Advanced Micro Devices filed a US$142.99b shelf registration covering 336,934,324 common shares and adopted new bylaws that tighten proxy and director nomination procedures, while investors focused on rapid data center expansion in AI accelerators and EPYC server processors, along with fresh AI chip launches and an Anthropic partnership. OpenAI\u2019s claim that its models helped AMD compress a year of chip design progress into five months highlights how AI-assisted engineering could affect AMD\u2019s...",
+            "time": "2026-12-01T06:07:50+00:00",
             "source": "Yahoo Finance",
-            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbWdrc3pFdTJ2OEVfc0FWQ3dtRWFWc0V5b1Rrb2RodkJhM0Zva0lfNjdmU1lWU3FlTTN2V2lLZnczbkRvQnRZMjFCR1ktUFUzcVhhcTF5ekhUTmJuUXRXOFlrVGVucXRmMGlWOTRPUWg1U2NMTzc0OFdLbld1NU1tZ2xyQTRGN0VIVFJoMmZkODE?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbWdrc3pFdTJ2OEVfc0FWQ3dtRWFWc0V5b1Rrb2RodkJhM0Zva0lfNjdmU1lWU3FlTTN2V2lLZnczbkRvQnRZMjFCR1ktUFUzcVhhcTF5ekhUTmJuUXRXOFlrVGVucXRmMGlWOTRPUWg1U2NMTzc0OFdLbld1NU1tZ2xyQTRGN0VIVFJoMmZkODE?oc=5",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://finance.yahoo.com/markets/stocks/articles/ai-design-gains-impact-amd-060750186.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/ai-design-gains-impact-amd-060750186.html?.tsrc=rss",
             "ticker": "AMD",
             "tickers": [
               "AMD"
@@ -4229,7 +4244,7 @@
           "status": "PASS",
           "badge": "CATALYST: PASS",
           "badge_color": "jade",
-          "metric": "Sentiment: Bullish (Confidence: 81%)",
+          "metric": "Sentiment: Bullish (Confidence: 92%)",
           "verdict": "GEMINI 3.5 AI RADAR: CLEARED",
           "details": "AMD: HOLD \u2014 Nvidia CEO Jensen Huang heads to D.C. to face lawmakers. AMD's Lisa Su posts her Thanksgiving turkey. No trading halts, SEC warnings, or risky share dilution found."
         },
@@ -4260,13 +4275,13 @@
         {
           "symbol": "GOOGL",
           "name": "GOOGL",
-          "price": 294.78,
-          "change_pct": 7.21,
+          "price": 292.12,
+          "change_pct": 6.24,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 284.23,
           "stop": 281.06,
@@ -4283,13 +4298,13 @@
         {
           "symbol": "INTC",
           "name": "INTC",
-          "price": 59.12,
-          "change_pct": 3.0,
+          "price": 58.73,
+          "change_pct": 2.32,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 59.04,
           "stop": 58.23,
@@ -4306,13 +4321,13 @@
         {
           "symbol": "SNAP",
           "name": "SNAP",
-          "price": 5.34,
-          "change_pct": 2.89,
+          "price": 5.36,
+          "change_pct": 3.28,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 5.28,
           "stop": 5.19,
@@ -4329,13 +4344,13 @@
         {
           "symbol": "ADPT",
           "name": "ADPT",
-          "price": 30.86,
-          "change_pct": 6.93,
+          "price": 30.42,
+          "change_pct": 5.41,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 30.22,
           "stop": 29.55,
@@ -4352,13 +4367,13 @@
         {
           "symbol": "ACMR",
           "name": "ACMR",
-          "price": 45.55,
-          "change_pct": 4.91,
+          "price": 45.24,
+          "change_pct": 4.19,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 46.65,
           "stop": 46.13,
@@ -4375,13 +4390,13 @@
         {
           "symbol": "AGLT",
           "name": "AGLT",
-          "price": 8.11,
-          "change_pct": 21.95,
+          "price": 8.3,
+          "change_pct": 24.81,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 7.93,
           "stop": 7.48,
@@ -4398,13 +4413,13 @@
         {
           "symbol": "AESI",
           "name": "AESI",
-          "price": 5.18,
-          "change_pct": 5.93,
+          "price": 5.05,
+          "change_pct": 3.27,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "oversold_bounce",
           "entry": 5.05,
           "stop": 4.93,
@@ -4421,13 +4436,13 @@
         {
           "symbol": "ACCV",
           "name": "ACCV",
-          "price": 11.53,
-          "change_pct": 10.23,
+          "price": 11.43,
+          "change_pct": 9.27,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 11.19,
           "stop": 10.69,
@@ -4444,13 +4459,13 @@
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corporation",
-          "price": 152.37,
-          "change_pct": 1.25,
+          "price": 150.1,
+          "change_pct": -0.26,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "15m Opening Range Breakout",
           "entry": 150.74,
           "stop": 148.61,
@@ -4466,7 +4481,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796095647.5434585,
+      "cached_at": 1796109707.0682573,
       "cache_age_seconds": 0.0
     },
     "PLTR": {
@@ -4485,7 +4500,7 @@
       "shares_held": 0,
       "entry": {
         "status": "expired",
-        "session_preview": false,
+        "session_preview": true,
         "price": 174.18,
         "or_high": 174.17,
         "or_low": 171.53,
@@ -4495,7 +4510,7 @@
         "created_by": "trader-exit",
         "symbol": "PLTR",
         "side": "buy",
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "setup": "orb",
         "entry": 174.18,
         "entry_time": "10:00 AM",
@@ -4516,7 +4531,7 @@
         "reward_risk": 3.0,
         "flat_by": "15:55",
         "stop_detail": "($174.17 + $171.53) / 2 = $172.85",
-        "created_at": "2026-12-01T03:27:27Z",
+        "created_at": "2026-12-01T07:21:47Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -4622,34 +4637,18 @@
           "Analyst Ratings",
           "Product & Contracts"
         ],
-        "summary": "PLTR: HOLD \u2014 PLTR Stock Sees Best Week In 4 Months: Palantir Bags Reported $300M Defense Deal With Poland. No trading halts, SEC warnings, or risky share dilution found.",
+        "summary": "PLTR: HOLD \u2014 Palantir Stock Has Become Expensive for a Reason. No trading halts, SEC warnings, or risky share dilution found.",
         "plain_english": {
           "headline": "PLTR: HOLD \u2014 Mixed company updates; wait for a cleaner breakout setup.",
-          "what_happened": "PLTR is at $168.39 (down 2.20% today). Today's main news: PLTR Stock Sees Best Week In 4 Months: Palantir Bags Reported $300M Defense Deal With Poland. Also: Palantir Stock Has Become Expensive for a Reason. No trading halts, SEC warnings, or risky share dilution found.",
+          "what_happened": "PLTR is at $168.39 (down 2.20% today). Today's main news: Palantir Stock Has Become Expensive for a Reason. Also: Happy Birthday ChatGPT. Palantir and AI Winners Since Its Launch, and the Losers. No trading halts, SEC warnings, or risky share dilution found.",
           "risk_explained": "Midpoint stop at $172.85 caps your loss inside the $1.50 limit, and positions auto-close before 09:55 AM NZDT with zero overnight risk.",
           "target_explained": "Profit target at $178.17 leaves net profit after paying Tiger NZ fees.",
           "action_plan": "Action: HOLD / Stand aside on PLTR (WAIT FOR TRIGGER (EXPIRED))."
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-01T03:27:28.770846+00:00",
+        "timestamp": "2026-12-01T07:21:48.260654+00:00",
         "news_items": [
-          {
-            "title": "PLTR Stock Sees Best Week In 4 Months: Palantir Bags Reported $300M Defense Deal With Poland - TradingView",
-            "headline": "PLTR Stock Sees Best Week In 4 Months: Palantir Bags Reported $300M Defense Deal With Poland - TradingView",
-            "time": "Fri, 27 Nov 2026 18:41:36 GMT",
-            "source": "TradingView",
-            "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTVY4ZWl4MThJRFNrMTVSUU5jX1daYUtjYkFZZjJyNFVBS005T05ISU16N3ZFcFJqLXRqZ29jNS1rWllhQS1EWUdDdGp6UEtjUTRNT3JwblpwTnRaNUQyd0oxUjhKMGNkQjJSMXJCc0NhdjZIMUV6SGJMMWtiQVFaaGdVWkNuQzlzQ3hBVlBDYnhaMUt6MllvcncySUZ6VzFRTng1VlQ2ZVNrSVhTQm0tTElUd0dNemxfNTRJNE9pREwtUC1nY0F3eUZEdlBkN2tQQjRhZFFLSkRLTVJwc3ByRG1UaVZpZEdsRGZQRzBFWUFxWjl6eXBEWkpqRmhpLXM?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTVY4ZWl4MThJRFNrMTVSUU5jX1daYUtjYkFZZjJyNFVBS005T05ISU16N3ZFcFJqLXRqZ29jNS1rWllhQS1EWUdDdGp6UEtjUTRNT3JwblpwTnRaNUQyd0oxUjhKMGNkQjJSMXJCc0NhdjZIMUV6SGJMMWtiQVFaaGdVWkNuQzlzQ3hBVlBDYnhaMUt6MllvcncySUZ6VzFRTng1VlQ2ZVNrSVhTQm0tTElUd0dNemxfNTRJNE9pREwtUC1nY0F3eUZEdlBkN2tQQjRhZFFLSkRLTVJwc3ByRG1UaVZpZEdsRGZQRzBFWUFxWjl6eXBEWkpqRmhpLXM?oc=5",
-            "ticker": "PLTR",
-            "tickers": [
-              "PLTR"
-            ],
-            "tags": [
-              "live-news",
-              "PLTR"
-            ]
-          },
           {
             "title": "Palantir Stock Has Become Expensive for a Reason. Here\u2019s My Price Target",
             "headline": "Palantir Stock Has Become Expensive for a Reason. Here\u2019s My Price Target",
@@ -4749,12 +4748,35 @@
             ]
           },
           {
-            "title": "Peter Thiel Buys $122M of PLTR After Years Of Selling \u2014 And He Could Buy Millions More Shares - Yahoo Finance",
-            "headline": "Peter Thiel Buys $122M of PLTR After Years Of Selling \u2014 And He Could Buy Millions More Shares - Yahoo Finance",
-            "time": "Wed, 25 Nov 2026 18:18:42 GMT",
+            "title": "Why Palantir Stock Just Caught 2 More Bullish Calls",
+            "headline": "Why Palantir Stock Just Caught 2 More Bullish Calls",
+            "summary": "New price targets imply upside of 22% and 63%, respectively.",
+            "time": "2026-12-01T01:10:00+00:00",
             "source": "Yahoo Finance",
-            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ3gybDBJTVRLeE1ESDRacG5FdmtFdmJFMjU2dWtaN0EtYWJ4cVRZcUxocFdLV2M5YzNxWmk1WW1xb1hnTXAxLUFmMkh3OXJSOVdGb0o1Tmdrb0VmaFRRdlhrUExucTFlaXZkV1UwMG5UMk9BaEEyYXgyQlN1aFd4M3BZZG9INmowYmNzRmM2REVfQzhSM2c?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ3gybDBJTVRLeE1ESDRacG5FdmtFdmJFMjU2dWtaN0EtYWJ4cVRZcUxocFdLV2M5YzNxWmk1WW1xb1hnTXAxLUFmMkh3OXJSOVdGb0o1Tmdrb0VmaFRRdlhrUExucTFlaXZkV1UwMG5UMk9BaEEyYXgyQlN1aFd4M3BZZG9INmowYmNzRmM2REVfQzhSM2c?oc=5",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://finance.yahoo.com/m/552c5da8-49a3-3039-9e41-5589acd66977/why-palantir-stock-just.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/m/552c5da8-49a3-3039-9e41-5589acd66977/why-palantir-stock-just.html?.tsrc=rss",
+            "ticker": "PLTR",
+            "tickers": [
+              "PLTR"
+            ],
+            "tags": [
+              "analyst"
+            ]
+          },
+          {
+            "title": "BigBear.ai vs. Palantir: Which Defense AI Stock Is the Safer Bet?",
+            "headline": "BigBear.ai vs. Palantir: Which Defense AI Stock Is the Safer Bet?",
+            "summary": "BigBear.ai and Palantir offer contrasting growth, profitability and valuation profiles. Which defense AI stock offers a better balance of risk and reward?",
+            "time": "2026-11-30T12:47:00+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://finance.yahoo.com/technology/ai/articles/bigbear-ai-vs-palantir-defense-124700553.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/technology/ai/articles/bigbear-ai-vs-palantir-defense-124700553.html?.tsrc=rss",
             "ticker": "PLTR",
             "tickers": [
               "PLTR"
@@ -4765,12 +4787,16 @@
             ]
           },
           {
-            "title": "Palantir Technologies (PLTR) director Thiel bought 850,100 shares for $122M at an average $143.81 - Quantisnow",
-            "headline": "Palantir Technologies (PLTR) director Thiel bought 850,100 shares for $122M at an average $143.81 - Quantisnow",
-            "time": "Wed, 25 Nov 2026 01:43:01 GMT",
-            "source": "Quantisnow",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa1FSZVBQX3BXbE16ZnRnWk5fOXdqbVdUbjJkYTQ4dXppRWFPTUtjVWszeVQtai1ra052RFBWeERtUl8zZ0VfaWtHYndnQURhcmRMLVYzZmtTNnJmTl9kUGRWVUtvNnY1WVZxOWprU1AtVmc4LVAxemExWTVBenRHb29wc2F2SXJZNVRHTUloSmJBNHZqX0NULVZwQlVLM3JTZU5TalIweFh1NklUMVE?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa1FSZVBQX3BXbE16ZnRnWk5fOXdqbVdUbjJkYTQ4dXppRWFPTUtjVWszeVQtai1ra052RFBWeERtUl8zZ0VfaWtHYndnQURhcmRMLVYzZmtTNnJmTl9kUGRWVUtvNnY1WVZxOWprU1AtVmc4LVAxemExWTVBenRHb29wc2F2SXJZNVRHTUloSmJBNHZqX0NULVZwQlVLM3JTZU5TalIweFh1NklUMVE?oc=5",
+            "title": "Billionaire Stanley Druckenmiller Sold Nvidia and Palantir Stock Earlier in the AI Boom. He Just Bought 1 of Them Back.",
+            "headline": "Billionaire Stanley Druckenmiller Sold Nvidia and Palantir Stock Earlier in the AI Boom. He Just Bought 1 of Them Back.",
+            "summary": "Nvidia and Palantir are leading players in the AI story.",
+            "time": "2026-11-30T09:22:02+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://www.fool.com/investing/2026/11/30/billionaire-stanley-druckenmiller-sold-nvidia-and-palantir-stock-earlier-in-the-ai-boom-he-just-bought-1-of-them-back/?.tsrc=rss",
+            "link": "https://www.fool.com/investing/2026/11/30/billionaire-stanley-druckenmiller-sold-nvidia-and-palantir-stock-earlier-in-the-ai-boom-he-just-bought-1-of-them-back/?.tsrc=rss",
             "ticker": "PLTR",
             "tickers": [
               "PLTR"
@@ -5157,7 +5183,7 @@
           "badge_color": "jade",
           "metric": "Sentiment: Neutral (Confidence: 62%)",
           "verdict": "GEMINI 3.5 AI RADAR: CLEARED",
-          "details": "PLTR: HOLD \u2014 PLTR Stock Sees Best Week In 4 Months: Palantir Bags Reported $300M Defense Deal With Poland. No trading halts, SEC warnings, or risky share dilution found."
+          "details": "PLTR: HOLD \u2014 Palantir Stock Has Become Expensive for a Reason. No trading halts, SEC warnings, or risky share dilution found."
         },
         {
           "id": "trader-broker",
@@ -5186,13 +5212,13 @@
         {
           "symbol": "GOOGL",
           "name": "GOOGL",
-          "price": 294.78,
-          "change_pct": 7.21,
+          "price": 292.12,
+          "change_pct": 6.24,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 284.23,
           "stop": 281.06,
@@ -5209,13 +5235,13 @@
         {
           "symbol": "INTC",
           "name": "INTC",
-          "price": 59.12,
-          "change_pct": 3.0,
+          "price": 58.73,
+          "change_pct": 2.32,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 59.04,
           "stop": 58.23,
@@ -5232,13 +5258,13 @@
         {
           "symbol": "SNAP",
           "name": "SNAP",
-          "price": 5.34,
-          "change_pct": 2.89,
+          "price": 5.36,
+          "change_pct": 3.28,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 5.28,
           "stop": 5.19,
@@ -5255,13 +5281,13 @@
         {
           "symbol": "ADPT",
           "name": "ADPT",
-          "price": 30.86,
-          "change_pct": 6.93,
+          "price": 30.42,
+          "change_pct": 5.41,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 30.22,
           "stop": 29.55,
@@ -5278,13 +5304,13 @@
         {
           "symbol": "ACMR",
           "name": "ACMR",
-          "price": 45.55,
-          "change_pct": 4.91,
+          "price": 45.24,
+          "change_pct": 4.19,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 46.65,
           "stop": 46.13,
@@ -5301,13 +5327,13 @@
         {
           "symbol": "AGLT",
           "name": "AGLT",
-          "price": 8.11,
-          "change_pct": 21.95,
+          "price": 8.3,
+          "change_pct": 24.81,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 7.93,
           "stop": 7.48,
@@ -5324,13 +5350,13 @@
         {
           "symbol": "AESI",
           "name": "AESI",
-          "price": 5.18,
-          "change_pct": 5.93,
+          "price": 5.05,
+          "change_pct": 3.27,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "oversold_bounce",
           "entry": 5.05,
           "stop": 4.93,
@@ -5347,13 +5373,13 @@
         {
           "symbol": "ACCV",
           "name": "ACCV",
-          "price": 11.53,
-          "change_pct": 10.23,
+          "price": 11.43,
+          "change_pct": 9.27,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 11.19,
           "stop": 10.69,
@@ -5370,13 +5396,13 @@
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corporation",
-          "price": 152.37,
-          "change_pct": 1.25,
+          "price": 150.1,
+          "change_pct": -0.26,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "15m Opening Range Breakout",
           "entry": 150.74,
           "stop": 148.61,
@@ -5392,7 +5418,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796095649.8081572,
+      "cached_at": 1796109708.883852,
       "cache_age_seconds": 0.0
     },
     "SOFI": {
@@ -5411,7 +5437,7 @@
       "shares_held": 0,
       "entry": {
         "status": "triggered",
-        "session_preview": false,
+        "session_preview": true,
         "price": 13.44,
         "or_high": 13.44,
         "or_low": 13.24,
@@ -5421,7 +5447,7 @@
         "created_by": "trader-exit",
         "symbol": "SOFI",
         "side": "buy",
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "setup": "orb",
         "entry": 13.44,
         "entry_time": "10:00 AM",
@@ -5442,7 +5468,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($13.44 + $13.24) / 2 = $13.34",
-        "created_at": "2026-12-01T03:27:29Z",
+        "created_at": "2026-12-01T07:21:49Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -5557,7 +5583,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-01T03:27:30.985121+00:00",
+        "timestamp": "2026-12-01T07:21:49.883344+00:00",
         "news_items": [
           {
             "title": "SoFi Is Down 30%: The 2027 Institutional Outlook Tells A Different Story (NASDAQ:SOFI) - Seeking Alpha",
@@ -6100,13 +6126,13 @@
         {
           "symbol": "GOOGL",
           "name": "GOOGL",
-          "price": 294.78,
-          "change_pct": 7.21,
+          "price": 292.12,
+          "change_pct": 6.24,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 284.23,
           "stop": 281.06,
@@ -6123,13 +6149,13 @@
         {
           "symbol": "INTC",
           "name": "INTC",
-          "price": 59.12,
-          "change_pct": 3.0,
+          "price": 58.73,
+          "change_pct": 2.32,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 59.04,
           "stop": 58.23,
@@ -6146,13 +6172,13 @@
         {
           "symbol": "SNAP",
           "name": "SNAP",
-          "price": 5.34,
-          "change_pct": 2.89,
+          "price": 5.36,
+          "change_pct": 3.28,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 5.28,
           "stop": 5.19,
@@ -6169,13 +6195,13 @@
         {
           "symbol": "ADPT",
           "name": "ADPT",
-          "price": 30.86,
-          "change_pct": 6.93,
+          "price": 30.42,
+          "change_pct": 5.41,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 30.22,
           "stop": 29.55,
@@ -6192,13 +6218,13 @@
         {
           "symbol": "ACMR",
           "name": "ACMR",
-          "price": 45.55,
-          "change_pct": 4.91,
+          "price": 45.24,
+          "change_pct": 4.19,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 46.65,
           "stop": 46.13,
@@ -6215,13 +6241,13 @@
         {
           "symbol": "AGLT",
           "name": "AGLT",
-          "price": 8.11,
-          "change_pct": 21.95,
+          "price": 8.3,
+          "change_pct": 24.81,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 7.93,
           "stop": 7.48,
@@ -6238,13 +6264,13 @@
         {
           "symbol": "AESI",
           "name": "AESI",
-          "price": 5.18,
-          "change_pct": 5.93,
+          "price": 5.05,
+          "change_pct": 3.27,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "oversold_bounce",
           "entry": 5.05,
           "stop": 4.93,
@@ -6261,13 +6287,13 @@
         {
           "symbol": "ACCV",
           "name": "ACCV",
-          "price": 11.53,
-          "change_pct": 10.23,
+          "price": 11.43,
+          "change_pct": 9.27,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 11.19,
           "stop": 10.69,
@@ -6284,13 +6310,13 @@
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corporation",
-          "price": 152.37,
-          "change_pct": 1.25,
+          "price": 150.1,
+          "change_pct": -0.26,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "15m Opening Range Breakout",
           "entry": 150.74,
           "stop": 148.61,
@@ -6306,7 +6332,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796095652.093081,
+      "cached_at": 1796109710.4927387,
       "cache_age_seconds": 0.0
     },
     "GME": {
@@ -6325,7 +6351,7 @@
       "shares_held": 0,
       "entry": {
         "status": "expired",
-        "session_preview": false,
+        "session_preview": true,
         "price": 26.27,
         "or_high": 26.26,
         "or_low": 25.63,
@@ -6335,7 +6361,7 @@
         "created_by": "trader-exit",
         "symbol": "GME",
         "side": "buy",
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "setup": "orb",
         "entry": 26.27,
         "entry_time": "10:00 AM",
@@ -6356,7 +6382,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($26.26 + $25.63) / 2 = $25.945, rounded down",
-        "created_at": "2026-12-01T03:27:32Z",
+        "created_at": "2026-12-01T07:21:50Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -6463,14 +6489,14 @@
         "summary": "GME: HOLD \u2014 GME Stock Alert: GameStop Just Scored a New 'Buy' Rating. No trading halts, SEC warnings, or risky share dilution found.",
         "plain_english": {
           "headline": "GME: HOLD \u2014 Cautious headlines on GME; stay on the sidelines.",
-          "what_happened": "GME is at $25.57 (down 2.92% today). Today's main news: GME Stock Alert: GameStop Just Scored a New 'Buy' Rating. Also: Starting In Q3, GameStop Needs To Show What's Next (NYSE:GME). No trading halts, SEC warnings, or risky share dilution found.",
+          "what_happened": "GME is at $25.57 (down 2.92% today). Today's main news: GME Stock Alert: GameStop Just Scored a New 'Buy' Rating. Also: GameStop Corp. (NYSE:GME) Stock Has Average Target Price of $32.50 According to Brokerages. No trading halts, SEC warnings, or risky share dilution found.",
           "risk_explained": "Midpoint stop at $25.94 caps your loss inside the $1.50 limit, and positions auto-close before 09:55 AM NZDT with zero overnight risk.",
           "target_explained": "Profit target at $26.93 leaves net profit after paying Tiger NZ fees.",
           "action_plan": "Action: HOLD / Stand aside on GME (WAIT FOR TRIGGER (EXPIRED))."
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-01T03:27:33.249571+00:00",
+        "timestamp": "2026-12-01T07:21:51.454387+00:00",
         "news_items": [
           {
             "title": "GME Stock Alert: GameStop Just Scored a New 'Buy' Rating - Yahoo Finance",
@@ -6479,6 +6505,38 @@
             "source": "Yahoo Finance",
             "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdkFQMXk3S2NsWUFSZkFyRm5VTDNqZEhCX0ZleDZZenI5US10WXg5cXJyWHZQdWRUS0lRTVZJa3owTUtUUlUyRlcyRXczMVdBMFNJc3dyOHVKQWo1Rnh5T29vUnFad21LRUpQaGw1V18xTGdlVlplbE5zYUlVa0lDVnVSaGpsdjRiNUREZFVmdkdtZW95c0VNNUhR?oc=5",
             "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdkFQMXk3S2NsWUFSZkFyRm5VTDNqZEhCX0ZleDZZenI5US10WXg5cXJyWHZQdWRUS0lRTVZJa3owTUtUUlUyRlcyRXczMVdBMFNJc3dyOHVKQWo1Rnh5T29vUnFad21LRUpQaGw1V18xTGdlVlplbE5zYUlVa0lDVnVSaGpsdjRiNUREZFVmdkdtZW95c0VNNUhR?oc=5",
+            "ticker": "GME",
+            "tickers": [
+              "GME"
+            ],
+            "tags": [
+              "live-news",
+              "GME"
+            ]
+          },
+          {
+            "title": "GameStop Corp. (NYSE:GME) Stock Has Average Target Price of $32.50 According to Brokerages - MarketBeat",
+            "headline": "GameStop Corp. (NYSE:GME) Stock Has Average Target Price of $32.50 According to Brokerages - MarketBeat",
+            "time": "Tue, 24 Nov 2026 13:19:35 GMT",
+            "source": "MarketBeat",
+            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdnNFNkN0bmJfWkNCNmdLTXdhVzZrbWxFU2c4SHRDZlZwdG9SaHhHYlVpcDJ4d3dFekhna1FzMzBJNlJ2RTFfZGRQRG40VjRhb3BGUkVtT01uV0o1RzJmR2hCT1JPUUw0U1BMeGpkNGIzM0JHcmdKWWM4YW9NcWV2SG0ycVJvNlJ3VHZ0bjNpUmNlV1BEQzlHUlY4a0labnk2LVBfdXFoRG9maXlqY0VCMlRqTENIZzFnVkhraFB5eThkcVJCcmlqTkJKU0pKbk5TeFQ3bGV5bzBMNWZ4Uzcyenc2SQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdnNFNkN0bmJfWkNCNmdLTXdhVzZrbWxFU2c4SHRDZlZwdG9SaHhHYlVpcDJ4d3dFekhna1FzMzBJNlJ2RTFfZGRQRG40VjRhb3BGUkVtT01uV0o1RzJmR2hCT1JPUUw0U1BMeGpkNGIzM0JHcmdKWWM4YW9NcWV2SG0ycVJvNlJ3VHZ0bjNpUmNlV1BEQzlHUlY4a0labnk2LVBfdXFoRG9maXlqY0VCMlRqTENIZzFnVkhraFB5eThkcVJCcmlqTkJKU0pKbk5TeFQ3bGV5bzBMNWZ4Uzcyenc2SQ?oc=5",
+            "ticker": "GME",
+            "tickers": [
+              "GME"
+            ],
+            "tags": [
+              "live-news",
+              "GME"
+            ]
+          },
+          {
+            "title": "GameStop: An Investment Vehicle And Business Turnaround All Rolled Into One (NYSE:GME) - Seeking Alpha",
+            "headline": "GameStop: An Investment Vehicle And Business Turnaround All Rolled Into One (NYSE:GME) - Seeking Alpha",
+            "time": "Tue, 01 Dec 2026 06:17:35 GMT",
+            "source": "Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOGNMTzhoNFJWcHB0Z0NubDN5Z2N1UEdfcHBuVUV5RURJb3pSczBDX0ZiU0xiMjAtbGw2WnItUU5YOHBaeS1GZUNqbFMxcFFSblc0TlVmYTRVN1hlVkhMcUhqUGRvSWVFLTBvUVBKbVJWb3hPaHBON2dyZHNGTE9DVFBCeXNhV25LZzBzRTg5eU1CbUg3SC16bzJob3BRbHdZSjJobVVOVzFUQTc5SVpzUnB4RkJVMmd0Y1E?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOGNMTzhoNFJWcHB0Z0NubDN5Z2N1UEdfcHBuVUV5RURJb3pSczBDX0ZiU0xiMjAtbGw2WnItUU5YOHBaeS1GZUNqbFMxcFFSblc0TlVmYTRVN1hlVkhMcUhqUGRvSWVFLTBvUVBKbVJWb3hPaHBON2dyZHNGTE9DVFBCeXNhV25LZzBzRTg5eU1CbUg3SC16bzJob3BRbHdZSjJobVVOVzFUQTc5SVpzUnB4RkJVMmd0Y1E?oc=5",
             "ticker": "GME",
             "tickers": [
               "GME"
@@ -6511,38 +6569,6 @@
             "source": "Moomoo",
             "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNTGFzeE5SenJ5V0hndzZqckhfX1p6enRSZ19UcVJPMVN3cGpqUlNtWll2TF9DU253dmMtdHQ1UkRUNWlKQVhodF9xeVgxczU5UnFsMEZkM0FDN0ZTRTJjV3hPeHRZc1BFcGpKS1hKZVRkSHpjLWlaZXVHenh3eVVwY3dpb3c4RDdidFhhYzUzN2NmRlJFRG80ZV82R2hRbnZyS1FmXzk3bWNiXzQwU2RxeV9uX2R6a0pid3ZrTFV5LTZiVUJVZFFlb25VUGtZR0hfNDh6ZVZiZk5KNVVKTFdHRzlmUEMzXzFHckd4eW1Iakl1a3dyME5zN2tCNmt1aHEwbEJnS1FiaE81aUVxTjNBckd1SXcyZVhkV0xaYg?oc=5",
             "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNTGFzeE5SenJ5V0hndzZqckhfX1p6enRSZ19UcVJPMVN3cGpqUlNtWll2TF9DU253dmMtdHQ1UkRUNWlKQVhodF9xeVgxczU5UnFsMEZkM0FDN0ZTRTJjV3hPeHRZc1BFcGpKS1hKZVRkSHpjLWlaZXVHenh3eVVwY3dpb3c4RDdidFhhYzUzN2NmRlJFRG80ZV82R2hRbnZyS1FmXzk3bWNiXzQwU2RxeV9uX2R6a0pid3ZrTFV5LTZiVUJVZFFlb25VUGtZR0hfNDh6ZVZiZk5KNVVKTFdHRzlmUEMzXzFHckd4eW1Iakl1a3dyME5zN2tCNmt1aHEwbEJnS1FiaE81aUVxTjNBckd1SXcyZVhkV0xaYg?oc=5",
-            "ticker": "GME",
-            "tickers": [
-              "GME"
-            ],
-            "tags": [
-              "live-news",
-              "GME"
-            ]
-          },
-          {
-            "title": "GME Price: GME/USD Live Price Chart, Market Cap & News Today - Coingecko",
-            "headline": "GME Price: GME/USD Live Price Chart, Market Cap & News Today - Coingecko",
-            "time": "Sun, 29 Nov 2026 15:50:27 GMT",
-            "source": "Coingecko",
-            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4Wm5CVFNrZlRRZW1CNnhvcVZ6cVdoTEd5ZE5RWGVNZzNLSWJVZWpGdVdVU3JXbUl0YjF5OEVyMlpmaGY1SlI5N19jbXpYSGM?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4Wm5CVFNrZlRRZW1CNnhvcVZ6cVdoTEd5ZE5RWGVNZzNLSWJVZWpGdVdVU3JXbUl0YjF5OEVyMlpmaGY1SlI5N19jbXpYSGM?oc=5",
-            "ticker": "GME",
-            "tickers": [
-              "GME"
-            ],
-            "tags": [
-              "live-news",
-              "GME"
-            ]
-          },
-          {
-            "title": "GameStop Tokenized Stock (Robinhood) Price (GME/USD) Today | Live Price, Market Cap & Chart - Binance",
-            "headline": "GameStop Tokenized Stock (Robinhood) Price (GME/USD) Today | Live Price, Market Cap & Chart - Binance",
-            "time": "Sun, 29 Nov 2026 15:25:00 GMT",
-            "source": "Binance",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGZEwzaEdVSFNSWHBNWGJQTE90ZHZpTE5UdllmZ1lqX1R0Z0N3cENoWXRWRjNTX2liV0JhSklKcG1QUkgxQXgwMlRrNWJyZTlLSzh0OHdmM0JSSWdxRkIzSl9jX3k2SDFqZGViemJtTEhZS29VRWc?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGZEwzaEdVSFNSWHBNWGJQTE90ZHZpTE5UdllmZ1lqX1R0Z0N3cENoWXRWRjNTX2liV0JhSklKcG1QUkgxQXgwMlRrNWJyZTlLSzh0OHdmM0JSSWdxRkIzSl9jX3k2SDFqZGViemJtTEhZS29VRWc?oc=5",
             "ticker": "GME",
             "tickers": [
               "GME"
@@ -7008,13 +7034,13 @@
         {
           "symbol": "GOOGL",
           "name": "GOOGL",
-          "price": 294.78,
-          "change_pct": 7.21,
+          "price": 292.12,
+          "change_pct": 6.24,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 284.23,
           "stop": 281.06,
@@ -7031,13 +7057,13 @@
         {
           "symbol": "INTC",
           "name": "INTC",
-          "price": 59.12,
-          "change_pct": 3.0,
+          "price": 58.73,
+          "change_pct": 2.32,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 59.04,
           "stop": 58.23,
@@ -7054,13 +7080,13 @@
         {
           "symbol": "SNAP",
           "name": "SNAP",
-          "price": 5.34,
-          "change_pct": 2.89,
+          "price": 5.36,
+          "change_pct": 3.28,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 5.28,
           "stop": 5.19,
@@ -7077,13 +7103,13 @@
         {
           "symbol": "ADPT",
           "name": "ADPT",
-          "price": 30.86,
-          "change_pct": 6.93,
+          "price": 30.42,
+          "change_pct": 5.41,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 30.22,
           "stop": 29.55,
@@ -7100,13 +7126,13 @@
         {
           "symbol": "ACMR",
           "name": "ACMR",
-          "price": 45.55,
-          "change_pct": 4.91,
+          "price": 45.24,
+          "change_pct": 4.19,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 46.65,
           "stop": 46.13,
@@ -7123,13 +7149,13 @@
         {
           "symbol": "AGLT",
           "name": "AGLT",
-          "price": 8.11,
-          "change_pct": 21.95,
+          "price": 8.3,
+          "change_pct": 24.81,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 7.93,
           "stop": 7.48,
@@ -7146,13 +7172,13 @@
         {
           "symbol": "AESI",
           "name": "AESI",
-          "price": 5.18,
-          "change_pct": 5.93,
+          "price": 5.05,
+          "change_pct": 3.27,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "oversold_bounce",
           "entry": 5.05,
           "stop": 4.93,
@@ -7169,13 +7195,13 @@
         {
           "symbol": "ACCV",
           "name": "ACCV",
-          "price": 11.53,
-          "change_pct": 10.23,
+          "price": 11.43,
+          "change_pct": 9.27,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 11.19,
           "stop": 10.69,
@@ -7192,13 +7218,13 @@
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corporation",
-          "price": 152.37,
-          "change_pct": 1.25,
+          "price": 150.1,
+          "change_pct": -0.26,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "15m Opening Range Breakout",
           "entry": 150.74,
           "stop": 148.61,
@@ -7214,7 +7240,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796095654.657225,
+      "cached_at": 1796109712.2529273,
       "cache_age_seconds": 0.0
     },
     "GOOGL": {
@@ -7233,7 +7259,7 @@
       "shares_held": 0,
       "entry": {
         "status": "triggered",
-        "session_preview": false,
+        "session_preview": true,
         "price": 284.23,
         "or_high": 283.72,
         "or_low": 278.4,
@@ -7243,7 +7269,7 @@
         "created_by": "trader-exit",
         "symbol": "GOOGL",
         "side": "buy",
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "setup": "orb",
         "entry": 284.23,
         "entry_time": "10:00 AM",
@@ -7264,7 +7290,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($283.72 + $278.40) / 2 = $281.06",
-        "created_at": "2026-12-01T03:27:34Z",
+        "created_at": "2026-12-01T07:21:52Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -7365,10 +7391,7 @@
         "catalyst_status": "PASS",
         "danger_flag": false,
         "confidence": 92,
-        "themes": [
-          "Analyst Ratings",
-          "Product & Contracts"
-        ],
+        "themes": [],
         "summary": "GOOGL: BUY \u2014 Google-Tied Prepaid Energy Deal Cut by $1 Billion After Delay. No trading halts, SEC warnings, or risky share dilution found.",
         "plain_english": {
           "headline": "GOOGL: BUY \u2014 Positive company news backs up today's upward breakout.",
@@ -7379,7 +7402,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-01T03:27:35.827791+00:00",
+        "timestamp": "2026-12-01T07:21:53.373844+00:00",
         "news_items": [
           {
             "title": "Google-Tied Prepaid Energy Deal Cut by $1 Billion After Delay",
@@ -7497,16 +7520,16 @@
             ]
           },
           {
-            "title": "Alphabet shares could shine in 2027 as Jefferies backs Gemini AI momentum",
-            "headline": "Alphabet shares could shine in 2027 as Jefferies backs Gemini AI momentum",
-            "summary": "Alphabet Inc (NASDAQ:GOOG) could be heading for a stronger 2027 as its Gemini artificial intelligence models gain traction and investors begin to see more opportunities to monetize AI-powered search, according to Jefferies. The broker reiterated its Buy rating, arguing that Alphabet's recent...",
-            "time": "2026-11-30T20:31:00+00:00",
+            "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
+            "headline": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
+            "summary": "One day makes a huge difference, but the real story is a bit more subtle.",
+            "time": "2026-12-01T03:20:02+00:00",
             "source": "Yahoo Finance",
             "kind": "headline",
             "items": [],
             "important": false,
-            "url": "https://www.proactiveinvestors.com/companies/news/1102684/alphabet-shares-could-shine-in-2027-as-jefferies-backs-gemini-ai-momentum-1102684.html?.tsrc=rss",
-            "link": "https://www.proactiveinvestors.com/companies/news/1102684/alphabet-shares-could-shine-in-2027-as-jefferies-backs-gemini-ai-momentum-1102684.html?.tsrc=rss",
+            "url": "https://www.fool.com/investing/2026/11/30/how-amazon-alphabet-microsoft-and-nvidia-stock-has-moved-since-the-anthropic-ipo/?.tsrc=rss",
+            "link": "https://www.fool.com/investing/2026/11/30/how-amazon-alphabet-microsoft-and-nvidia-stock-has-moved-since-the-anthropic-ipo/?.tsrc=rss",
             "ticker": "GOOGL",
             "tickers": [
               "GOOGL"
@@ -7919,13 +7942,13 @@
         {
           "symbol": "GOOGL",
           "name": "GOOGL",
-          "price": 294.78,
-          "change_pct": 7.21,
+          "price": 292.12,
+          "change_pct": 6.24,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 284.23,
           "stop": 281.06,
@@ -7942,13 +7965,13 @@
         {
           "symbol": "INTC",
           "name": "INTC",
-          "price": 59.12,
-          "change_pct": 3.0,
+          "price": 58.73,
+          "change_pct": 2.32,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 59.04,
           "stop": 58.23,
@@ -7965,13 +7988,13 @@
         {
           "symbol": "SNAP",
           "name": "SNAP",
-          "price": 5.34,
-          "change_pct": 2.89,
+          "price": 5.36,
+          "change_pct": 3.28,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 5.28,
           "stop": 5.19,
@@ -7988,13 +8011,13 @@
         {
           "symbol": "ADPT",
           "name": "ADPT",
-          "price": 30.86,
-          "change_pct": 6.93,
+          "price": 30.42,
+          "change_pct": 5.41,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 30.22,
           "stop": 29.55,
@@ -8011,13 +8034,13 @@
         {
           "symbol": "ACMR",
           "name": "ACMR",
-          "price": 45.55,
-          "change_pct": 4.91,
+          "price": 45.24,
+          "change_pct": 4.19,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 46.65,
           "stop": 46.13,
@@ -8034,13 +8057,13 @@
         {
           "symbol": "AGLT",
           "name": "AGLT",
-          "price": 8.11,
-          "change_pct": 21.95,
+          "price": 8.3,
+          "change_pct": 24.81,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 7.93,
           "stop": 7.48,
@@ -8057,13 +8080,13 @@
         {
           "symbol": "AESI",
           "name": "AESI",
-          "price": 5.18,
-          "change_pct": 5.93,
+          "price": 5.05,
+          "change_pct": 3.27,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "oversold_bounce",
           "entry": 5.05,
           "stop": 4.93,
@@ -8080,13 +8103,13 @@
         {
           "symbol": "ACCV",
           "name": "ACCV",
-          "price": 11.53,
-          "change_pct": 10.23,
+          "price": 11.43,
+          "change_pct": 9.27,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 11.19,
           "stop": 10.69,
@@ -8103,13 +8126,13 @@
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corporation",
-          "price": 152.37,
-          "change_pct": 1.25,
+          "price": 150.1,
+          "change_pct": -0.26,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "15m Opening Range Breakout",
           "entry": 150.74,
           "stop": 148.61,
@@ -8125,7 +8148,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796095656.808218,
+      "cached_at": 1796109714.0363667,
       "cache_age_seconds": 0.0
     },
     "INTC": {
@@ -8144,7 +8167,7 @@
       "shares_held": 0,
       "entry": {
         "status": "triggered",
-        "session_preview": false,
+        "session_preview": true,
         "price": 59.04,
         "or_high": 58.94,
         "or_low": 57.52,
@@ -8154,7 +8177,7 @@
         "created_by": "trader-exit",
         "symbol": "INTC",
         "side": "buy",
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "setup": "orb",
         "entry": 59.04,
         "entry_time": "10:00 AM",
@@ -8175,7 +8198,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($58.94 + $57.52) / 2 = $58.23",
-        "created_at": "2026-12-01T03:27:36Z",
+        "created_at": "2026-12-01T07:21:54Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -8277,40 +8300,23 @@
         "danger_flag": false,
         "confidence": 82,
         "themes": [
-          "Analyst Ratings",
           "Earnings & Guidance",
           "Legal & Regulatory",
           "Product & Contracts",
           "Deals & Insider Moves"
         ],
-        "summary": "INTC: BUY \u2014 Intel Analyst Ratings, Stock Forecast and Price Target. No trading halts, SEC warnings, or risky share dilution found.",
+        "summary": "INTC: BUY \u2014 Intel stock falls amid class action lawsuit filings and earnings growth. No trading halts, SEC warnings, or risky share dilution found.",
         "plain_english": {
           "headline": "INTC: BUY \u2014 Price broke higher cleanly and SEC risk checks are clear.",
-          "what_happened": "INTC is at $59.20 (up 3.14% today). Today's main news: Intel Analyst Ratings, Stock Forecast and Price Target. Also: Intel stock falls amid class action lawsuit filings and earnings growth. No trading halts, SEC warnings, or risky share dilution found.",
+          "what_happened": "INTC is at $59.20 (up 3.14% today). Today's main news: Intel stock falls amid class action lawsuit filings and earnings growth. Also: Billionaire George Soros' Fund Grew Its Intel Stake 2,730% to $340 Million, Making It the Top Holding. No trading halts, SEC warnings, or risky share dilution found.",
           "risk_explained": "Midpoint stop at $58.23 caps your loss inside the $1.50 limit, and positions auto-close before 09:55 AM NZDT with zero overnight risk.",
           "target_explained": "Profit target at $60.66 leaves net profit after paying Tiger NZ fees.",
           "action_plan": "Action: BUY INTC @ $59.04 (Stop $58.23, 2R Target $60.66, Est. Net $+0.18)."
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-01T03:27:37.956062+00:00",
+        "timestamp": "2026-12-01T07:21:55.304995+00:00",
         "news_items": [
-          {
-            "title": "Intel (INTC) Analyst Ratings, Stock Forecast and Price Target - Moomoo",
-            "headline": "Intel (INTC) Analyst Ratings, Stock Forecast and Price Target - Moomoo",
-            "time": "Fri, 27 Nov 2026 18:00:00 GMT",
-            "source": "Moomoo",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SS01CSFJ6a2prcnpUVTVzQjRlWlZteFl6SEVVSUQ4NlIyLTNHcGxocHRGZnJpLThpRmg2SmhPSXNxUTRfZFBuaElXN2FBRmpoaVU4RDZmNXU?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SS01CSFJ6a2prcnpUVTVzQjRlWlZteFl6SEVVSUQ4NlIyLTNHcGxocHRGZnJpLThpRmg2SmhPSXNxUTRfZFBuaElXN2FBRmpoaVU4RDZmNXU?oc=5",
-            "ticker": "INTC",
-            "tickers": [
-              "INTC"
-            ],
-            "tags": [
-              "live-news",
-              "INTC"
-            ]
-          },
           {
             "title": "Intel stock falls amid class action lawsuit filings and earnings growth - Traders Union",
             "headline": "Intel stock falls amid class action lawsuit filings and earnings growth - Traders Union",
@@ -8425,16 +8431,28 @@
             ]
           },
           {
-            "title": "Intel Corporation (INTC) is Officially the #7 Stock Among Hedge Funds",
-            "headline": "Intel Corporation (INTC) is Officially the #7 Stock Among Hedge Funds",
-            "summary": "We just published our quarterly rankings of the 30 Most Popular Stocks Among Hedge Funds and Intel Corporation (INTC) ranks #7. Crushing the stock market consistently is the ultimate challenge in investing. While passive investing simply mirrors the broader market, settling for index funds guarantees average, middle-of-the-pack returns. Spotting generational businesses before Wall Street fully [\u2026]",
-            "time": "2026-11-30T22:42:39+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://finance.yahoo.com/markets/stocks/articles/intel-corporation-intc-officially-7-224239708.html?.tsrc=rss",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/intel-corporation-intc-officially-7-224239708.html?.tsrc=rss",
+            "title": "Nvidia Just Revealed a Major $19 Billion Vote of Confidence in Intel Stock - Barchart.com",
+            "headline": "Nvidia Just Revealed a Major $19 Billion Vote of Confidence in Intel Stock - Barchart.com",
+            "time": "Thu, 26 Nov 2026 16:30:03 GMT",
+            "source": "Barchart.com",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcHJqR1FLRHluQmFmSS1uTE9HTGdfcTllSG96Sm04SGs1SVFSeW5zd0ltTGJiNlEybXdaNGkwMG05NW9jQ183Zm1aUmdBcGNFMmNOUVZIcGRrT0lkTFY5MUxlOUJTb0VVR1lwdkdrNFNTWE02c3NpdFpsS1lxTldwaGJ5cWNraEpDUXdZRDAyZ1VydWJPb0NBQjIzVmFLYUV5c05KaXdfVE1QMWdVeWNEb3J6QlZYa3Fq?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcHJqR1FLRHluQmFmSS1uTE9HTGdfcTllSG96Sm04SGs1SVFSeW5zd0ltTGJiNlEybXdaNGkwMG05NW9jQ183Zm1aUmdBcGNFMmNOUVZIcGRrT0lkTFY5MUxlOUJTb0VVR1lwdkdrNFNTWE02c3NpdFpsS1lxTldwaGJ5cWNraEpDUXdZRDAyZ1VydWJPb0NBQjIzVmFLYUV5c05KaXdfVE1QMWdVeWNEb3J6QlZYa3Fq?oc=5",
+            "ticker": "INTC",
+            "tickers": [
+              "INTC"
+            ],
+            "tags": [
+              "live-news",
+              "INTC"
+            ]
+          },
+          {
+            "title": "Why Is Intel Stock Down Today? Shares Fall 8.1% to $54.83 as Chip Rally Cools After 16.3% Jump - Around Prague",
+            "headline": "Why Is Intel Stock Down Today? Shares Fall 8.1% to $54.83 as Chip Rally Cools After 16.3% Jump - Around Prague",
+            "time": "Tue, 24 Nov 2026 17:11:07 GMT",
+            "source": "Around Prague",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ1hzRkw4OWJpcE9GMHBjSFp0WV9KdlFKWC1ZY01nSmgxbkRrM2N2eGRBTVFBM21BNTRQNVdmcUljT0Y0dDNNc20zcDJjYTFPUExuQkItZ251ZENpQ3JIVDl4YmxYLS1INUREY2JFLTZVMnBEQlptYU5JWjJFTjd5S1lMbmFaWHQxeUF3UDFRSkE4QnQzbWxWMjh2X21fQ2lkOVg5WmpURDdzMmdWWHc?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ1hzRkw4OWJpcE9GMHBjSFp0WV9KdlFKWC1ZY01nSmgxbkRrM2N2eGRBTVFBM21BNTRQNVdmcUljT0Y0dDNNc20zcDJjYTFPUExuQkItZ251ZENpQ3JIVDl4YmxYLS1INUREY2JFLTZVMnBEQlptYU5JWjJFTjd5S1lMbmFaWHQxeUF3UDFRSkE4QnQzbWxWMjh2X21fQ2lkOVg5WmpURDdzMmdWWHc?oc=5",
             "ticker": "INTC",
             "tickers": [
               "INTC"
@@ -8821,7 +8839,7 @@
           "badge_color": "jade",
           "metric": "Sentiment: Bearish (Confidence: 82%)",
           "verdict": "GEMINI 3.5 AI RADAR: CLEARED",
-          "details": "INTC: BUY \u2014 Intel Analyst Ratings, Stock Forecast and Price Target. No trading halts, SEC warnings, or risky share dilution found."
+          "details": "INTC: BUY \u2014 Intel stock falls amid class action lawsuit filings and earnings growth. No trading halts, SEC warnings, or risky share dilution found."
         },
         {
           "id": "trader-broker",
@@ -8850,13 +8868,13 @@
         {
           "symbol": "GOOGL",
           "name": "GOOGL",
-          "price": 294.78,
-          "change_pct": 7.21,
+          "price": 292.12,
+          "change_pct": 6.24,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 284.23,
           "stop": 281.06,
@@ -8873,13 +8891,13 @@
         {
           "symbol": "INTC",
           "name": "INTC",
-          "price": 59.12,
-          "change_pct": 3.0,
+          "price": 58.73,
+          "change_pct": 2.32,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 59.04,
           "stop": 58.23,
@@ -8896,13 +8914,13 @@
         {
           "symbol": "SNAP",
           "name": "SNAP",
-          "price": 5.34,
-          "change_pct": 2.89,
+          "price": 5.36,
+          "change_pct": 3.28,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 5.28,
           "stop": 5.19,
@@ -8919,13 +8937,13 @@
         {
           "symbol": "ADPT",
           "name": "ADPT",
-          "price": 30.86,
-          "change_pct": 6.93,
+          "price": 30.42,
+          "change_pct": 5.41,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 30.22,
           "stop": 29.55,
@@ -8942,13 +8960,13 @@
         {
           "symbol": "ACMR",
           "name": "ACMR",
-          "price": 45.55,
-          "change_pct": 4.91,
+          "price": 45.24,
+          "change_pct": 4.19,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 46.65,
           "stop": 46.13,
@@ -8965,13 +8983,13 @@
         {
           "symbol": "AGLT",
           "name": "AGLT",
-          "price": 8.11,
-          "change_pct": 21.95,
+          "price": 8.3,
+          "change_pct": 24.81,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 7.93,
           "stop": 7.48,
@@ -8988,13 +9006,13 @@
         {
           "symbol": "AESI",
           "name": "AESI",
-          "price": 5.18,
-          "change_pct": 5.93,
+          "price": 5.05,
+          "change_pct": 3.27,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "oversold_bounce",
           "entry": 5.05,
           "stop": 4.93,
@@ -9011,13 +9029,13 @@
         {
           "symbol": "ACCV",
           "name": "ACCV",
-          "price": 11.53,
-          "change_pct": 10.23,
+          "price": 11.43,
+          "change_pct": 9.27,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 11.19,
           "stop": 10.69,
@@ -9034,13 +9052,13 @@
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corporation",
-          "price": 152.37,
-          "change_pct": 1.25,
+          "price": 150.1,
+          "change_pct": -0.26,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "15m Opening Range Breakout",
           "entry": 150.74,
           "stop": 148.61,
@@ -9056,7 +9074,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796095658.894376,
+      "cached_at": 1796109716.7551131,
       "cache_age_seconds": 0.0
     },
     "SNAP": {
@@ -9075,7 +9093,7 @@
       "shares_held": 0,
       "entry": {
         "status": "triggered",
-        "session_preview": false,
+        "session_preview": true,
         "price": 5.28,
         "or_high": 5.23,
         "or_low": 5.16,
@@ -9085,7 +9103,7 @@
         "created_by": "trader-exit",
         "symbol": "SNAP",
         "side": "buy",
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "setup": "orb",
         "entry": 5.28,
         "entry_time": "10:00 AM",
@@ -9106,7 +9124,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($5.23 + $5.16) / 2 = $5.195, rounded down",
-        "created_at": "2026-12-01T03:27:39Z",
+        "created_at": "2026-12-01T07:21:57Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -9218,7 +9236,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-01T03:27:40.004421+00:00",
+        "timestamp": "2026-12-01T07:21:57.753362+00:00",
         "news_items": [
           {
             "title": "Snap (SNAP) Stock Looks Undervalued As Shares Fell 89% In 5 Years - Simply Wall St",
@@ -9333,12 +9351,12 @@
             ]
           },
           {
-            "title": "Snap vs. The Trade Desk: Which Stock Is a Better Buy for 2027? - The Globe and Mail",
-            "headline": "Snap vs. The Trade Desk: Which Stock Is a Better Buy for 2027? - The Globe and Mail",
-            "time": "Fri, 27 Nov 2026 18:12:23 GMT",
-            "source": "The Globe and Mail",
-            "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQXNTTHM5RW1FYjJSdm5uTFN2NGhHLVVvZ2JnS2s1S0kzbWtIMnVONWZXYm5udDFrMnRSNWJqbTVWdzFmeUhDSWRkRnpVeGxBZlIybV9VbV8xbXVUdmxTMW5GWW8wQ0FtQS1wOWxvOHp0cHZtTVZuSGoyMDlFdUxwYUpEWHpMcHNVNGR4bk9XUElYZjZzQm9jS0dxbVFIVVJRZEZsWUFELXljVWRmRnAtaFU4MGNTbGJCZG1OQ0l4bHYwZUEyUWVhQUllSlNvZHRLRWFqRDhxNEFZalFsU2c?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQXNTTHM5RW1FYjJSdm5uTFN2NGhHLVVvZ2JnS2s1S0kzbWtIMnVONWZXYm5udDFrMnRSNWJqbTVWdzFmeUhDSWRkRnpVeGxBZlIybV9VbV8xbXVUdmxTMW5GWW8wQ0FtQS1wOWxvOHp0cHZtTVZuSGoyMDlFdUxwYUpEWHpMcHNVNGR4bk9XUElYZjZzQm9jS0dxbVFIVVJRZEZsWUFELXljVWRmRnAtaFU4MGNTbGJCZG1OQ0l4bHYwZUEyUWVhQUllSlNvZHRLRWFqRDhxNEFZalFsU2c?oc=5",
+            "title": "Snap vs. The Trade Desk: Which Stock Is a Better Buy for 2027? - Yahoo Finance",
+            "headline": "Snap vs. The Trade Desk: Which Stock Is a Better Buy for 2027? - Yahoo Finance",
+            "time": "Fri, 27 Nov 2026 17:52:35 GMT",
+            "source": "Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbDI3XzFOaTd1OEs0MmJxQWtObzlGSVlLSVozZERQOGlob0JIejZpMUUteXMtNnpKdjI0LUczTjhseGZzOXFUUEZOdjlEbGM1amRNNzQwUm9raktlaEMxMVluejUwV0RDdm9aOG1DTWZNcWVib1lWSzZnYmNSVlI0TUY4LWNvRHEzRnJTdFpjeVB3Zjg?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbDI3XzFOaTd1OEs0MmJxQWtObzlGSVlLSVozZERQOGlob0JIejZpMUUteXMtNnpKdjI0LUczTjhseGZzOXFUUEZOdjlEbGM1amRNNzQwUm9raktlaEMxMVluejUwV0RDdm9aOG1DTWZNcWVib1lWSzZnYmNSVlI0TUY4LWNvRHEzRnJTdFpjeVB3Zjg?oc=5",
             "ticker": "SNAP",
             "tickers": [
               "SNAP"
@@ -9751,13 +9769,13 @@
         {
           "symbol": "GOOGL",
           "name": "GOOGL",
-          "price": 294.78,
-          "change_pct": 7.21,
+          "price": 292.12,
+          "change_pct": 6.24,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 284.23,
           "stop": 281.06,
@@ -9774,13 +9792,13 @@
         {
           "symbol": "INTC",
           "name": "INTC",
-          "price": 59.12,
-          "change_pct": 3.0,
+          "price": 58.73,
+          "change_pct": 2.32,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 59.04,
           "stop": 58.23,
@@ -9797,13 +9815,13 @@
         {
           "symbol": "SNAP",
           "name": "SNAP",
-          "price": 5.34,
-          "change_pct": 2.89,
+          "price": 5.36,
+          "change_pct": 3.28,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 5.28,
           "stop": 5.19,
@@ -9820,13 +9838,13 @@
         {
           "symbol": "ADPT",
           "name": "ADPT",
-          "price": 30.86,
-          "change_pct": 6.93,
+          "price": 30.42,
+          "change_pct": 5.41,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 30.22,
           "stop": 29.55,
@@ -9843,13 +9861,13 @@
         {
           "symbol": "ACMR",
           "name": "ACMR",
-          "price": 45.55,
-          "change_pct": 4.91,
+          "price": 45.24,
+          "change_pct": 4.19,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 46.65,
           "stop": 46.13,
@@ -9866,13 +9884,13 @@
         {
           "symbol": "AGLT",
           "name": "AGLT",
-          "price": 8.11,
-          "change_pct": 21.95,
+          "price": 8.3,
+          "change_pct": 24.81,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 7.93,
           "stop": 7.48,
@@ -9889,13 +9907,13 @@
         {
           "symbol": "AESI",
           "name": "AESI",
-          "price": 5.18,
-          "change_pct": 5.93,
+          "price": 5.05,
+          "change_pct": 3.27,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "oversold_bounce",
           "entry": 5.05,
           "stop": 4.93,
@@ -9912,13 +9930,13 @@
         {
           "symbol": "ACCV",
           "name": "ACCV",
-          "price": 11.53,
-          "change_pct": 10.23,
+          "price": 11.43,
+          "change_pct": 9.27,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 11.19,
           "stop": 10.69,
@@ -9935,13 +9953,13 @@
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corporation",
-          "price": 152.37,
-          "change_pct": 1.25,
+          "price": 150.1,
+          "change_pct": -0.26,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "15m Opening Range Breakout",
           "entry": 150.74,
           "stop": 148.61,
@@ -9957,7 +9975,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796095661.266409,
+      "cached_at": 1796109718.5725152,
       "cache_age_seconds": 0.0
     },
     "ADPT": {
@@ -9976,7 +9994,7 @@
       "shares_held": 0,
       "entry": {
         "status": "triggered",
-        "session_preview": false,
+        "session_preview": true,
         "price": 30.22,
         "or_high": 30.1,
         "or_low": 29.01,
@@ -9986,7 +10004,7 @@
         "created_by": "trader-exit",
         "symbol": "ADPT",
         "side": "buy",
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "setup": "orb",
         "entry": 30.22,
         "entry_time": "10:00 AM",
@@ -10007,7 +10025,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($30.10 + $29.01) / 2 = $29.555, rounded down",
-        "created_at": "2026-12-01T03:27:41Z",
+        "created_at": "2026-12-01T07:21:59Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -10119,7 +10137,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-01T03:27:42.415033+00:00",
+        "timestamp": "2026-12-01T07:21:59.753674+00:00",
         "news_items": [
           {
             "title": "Adaptive Biotechnologies (ADPT) Could Be 5% Below Fair Value After clonoSEQ ASH Focus",
@@ -10174,12 +10192,12 @@
             ]
           },
           {
-            "title": "After three sales in two days, Chad Robins proposes selling more Adaptive Biotechnologies (ADPT) shares. - Stock Titan",
-            "headline": "After three sales in two days, Chad Robins proposes selling more Adaptive Biotechnologies (ADPT) shares. - Stock Titan",
-            "time": "Wed, 25 Nov 2026 22:01:30 GMT",
-            "source": "Stock Titan",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ1BLbkNzVklrQjhjMU1mQ2NZMzBJZFpiZWJKV2JwWXlfWW1LSHEzT1ViNUs0Ym1KYVRRSXdibHhRQlFPRTgwSmlJcmctdUgtTzBkRlcxa1hFS0JrR1ZCU09NWm1VOUNuckN4ZFdQOXlqcWhUZkJQaFF5UWh4YWpiT3haMUpVX2gxaWFrUlA2VkJyRkZDZHgyc2s4Y3paVFQtcHBCS0Y2N09Tdw?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ1BLbkNzVklrQjhjMU1mQ2NZMzBJZFpiZWJKV2JwWXlfWW1LSHEzT1ViNUs0Ym1KYVRRSXdibHhRQlFPRTgwSmlJcmctdUgtTzBkRlcxa1hFS0JrR1ZCU09NWm1VOUNuckN4ZFdQOXlqcWhUZkJQaFF5UWh4YWpiT3haMUpVX2gxaWFrUlA2VkJyRkZDZHgyc2s4Y3paVFQtcHBCS0Y2N09Tdw?oc=5",
+            "title": "Adaptive Biotechnologies Corporation (ADPT) - What Are Analysts Saying About This Stock? - MarketBeat",
+            "headline": "Adaptive Biotechnologies Corporation (ADPT) - What Are Analysts Saying About This Stock? - MarketBeat",
+            "time": "Tue, 01 Dec 2026 07:19:47 GMT",
+            "source": "MarketBeat",
+            "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWUpaclZPRU9UN19qczFMMjUzMTg4SVlmdWw5eVJaUGx2NE0zQ2dOSWJSZmw0ZGdSWHRHSnN6OFQ1MjVpUEF3SjlobEZYRWk5cEhuU21hdnpRc3BJYVZ1d3czVGJkXzVWLTFUeDhNSlUtLTZwV05JR29CSnpkRDJZbTdHM1ZjUzUtREZpVEtTblZEUTlEVFVOM3NGdzFIS1BnY0s4MVZ1OW83dmdUOGsxWURPLXY2OC1RSTB1d25ZNWxtZG1RVWhqRkJodE9oeVRtZ0dsS290RFhzcUNpbVZZeQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWUpaclZPRU9UN19qczFMMjUzMTg4SVlmdWw5eVJaUGx2NE0zQ2dOSWJSZmw0ZGdSWHRHSnN6OFQ1MjVpUEF3SjlobEZYRWk5cEhuU21hdnpRc3BJYVZ1d3czVGJkXzVWLTFUeDhNSlUtLTZwV05JR29CSnpkRDJZbTdHM1ZjUzUtREZpVEtTblZEUTlEVFVOM3NGdzFIS1BnY0s4MVZ1OW83dmdUOGsxWURPLXY2OC1RSTB1d25ZNWxtZG1RVWhqRkJodE9oeVRtZ0dsS290RFhzcUNpbVZZeQ?oc=5",
             "ticker": "ADPT",
             "tickers": [
               "ADPT"
@@ -10664,13 +10682,13 @@
         {
           "symbol": "GOOGL",
           "name": "GOOGL",
-          "price": 294.78,
-          "change_pct": 7.21,
+          "price": 292.12,
+          "change_pct": 6.24,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 284.23,
           "stop": 281.06,
@@ -10687,13 +10705,13 @@
         {
           "symbol": "INTC",
           "name": "INTC",
-          "price": 59.12,
-          "change_pct": 3.0,
+          "price": 58.73,
+          "change_pct": 2.32,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 59.04,
           "stop": 58.23,
@@ -10710,13 +10728,13 @@
         {
           "symbol": "SNAP",
           "name": "SNAP",
-          "price": 5.34,
-          "change_pct": 2.89,
+          "price": 5.36,
+          "change_pct": 3.28,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 5.28,
           "stop": 5.19,
@@ -10733,13 +10751,13 @@
         {
           "symbol": "ADPT",
           "name": "ADPT",
-          "price": 30.86,
-          "change_pct": 6.93,
+          "price": 30.42,
+          "change_pct": 5.41,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 30.22,
           "stop": 29.55,
@@ -10756,13 +10774,13 @@
         {
           "symbol": "ACMR",
           "name": "ACMR",
-          "price": 45.55,
-          "change_pct": 4.91,
+          "price": 45.24,
+          "change_pct": 4.19,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 46.65,
           "stop": 46.13,
@@ -10779,13 +10797,13 @@
         {
           "symbol": "AGLT",
           "name": "AGLT",
-          "price": 8.11,
-          "change_pct": 21.95,
+          "price": 8.3,
+          "change_pct": 24.81,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 7.93,
           "stop": 7.48,
@@ -10802,13 +10820,13 @@
         {
           "symbol": "AESI",
           "name": "AESI",
-          "price": 5.18,
-          "change_pct": 5.93,
+          "price": 5.05,
+          "change_pct": 3.27,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "oversold_bounce",
           "entry": 5.05,
           "stop": 4.93,
@@ -10825,13 +10843,13 @@
         {
           "symbol": "ACCV",
           "name": "ACCV",
-          "price": 11.53,
-          "change_pct": 10.23,
+          "price": 11.43,
+          "change_pct": 9.27,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 11.19,
           "stop": 10.69,
@@ -10848,13 +10866,13 @@
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corporation",
-          "price": 152.37,
-          "change_pct": 1.25,
+          "price": 150.1,
+          "change_pct": -0.26,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "15m Opening Range Breakout",
           "entry": 150.74,
           "stop": 148.61,
@@ -10870,7 +10888,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796095663.355764,
+      "cached_at": 1796109720.5314543,
       "cache_age_seconds": 0.0
     },
     "ACMR": {
@@ -10889,7 +10907,7 @@
       "shares_held": 0,
       "entry": {
         "status": "triggered",
-        "session_preview": false,
+        "session_preview": true,
         "price": 46.65,
         "or_high": 46.58,
         "or_low": 45.68,
@@ -10899,7 +10917,7 @@
         "created_by": "trader-exit",
         "symbol": "ACMR",
         "side": "buy",
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "setup": "orb",
         "entry": 46.65,
         "entry_time": "10:00 AM",
@@ -10920,7 +10938,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($46.58 + $45.68) / 2 = $46.13",
-        "created_at": "2026-12-01T03:27:43Z",
+        "created_at": "2026-12-01T07:22:01Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -11032,7 +11050,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-01T03:27:44.482318+00:00",
+        "timestamp": "2026-12-01T07:22:01.620181+00:00",
         "news_items": [
           {
             "title": "ACM Research, Inc. (ACMR) stock price, news, quote and history - Yahoo Finance UK",
@@ -11057,6 +11075,22 @@
             "source": "Yahoo! Finance Canada",
             "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1WWtkOGdqX3lzeUtpU3JGRVgzbjJtSkozcHg4dDB6Mm1sNUpfRTRSUUhqcDc3TmdWcVNpWENyYWxnd09IYUNLLW1YNHluZmF3dEdzeWhVcWtydWhUZ3pCSHE3TXFOZw?oc=5",
             "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1WWtkOGdqX3lzeUtpU3JGRVgzbjJtSkozcHg4dDB6Mm1sNUpfRTRSUUhqcDc3TmdWcVNpWENyYWxnd09IYUNLLW1YNHluZmF3dEdzeWhVcWtydWhUZ3pCSHE3TXFOZw?oc=5",
+            "ticker": "ACMR",
+            "tickers": [
+              "ACMR"
+            ],
+            "tags": [
+              "live-news",
+              "ACMR"
+            ]
+          },
+          {
+            "title": "ACMR Nov 2026 58.000 call (ACMR261127C00058000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "headline": "ACMR Nov 2026 58.000 call (ACMR261127C00058000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "time": "Thu, 26 Nov 2026 18:42:52 GMT",
+            "source": "Yahoo! Finance Canada",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sWFh6SmR3SUtVX0hlMVpOMWs2eU5NTTBYWTFyZllmUUVxa1otMklCTG1ydXBpMHdNUTlVbF9jMEFRb1o0ZWJyTnE2RUlsSHlONzVIc3pSN0FiLWdPaThocWxhWm5WZw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sWFh6SmR3SUtVX0hlMVpOMWs2eU5NTTBYWTFyZllmUUVxa1otMklCTG1ydXBpMHdNUTlVbF9jMEFRb1o0ZWJyTnE2RUlsSHlONzVIc3pSN0FiLWdPaThocWxhWm5WZw?oc=5",
             "ticker": "ACMR",
             "tickers": [
               "ACMR"
@@ -11137,22 +11171,6 @@
             "source": "Yahoo Finance",
             "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY3E4a2s3X2FWREF1aWtPUmlmU3ljQmJPXzFhXy1kQXNFLWJZSzR0NFZESlVXLUgzc1kyYUpPX1F3bnNDekhkZHlBMkZvb21EV1JDd0JRN0FzQVJXOWJfUjZjTmNJOGdEUG9pcURBdHpIZkZrVFFpZDZfUFdLdEZBVXVTRUhHNE1zWlJZeUNBQQ?oc=5",
             "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY3E4a2s3X2FWREF1aWtPUmlmU3ljQmJPXzFhXy1kQXNFLWJZSzR0NFZESlVXLUgzc1kyYUpPX1F3bnNDekhkZHlBMkZvb21EV1JDd0JRN0FzQVJXOWJfUjZjTmNJOGdEUG9pcURBdHpIZkZrVFFpZDZfUFdLdEZBVXVTRUhHNE1zWlJZeUNBQQ?oc=5",
-            "ticker": "ACMR",
-            "tickers": [
-              "ACMR"
-            ],
-            "tags": [
-              "live-news",
-              "ACMR"
-            ]
-          },
-          {
-            "title": "ACMR Nov 2026 44.500 put (ACMR261127P00044500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "headline": "ACMR Nov 2026 44.500 put (ACMR261127P00044500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "time": "Tue, 24 Nov 2026 16:20:31 GMT",
-            "source": "Yahoo! Finance Canada",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9neTZJb2ptWlNvUVhHTnJQZXZDSWYwZGgxTnhwSDV3b3g5Yl9wZmFhdS1LWVBHaE0yUmdPajhjY29Va0NMNmw3Xzdsak9JSW5iZmRIaVVYcThyUk55cVBVRkN6X3ZUZw?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9neTZJb2ptWlNvUVhHTnJQZXZDSWYwZGgxTnhwSDV3b3g5Yl9wZmFhdS1LWVBHaE0yUmdPajhjY29Va0NMNmw3Xzdsak9JSW5iZmRIaVVYcThyUk55cVBVRkN6X3ZUZw?oc=5",
             "ticker": "ACMR",
             "tickers": [
               "ACMR"
@@ -11567,13 +11585,13 @@
         {
           "symbol": "GOOGL",
           "name": "GOOGL",
-          "price": 294.78,
-          "change_pct": 7.21,
+          "price": 292.12,
+          "change_pct": 6.24,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 284.23,
           "stop": 281.06,
@@ -11590,13 +11608,13 @@
         {
           "symbol": "INTC",
           "name": "INTC",
-          "price": 59.12,
-          "change_pct": 3.0,
+          "price": 58.73,
+          "change_pct": 2.32,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 59.04,
           "stop": 58.23,
@@ -11613,13 +11631,13 @@
         {
           "symbol": "SNAP",
           "name": "SNAP",
-          "price": 5.34,
-          "change_pct": 2.89,
+          "price": 5.36,
+          "change_pct": 3.28,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 5.28,
           "stop": 5.19,
@@ -11636,13 +11654,13 @@
         {
           "symbol": "ADPT",
           "name": "ADPT",
-          "price": 30.86,
-          "change_pct": 6.93,
+          "price": 30.42,
+          "change_pct": 5.41,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 30.22,
           "stop": 29.55,
@@ -11659,13 +11677,13 @@
         {
           "symbol": "ACMR",
           "name": "ACMR",
-          "price": 45.55,
-          "change_pct": 4.91,
+          "price": 45.24,
+          "change_pct": 4.19,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 46.65,
           "stop": 46.13,
@@ -11682,13 +11700,13 @@
         {
           "symbol": "AGLT",
           "name": "AGLT",
-          "price": 8.11,
-          "change_pct": 21.95,
+          "price": 8.3,
+          "change_pct": 24.81,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 7.93,
           "stop": 7.48,
@@ -11705,13 +11723,13 @@
         {
           "symbol": "AESI",
           "name": "AESI",
-          "price": 5.18,
-          "change_pct": 5.93,
+          "price": 5.05,
+          "change_pct": 3.27,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "oversold_bounce",
           "entry": 5.05,
           "stop": 4.93,
@@ -11728,13 +11746,13 @@
         {
           "symbol": "ACCV",
           "name": "ACCV",
-          "price": 11.53,
-          "change_pct": 10.23,
+          "price": 11.43,
+          "change_pct": 9.27,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 11.19,
           "stop": 10.69,
@@ -11751,13 +11769,13 @@
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corporation",
-          "price": 152.37,
-          "change_pct": 1.25,
+          "price": 150.1,
+          "change_pct": -0.26,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "15m Opening Range Breakout",
           "entry": 150.74,
           "stop": 148.61,
@@ -11773,7 +11791,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796095665.3246942,
+      "cached_at": 1796109722.263542,
       "cache_age_seconds": 0.0
     }
   },
@@ -49042,6 +49060,25 @@
   "news": {
     "TSLA": [
       {
+        "title": "Elon Musk's $3.5 Trillion SpaceX-Tesla Merger Gets a Five-Director Team \u2014 But They Face a Tough Test: Report",
+        "headline": "Elon Musk's $3.5 Trillion SpaceX-Tesla Merger Gets a Five-Director Team \u2014 But They Face a Tough Test: Report",
+        "summary": "A group of five directors is reportedly overseeing discussions on a possible $3.5 trillion merger between Elon Musk\u2018s Space Exploration Technologies Corp. and Tesla Inc., a deal that could become the largest corporate combination ever. The two companies are pushing...",
+        "time": "2026-12-01T03:30:18+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-3-5-trillion-033018391.html?.tsrc=rss",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-3-5-trillion-033018391.html?.tsrc=rss",
+        "ticker": "TSLA",
+        "tickers": [
+          "TSLA"
+        ],
+        "tags": [
+          "deal"
+        ]
+      },
+      {
         "title": "Tesla's Bitcoin holding loses 98% of last quarter's gain",
         "headline": "Tesla's Bitcoin holding loses 98% of last quarter's gain",
         "summary": "Bitcoin\u2019s worst month since 2022 has nearly erased the $288 million paper gain Elon Musk\u2019s Tesla booked in the third quarter.",
@@ -49052,22 +49089,6 @@
         "important": false,
         "url": "https://www.thestreet.com/crypto/markets/teslas-bitcoin-holding-loses-98-of-last-quarters-gain?.tsrc=rss",
         "link": "https://www.thestreet.com/crypto/markets/teslas-bitcoin-holding-loses-98-of-last-quarters-gain?.tsrc=rss",
-        "ticker": "TSLA",
-        "tickers": [
-          "TSLA"
-        ],
-        "tags": [
-          "live-news",
-          "TSLA"
-        ]
-      },
-      {
-        "title": "Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January - Electrek",
-        "headline": "Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January - Electrek",
-        "time": "Mon, 30 Nov 2026 14:42:00 GMT",
-        "source": "Electrek",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOHVqMXRSajdOekFFOFNocUItUnoxT21CN0dJbk8wTzFkSnplU1QyVkFIN0hNTVJ5cXVfNlVEbVhvbE5pWE01LUdSQkJEck4xbmpvQTl2OTNUQ09JZVVOYlFBYTB5Y0M5QUtRSS1EZmpTQ0lvV3pLd19rc3A2elFZdQ?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOHVqMXRSajdOekFFOFNocUItUnoxT21CN0dJbk8wTzFkSnplU1QyVkFIN0hNTVJ5cXVfNlVEbVhvbE5pWE01LUdSQkJEck4xbmpvQTl2OTNUQ09JZVVOYlFBYTB5Y0M5QUtRSS1EZmpTQ0lvV3pLd19rc3A2elFZdQ?oc=5",
         "ticker": "TSLA",
         "tickers": [
           "TSLA"
@@ -49205,22 +49226,23 @@
         ]
       },
       {
-        "title": "Jim Cramer Says Anthropic, Not Nvidia, Is \u2018the Key to this Market\u2019: ANT Stock Jumps Nearly 16% After Rocky IPO Start",
-        "headline": "Jim Cramer Says Anthropic, Not Nvidia, Is \u2018the Key to this Market\u2019: ANT Stock Jumps Nearly 16% After Rocky IPO Start",
-        "summary": "Anthropic PBC\u2018s (NASDAQ:ANT) shares moved above $100 for the first time since its debut, and CNBC\u2019s Jim Cramer believes the stock has become the key to the AI trade. In after-hours trading, the stock is down 1.89%. ANT \u2018The Key to This Market\u2019 \u201cThis stock, not Nvidia Corp., has become the key to this market,\u201d Cramer said Monday on his show \u201cMad Money.\u201d He claimed that many investors see artificial intelligence as one big hoax, but argued that the \u201castounding success\u201d of the Anthropic deal \u201cchang",
-        "time": "2026-12-01T01:31:36+00:00",
+        "title": "NVDA Stock Faces A $150 Test, Analyst Warns \u2014 Here Are The Key Levels To Watch As Jensen Huang Heads To Congress",
+        "headline": "NVDA Stock Faces A $150 Test, Analyst Warns \u2014 Here Are The Key Levels To Watch As Jensen Huang Heads To Congress",
+        "summary": "Strategist Jay Woods sees $150 as the test for the rally and $125 as the recent floor.",
+        "time": "2026-12-01T05:06:57+00:00",
         "source": "Yahoo Finance",
         "kind": "headline",
         "items": [],
         "important": false,
-        "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-says-anthropic-not-013136279.html?.tsrc=rss",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-says-anthropic-not-013136279.html?.tsrc=rss",
+        "url": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-test-analyst-key-levels-to-watch-jensen-huang-congress/cNPC6QDR98r?.tsrc=rss",
+        "link": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-test-analyst-key-levels-to-watch-jensen-huang-congress/cNPC6QDR98r?.tsrc=rss",
         "ticker": "NVDA",
         "tickers": [
           "NVDA"
         ],
         "tags": [
-          "deal"
+          "live-news",
+          "NVDA"
         ]
       },
       {
@@ -49256,36 +49278,16 @@
         ]
       },
       {
-        "title": "3 Software Stocks Riding AI Demand Beyond Nvidia Stock",
-        "headline": "3 Software Stocks Riding AI Demand Beyond Nvidia Stock",
-        "summary": "Artificial intelligence went from story to scoreboard when Nvidia\u2019s AI chip business reached roughly 78% market share and annual revenue around US$216b, yet the stock still swung from a US$5tn peak to about US$3.6tn. That kind of whiplash can reward investors who separate lasting trends from short lived hype. This article breaks down how that same news ripples through three individual stocks from our AI Platform & Cloud Computing Leaders screener. The three stocks covered below are only a...",
-        "time": "2026-12-01T02:09:00+00:00",
+        "title": "Did Nvidia\u2019s AI Chips Reach China? Jensen Huang Faces Lawmakers Under Oath",
+        "headline": "Did Nvidia\u2019s AI Chips Reach China? Jensen Huang Faces Lawmakers Under Oath",
+        "summary": "Nvidia Corp. (NASDAQ:NVDA) CEO Jensen Huang is set to face congressional questioning under oath on Tuesday as lawmakers investigate whether the company\u2019s advanced AI chips reached China despite U.S. export restrictions. Jensen Huang to Face Congress Under Oath Huang will participate in a closed-door, transcribed interview at 9 a.m. ET with the chairman and ranking member of the House Foreign Affairs Committee and the House Select Committee on China, according to a committee announcement Monday.",
+        "time": "2026-12-01T04:26:44+00:00",
         "source": "Yahoo Finance",
         "kind": "headline",
         "items": [],
         "important": false,
-        "url": "https://finance.yahoo.com/technology/ai/articles/3-software-stocks-riding-ai-020900933.html?.tsrc=rss",
-        "link": "https://finance.yahoo.com/technology/ai/articles/3-software-stocks-riding-ai-020900933.html?.tsrc=rss",
-        "ticker": "NVDA",
-        "tickers": [
-          "NVDA"
-        ],
-        "tags": [
-          "live-news",
-          "NVDA"
-        ]
-      },
-      {
-        "title": "Robert Reich Blasts Trump\u2019s Nvidia Intervention as \u2018Rotten,\u2019 Says Jensen Huang Has Become \u2018Too Big to Fail\u2019 \u2014 but Elon Musk Celebrates",
-        "headline": "Robert Reich Blasts Trump\u2019s Nvidia Intervention as \u2018Rotten,\u2019 Says Jensen Huang Has Become \u2018Too Big to Fail\u2019 \u2014 but Elon Musk Celebrates",
-        "summary": "Economist Robert Reich criticized President Donald Trump on Monday following Nvidia Corp. co-founder Jensen Huang\u2019s reinstatement as CEO, days after the board removed him amid revelations about his personal relationships and scrutiny involving a Chinese businesswoman suspected of having intelligence...",
-        "time": "2026-12-01T01:30:06+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://finance.yahoo.com/markets/stocks/articles/robert-reich-blasts-trump-nvidia-013006119.html?.tsrc=rss",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/robert-reich-blasts-trump-nvidia-013006119.html?.tsrc=rss",
+        "url": "https://finance.yahoo.com/technology/ai/articles/did-nvidia-ai-chips-reach-042644341.html?.tsrc=rss",
+        "link": "https://finance.yahoo.com/technology/ai/articles/did-nvidia-ai-chips-reach-042644341.html?.tsrc=rss",
         "ticker": "NVDA",
         "tickers": [
           "NVDA"
@@ -49295,12 +49297,16 @@
         ]
       },
       {
-        "title": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance UK",
-        "headline": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance UK",
-        "time": "Mon, 30 Nov 2026 20:16:49 GMT",
-        "source": "Yahoo Finance UK",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81OEFKQTktenlhclpBTlVtWEJqNVpKOVNWNlRaNlRDRnR0dHRielpfZXdtR0pXcUcyNDN1WTlzOWVrWXZTNVhTbEVIOUxEaklxVWc?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81OEFKQTktenlhclpBTlVtWEJqNVpKOVNWNlRaNlRDRnR0dHRielpfZXdtR0pXcUcyNDN1WTlzOWVrWXZTNVhTbEVIOUxEaklxVWc?oc=5",
+        "title": "Nvidia Just Had Its Best Day Since 2003. History Says This Is What Happens Next.",
+        "headline": "Nvidia Just Had Its Best Day Since 2003. History Says This Is What Happens Next.",
+        "summary": "Nvidia is still undervalued from a historical standpoint.",
+        "time": "2026-12-01T04:25:02+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://www.fool.com/investing/2026/11/30/nvidia-just-had-its-best-day-since-2003-history-says-this-is-what-happens-next/?.tsrc=rss",
+        "link": "https://www.fool.com/investing/2026/11/30/nvidia-just-had-its-best-day-since-2003-history-says-this-is-what-happens-next/?.tsrc=rss",
         "ticker": "NVDA",
         "tickers": [
           "NVDA"
@@ -49311,12 +49317,32 @@
         ]
       },
       {
-        "title": "Why Nvidia's Stock Is Still Struggling Even After Jensen Huang's Return - The Motley Fool",
-        "headline": "Why Nvidia's Stock Is Still Struggling Even After Jensen Huang's Return - The Motley Fool",
-        "time": "Mon, 30 Nov 2026 12:10:02 GMT",
-        "source": "The Motley Fool",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTFh3aVNRcW0xbXgwMXNxTmlsS0QtczVrVFUzY25sd0hKY3hzNnBrTldLTzlmOTR5VmVnUklOTzlPUGVhM2p0cWhaS2N0WkNXUDBOVjg3Q0ZRcTZUenktMDJhZTRmYWxrMzRBdG5GVklhTXdnd3VFTEZxYmhjSmRRZEIyLTQ0R3pBWlMzdEhPUUZTdnBSeTB4XzM2Y1NONWUtM2tBdGhwYlNib2k1YWp6eFNfVGw?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTFh3aVNRcW0xbXgwMXNxTmlsS0QtczVrVFUzY25sd0hKY3hzNnBrTldLTzlmOTR5VmVnUklOTzlPUGVhM2p0cWhaS2N0WkNXUDBOVjg3Q0ZRcTZUenktMDJhZTRmYWxrMzRBdG5GVklhTXdnd3VFTEZxYmhjSmRRZEIyLTQ0R3pBWlMzdEhPUUZTdnBSeTB4XzM2Y1NONWUtM2tBdGhwYlNib2k1YWp6eFNfVGw?oc=5",
+        "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
+        "headline": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
+        "summary": "One day makes a huge difference, but the real story is a bit more subtle.",
+        "time": "2026-12-01T03:20:02+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://www.fool.com/investing/2026/11/30/how-amazon-alphabet-microsoft-and-nvidia-stock-has-moved-since-the-anthropic-ipo/?.tsrc=rss",
+        "link": "https://www.fool.com/investing/2026/11/30/how-amazon-alphabet-microsoft-and-nvidia-stock-has-moved-since-the-anthropic-ipo/?.tsrc=rss",
+        "ticker": "NVDA",
+        "tickers": [
+          "NVDA"
+        ],
+        "tags": [
+          "live-news",
+          "NVDA"
+        ]
+      },
+      {
+        "title": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance UK",
+        "headline": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance UK",
+        "time": "Mon, 30 Nov 2026 22:20:31 GMT",
+        "source": "Yahoo Finance UK",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81OEFKQTktenlhclpBTlVtWEJqNVpKOVNWNlRaNlRDRnR0dHRielpfZXdtR0pXcUcyNDN1WTlzOWVrWXZTNVhTbEVIOUxEaklxVWc?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81OEFKQTktenlhclpBTlVtWEJqNVpKOVNWNlRaNlRDRnR0dHRielpfZXdtR0pXcUcyNDN1WTlzOWVrWXZTNVhTbEVIOUxEaklxVWc?oc=5",
         "ticker": "NVDA",
         "tickers": [
           "NVDA"
@@ -49345,26 +49371,6 @@
         ],
         "tags": [
           "analyst"
-        ]
-      },
-      {
-        "title": "Postmedia Announces Partnership with Apple for Siri AI",
-        "headline": "Postmedia Announces Partnership with Apple for Siri AI",
-        "summary": "TORONTO, November 30, 2026--Postmedia Network Inc. (\"Postmedia\" or the \"Company\") is pleased to announce a commercial partnership with Apple which enables access to news content from Postmedia\u2019s trusted journalism for Siri AI.",
-        "time": "2026-11-30T14:55:00+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://finance.yahoo.com/technology/ai/articles/postmedia-announces-partnership-apple-siri-145500112.html?.tsrc=rss",
-        "link": "https://finance.yahoo.com/technology/ai/articles/postmedia-announces-partnership-apple-siri-145500112.html?.tsrc=rss",
-        "ticker": "AAPL",
-        "tickers": [
-          "AAPL"
-        ],
-        "tags": [
-          "live-news",
-          "AAPL"
         ]
       },
       {
@@ -49479,6 +49485,22 @@
           "live-news",
           "AAPL"
         ]
+      },
+      {
+        "title": "Apple Stock Isn\u2019t Just an Anti-AI Haven. It\u2019s an All-Purpose Winner. - Barron's",
+        "headline": "Apple Stock Isn\u2019t Just an Anti-AI Haven. It\u2019s an All-Purpose Winner. - Barron's",
+        "time": "Fri, 27 Nov 2026 15:18:00 GMT",
+        "source": "Barron's",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoY0J3MkhkZHA3dUJ4TmZscXl1MEVzRkhiNkROXzR4NkpyVTl6V3ZlTERJa2pJcVdnTE91YnhQRHhUbHRtRHdsTTlqMzUtVjRzRThwQ1ZKMVBfTENybVh2dnRNZUVWQTBNR1FBUEdxcHFjRkZWaEZGZA?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoY0J3MkhkZHA3dUJ4TmZscXl1MEVzRkhiNkROXzR4NkpyVTl6V3ZlTERJa2pJcVdnTE91YnhQRHhUbHRtRHdsTTlqMzUtVjRzRThwQ1ZKMVBfTENybVh2dnRNZUVWQTBNR1FBUEdxcHFjRkZWaEZGZA?oc=5",
+        "ticker": "AAPL",
+        "tickers": [
+          "AAPL"
+        ],
+        "tags": [
+          "live-news",
+          "AAPL"
+        ]
       }
     ],
     "AMD": [
@@ -49502,12 +49524,16 @@
         ]
       },
       {
-        "title": "AMD Stock Would Need to Rise About 57% to Get Back to Its Record. History Says How Long Past Comebacks Took. - Yahoo Finance",
-        "headline": "AMD Stock Would Need to Rise About 57% to Get Back to Its Record. History Says How Long Past Comebacks Took. - Yahoo Finance",
-        "time": "Wed, 25 Nov 2026 13:57:02 GMT",
+        "title": "How AI Design Gains Will Impact AMD Stock Investors",
+        "headline": "How AI Design Gains Will Impact AMD Stock Investors",
+        "summary": "Advanced Micro Devices filed a US$142.99b shelf registration covering 336,934,324 common shares and adopted new bylaws that tighten proxy and director nomination procedures, while investors focused on rapid data center expansion in AI accelerators and EPYC server processors, along with fresh AI chip launches and an Anthropic partnership. OpenAI\u2019s claim that its models helped AMD compress a year of chip design progress into five months highlights how AI-assisted engineering could affect AMD\u2019s...",
+        "time": "2026-12-01T06:07:50+00:00",
         "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbWdrc3pFdTJ2OEVfc0FWQ3dtRWFWc0V5b1Rrb2RodkJhM0Zva0lfNjdmU1lWU3FlTTN2V2lLZnczbkRvQnRZMjFCR1ktUFUzcVhhcTF5ekhUTmJuUXRXOFlrVGVucXRmMGlWOTRPUWg1U2NMTzc0OFdLbld1NU1tZ2xyQTRGN0VIVFJoMmZkODE?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbWdrc3pFdTJ2OEVfc0FWQ3dtRWFWc0V5b1Rrb2RodkJhM0Zva0lfNjdmU1lWU3FlTTN2V2lLZnczbkRvQnRZMjFCR1ktUFUzcVhhcTF5ekhUTmJuUXRXOFlrVGVucXRmMGlWOTRPUWg1U2NMTzc0OFdLbld1NU1tZ2xyQTRGN0VIVFJoMmZkODE?oc=5",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://finance.yahoo.com/markets/stocks/articles/ai-design-gains-impact-amd-060750186.html?.tsrc=rss",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/ai-design-gains-impact-amd-060750186.html?.tsrc=rss",
         "ticker": "AMD",
         "tickers": [
           "AMD"
@@ -49640,22 +49666,6 @@
     ],
     "PLTR": [
       {
-        "title": "PLTR Stock Sees Best Week In 4 Months: Palantir Bags Reported $300M Defense Deal With Poland - TradingView",
-        "headline": "PLTR Stock Sees Best Week In 4 Months: Palantir Bags Reported $300M Defense Deal With Poland - TradingView",
-        "time": "Fri, 27 Nov 2026 18:41:36 GMT",
-        "source": "TradingView",
-        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTVY4ZWl4MThJRFNrMTVSUU5jX1daYUtjYkFZZjJyNFVBS005T05ISU16N3ZFcFJqLXRqZ29jNS1rWllhQS1EWUdDdGp6UEtjUTRNT3JwblpwTnRaNUQyd0oxUjhKMGNkQjJSMXJCc0NhdjZIMUV6SGJMMWtiQVFaaGdVWkNuQzlzQ3hBVlBDYnhaMUt6MllvcncySUZ6VzFRTng1VlQ2ZVNrSVhTQm0tTElUd0dNemxfNTRJNE9pREwtUC1nY0F3eUZEdlBkN2tQQjRhZFFLSkRLTVJwc3ByRG1UaVZpZEdsRGZQRzBFWUFxWjl6eXBEWkpqRmhpLXM?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTVY4ZWl4MThJRFNrMTVSUU5jX1daYUtjYkFZZjJyNFVBS005T05ISU16N3ZFcFJqLXRqZ29jNS1rWllhQS1EWUdDdGp6UEtjUTRNT3JwblpwTnRaNUQyd0oxUjhKMGNkQjJSMXJCc0NhdjZIMUV6SGJMMWtiQVFaaGdVWkNuQzlzQ3hBVlBDYnhaMUt6MllvcncySUZ6VzFRTng1VlQ2ZVNrSVhTQm0tTElUd0dNemxfNTRJNE9pREwtUC1nY0F3eUZEdlBkN2tQQjRhZFFLSkRLTVJwc3ByRG1UaVZpZEdsRGZQRzBFWUFxWjl6eXBEWkpqRmhpLXM?oc=5",
-        "ticker": "PLTR",
-        "tickers": [
-          "PLTR"
-        ],
-        "tags": [
-          "live-news",
-          "PLTR"
-        ]
-      },
-      {
         "title": "Palantir Stock Has Become Expensive for a Reason. Here\u2019s My Price Target",
         "headline": "Palantir Stock Has Become Expensive for a Reason. Here\u2019s My Price Target",
         "summary": "Palantir just posted a record quarter, then watched its shares slide nearly 19% in a month. With dilution rising and bookings slowing, one model weighs whether this pullback is a warning or a rare opening.",
@@ -49754,12 +49764,35 @@
         ]
       },
       {
-        "title": "Peter Thiel Buys $122M of PLTR After Years Of Selling \u2014 And He Could Buy Millions More Shares - Yahoo Finance",
-        "headline": "Peter Thiel Buys $122M of PLTR After Years Of Selling \u2014 And He Could Buy Millions More Shares - Yahoo Finance",
-        "time": "Wed, 25 Nov 2026 18:18:42 GMT",
+        "title": "Why Palantir Stock Just Caught 2 More Bullish Calls",
+        "headline": "Why Palantir Stock Just Caught 2 More Bullish Calls",
+        "summary": "New price targets imply upside of 22% and 63%, respectively.",
+        "time": "2026-12-01T01:10:00+00:00",
         "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ3gybDBJTVRLeE1ESDRacG5FdmtFdmJFMjU2dWtaN0EtYWJ4cVRZcUxocFdLV2M5YzNxWmk1WW1xb1hnTXAxLUFmMkh3OXJSOVdGb0o1Tmdrb0VmaFRRdlhrUExucTFlaXZkV1UwMG5UMk9BaEEyYXgyQlN1aFd4M3BZZG9INmowYmNzRmM2REVfQzhSM2c?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ3gybDBJTVRLeE1ESDRacG5FdmtFdmJFMjU2dWtaN0EtYWJ4cVRZcUxocFdLV2M5YzNxWmk1WW1xb1hnTXAxLUFmMkh3OXJSOVdGb0o1Tmdrb0VmaFRRdlhrUExucTFlaXZkV1UwMG5UMk9BaEEyYXgyQlN1aFd4M3BZZG9INmowYmNzRmM2REVfQzhSM2c?oc=5",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://finance.yahoo.com/m/552c5da8-49a3-3039-9e41-5589acd66977/why-palantir-stock-just.html?.tsrc=rss",
+        "link": "https://finance.yahoo.com/m/552c5da8-49a3-3039-9e41-5589acd66977/why-palantir-stock-just.html?.tsrc=rss",
+        "ticker": "PLTR",
+        "tickers": [
+          "PLTR"
+        ],
+        "tags": [
+          "analyst"
+        ]
+      },
+      {
+        "title": "BigBear.ai vs. Palantir: Which Defense AI Stock Is the Safer Bet?",
+        "headline": "BigBear.ai vs. Palantir: Which Defense AI Stock Is the Safer Bet?",
+        "summary": "BigBear.ai and Palantir offer contrasting growth, profitability and valuation profiles. Which defense AI stock offers a better balance of risk and reward?",
+        "time": "2026-11-30T12:47:00+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://finance.yahoo.com/technology/ai/articles/bigbear-ai-vs-palantir-defense-124700553.html?.tsrc=rss",
+        "link": "https://finance.yahoo.com/technology/ai/articles/bigbear-ai-vs-palantir-defense-124700553.html?.tsrc=rss",
         "ticker": "PLTR",
         "tickers": [
           "PLTR"
@@ -49770,12 +49803,16 @@
         ]
       },
       {
-        "title": "Palantir Technologies (PLTR) director Thiel bought 850,100 shares for $122M at an average $143.81 - Quantisnow",
-        "headline": "Palantir Technologies (PLTR) director Thiel bought 850,100 shares for $122M at an average $143.81 - Quantisnow",
-        "time": "Wed, 25 Nov 2026 01:43:01 GMT",
-        "source": "Quantisnow",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa1FSZVBQX3BXbE16ZnRnWk5fOXdqbVdUbjJkYTQ4dXppRWFPTUtjVWszeVQtai1ra052RFBWeERtUl8zZ0VfaWtHYndnQURhcmRMLVYzZmtTNnJmTl9kUGRWVUtvNnY1WVZxOWprU1AtVmc4LVAxemExWTVBenRHb29wc2F2SXJZNVRHTUloSmJBNHZqX0NULVZwQlVLM3JTZU5TalIweFh1NklUMVE?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa1FSZVBQX3BXbE16ZnRnWk5fOXdqbVdUbjJkYTQ4dXppRWFPTUtjVWszeVQtai1ra052RFBWeERtUl8zZ0VfaWtHYndnQURhcmRMLVYzZmtTNnJmTl9kUGRWVUtvNnY1WVZxOWprU1AtVmc4LVAxemExWTVBenRHb29wc2F2SXJZNVRHTUloSmJBNHZqX0NULVZwQlVLM3JTZU5TalIweFh1NklUMVE?oc=5",
+        "title": "Billionaire Stanley Druckenmiller Sold Nvidia and Palantir Stock Earlier in the AI Boom. He Just Bought 1 of Them Back.",
+        "headline": "Billionaire Stanley Druckenmiller Sold Nvidia and Palantir Stock Earlier in the AI Boom. He Just Bought 1 of Them Back.",
+        "summary": "Nvidia and Palantir are leading players in the AI story.",
+        "time": "2026-11-30T09:22:02+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://www.fool.com/investing/2026/11/30/billionaire-stanley-druckenmiller-sold-nvidia-and-palantir-stock-earlier-in-the-ai-boom-he-just-bought-1-of-them-back/?.tsrc=rss",
+        "link": "https://www.fool.com/investing/2026/11/30/billionaire-stanley-druckenmiller-sold-nvidia-and-palantir-stock-earlier-in-the-ai-boom-he-just-bought-1-of-them-back/?.tsrc=rss",
         "ticker": "PLTR",
         "tickers": [
           "PLTR"
@@ -49945,6 +49982,38 @@
         ]
       },
       {
+        "title": "GameStop Corp. (NYSE:GME) Stock Has Average Target Price of $32.50 According to Brokerages - MarketBeat",
+        "headline": "GameStop Corp. (NYSE:GME) Stock Has Average Target Price of $32.50 According to Brokerages - MarketBeat",
+        "time": "Tue, 24 Nov 2026 13:19:35 GMT",
+        "source": "MarketBeat",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdnNFNkN0bmJfWkNCNmdLTXdhVzZrbWxFU2c4SHRDZlZwdG9SaHhHYlVpcDJ4d3dFekhna1FzMzBJNlJ2RTFfZGRQRG40VjRhb3BGUkVtT01uV0o1RzJmR2hCT1JPUUw0U1BMeGpkNGIzM0JHcmdKWWM4YW9NcWV2SG0ycVJvNlJ3VHZ0bjNpUmNlV1BEQzlHUlY4a0labnk2LVBfdXFoRG9maXlqY0VCMlRqTENIZzFnVkhraFB5eThkcVJCcmlqTkJKU0pKbk5TeFQ3bGV5bzBMNWZ4Uzcyenc2SQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdnNFNkN0bmJfWkNCNmdLTXdhVzZrbWxFU2c4SHRDZlZwdG9SaHhHYlVpcDJ4d3dFekhna1FzMzBJNlJ2RTFfZGRQRG40VjRhb3BGUkVtT01uV0o1RzJmR2hCT1JPUUw0U1BMeGpkNGIzM0JHcmdKWWM4YW9NcWV2SG0ycVJvNlJ3VHZ0bjNpUmNlV1BEQzlHUlY4a0labnk2LVBfdXFoRG9maXlqY0VCMlRqTENIZzFnVkhraFB5eThkcVJCcmlqTkJKU0pKbk5TeFQ3bGV5bzBMNWZ4Uzcyenc2SQ?oc=5",
+        "ticker": "GME",
+        "tickers": [
+          "GME"
+        ],
+        "tags": [
+          "live-news",
+          "GME"
+        ]
+      },
+      {
+        "title": "GameStop: An Investment Vehicle And Business Turnaround All Rolled Into One (NYSE:GME) - Seeking Alpha",
+        "headline": "GameStop: An Investment Vehicle And Business Turnaround All Rolled Into One (NYSE:GME) - Seeking Alpha",
+        "time": "Tue, 01 Dec 2026 06:17:35 GMT",
+        "source": "Seeking Alpha",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOGNMTzhoNFJWcHB0Z0NubDN5Z2N1UEdfcHBuVUV5RURJb3pSczBDX0ZiU0xiMjAtbGw2WnItUU5YOHBaeS1GZUNqbFMxcFFSblc0TlVmYTRVN1hlVkhMcUhqUGRvSWVFLTBvUVBKbVJWb3hPaHBON2dyZHNGTE9DVFBCeXNhV25LZzBzRTg5eU1CbUg3SC16bzJob3BRbHdZSjJobVVOVzFUQTc5SVpzUnB4RkJVMmd0Y1E?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOGNMTzhoNFJWcHB0Z0NubDN5Z2N1UEdfcHBuVUV5RURJb3pSczBDX0ZiU0xiMjAtbGw2WnItUU5YOHBaeS1GZUNqbFMxcFFSblc0TlVmYTRVN1hlVkhMcUhqUGRvSWVFLTBvUVBKbVJWb3hPaHBON2dyZHNGTE9DVFBCeXNhV25LZzBzRTg5eU1CbUg3SC16bzJob3BRbHdZSjJobVVOVzFUQTc5SVpzUnB4RkJVMmd0Y1E?oc=5",
+        "ticker": "GME",
+        "tickers": [
+          "GME"
+        ],
+        "tags": [
+          "live-news",
+          "GME"
+        ]
+      },
+      {
         "title": "Starting In Q3, GameStop Needs To Show What's Next (NYSE:GME) - Seeking Alpha",
         "headline": "Starting In Q3, GameStop Needs To Show What's Next (NYSE:GME) - Seeking Alpha",
         "time": "Mon, 30 Nov 2026 18:44:14 GMT",
@@ -49967,38 +50036,6 @@
         "source": "Moomoo",
         "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNTGFzeE5SenJ5V0hndzZqckhfX1p6enRSZ19UcVJPMVN3cGpqUlNtWll2TF9DU253dmMtdHQ1UkRUNWlKQVhodF9xeVgxczU5UnFsMEZkM0FDN0ZTRTJjV3hPeHRZc1BFcGpKS1hKZVRkSHpjLWlaZXVHenh3eVVwY3dpb3c4RDdidFhhYzUzN2NmRlJFRG80ZV82R2hRbnZyS1FmXzk3bWNiXzQwU2RxeV9uX2R6a0pid3ZrTFV5LTZiVUJVZFFlb25VUGtZR0hfNDh6ZVZiZk5KNVVKTFdHRzlmUEMzXzFHckd4eW1Iakl1a3dyME5zN2tCNmt1aHEwbEJnS1FiaE81aUVxTjNBckd1SXcyZVhkV0xaYg?oc=5",
         "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNTGFzeE5SenJ5V0hndzZqckhfX1p6enRSZ19UcVJPMVN3cGpqUlNtWll2TF9DU253dmMtdHQ1UkRUNWlKQVhodF9xeVgxczU5UnFsMEZkM0FDN0ZTRTJjV3hPeHRZc1BFcGpKS1hKZVRkSHpjLWlaZXVHenh3eVVwY3dpb3c4RDdidFhhYzUzN2NmRlJFRG80ZV82R2hRbnZyS1FmXzk3bWNiXzQwU2RxeV9uX2R6a0pid3ZrTFV5LTZiVUJVZFFlb25VUGtZR0hfNDh6ZVZiZk5KNVVKTFdHRzlmUEMzXzFHckd4eW1Iakl1a3dyME5zN2tCNmt1aHEwbEJnS1FiaE81aUVxTjNBckd1SXcyZVhkV0xaYg?oc=5",
-        "ticker": "GME",
-        "tickers": [
-          "GME"
-        ],
-        "tags": [
-          "live-news",
-          "GME"
-        ]
-      },
-      {
-        "title": "GME Price: GME/USD Live Price Chart, Market Cap & News Today - Coingecko",
-        "headline": "GME Price: GME/USD Live Price Chart, Market Cap & News Today - Coingecko",
-        "time": "Sun, 29 Nov 2026 15:50:27 GMT",
-        "source": "Coingecko",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4Wm5CVFNrZlRRZW1CNnhvcVZ6cVdoTEd5ZE5RWGVNZzNLSWJVZWpGdVdVU3JXbUl0YjF5OEVyMlpmaGY1SlI5N19jbXpYSGM?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4Wm5CVFNrZlRRZW1CNnhvcVZ6cVdoTEd5ZE5RWGVNZzNLSWJVZWpGdVdVU3JXbUl0YjF5OEVyMlpmaGY1SlI5N19jbXpYSGM?oc=5",
-        "ticker": "GME",
-        "tickers": [
-          "GME"
-        ],
-        "tags": [
-          "live-news",
-          "GME"
-        ]
-      },
-      {
-        "title": "GameStop Tokenized Stock (Robinhood) Price (GME/USD) Today | Live Price, Market Cap & Chart - Binance",
-        "headline": "GameStop Tokenized Stock (Robinhood) Price (GME/USD) Today | Live Price, Market Cap & Chart - Binance",
-        "time": "Sun, 29 Nov 2026 15:25:00 GMT",
-        "source": "Binance",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGZEwzaEdVSFNSWHBNWGJQTE90ZHZpTE5UdllmZ1lqX1R0Z0N3cENoWXRWRjNTX2liV0JhSklKcG1QUkgxQXgwMlRrNWJyZTlLSzh0OHdmM0JSSWdxRkIzSl9jX3k2SDFqZGViemJtTEhZS29VRWc?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGZEwzaEdVSFNSWHBNWGJQTE90ZHZpTE5UdllmZ1lqX1R0Z0N3cENoWXRWRjNTX2liV0JhSklKcG1QUkgxQXgwMlRrNWJyZTlLSzh0OHdmM0JSSWdxRkIzSl9jX3k2SDFqZGViemJtTEhZS29VRWc?oc=5",
         "ticker": "GME",
         "tickers": [
           "GME"
@@ -50174,16 +50211,16 @@
         ]
       },
       {
-        "title": "Alphabet shares could shine in 2027 as Jefferies backs Gemini AI momentum",
-        "headline": "Alphabet shares could shine in 2027 as Jefferies backs Gemini AI momentum",
-        "summary": "Alphabet Inc (NASDAQ:GOOG) could be heading for a stronger 2027 as its Gemini artificial intelligence models gain traction and investors begin to see more opportunities to monetize AI-powered search, according to Jefferies. The broker reiterated its Buy rating, arguing that Alphabet's recent...",
-        "time": "2026-11-30T20:31:00+00:00",
+        "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
+        "headline": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
+        "summary": "One day makes a huge difference, but the real story is a bit more subtle.",
+        "time": "2026-12-01T03:20:02+00:00",
         "source": "Yahoo Finance",
         "kind": "headline",
         "items": [],
         "important": false,
-        "url": "https://www.proactiveinvestors.com/companies/news/1102684/alphabet-shares-could-shine-in-2027-as-jefferies-backs-gemini-ai-momentum-1102684.html?.tsrc=rss",
-        "link": "https://www.proactiveinvestors.com/companies/news/1102684/alphabet-shares-could-shine-in-2027-as-jefferies-backs-gemini-ai-momentum-1102684.html?.tsrc=rss",
+        "url": "https://www.fool.com/investing/2026/11/30/how-amazon-alphabet-microsoft-and-nvidia-stock-has-moved-since-the-anthropic-ipo/?.tsrc=rss",
+        "link": "https://www.fool.com/investing/2026/11/30/how-amazon-alphabet-microsoft-and-nvidia-stock-has-moved-since-the-anthropic-ipo/?.tsrc=rss",
         "ticker": "GOOGL",
         "tickers": [
           "GOOGL"
@@ -50195,22 +50232,6 @@
       }
     ],
     "INTC": [
-      {
-        "title": "Intel (INTC) Analyst Ratings, Stock Forecast and Price Target - Moomoo",
-        "headline": "Intel (INTC) Analyst Ratings, Stock Forecast and Price Target - Moomoo",
-        "time": "Fri, 27 Nov 2026 18:00:00 GMT",
-        "source": "Moomoo",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SS01CSFJ6a2prcnpUVTVzQjRlWlZteFl6SEVVSUQ4NlIyLTNHcGxocHRGZnJpLThpRmg2SmhPSXNxUTRfZFBuaElXN2FBRmpoaVU4RDZmNXU?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SS01CSFJ6a2prcnpUVTVzQjRlWlZteFl6SEVVSUQ4NlIyLTNHcGxocHRGZnJpLThpRmg2SmhPSXNxUTRfZFBuaElXN2FBRmpoaVU4RDZmNXU?oc=5",
-        "ticker": "INTC",
-        "tickers": [
-          "INTC"
-        ],
-        "tags": [
-          "live-news",
-          "INTC"
-        ]
-      },
       {
         "title": "Intel stock falls amid class action lawsuit filings and earnings growth - Traders Union",
         "headline": "Intel stock falls amid class action lawsuit filings and earnings growth - Traders Union",
@@ -50325,16 +50346,28 @@
         ]
       },
       {
-        "title": "Intel Corporation (INTC) is Officially the #7 Stock Among Hedge Funds",
-        "headline": "Intel Corporation (INTC) is Officially the #7 Stock Among Hedge Funds",
-        "summary": "We just published our quarterly rankings of the 30 Most Popular Stocks Among Hedge Funds and Intel Corporation (INTC) ranks #7. Crushing the stock market consistently is the ultimate challenge in investing. While passive investing simply mirrors the broader market, settling for index funds guarantees average, middle-of-the-pack returns. Spotting generational businesses before Wall Street fully [\u2026]",
-        "time": "2026-11-30T22:42:39+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://finance.yahoo.com/markets/stocks/articles/intel-corporation-intc-officially-7-224239708.html?.tsrc=rss",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/intel-corporation-intc-officially-7-224239708.html?.tsrc=rss",
+        "title": "Nvidia Just Revealed a Major $19 Billion Vote of Confidence in Intel Stock - Barchart.com",
+        "headline": "Nvidia Just Revealed a Major $19 Billion Vote of Confidence in Intel Stock - Barchart.com",
+        "time": "Thu, 26 Nov 2026 16:30:03 GMT",
+        "source": "Barchart.com",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcHJqR1FLRHluQmFmSS1uTE9HTGdfcTllSG96Sm04SGs1SVFSeW5zd0ltTGJiNlEybXdaNGkwMG05NW9jQ183Zm1aUmdBcGNFMmNOUVZIcGRrT0lkTFY5MUxlOUJTb0VVR1lwdkdrNFNTWE02c3NpdFpsS1lxTldwaGJ5cWNraEpDUXdZRDAyZ1VydWJPb0NBQjIzVmFLYUV5c05KaXdfVE1QMWdVeWNEb3J6QlZYa3Fq?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcHJqR1FLRHluQmFmSS1uTE9HTGdfcTllSG96Sm04SGs1SVFSeW5zd0ltTGJiNlEybXdaNGkwMG05NW9jQ183Zm1aUmdBcGNFMmNOUVZIcGRrT0lkTFY5MUxlOUJTb0VVR1lwdkdrNFNTWE02c3NpdFpsS1lxTldwaGJ5cWNraEpDUXdZRDAyZ1VydWJPb0NBQjIzVmFLYUV5c05KaXdfVE1QMWdVeWNEb3J6QlZYa3Fq?oc=5",
+        "ticker": "INTC",
+        "tickers": [
+          "INTC"
+        ],
+        "tags": [
+          "live-news",
+          "INTC"
+        ]
+      },
+      {
+        "title": "Why Is Intel Stock Down Today? Shares Fall 8.1% to $54.83 as Chip Rally Cools After 16.3% Jump - Around Prague",
+        "headline": "Why Is Intel Stock Down Today? Shares Fall 8.1% to $54.83 as Chip Rally Cools After 16.3% Jump - Around Prague",
+        "time": "Tue, 24 Nov 2026 17:11:07 GMT",
+        "source": "Around Prague",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ1hzRkw4OWJpcE9GMHBjSFp0WV9KdlFKWC1ZY01nSmgxbkRrM2N2eGRBTVFBM21BNTRQNVdmcUljT0Y0dDNNc20zcDJjYTFPUExuQkItZ251ZENpQ3JIVDl4YmxYLS1INUREY2JFLTZVMnBEQlptYU5JWjJFTjd5S1lMbmFaWHQxeUF3UDFRSkE4QnQzbWxWMjh2X21fQ2lkOVg5WmpURDdzMmdWWHc?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ1hzRkw4OWJpcE9GMHBjSFp0WV9KdlFKWC1ZY01nSmgxbkRrM2N2eGRBTVFBM21BNTRQNVdmcUljT0Y0dDNNc20zcDJjYTFPUExuQkItZ251ZENpQ3JIVDl4YmxYLS1INUREY2JFLTZVMnBEQlptYU5JWjJFTjd5S1lMbmFaWHQxeUF3UDFRSkE4QnQzbWxWMjh2X21fQ2lkOVg5WmpURDdzMmdWWHc?oc=5",
         "ticker": "INTC",
         "tickers": [
           "INTC"
@@ -50459,12 +50492,12 @@
         ]
       },
       {
-        "title": "Snap vs. The Trade Desk: Which Stock Is a Better Buy for 2027? - The Globe and Mail",
-        "headline": "Snap vs. The Trade Desk: Which Stock Is a Better Buy for 2027? - The Globe and Mail",
-        "time": "Fri, 27 Nov 2026 18:12:23 GMT",
-        "source": "The Globe and Mail",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQXNTTHM5RW1FYjJSdm5uTFN2NGhHLVVvZ2JnS2s1S0kzbWtIMnVONWZXYm5udDFrMnRSNWJqbTVWdzFmeUhDSWRkRnpVeGxBZlIybV9VbV8xbXVUdmxTMW5GWW8wQ0FtQS1wOWxvOHp0cHZtTVZuSGoyMDlFdUxwYUpEWHpMcHNVNGR4bk9XUElYZjZzQm9jS0dxbVFIVVJRZEZsWUFELXljVWRmRnAtaFU4MGNTbGJCZG1OQ0l4bHYwZUEyUWVhQUllSlNvZHRLRWFqRDhxNEFZalFsU2c?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQXNTTHM5RW1FYjJSdm5uTFN2NGhHLVVvZ2JnS2s1S0kzbWtIMnVONWZXYm5udDFrMnRSNWJqbTVWdzFmeUhDSWRkRnpVeGxBZlIybV9VbV8xbXVUdmxTMW5GWW8wQ0FtQS1wOWxvOHp0cHZtTVZuSGoyMDlFdUxwYUpEWHpMcHNVNGR4bk9XUElYZjZzQm9jS0dxbVFIVVJRZEZsWUFELXljVWRmRnAtaFU4MGNTbGJCZG1OQ0l4bHYwZUEyUWVhQUllSlNvZHRLRWFqRDhxNEFZalFsU2c?oc=5",
+        "title": "Snap vs. The Trade Desk: Which Stock Is a Better Buy for 2027? - Yahoo Finance",
+        "headline": "Snap vs. The Trade Desk: Which Stock Is a Better Buy for 2027? - Yahoo Finance",
+        "time": "Fri, 27 Nov 2026 17:52:35 GMT",
+        "source": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbDI3XzFOaTd1OEs0MmJxQWtObzlGSVlLSVozZERQOGlob0JIejZpMUUteXMtNnpKdjI0LUczTjhseGZzOXFUUEZOdjlEbGM1amRNNzQwUm9raktlaEMxMVluejUwV0RDdm9aOG1DTWZNcWVib1lWSzZnYmNSVlI0TUY4LWNvRHEzRnJTdFpjeVB3Zjg?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbDI3XzFOaTd1OEs0MmJxQWtObzlGSVlLSVozZERQOGlob0JIejZpMUUteXMtNnpKdjI0LUczTjhseGZzOXFUUEZOdjlEbGM1amRNNzQwUm9raktlaEMxMVluejUwV0RDdm9aOG1DTWZNcWVib1lWSzZnYmNSVlI0TUY4LWNvRHEzRnJTdFpjeVB3Zjg?oc=5",
         "ticker": "SNAP",
         "tickers": [
           "SNAP"
@@ -50529,12 +50562,12 @@
         ]
       },
       {
-        "title": "After three sales in two days, Chad Robins proposes selling more Adaptive Biotechnologies (ADPT) shares. - Stock Titan",
-        "headline": "After three sales in two days, Chad Robins proposes selling more Adaptive Biotechnologies (ADPT) shares. - Stock Titan",
-        "time": "Wed, 25 Nov 2026 22:01:30 GMT",
-        "source": "Stock Titan",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ1BLbkNzVklrQjhjMU1mQ2NZMzBJZFpiZWJKV2JwWXlfWW1LSHEzT1ViNUs0Ym1KYVRRSXdibHhRQlFPRTgwSmlJcmctdUgtTzBkRlcxa1hFS0JrR1ZCU09NWm1VOUNuckN4ZFdQOXlqcWhUZkJQaFF5UWh4YWpiT3haMUpVX2gxaWFrUlA2VkJyRkZDZHgyc2s4Y3paVFQtcHBCS0Y2N09Tdw?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ1BLbkNzVklrQjhjMU1mQ2NZMzBJZFpiZWJKV2JwWXlfWW1LSHEzT1ViNUs0Ym1KYVRRSXdibHhRQlFPRTgwSmlJcmctdUgtTzBkRlcxa1hFS0JrR1ZCU09NWm1VOUNuckN4ZFdQOXlqcWhUZkJQaFF5UWh4YWpiT3haMUpVX2gxaWFrUlA2VkJyRkZDZHgyc2s4Y3paVFQtcHBCS0Y2N09Tdw?oc=5",
+        "title": "Adaptive Biotechnologies Corporation (ADPT) - What Are Analysts Saying About This Stock? - MarketBeat",
+        "headline": "Adaptive Biotechnologies Corporation (ADPT) - What Are Analysts Saying About This Stock? - MarketBeat",
+        "time": "Tue, 01 Dec 2026 07:19:47 GMT",
+        "source": "MarketBeat",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWUpaclZPRU9UN19qczFMMjUzMTg4SVlmdWw5eVJaUGx2NE0zQ2dOSWJSZmw0ZGdSWHRHSnN6OFQ1MjVpUEF3SjlobEZYRWk5cEhuU21hdnpRc3BJYVZ1d3czVGJkXzVWLTFUeDhNSlUtLTZwV05JR29CSnpkRDJZbTdHM1ZjUzUtREZpVEtTblZEUTlEVFVOM3NGdzFIS1BnY0s4MVZ1OW83dmdUOGsxWURPLXY2OC1RSTB1d25ZNWxtZG1RVWhqRkJodE9oeVRtZ0dsS290RFhzcUNpbVZZeQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWUpaclZPRU9UN19qczFMMjUzMTg4SVlmdWw5eVJaUGx2NE0zQ2dOSWJSZmw0ZGdSWHRHSnN6OFQ1MjVpUEF3SjlobEZYRWk5cEhuU21hdnpRc3BJYVZ1d3czVGJkXzVWLTFUeDhNSlUtLTZwV05JR29CSnpkRDJZbTdHM1ZjUzUtREZpVEtTblZEUTlEVFVOM3NGdzFIS1BnY0s4MVZ1OW83dmdUOGsxWURPLXY2OC1RSTB1d25ZNWxtZG1RVWhqRkJodE9oeVRtZ0dsS290RFhzcUNpbVZZeQ?oc=5",
         "ticker": "ADPT",
         "tickers": [
           "ADPT"
@@ -50650,6 +50683,22 @@
         ]
       },
       {
+        "title": "ACMR Nov 2026 58.000 call (ACMR261127C00058000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "headline": "ACMR Nov 2026 58.000 call (ACMR261127C00058000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "time": "Thu, 26 Nov 2026 18:42:52 GMT",
+        "source": "Yahoo! Finance Canada",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sWFh6SmR3SUtVX0hlMVpOMWs2eU5NTTBYWTFyZllmUUVxa1otMklCTG1ydXBpMHdNUTlVbF9jMEFRb1o0ZWJyTnE2RUlsSHlONzVIc3pSN0FiLWdPaThocWxhWm5WZw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sWFh6SmR3SUtVX0hlMVpOMWs2eU5NTTBYWTFyZllmUUVxa1otMklCTG1ydXBpMHdNUTlVbF9jMEFRb1o0ZWJyTnE2RUlsSHlONzVIc3pSN0FiLWdPaThocWxhWm5WZw?oc=5",
+        "ticker": "ACMR",
+        "tickers": [
+          "ACMR"
+        ],
+        "tags": [
+          "live-news",
+          "ACMR"
+        ]
+      },
+      {
         "title": "ACMR Nov 2026 39.500 put (ACMR261127P00039500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
         "headline": "ACMR Nov 2026 39.500 put (ACMR261127P00039500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
         "time": "Thu, 26 Nov 2026 18:39:24 GMT",
@@ -50720,22 +50769,6 @@
         "source": "Yahoo Finance",
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY3E4a2s3X2FWREF1aWtPUmlmU3ljQmJPXzFhXy1kQXNFLWJZSzR0NFZESlVXLUgzc1kyYUpPX1F3bnNDekhkZHlBMkZvb21EV1JDd0JRN0FzQVJXOWJfUjZjTmNJOGdEUG9pcURBdHpIZkZrVFFpZDZfUFdLdEZBVXVTRUhHNE1zWlJZeUNBQQ?oc=5",
         "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY3E4a2s3X2FWREF1aWtPUmlmU3ljQmJPXzFhXy1kQXNFLWJZSzR0NFZESlVXLUgzc1kyYUpPX1F3bnNDekhkZHlBMkZvb21EV1JDd0JRN0FzQVJXOWJfUjZjTmNJOGdEUG9pcURBdHpIZkZrVFFpZDZfUFdLdEZBVXVTRUhHNE1zWlJZeUNBQQ?oc=5",
-        "ticker": "ACMR",
-        "tickers": [
-          "ACMR"
-        ],
-        "tags": [
-          "live-news",
-          "ACMR"
-        ]
-      },
-      {
-        "title": "ACMR Nov 2026 44.500 put (ACMR261127P00044500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "headline": "ACMR Nov 2026 44.500 put (ACMR261127P00044500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "time": "Tue, 24 Nov 2026 16:20:31 GMT",
-        "source": "Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9neTZJb2ptWlNvUVhHTnJQZXZDSWYwZGgxTnhwSDV3b3g5Yl9wZmFhdS1LWVBHaE0yUmdPajhjY29Va0NMNmw3Xzdsak9JSW5iZmRIaVVYcThyUk55cVBVRkN6X3ZUZw?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9neTZJb2ptWlNvUVhHTnJQZXZDSWYwZGgxTnhwSDV3b3g5Yl9wZmFhdS1LWVBHaE0yUmdPajhjY29Va0NMNmw3Xzdsak9JSW5iZmRIaVVYcThyUk55cVBVRkN6X3ZUZw?oc=5",
         "ticker": "ACMR",
         "tickers": [
           "ACMR"

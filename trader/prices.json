@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01T03:27:08Z",
+  "as_of": "2026-12-01T07:21:32Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -39,61 +39,62 @@
     "ACM": 83.07,
     "ADPT": 30.89,
     "ACMR": 45.62,
-    "AESI": 5.17
+    "AESI": 5.17,
+    "ACCV": 11.54
   },
   "detail": {
     "SOFI": {
       "prev_close": 13.37,
       "pct": 0.82,
-      "fetched": "2026-12-01T03:27:07Z",
+      "fetched": "2026-12-01T07:21:29Z",
       "source": "yahoo"
     },
     "NVDA": {
       "prev_close": 150.49,
       "pct": 1.37,
-      "fetched": "2026-12-01T03:27:07Z",
+      "fetched": "2026-12-01T07:21:29Z",
       "source": "yahoo"
     },
     "AAPL": {
       "prev_close": 358.54,
       "pct": -1.27,
-      "fetched": "2026-12-01T03:27:07Z",
+      "fetched": "2026-12-01T07:21:29Z",
       "source": "yahoo"
     },
     "TSLA": {
       "prev_close": 400.0,
       "pct": 3.43,
-      "fetched": "2026-12-01T03:27:07Z",
+      "fetched": "2026-12-01T07:21:29Z",
       "source": "yahoo"
     },
     "PLTR": {
       "prev_close": 172.17,
       "pct": -2.2,
-      "fetched": "2026-12-01T03:27:07Z",
+      "fetched": "2026-12-01T07:21:29Z",
       "source": "yahoo"
     },
     "INTC": {
       "prev_close": 57.4,
       "pct": 3.14,
-      "fetched": "2026-12-01T03:27:07Z",
+      "fetched": "2026-12-01T07:21:29Z",
       "source": "yahoo"
     },
     "GME": {
       "prev_close": 26.34,
       "pct": -2.92,
-      "fetched": "2026-12-01T03:27:07Z",
+      "fetched": "2026-12-01T07:21:29Z",
       "source": "yahoo"
     },
     "SMCI": {
       "prev_close": 23.76,
       "pct": 0.08,
-      "fetched": "2026-12-01T03:27:07Z",
+      "fetched": "2026-12-01T07:21:29Z",
       "source": "yahoo"
     },
     "COIN": {
       "prev_close": 107.04,
       "pct": -2.92,
-      "fetched": "2026-12-01T03:27:07Z",
+      "fetched": "2026-12-01T07:21:29Z",
       "source": "yahoo"
     },
     "RIVN": {
@@ -117,37 +118,37 @@
     "AMD": {
       "prev_close": 424.54,
       "pct": 0.76,
-      "fetched": "2026-12-01T03:27:07Z",
+      "fetched": "2026-12-01T07:21:29Z",
       "source": "yahoo"
     },
     "MSFT": {
       "prev_close": 492.85,
       "pct": -1.15,
-      "fetched": "2026-12-01T03:27:07Z",
+      "fetched": "2026-12-01T07:21:29Z",
       "source": "yahoo"
     },
     "AMZN": {
       "prev_close": 254.12,
       "pct": 1.82,
-      "fetched": "2026-12-01T03:27:07Z",
+      "fetched": "2026-12-01T07:21:29Z",
       "source": "yahoo"
     },
     "META": {
       "prev_close": 628.96,
       "pct": 0.72,
-      "fetched": "2026-12-01T03:27:07Z",
+      "fetched": "2026-12-01T07:21:29Z",
       "source": "yahoo"
     },
     "GOOGL": {
       "prev_close": 274.96,
       "pct": 7.35,
-      "fetched": "2026-12-01T03:27:07Z",
+      "fetched": "2026-12-01T07:21:29Z",
       "source": "yahoo"
     },
     "MARA": {
       "prev_close": 5.59,
       "pct": 3.22,
-      "fetched": "2026-12-01T03:27:07Z",
+      "fetched": "2026-12-01T07:21:29Z",
       "source": "yahoo"
     },
     "ANT": {
@@ -305,30 +306,35 @@
     "SNAP": {
       "prev_close": 5.19,
       "pct": 3.08,
-      "fetched": "2026-12-01T03:27:07Z",
+      "fetched": "2026-12-01T07:21:29Z",
       "source": "yahoo"
     },
     "ACM": {
       "prev_close": 84.19,
       "pct": -1.33,
-      "fetched": "2026-12-01T03:27:07Z",
+      "fetched": "2026-12-01T07:21:29Z",
       "source": "yahoo"
     },
     "ADPT": {
       "prev_close": 28.86,
       "pct": 7.03,
-      "fetched": "2026-12-01T03:27:07Z",
+      "fetched": "2026-12-01T07:21:29Z",
       "source": "yahoo"
     },
     "ACMR": {
       "prev_close": 43.42,
       "pct": 5.07,
-      "fetched": "2026-12-01T03:27:07Z",
+      "fetched": "2026-12-01T07:21:29Z",
       "source": "yahoo"
     },
     "AESI": {
       "prev_close": 4.89,
       "fetched": "2026-12-01T03:27:08Z",
+      "source": "yahoo"
+    },
+    "ACCV": {
+      "prev_close": 10.46,
+      "fetched": "2026-12-01T07:21:32Z",
       "source": "yahoo"
     }
   }
