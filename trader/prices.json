@@ -1,27 +1,27 @@
 {
-  "as_of": "2026-11-30T12:50:29Z",
+  "as_of": "2026-12-01T03:27:08Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
-    "TSLA": 400.0,
-    "NVDA": 150.49,
-    "AAPL": 358.54,
-    "AMD": 424.54,
-    "PLTR": 172.17,
-    "SOFI": 13.37,
-    "GME": 26.34,
-    "META": 628.96,
+    "TSLA": 413.73,
+    "NVDA": 152.55,
+    "AAPL": 354.0,
+    "AMD": 427.78,
+    "PLTR": 168.39,
+    "SOFI": 13.48,
+    "GME": 25.57,
+    "META": 633.47,
     "AVGO": 312.34,
     "BBIO": 91.12,
     "BB": 9.05,
     "BNAI": 9.38,
-    "MSFT": 492.85,
-    "AMZN": 254.12,
-    "GOOGL": 274.96,
-    "COIN": 107.04,
-    "MARA": 5.59,
-    "INTC": 57.4,
-    "SMCI": 23.76,
+    "MSFT": 487.2,
+    "AMZN": 258.74,
+    "GOOGL": 295.16,
+    "COIN": 103.91,
+    "MARA": 5.77,
+    "INTC": 59.2,
+    "SMCI": 23.78,
     "BX": 121.96,
     "BNY": 149.66,
     "BOX": 46.78,
@@ -34,61 +34,66 @@
     "AEHL": 12.9,
     "AHR": 60.3,
     "AEG": 8.58,
-    "BZ": 15.24
+    "BZ": 15.24,
+    "SNAP": 5.35,
+    "ACM": 83.07,
+    "ADPT": 30.89,
+    "ACMR": 45.62,
+    "AESI": 5.17
   },
   "detail": {
     "SOFI": {
-      "prev_close": 13.07,
-      "pct": 2.3,
-      "fetched": "2026-11-30T12:50:26Z",
+      "prev_close": 13.37,
+      "pct": 0.82,
+      "fetched": "2026-12-01T03:27:07Z",
       "source": "yahoo"
     },
     "NVDA": {
-      "prev_close": 149.3,
-      "pct": 0.8,
-      "fetched": "2026-11-30T12:50:26Z",
+      "prev_close": 150.49,
+      "pct": 1.37,
+      "fetched": "2026-12-01T03:27:07Z",
       "source": "yahoo"
     },
     "AAPL": {
-      "prev_close": 355.58,
-      "pct": 0.83,
-      "fetched": "2026-11-30T12:50:26Z",
+      "prev_close": 358.54,
+      "pct": -1.27,
+      "fetched": "2026-12-01T03:27:07Z",
       "source": "yahoo"
     },
     "TSLA": {
-      "prev_close": 380.14,
-      "pct": 5.22,
-      "fetched": "2026-11-30T12:50:26Z",
+      "prev_close": 400.0,
+      "pct": 3.43,
+      "fetched": "2026-12-01T03:27:07Z",
       "source": "yahoo"
     },
     "PLTR": {
-      "prev_close": 163.59,
-      "pct": 5.24,
-      "fetched": "2026-11-30T12:50:26Z",
+      "prev_close": 172.17,
+      "pct": -2.2,
+      "fetched": "2026-12-01T03:27:07Z",
       "source": "yahoo"
     },
     "INTC": {
-      "prev_close": 54.47,
-      "pct": 5.38,
-      "fetched": "2026-11-30T12:50:26Z",
+      "prev_close": 57.4,
+      "pct": 3.14,
+      "fetched": "2026-12-01T03:27:07Z",
       "source": "yahoo"
     },
     "GME": {
-      "prev_close": 26.97,
-      "pct": -2.34,
-      "fetched": "2026-11-30T12:50:26Z",
+      "prev_close": 26.34,
+      "pct": -2.92,
+      "fetched": "2026-12-01T03:27:07Z",
       "source": "yahoo"
     },
     "SMCI": {
-      "prev_close": 23.31,
-      "pct": 1.93,
-      "fetched": "2026-11-30T12:50:26Z",
+      "prev_close": 23.76,
+      "pct": 0.08,
+      "fetched": "2026-12-01T03:27:07Z",
       "source": "yahoo"
     },
     "COIN": {
-      "prev_close": 103.72,
-      "pct": 3.2,
-      "fetched": "2026-11-30T12:50:26Z",
+      "prev_close": 107.04,
+      "pct": -2.92,
+      "fetched": "2026-12-01T03:27:07Z",
       "source": "yahoo"
     },
     "RIVN": {
@@ -110,39 +115,39 @@
       "fetched": "2026-11-24T05:28:50Z"
     },
     "AMD": {
-      "prev_close": 406.03,
-      "pct": 4.56,
-      "fetched": "2026-11-30T12:50:26Z",
+      "prev_close": 424.54,
+      "pct": 0.76,
+      "fetched": "2026-12-01T03:27:07Z",
       "source": "yahoo"
     },
     "MSFT": {
-      "prev_close": 489.93,
-      "pct": 0.6,
-      "fetched": "2026-11-30T12:50:26Z",
+      "prev_close": 492.85,
+      "pct": -1.15,
+      "fetched": "2026-12-01T03:27:07Z",
       "source": "yahoo"
     },
     "AMZN": {
-      "prev_close": 244.43,
-      "pct": 3.96,
-      "fetched": "2026-11-30T12:50:26Z",
+      "prev_close": 254.12,
+      "pct": 1.82,
+      "fetched": "2026-12-01T03:27:07Z",
       "source": "yahoo"
     },
     "META": {
-      "prev_close": 609.89,
-      "pct": 3.13,
-      "fetched": "2026-11-30T12:50:26Z",
+      "prev_close": 628.96,
+      "pct": 0.72,
+      "fetched": "2026-12-01T03:27:07Z",
       "source": "yahoo"
     },
     "GOOGL": {
-      "prev_close": 273.1,
-      "pct": 0.68,
-      "fetched": "2026-11-30T12:50:26Z",
+      "prev_close": 274.96,
+      "pct": 7.35,
+      "fetched": "2026-12-01T03:27:07Z",
       "source": "yahoo"
     },
     "MARA": {
-      "prev_close": 5.42,
-      "pct": 3.14,
-      "fetched": "2026-11-30T12:50:26Z",
+      "prev_close": 5.59,
+      "pct": 3.22,
+      "fetched": "2026-12-01T03:27:07Z",
       "source": "yahoo"
     },
     "ANT": {
@@ -295,6 +300,35 @@
     "BZ": {
       "prev_close": 14.34,
       "fetched": "2026-11-30T12:50:29Z",
+      "source": "yahoo"
+    },
+    "SNAP": {
+      "prev_close": 5.19,
+      "pct": 3.08,
+      "fetched": "2026-12-01T03:27:07Z",
+      "source": "yahoo"
+    },
+    "ACM": {
+      "prev_close": 84.19,
+      "pct": -1.33,
+      "fetched": "2026-12-01T03:27:07Z",
+      "source": "yahoo"
+    },
+    "ADPT": {
+      "prev_close": 28.86,
+      "pct": 7.03,
+      "fetched": "2026-12-01T03:27:07Z",
+      "source": "yahoo"
+    },
+    "ACMR": {
+      "prev_close": 43.42,
+      "pct": 5.07,
+      "fetched": "2026-12-01T03:27:07Z",
+      "source": "yahoo"
+    },
+    "AESI": {
+      "prev_close": 4.89,
+      "fetched": "2026-12-01T03:27:08Z",
       "source": "yahoo"
     }
   }
