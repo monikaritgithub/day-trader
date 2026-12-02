@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T11:31:02Z",
+  "as_of": "2026-12-02T14:12:07Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -35,7 +35,7 @@
     "AHR": 60.3,
     "AEG": 8.58,
     "BZ": 15.24,
-    "SNAP": 5.35,
+    "SNAP": 5.94,
     "ACM": 83.07,
     "ADPT": 30.89,
     "ACMR": 45.62,
@@ -59,55 +59,55 @@
     "SOFI": {
       "prev_close": 13.48,
       "pct": 2.74,
-      "fetched": "2026-12-02T11:31:00Z",
+      "fetched": "2026-12-02T14:11:35Z",
       "source": "yahoo"
     },
     "NVDA": {
       "prev_close": 152.55,
       "pct": 2.7,
-      "fetched": "2026-12-02T11:31:00Z",
+      "fetched": "2026-12-02T14:11:35Z",
       "source": "yahoo"
     },
     "AAPL": {
       "prev_close": 354.0,
       "pct": -0.79,
-      "fetched": "2026-12-02T11:31:00Z",
+      "fetched": "2026-12-02T14:11:35Z",
       "source": "yahoo"
     },
     "TSLA": {
       "prev_close": 413.73,
       "pct": 2.59,
-      "fetched": "2026-12-02T11:31:00Z",
+      "fetched": "2026-12-02T14:11:35Z",
       "source": "yahoo"
     },
     "PLTR": {
       "prev_close": 168.39,
       "pct": 7.22,
-      "fetched": "2026-12-02T11:31:00Z",
+      "fetched": "2026-12-02T14:11:35Z",
       "source": "yahoo"
     },
     "INTC": {
       "prev_close": 59.2,
       "pct": 5.64,
-      "fetched": "2026-12-02T11:31:00Z",
+      "fetched": "2026-12-02T14:11:35Z",
       "source": "yahoo"
     },
     "GME": {
       "prev_close": 25.57,
       "pct": 0.16,
-      "fetched": "2026-12-02T11:31:00Z",
+      "fetched": "2026-12-02T14:11:35Z",
       "source": "yahoo"
     },
     "SMCI": {
       "prev_close": 23.78,
       "pct": 7.76,
-      "fetched": "2026-12-02T11:31:00Z",
+      "fetched": "2026-12-02T14:11:35Z",
       "source": "yahoo"
     },
     "COIN": {
       "prev_close": 103.91,
       "pct": 5.47,
-      "fetched": "2026-12-02T11:31:00Z",
+      "fetched": "2026-12-02T14:11:35Z",
       "source": "yahoo"
     },
     "RIVN": {
@@ -118,7 +118,7 @@
     "TSM": {
       "prev_close": 365.37,
       "pct": 3.54,
-      "fetched": "2026-12-02T11:31:00Z",
+      "fetched": "2026-12-02T14:11:35Z",
       "source": "yahoo"
     },
     "BABA": {
@@ -130,37 +130,37 @@
     "AMD": {
       "prev_close": 427.78,
       "pct": 8.4,
-      "fetched": "2026-12-02T11:31:00Z",
+      "fetched": "2026-12-02T14:11:35Z",
       "source": "yahoo"
     },
     "MSFT": {
       "prev_close": 487.2,
       "pct": -2.41,
-      "fetched": "2026-12-02T11:31:00Z",
+      "fetched": "2026-12-02T14:11:35Z",
       "source": "yahoo"
     },
     "AMZN": {
       "prev_close": 258.74,
       "pct": 1.45,
-      "fetched": "2026-12-02T11:31:00Z",
+      "fetched": "2026-12-02T14:11:35Z",
       "source": "yahoo"
     },
     "META": {
       "prev_close": 633.47,
       "pct": 2.29,
-      "fetched": "2026-12-02T11:31:00Z",
+      "fetched": "2026-12-02T14:11:35Z",
       "source": "yahoo"
     },
     "GOOGL": {
       "prev_close": 295.16,
       "pct": 1.63,
-      "fetched": "2026-12-02T11:31:00Z",
+      "fetched": "2026-12-02T14:11:35Z",
       "source": "yahoo"
     },
     "MARA": {
       "prev_close": 5.77,
       "pct": 6.93,
-      "fetched": "2026-12-02T11:31:00Z",
+      "fetched": "2026-12-02T14:11:35Z",
       "source": "yahoo"
     },
     "ANT": {
@@ -172,7 +172,7 @@
     "AVGO": {
       "prev_close": 324.3,
       "pct": 5.41,
-      "fetched": "2026-12-02T11:31:00Z",
+      "fetched": "2026-12-02T14:11:35Z",
       "source": "yahoo"
     },
     "ABNB": {
@@ -316,9 +316,8 @@
       "source": "yahoo"
     },
     "SNAP": {
-      "prev_close": 5.19,
-      "pct": 3.08,
-      "fetched": "2026-12-01T07:21:29Z",
+      "prev_close": 5.35,
+      "fetched": "2026-12-02T14:12:07Z",
       "source": "yahoo"
     },
     "ACM": {
@@ -386,7 +385,7 @@
     "AES": {
       "prev_close": 15.03,
       "pct": 0.07,
-      "fetched": "2026-12-02T11:31:00Z",
+      "fetched": "2026-12-02T14:11:35Z",
       "source": "yahoo"
     },
     "AEP": {

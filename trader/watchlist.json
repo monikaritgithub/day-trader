@@ -1,6 +1,6 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-02T11:30:56Z",
+  "created_at": "2026-12-02T14:11:31Z",
   "mode": "daily",
   "as_of": "2026-12-01 close",
   "universe": 5902,
@@ -217,11 +217,11 @@
       "close_date": "2026-12-01",
       "rsi": 49.5,
       "volume": 3482075,
-      "signal": "HOLD",
-      "signal_label": "HOLD (HELD)",
-      "signal_color": "amber",
+      "signal": "BUY",
+      "signal_label": "BUY (RECLAIM MA20)",
+      "signal_color": "jade",
       "approved": true,
-      "approval_note": "Position Active in Portfolio"
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
     },
     {
       "symbol": "ACM",
