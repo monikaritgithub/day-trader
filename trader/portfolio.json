@@ -1,4 +1,69 @@
 {
-  "cash": 198.16,
-  "positions": []
+  "cash": 107.55,
+  "positions": [
+    {
+      "ticker": "ACN",
+      "shares": 0.1047,
+      "lots": [
+        {
+          "id": "ACN-1796311865",
+          "date": "2026-12-03",
+          "shares": 0.1047,
+          "cost": 25.25,
+          "entry_price": 238.77,
+          "stop_price": 232.52,
+          "target_price": 244.8,
+          "tiger_fee": 0.25
+        }
+      ]
+    },
+    {
+      "ticker": "ADNT",
+      "shares": 0.999,
+      "lots": [
+        {
+          "id": "ADNT-1796311878",
+          "date": "2026-12-03",
+          "shares": 0.999,
+          "cost": 14.86,
+          "entry_price": 14.72,
+          "stop_price": 14.42,
+          "target_price": 15.32,
+          "tiger_fee": 0.15
+        }
+      ]
+    },
+    {
+      "ticker": "AGCO",
+      "shares": 0.237,
+      "lots": [
+        {
+          "id": "AGCO-1796311880",
+          "date": "2026-12-03",
+          "shares": 0.237,
+          "cost": 25.25,
+          "entry_price": 105.47,
+          "stop_price": 103.65,
+          "target_price": 108.97,
+          "tiger_fee": 0.25
+        }
+      ]
+    },
+    {
+      "ticker": "GME",
+      "shares": 0.9846,
+      "lots": [
+        {
+          "id": "GME-1796311885",
+          "date": "2026-12-03",
+          "shares": 0.9846,
+          "cost": 25.25,
+          "entry_price": 25.39,
+          "stop_price": 25.09,
+          "target_price": 26.01,
+          "tiger_fee": 0.25
+        }
+      ]
+    }
+  ]
 }
