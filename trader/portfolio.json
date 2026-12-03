@@ -1,22 +1,6 @@
 {
-  "cash": 107.55,
+  "cash": 133.25,
   "positions": [
-    {
-      "ticker": "ACN",
-      "shares": 0.1047,
-      "lots": [
-        {
-          "id": "ACN-1796311865",
-          "date": "2026-12-03",
-          "shares": 0.1047,
-          "cost": 25.25,
-          "entry_price": 238.77,
-          "stop_price": 232.52,
-          "target_price": 244.8,
-          "tiger_fee": 0.25
-        }
-      ]
-    },
     {
       "ticker": "ADNT",
       "shares": 0.999,

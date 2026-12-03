@@ -1,6 +1,23 @@
 {
   "trades": [
     {
+      "id": "TRD-1796322770",
+      "timestamp_nzdt": "2026-12-04 07:32:50 AM NZDT",
+      "timestamp_et": "2026-12-03 01:32:50 PM ET",
+      "symbol": "ACN",
+      "side": "SELL",
+      "shares": 0.1047,
+      "price": 247.95,
+      "cost": 25.25,
+      "tiger_fee": 0.26,
+      "proceeds": 25.7,
+      "realized_pnl": 0.45,
+      "realized_pnl_pct": 1.78,
+      "status": "CLOSED",
+      "exit_reason": "Profit Target Reached",
+      "notes": "Liquidated 0.1047 shares @ $247.95 (Net: $25.70, Tiger Fee: $0.26)"
+    },
+    {
       "id": "TRD-1796311885",
       "timestamp_nzdt": "2026-12-04 04:31:25 AM NZDT",
       "timestamp_et": "2026-12-03 10:31:25 AM ET",
