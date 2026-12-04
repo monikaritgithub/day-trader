@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-04T08:47:12Z",
-  "generated_nzdt": "2026-12-04 09:47:12 PM NZDT",
-  "generated_et": "2026-12-04 03:47:12 AM ET",
+  "generated_at": "2026-12-04T10:01:22Z",
+  "generated_nzdt": "2026-12-04 11:01:22 PM NZDT",
+  "generated_et": "2026-12-04 05:01:22 AM ET",
   "universe_count": 5902,
   "cycle": {
     "status": "cycle_completed",
-    "last_cycle_at": "2026-12-04T08:46:54Z",
-    "nz_time": "2026-12-04 09:46:54 PM NZDT",
-    "ny_time": "2026-12-04 03:46:54 AM ET",
+    "last_cycle_at": "2026-12-04T10:00:53Z",
+    "nz_time": "2026-12-04 11:00:53 PM NZDT",
+    "ny_time": "2026-12-04 05:00:53 AM ET",
     "is_open": false,
     "is_orb_active": false,
     "auto_trading_enabled": true,
@@ -19,7 +19,7 @@
     "cash": 197.78
   },
   "prices": {
-    "as_of": "2026-12-04T08:46:53Z",
+    "as_of": "2026-12-04T10:00:52Z",
     "source": "yahoo",
     "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
     "prices": {
@@ -87,61 +87,62 @@
       "ADI": 354.83,
       "ADBE": 217.88,
       "ARM": 179.63,
-      "AGI": 29.21
+      "AGI": 29.21,
+      "AI": 7.19
     },
     "detail": {
       "SOFI": {
         "prev_close": 13.78,
         "pct": -2.18,
-        "fetched": "2026-12-04T08:46:53Z",
+        "fetched": "2026-12-04T10:00:52Z",
         "source": "yahoo"
       },
       "NVDA": {
         "prev_close": 151.72,
         "pct": -0.76,
-        "fetched": "2026-12-04T08:46:53Z",
+        "fetched": "2026-12-04T10:00:52Z",
         "source": "yahoo"
       },
       "AAPL": {
         "prev_close": 350.95,
         "pct": -1.17,
-        "fetched": "2026-12-04T08:46:53Z",
+        "fetched": "2026-12-04T10:00:52Z",
         "source": "yahoo"
       },
       "TSLA": {
         "prev_close": 424.59,
         "pct": 0.04,
-        "fetched": "2026-12-04T08:46:53Z",
+        "fetched": "2026-12-04T10:00:52Z",
         "source": "yahoo"
       },
       "PLTR": {
         "prev_close": 183.84,
         "pct": -1.13,
-        "fetched": "2026-12-04T08:46:53Z",
+        "fetched": "2026-12-04T10:00:52Z",
         "source": "yahoo"
       },
       "INTC": {
         "prev_close": 60.5,
         "pct": 4.23,
-        "fetched": "2026-12-04T08:46:53Z",
+        "fetched": "2026-12-04T10:00:52Z",
         "source": "yahoo"
       },
       "GME": {
         "prev_close": 25.69,
         "pct": -1.01,
-        "fetched": "2026-12-04T08:46:53Z",
+        "fetched": "2026-12-04T10:00:52Z",
         "source": "yahoo"
       },
       "SMCI": {
         "prev_close": 25.58,
         "pct": 1.37,
-        "fetched": "2026-12-04T08:46:53Z",
+        "fetched": "2026-12-04T10:00:52Z",
         "source": "yahoo"
       },
       "COIN": {
         "prev_close": 108.1,
         "pct": -9.92,
-        "fetched": "2026-12-04T08:46:53Z",
+        "fetched": "2026-12-04T10:00:52Z",
         "source": "yahoo"
       },
       "RIVN": {
@@ -152,7 +153,7 @@
       "TSM": {
         "prev_close": 370.61,
         "pct": 1.47,
-        "fetched": "2026-12-04T08:46:53Z",
+        "fetched": "2026-12-04T10:00:52Z",
         "source": "yahoo"
       },
       "BABA": {
@@ -164,37 +165,37 @@
       "AMD": {
         "prev_close": 457.75,
         "pct": 7.14,
-        "fetched": "2026-12-04T08:46:53Z",
+        "fetched": "2026-12-04T10:00:52Z",
         "source": "yahoo"
       },
       "MSFT": {
         "prev_close": 476.54,
         "pct": -1.98,
-        "fetched": "2026-12-04T08:46:53Z",
+        "fetched": "2026-12-04T10:00:52Z",
         "source": "yahoo"
       },
       "AMZN": {
         "prev_close": 262.47,
         "pct": -1.41,
-        "fetched": "2026-12-04T08:46:53Z",
+        "fetched": "2026-12-04T10:00:52Z",
         "source": "yahoo"
       },
       "META": {
         "prev_close": 646.3,
         "pct": -2.91,
-        "fetched": "2026-12-04T08:46:53Z",
+        "fetched": "2026-12-04T10:00:52Z",
         "source": "yahoo"
       },
       "GOOGL": {
         "prev_close": 291.63,
         "pct": 0.03,
-        "fetched": "2026-12-04T08:46:53Z",
+        "fetched": "2026-12-04T10:00:52Z",
         "source": "yahoo"
       },
       "MARA": {
         "prev_close": 6.39,
         "pct": -8.92,
-        "fetched": "2026-12-04T08:46:53Z",
+        "fetched": "2026-12-04T10:00:52Z",
         "source": "yahoo"
       },
       "ANT": {
@@ -424,7 +425,7 @@
       "AEP": {
         "prev_close": 130.29,
         "pct": 0.01,
-        "fetched": "2026-12-04T08:46:53Z",
+        "fetched": "2026-12-04T10:00:52Z",
         "source": "yahoo"
       },
       "ACIW": {
@@ -446,7 +447,7 @@
       "ACN": {
         "prev_close": 235.43,
         "pct": 6.06,
-        "fetched": "2026-12-04T08:46:53Z",
+        "fetched": "2026-12-04T10:00:52Z",
         "source": "yahoo"
       },
       "ADNT": {
@@ -505,19 +506,24 @@
       "ARM": {
         "prev_close": 173.82,
         "pct": 3.34,
-        "fetched": "2026-12-04T08:46:53Z",
+        "fetched": "2026-12-04T10:00:52Z",
         "source": "yahoo"
       },
       "AGI": {
         "prev_close": 28.15,
-        "fetched": "2026-12-04T03:50:27Z",
+        "fetched": "2026-12-04T08:47:11Z",
+        "source": "yahoo"
+      },
+      "AI": {
+        "prev_close": 10.97,
+        "fetched": "2026-12-04T08:46:54Z",
         "source": "yahoo"
       }
     }
   },
   "watchlist": {
     "created_by": "trader-scanner",
-    "created_at": "2026-12-04T08:46:49Z",
+    "created_at": "2026-12-04T10:00:48Z",
     "mode": "daily",
     "as_of": "2026-12-03 close",
     "universe": 5902,
@@ -1367,7 +1373,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($422.92 + $418.08) / 2 = $420.5",
-        "created_at": "2026-12-04T08:46:58Z",
+        "created_at": "2026-12-04T10:01:05Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -1467,7 +1473,7 @@
         "news_verdict": "BUY",
         "catalyst_status": "PASS",
         "danger_flag": false,
-        "confidence": 89,
+        "confidence": 79,
         "themes": [
           "Earnings & Guidance",
           "Analyst Ratings",
@@ -1484,7 +1490,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-04T08:46:58.573257+00:00",
+        "timestamp": "2026-12-04T10:01:06.443498+00:00",
         "news_items": [
           {
             "title": "Elon Musk Eyes 95% Of Tesla Revenue From Optimus And Cybercab \u2014 But A SpaceX Merger Could Cost Investors, Analyst Warns",
@@ -1504,6 +1510,22 @@
             "tags": [
               "earnings",
               "deal"
+            ]
+          },
+          {
+            "title": "TSLA Stock Soaring Over $420 Could Make Tesla, SpaceX Merger Trickier, Warns Ross Gerber: \u2018Just Merge and - Benzinga",
+            "headline": "TSLA Stock Soaring Over $420 Could Make Tesla, SpaceX Merger Trickier, Warns Ross Gerber: \u2018Just Merge and - Benzinga",
+            "time": "Thu, 03 Dec 2026 07:00:38 GMT",
+            "source": "Benzinga",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYkxTN2ZPb1h3bVMxZURlZ3RKMnplUUxlaGM4Sjg2bDBXQkNQWWpLX2tNSVVuY0kzUFAtaDVaVjFNMElPTktjZVBZdXZaNlp0MGpya3VqZzN4aXVwR05jTnpsS2ZSdlo3a1JsX0xtTWlENHZHLWNIN0FoZE1ST2xoTTRab3ZDWW5VLXg0c2d5akF5Z2s3WHpNcnJ4S0tKeWxSTzBHYVhmbVVPaW9hLXd4ZjZ1SEVWTmJSTTlzSFRiUlBrdw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYkxTN2ZPb1h3bVMxZURlZ3RKMnplUUxlaGM4Sjg2bDBXQkNQWWpLX2tNSVVuY0kzUFAtaDVaVjFNMElPTktjZVBZdXZaNlp0MGpya3VqZzN4aXVwR05jTnpsS2ZSdlo3a1JsX0xtTWlENHZHLWNIN0FoZE1ST2xoTTRab3ZDWW5VLXg0c2d5akF5Z2s3WHpNcnJ4S0tKeWxSTzBHYVhmbVVPaW9hLXd4ZjZ1SEVWTmJSTTlzSFRiUlBrdw?oc=5",
+            "ticker": "TSLA",
+            "tickers": [
+              "TSLA"
+            ],
+            "tags": [
+              "live-news",
+              "TSLA"
             ]
           },
           {
@@ -1596,28 +1618,12 @@
             ]
           },
           {
-            "title": "Tesla Upgraded For 'Speeding Toward A Merger' With SpaceX - Investor's Business Daily",
-            "headline": "Tesla Upgraded For 'Speeding Toward A Merger' With SpaceX - Investor's Business Daily",
-            "time": "Mon, 30 Nov 2026 21:04:00 GMT",
+            "title": "Tesla To Release Cybercab In Miami - Investor's Business Daily",
+            "headline": "Tesla To Release Cybercab In Miami - Investor's Business Daily",
+            "time": "Wed, 02 Dec 2026 21:02:00 GMT",
             "source": "Investor's Business Daily",
-            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Tm1OMS1ZX1NwVUwwOTloUHJVZTFKUFVsc05IZjVpc0pMWnFVRzlRcVZvVFhHQ3JCSVpEWXVIQUpFblptMmdOVVhTLUdndVk4dndFckhZOFVzdVNNcXBDdmNZTDhuSUFwcjlFcU4wQXBJdVBKRVc1MmRBYw?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Tm1OMS1ZX1NwVUwwOTloUHJVZTFKUFVsc05IZjVpc0pMWnFVRzlRcVZvVFhHQ3JCSVpEWXVIQUpFblptMmdOVVhTLUdndVk4dndFckhZOFVzdVNNcXBDdmNZTDhuSUFwcjlFcU4wQXBJdVBKRVc1MmRBYw?oc=5",
-            "ticker": "TSLA",
-            "tickers": [
-              "TSLA"
-            ],
-            "tags": [
-              "live-news",
-              "TSLA"
-            ]
-          },
-          {
-            "title": "Tesla stock rises, SpaceX shares slip as merger talks advance - Yahoo Finance",
-            "headline": "Tesla stock rises, SpaceX shares slip as merger talks advance - Yahoo Finance",
-            "time": "Mon, 30 Nov 2026 13:59:50 GMT",
-            "source": "Yahoo Finance",
-            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTWhSZHprT2ZybTU4cTN6MGRkTmsydFRtTTF1X0djMTlPbDNQMEMxQ2drRlZSYWFFQklkR2gtR1dCeTFJSENUNjFydVp2WkVJanMxdGhDVHNEUmw0YllBRUxvYnhzVENpd01kTjRNaDZhMjh1ZDNqaEI3MGdKNG1yR3N3dTdYMVh6TGpCYlhkeFd0VTdnb1Y0R1hiQ0dsUER3X1B2Nk81UzVTZ3o5TGk4cmcxZ19UNnNXQ0l4SzYtWUk3UQ?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTWhSZHprT2ZybTU4cTN6MGRkTmsydFRtTTF1X0djMTlPbDNQMEMxQ2drRlZSYWFFQklkR2gtR1dCeTFJSENUNjFydVp2WkVJanMxdGhDVHNEUmw0YllBRUxvYnhzVENpd01kTjRNaDZhMjh1ZDNqaEI3MGdKNG1yR3N3dTdYMVh6TGpCYlhkeFd0VTdnb1Y0R1hiQ0dsUER3X1B2Nk81UzVTZ3o5TGk4cmcxZ19UNnNXQ0l4SzYtWUk3UQ?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU2hqY2RMNWw0YmNLMnV5R2NkSmhEazR6S2NaSmFoc0FFTzJDci0xZHptcmVFbWdaUzZ3Z29GUGNHWVFjbGJBb2JwT1RSLTNuWEdoUWROUEMwZ05pUU81QXh4MEFKOTY5NkF1WldvY1Q1aFM0VGtISWphWWVEVGRkZENnWGtLV0ktRlE?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU2hqY2RMNWw0YmNLMnV5R2NkSmhEazR6S2NaSmFoc0FFTzJDci0xZHptcmVFbWdaUzZ3Z29GUGNHWVFjbGJBb2JwT1RSLTNuWEdoUWROUEMwZ05pUU81QXh4MEFKOTY5NkF1WldvY1Q1aFM0VGtISWphWWVEVGRkZENnWGtLV0ktRlE?oc=5",
             "ticker": "TSLA",
             "tickers": [
               "TSLA"
@@ -2003,7 +2009,7 @@
           "status": "PASS",
           "badge": "CATALYST: PASS",
           "badge_color": "jade",
-          "metric": "Sentiment: Bullish (Confidence: 89%)",
+          "metric": "Sentiment: Bullish (Confidence: 79%)",
           "verdict": "GEMINI 3.5 AI RADAR: CLEARED",
           "details": "TSLA: HOLD \u2014 Elon Musk Eyes 95% Of Tesla Revenue From Optimus And Cybercab - But A SpaceX Merger Could Cost Investors, Analyst Warns. No trading halts, SEC warnings, or risky share dilution found."
         },
@@ -2286,7 +2292,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796374019.1160157,
+      "cached_at": 1796378467.0213695,
       "cache_age_seconds": 0.0
     },
     "NVDA": {
@@ -2298,7 +2304,7 @@
       "verdict": "BUY",
       "verdict_color": "jade",
       "verdict_action": "ACTIONABLE BUY",
-      "confidence": 68,
+      "confidence": 60,
       "is_approved": true,
       "approved_reason": "Approved by Day Trader Skills: Confirmed ORB trigger, 0.1666 sh (fractional), net profit $+0.25 after $0.51 Tiger NZ fees.",
       "is_held": false,
@@ -2336,7 +2342,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($149.47 + $146.10) / 2 = $147.785, rounded down",
-        "created_at": "2026-12-04T08:46:59Z",
+        "created_at": "2026-12-04T10:01:07Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -2431,152 +2437,115 @@
         ]
       },
       "gemini_news": {
-        "sentiment": "Bearish",
+        "sentiment": "Neutral",
         "verdict": "BUY",
-        "news_verdict": "SELL",
-        "catalyst_status": "WARN",
+        "news_verdict": "HOLD",
+        "catalyst_status": "PASS",
         "danger_flag": false,
-        "confidence": 85,
+        "confidence": 62,
         "themes": [
-          "Earnings & Guidance",
-          "Product & Contracts",
-          "Deals & Insider Moves",
-          "Analyst Ratings"
+          "Product & Contracts"
         ],
-        "summary": "NVDA: BUY \u2014 Unstoppable NVDA Stock? Jensen Huang is Back, and Nvidia Is Eyeing 75% Revenue Growth in FY 2028. No trading halts, SEC warnings, or risky share dilution found.",
+        "summary": "NVDA: BUY \u2014 Nvidia Export Rules Could Lift Dell Stock And Other AI Data Center Picks. No trading halts, SEC warnings, or risky share dilution found.",
         "plain_english": {
           "headline": "NVDA: BUY \u2014 Price broke higher cleanly and SEC risk checks are clear.",
-          "what_happened": "NVDA is at $150.57 (down 0.76% today). Today's main news: Unstoppable NVDA Stock? Jensen Huang is Back, and Nvidia Is Eyeing 75% Revenue Growth in FY 2028. Also: SpaceX's Week Brings An Nvidia Orbital Computer And Tesla Merger Talks - But RKLB, FLY And ASTS Leave It In The Dust. No trading halts, SEC warnings, or risky share dilution found.",
+          "what_happened": "NVDA is at $150.57 (down 0.76% today). Today's main news: Nvidia Export Rules Could Lift Dell Stock And Other AI Data Center Picks. Also: European shares slip as AI doubts and Nvidia grilling snap six-day streak. No trading halts, SEC warnings, or risky share dilution found.",
           "risk_explained": "Midpoint stop at $147.78 caps your loss inside the $1.50 limit, and positions auto-close before 09:55 AM NZDT with zero overnight risk.",
           "target_explained": "Profit target at $154.59 leaves net profit after paying Tiger NZ fees.",
           "action_plan": "Action: BUY NVDA @ $150.05 (Stop $147.78, 2R Target $154.59, Est. Net $+0.25)."
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-04T08:46:59.811885+00:00",
+        "timestamp": "2026-12-04T10:01:07.853480+00:00",
         "news_items": [
           {
-            "title": "Unstoppable NVDA Stock? Jensen Huang is Back, and Nvidia Is Eyeing 75% Revenue Growth in FY 2028. - Barchart.com",
-            "headline": "Unstoppable NVDA Stock? Jensen Huang is Back, and Nvidia Is Eyeing 75% Revenue Growth in FY 2028. - Barchart.com",
-            "time": "Fri, 27 Nov 2026 20:30:03 GMT",
-            "source": "Barchart.com",
-            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQS1oUmpYRnQzOTJyUjlBZWgzN3QtdTZWd1RzVV9qVEd0YjFiSE4zQkszVUdmOEJaZlE1c1NUOXg1dU9nZExlYjRJajBCZ0JuM0FjTnRPZFMxTzFMNkhNQnp6c2xwSUVyZHNBNEt0U0psb0FtMks4SnUyVlVkSTNqUlpPb3RYMmtkcWtrZk9WbUFKRUZ1YUg4MC1ZRGVoSkxPRUxMWXNXbkg1ejFUYUpyTFcybmxYR1JWUENneWR2WVhjdFJ4T0dENmlYOG14OS1BdFdr?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQS1oUmpYRnQzOTJyUjlBZWgzN3QtdTZWd1RzVV9qVEd0YjFiSE4zQkszVUdmOEJaZlE1c1NUOXg1dU9nZExlYjRJajBCZ0JuM0FjTnRPZFMxTzFMNkhNQnp6c2xwSUVyZHNBNEt0U0psb0FtMks4SnUyVlVkSTNqUlpPb3RYMmtkcWtrZk9WbUFKRUZ1YUg4MC1ZRGVoSkxPRUxMWXNXbkg1ejFUYUpyTFcybmxYR1JWUENneWR2WVhjdFJ4T0dENmlYOG14OS1BdFdr?oc=5",
-            "ticker": "NVDA",
-            "tickers": [
-              "NVDA"
-            ],
-            "tags": [
-              "live-news",
-              "NVDA"
-            ]
-          },
-          {
-            "title": "SpaceX\u2019s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks \u2014 But RKLB, FLY And ASTS Leave It In The Dust",
-            "headline": "SpaceX\u2019s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks \u2014 But RKLB, FLY And ASTS Leave It In The Dust",
-            "summary": "Rocket Lab has 16 Neutron flights booked before its debut. Deutsche Bank sees a launch opportunity for RKLB and FLY as SpaceX shifts to Starship.",
-            "time": "2026-12-04T05:23:20+00:00",
+            "title": "Nvidia Export Rules Could Lift Dell Stock And Other AI Data Center Picks",
+            "headline": "Nvidia Export Rules Could Lift Dell Stock And Other AI Data Center Picks",
+            "summary": "AI data centers are suddenly in the political spotlight, with US and Singapore regulators probing alleged Nvidia chip smuggling and tightening export rules that could reshape where computing power gets built. That kind of disruption can punish some stocks while opening doors for others. This piece looks at three companies exposed to the same headlines as Nvidia and explains why their AI infrastructure stories might deserve a closer look today. The stocks covered below are just a small sample,...",
+            "time": "2026-12-04T09:13:42+00:00",
             "source": "Yahoo Finance",
             "kind": "headline",
             "items": [],
             "important": false,
-            "url": "https://stocktwits.com/news-articles/markets/equity/spacex-week-nvidia-orbital-computer-tesla-merger-talks-rklb-fly-asts-leave-it-in-dust/cN54ZeMR9re?.tsrc=rss",
-            "link": "https://stocktwits.com/news-articles/markets/equity/spacex-week-nvidia-orbital-computer-tesla-merger-talks-rklb-fly-asts-leave-it-in-dust/cN54ZeMR9re?.tsrc=rss",
+            "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-export-rules-could-lift-091342724.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-export-rules-could-lift-091342724.html?.tsrc=rss",
             "ticker": "NVDA",
             "tickers": [
               "NVDA"
             ],
             "tags": [
-              "deal"
+              "live-news",
+              "NVDA"
             ]
           },
           {
-            "title": "NVIDIA Partnership Could Be A Game Changer For Corsair Stock (CRSR)",
-            "headline": "NVIDIA Partnership Could Be A Game Changer For Corsair Stock (CRSR)",
-            "summary": "Corsair Gaming announced that its CORSAIR PRO FlexGrid VisionStream 4U server platform has been validated within NVIDIA's RTX PRO ecosystem for enterprise extended reality and on premises AI deployments, supporting multi user XR streaming without cloud reliance and scaling from tens to thousands of concurrent users. The collaboration positions Corsair Gaming directly in enterprise XR and AI infrastructure, linking its hardware to NVIDIA validated architectures, pre tested GPU virtualization...",
-            "time": "2026-12-04T05:14:22+00:00",
+            "title": "European shares slip as AI doubts and Nvidia grilling snap six-day streak",
+            "headline": "European shares slip as AI doubts and Nvidia grilling snap six-day streak",
+            "summary": "Investing.com - European equities retreated on Friday, poised to snap a six-session winning streak as fresh cracks in the artificial intelligence narrative battered semiconductor stocks and caution gripped trading floors ahead of a U.S. jobs report that could fuel wagers for steeper interest rate hikes.",
+            "time": "2026-12-04T08:40:44+00:00",
             "source": "Yahoo Finance",
             "kind": "headline",
             "items": [],
             "important": false,
-            "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-partnership-could-game-changer-051422129.html?.tsrc=rss",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-partnership-could-game-changer-051422129.html?.tsrc=rss",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-slip-ai-doubts-084044560.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/european-shares-slip-ai-doubts-084044560.html?.tsrc=rss",
             "ticker": "NVDA",
             "tickers": [
               "NVDA"
             ],
             "tags": [
-              "live-news",
-              "NVDA"
+              "macro"
             ]
           },
           {
-            "title": "Will Nvidia Stock Go Back Up? Here's the Math on a Return to $243. - Nasdaq",
-            "headline": "Will Nvidia Stock Go Back Up? Here's the Math on a Return to $243. - Nasdaq",
-            "time": "Wed, 02 Dec 2026 17:42:00 GMT",
-            "source": "Nasdaq",
-            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb0tQYnd1dzdFSzJNQ2ZFVU13czNvWTRqcTlXdU9ITmtZaUNvMDcxUHBPRDBpeEJ1MmdYMkdXbjRTSUwta3JkYXBYR0g0ZXBhQm9oa2taSmdHSWROcU5DOE9JakoydmFpUkFNZjhLOEZ1a09PMnpUVUlIeDJ0VnlBZEZSVmFHdw?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb0tQYnd1dzdFSzJNQ2ZFVU13czNvWTRqcTlXdU9ITmtZaUNvMDcxUHBPRDBpeEJ1MmdYMkdXbjRTSUwta3JkYXBYR0g0ZXBhQm9oa2taSmdHSWROcU5DOE9JakoydmFpUkFNZjhLOEZ1a09PMnpUVUlIeDJ0VnlBZEZSVmFHdw?oc=5",
-            "ticker": "NVDA",
-            "tickers": [
-              "NVDA"
-            ],
-            "tags": [
-              "live-news",
-              "NVDA"
-            ]
-          },
-          {
-            "title": "NVDA Stock Tumbles Overnight: Morningstar Says Nvidia\u2019s November Selloff Sent Shockwaves Through ETFs",
-            "headline": "NVDA Stock Tumbles Overnight: Morningstar Says Nvidia\u2019s November Selloff Sent Shockwaves Through ETFs",
-            "summary": "Nvidia\u2019s November selloff rattled global equity ETFs, while investors favored large-cap and low-volatility funds.",
-            "time": "2026-12-04T07:20:03+00:00",
+            "title": "Is Nvidia Still a Millionaire-Maker Stock?",
+            "headline": "Is Nvidia Still a Millionaire-Maker Stock?",
+            "summary": "The stock trades at about 9 times next year's earnings after a 36% drop, but it might be asking too much for this $3.7 trillion company to turn a small investment into $1 million.",
+            "time": "2026-12-04T09:25:02+00:00",
             "source": "Yahoo Finance",
             "kind": "headline",
             "items": [],
             "important": false,
-            "url": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-tumbles-overnight-morningstar-says-nvidia-november-selloff-sent-shockwaves-through-et-fs/cN548Q9R9rK?.tsrc=rss",
-            "link": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-tumbles-overnight-morningstar-says-nvidia-november-selloff-sent-shockwaves-through-et-fs/cN548Q9R9rK?.tsrc=rss",
+            "url": "https://www.fool.com/investing/2026/12/04/is-nvidia-still-a-millionaire-maker-stock/?.tsrc=rss",
+            "link": "https://www.fool.com/investing/2026/12/04/is-nvidia-still-a-millionaire-maker-stock/?.tsrc=rss",
             "ticker": "NVDA",
             "tickers": [
               "NVDA"
             ],
             "tags": [
-              "live-news",
-              "NVDA"
+              "earnings"
             ]
           },
           {
-            "title": "Passport Portfolio: Wall Street Weathers Nvidia Fallout This Week As Korean Stocks Lead Asian Peers Amid AI Frenzy",
-            "headline": "Passport Portfolio: Wall Street Weathers Nvidia Fallout This Week As Korean Stocks Lead Asian Peers Amid AI Frenzy",
-            "summary": "All three U.S. benchmark indexes are on track to close the week in green, with the Invesco QQQ Trust in the lead.",
-            "time": "2026-12-04T06:54:01+00:00",
+            "title": "Jensen Huang\u2019s Grilling By Congress, AI Encryption Warning And Salesforce Results Kept Investors Busy",
+            "headline": "Jensen Huang\u2019s Grilling By Congress, AI Encryption Warning And Salesforce Results Kept Investors Busy",
+            "summary": "Huang told lawmakers that it\u2019s hard for Nvidia to determine with accuracy where its AI chips end up due to the long customer chain, although he vowed to tighten controls.",
+            "time": "2026-12-04T09:42:08+00:00",
             "source": "Yahoo Finance",
             "kind": "headline",
             "items": [],
             "important": false,
-            "url": "https://stocktwits.com/news-articles/markets/equity/spy-qqq-dia-asian-markets-south-korea-leads-ai-frenzy/cN54nVtR9r0?.tsrc=rss",
-            "link": "https://stocktwits.com/news-articles/markets/equity/spy-qqq-dia-asian-markets-south-korea-leads-ai-frenzy/cN54nVtR9r0?.tsrc=rss",
+            "url": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-s-grilling-by-congress-ai-encryption-warning-and-salesforce-results-kept-investors-busy/cN54r5LR9rn?.tsrc=rss",
+            "link": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-s-grilling-by-congress-ai-encryption-warning-and-salesforce-results-kept-investors-busy/cN54r5LR9rn?.tsrc=rss",
             "ticker": "NVDA",
             "tickers": [
               "NVDA"
             ],
             "tags": [
-              "live-news",
-              "NVDA"
+              "earnings"
             ]
           },
           {
-            "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
-            "headline": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
-            "summary": "OpenAI has reportedly struggled to increase its revenue in part due to the lackluster debut of its latest model, GPT-6.2, The Wall Street Journal reported.",
-            "time": "2026-12-04T06:10:13+00:00",
+            "title": "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall",
+            "headline": "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall",
+            "summary": "OpenAI revenue reportedly is stalling, below the AI startup's internal targets, reviving concerns about artificial intelligence demand.",
+            "time": "2026-12-04T09:29:24+00:00",
             "source": "Yahoo Finance",
             "kind": "headline",
             "items": [],
             "important": false,
-            "url": "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW?.tsrc=rss",
-            "link": "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW?.tsrc=rss",
+            "url": "https://finance.yahoo.com/m/efed5da5-0a61-3c28-b0f3-42ca1bd67437/openai-revenue-report-revives.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/m/efed5da5-0a61-3c28-b0f3-42ca1bd67437/openai-revenue-report-revives.html?.tsrc=rss",
             "ticker": "NVDA",
             "tickers": [
               "NVDA"
@@ -2587,12 +2556,16 @@
             ]
           },
           {
-            "title": "Nvidia stock falls ahead of Jensen Huang's testimony before Congress - Yahoo Finance",
-            "headline": "Nvidia stock falls ahead of Jensen Huang's testimony before Congress - Yahoo Finance",
-            "time": "Thu, 03 Dec 2026 14:35:42 GMT",
+            "title": "Rockwell Automation (ROK) Unveils Fully Offline AI For Factories With A New Partnership",
+            "headline": "Rockwell Automation (ROK) Unveils Fully Offline AI For Factories With A New Partnership",
+            "summary": "Rockwell Automation (NYSE:ROK) and NVIDIA announced a partnership to deliver fully offline AI solutions for industrial automation, highlighted at NVIDIA GTC 2026. The new systems run AI models on local NVIDIA hardware inside factories, removing reliance on external cloud connections for real time control. Rockwell is pitching the on site approach as a way for manufacturers to keep proprietary production data and process IP within their own facilities. The move into secure offline industrial...",
+            "time": "2026-12-04T08:15:35+00:00",
             "source": "Yahoo Finance",
-            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMkhYN1p4ZEVZM1dySWE4LTMxMV9LcC1HTVlHRTg4LUVtOEZpR0VNLVR0OGVmVHh2SFNpbFJHcnh2NzJJeW04LTVKOElIdWZwd3VEYzFRYzJaYkNrWkN6SUtpbkxWc2V1cktkNlp5T1RIbGpUdnkybkJRNF8zd2ZMNHBkQ2RtZzBxazRUWnFKc0dCcTdaVkM0ckNocUg4NFh5QkZkRkllRkFPZXNmbzlmYlRwUXJKSFE1dXpubGhLeXB4UQ?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMkhYN1p4ZEVZM1dySWE4LTMxMV9LcC1HTVlHRTg4LUVtOEZpR0VNLVR0OGVmVHh2SFNpbFJHcnh2NzJJeW04LTVKOElIdWZwd3VEYzFRYzJaYkNrWkN6SUtpbkxWc2V1cktkNlp5T1RIbGpUdnkybkJRNF8zd2ZMNHBkQ2RtZzBxazRUWnFKc0dCcTdaVkM0ckNocUg4NFh5QkZkRkllRkFPZXNmbzlmYlRwUXJKSFE1dXpubGhLeXB4UQ?oc=5",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://finance.yahoo.com/technology/ai/articles/rockwell-automation-rok-unveils-fully-081535112.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/technology/ai/articles/rockwell-automation-rok-unveils-fully-081535112.html?.tsrc=rss",
             "ticker": "NVDA",
             "tickers": [
               "NVDA"
@@ -2600,6 +2573,45 @@
             "tags": [
               "live-news",
               "NVDA"
+            ]
+          },
+          {
+            "title": "XRP Lending Was Days From Launch. What Happens to the Token Now?",
+            "headline": "XRP Lending Was Days From Launch. What Happens to the Token Now?",
+            "summary": "The XRP Ledger's built-in lending feature was days from launch before Ripple pulled its support.",
+            "time": "2026-12-04T08:10:02+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://www.fool.com/investing/2026/12/04/xrp-lending-was-days-from-launch-what-happens-to-the-token-now/?.tsrc=rss",
+            "link": "https://www.fool.com/investing/2026/12/04/xrp-lending-was-days-from-launch-what-happens-to-the-token-now/?.tsrc=rss",
+            "ticker": "NVDA",
+            "tickers": [
+              "NVDA"
+            ],
+            "tags": [
+              "live-news",
+              "NVDA"
+            ]
+          },
+          {
+            "title": "Warren Buffett's $377 Billion Warning to Wall Street Looms Larger Than Ever After His Passing",
+            "headline": "Warren Buffett's $377 Billion Warning to Wall Street Looms Larger Than Ever After His Passing",
+            "summary": "The Oracle of Omaha\u2019s actions leading up to his retirement as CEO put a spotlight on stock valuations.",
+            "time": "2026-12-04T09:26:02+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://www.fool.com/investing/2026/12/04/warren-buffett-377-billion-warning-to-wall-street-looms-larger-than-ever-after-his-passing/?.tsrc=rss",
+            "link": "https://www.fool.com/investing/2026/12/04/warren-buffett-377-billion-warning-to-wall-street-looms-larger-than-ever-after-his-passing/?.tsrc=rss",
+            "ticker": "NVDA",
+            "tickers": [
+              "NVDA"
+            ],
+            "tags": [
+              "people"
             ]
           }
         ],
@@ -2865,7 +2877,7 @@
             "gate": "3. Gemini AI Radar",
             "status": "PASS",
             "passed": true,
-            "detail": "Sentiment Bearish (No adverse 8-K filings)"
+            "detail": "Sentiment Neutral (No adverse 8-K filings)"
           },
           {
             "gate": "4. Time Machine Odds",
@@ -2975,11 +2987,11 @@
           "name": "trader-news",
           "title": "SEC 8-K Filings & Catalysts",
           "status": "PASS",
-          "badge": "CATALYST: WARN",
+          "badge": "CATALYST: PASS",
           "badge_color": "jade",
-          "metric": "Sentiment: Bearish (Confidence: 85%)",
+          "metric": "Sentiment: Neutral (Confidence: 62%)",
           "verdict": "GEMINI 3.5 AI RADAR: CLEARED",
-          "details": "NVDA: BUY \u2014 Unstoppable NVDA Stock? Jensen Huang is Back, and Nvidia Is Eyeing 75% Revenue Growth in FY 2028. No trading halts, SEC warnings, or risky share dilution found."
+          "details": "NVDA: BUY \u2014 Nvidia Export Rules Could Lift Dell Stock And Other AI Data Center Picks. No trading halts, SEC warnings, or risky share dilution found."
         },
         {
           "id": "trader-broker",
@@ -3260,7 +3272,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796374020.4123464,
+      "cached_at": 1796378468.4207706,
       "cache_age_seconds": 0.0
     },
     "AAPL": {
@@ -3310,7 +3322,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($349.45 + $345.62) / 2 = $347.535, rounded down",
-        "created_at": "2026-12-04T08:47:00Z",
+        "created_at": "2026-12-04T10:01:08Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -3424,7 +3436,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-04T08:47:01.017589+00:00",
+        "timestamp": "2026-12-04T10:01:09.241662+00:00",
         "news_items": [
           {
             "title": "Apple (AAPL) Stock Could Be 31% Overvalued Following Encryption Push",
@@ -3479,25 +3491,9 @@
             ]
           },
           {
-            "title": "Apple: The Most Expensive Safe Haven In Big Tech - Seeking Alpha",
-            "headline": "Apple: The Most Expensive Safe Haven In Big Tech - Seeking Alpha",
-            "time": "Wed, 02 Dec 2026 13:30:30 GMT",
-            "source": "Seeking Alpha",
-            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT2VIdklnTktWUzRYZXdoZk1hOGx5aktZSGRCMDN5LWVyal9PZWdCZGlSTGFiV2RUQi1VcEhvLTg3eGZmRVJvODNxSVhXSjRUOGpHVkZPck1uUmxNLTRUNHBVODV0UXM0S2luUEZ2RUNnSEZMMllqVVBraS04RHU1bjVocVlzdHMtdWNpRW1lTmM3QQ?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT2VIdklnTktWUzRYZXdoZk1hOGx5aktZSGRCMDN5LWVyal9PZWdCZGlSTGFiV2RUQi1VcEhvLTg3eGZmRVJvODNxSVhXSjRUOGpHVkZPck1uUmxNLTRUNHBVODV0UXM0S2luUEZ2RUNnSEZMMllqVVBraS04RHU1bjVocVlzdHMtdWNpRW1lTmM3QQ?oc=5",
-            "ticker": "AAPL",
-            "tickers": [
-              "AAPL"
-            ],
-            "tags": [
-              "live-news",
-              "AAPL"
-            ]
-          },
-          {
             "title": "Apple Inc. (AAPL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
             "headline": "Apple Inc. (AAPL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "time": "Wed, 02 Dec 2026 07:49:43 GMT",
+            "time": "Wed, 02 Dec 2026 08:52:38 GMT",
             "source": "Yahoo! Finance Canada",
             "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TSWlVaERqVVBsb2hTVzZaa3l2bkpRTGZVT0lzaGo2TDNNRzVKMkttcFRXV2U1T1RDLVBLNktsRmxVcTNtbXpmTGFLUHdsT3VmR1E?oc=5",
             "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TSWlVaERqVVBsb2hTVzZaa3l2bkpRTGZVT0lzaGo2TDNNRzVKMkttcFRXV2U1T1RDLVBLNktsRmxVcTNtbXpmTGFLUHdsT3VmR1E?oc=5",
@@ -3533,6 +3529,22 @@
             "source": "LiteFinance",
             "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQjhTSUdRdzFBRjRyeFFZUS1oRU1VWlpUa3hVYi15dmhad3BudXpNNXVOczUzUV9XN0ZlYkFmc2t0Z2Jna1BoOVBlWVd2Q3lOX1pmRjZ5Y0FRblcySjlYaERjZ21sWl9samhoZUFpUWFTUEZPLURyTjBXMUZuNU9LQ21jQTRtaF8xaVQ4bGRxMmFuRm94ZnV4QkxkSDdzQjlE?oc=5",
             "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQjhTSUdRdzFBRjRyeFFZUS1oRU1VWlpUa3hVYi15dmhad3BudXpNNXVOczUzUV9XN0ZlYkFmc2t0Z2Jna1BoOVBlWVd2Q3lOX1pmRjZ5Y0FRblcySjlYaERjZ21sWl9samhoZUFpUWFTUEZPLURyTjBXMUZuNU9LQ21jQTRtaF8xaVQ4bGRxMmFuRm94ZnV4QkxkSDdzQjlE?oc=5",
+            "ticker": "AAPL",
+            "tickers": [
+              "AAPL"
+            ],
+            "tags": [
+              "live-news",
+              "AAPL"
+            ]
+          },
+          {
+            "title": "If You Invested $100 In Apple Stock 10 Years Ago, You Would Have This Much Today - Benzinga",
+            "headline": "If You Invested $100 In Apple Stock 10 Years Ago, You Would Have This Much Today - Benzinga",
+            "time": "Wed, 02 Dec 2026 15:30:16 GMT",
+            "source": "Benzinga",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQakRoWjYzWXdldmxNVEdEWV9EVUV1RHoybm4xSlRZZFdkaTRRNERjRUdhUGFLYzczNDRQbmpEN3N0Z2I1YlFGTlRHTW5aYzJwamJQdk43S0I0aWtIZUdLbFJ4ejlRdmdyUXhnbXFXcHpGcmhvR1JuVEFXblhmeE05NFI5a2c5RUEtVUtXNnE1NDBST1RUVzZWaTJsREpFTTdEYmFKRFpyb0NWMmtuTkNqOTJyQmRBQQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQakRoWjYzWXdldmxNVEdEWV9EVUV1RHoybm4xSlRZZFdkaTRRNERjRUdhUGFLYzczNDRQbmpEN3N0Z2I1YlFGTlRHTW5aYzJwamJQdk43S0I0aWtIZUdLbFJ4ejlRdmdyUXhnbXFXcHpGcmhvR1JuVEFXblhmeE05NFI5a2c5RUEtVUtXNnE1NDBST1RUVzZWaTJsREpFTTdEYmFKRFpyb0NWMmtuTkNqOTJyQmRBQQ?oc=5",
             "ticker": "AAPL",
             "tickers": [
               "AAPL"
@@ -4216,7 +4228,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796374021.6016333,
+      "cached_at": 1796378469.8015523,
       "cache_age_seconds": 0.0
     },
     "AMD": {
@@ -4266,7 +4278,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($477.99 + $465.02) / 2 = $471.505, rounded down",
-        "created_at": "2026-12-04T08:47:01Z",
+        "created_at": "2026-12-04T10:01:10Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -4382,7 +4394,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-04T08:47:02.208004+00:00",
+        "timestamp": "2026-12-04T10:01:10.617385+00:00",
         "news_items": [
           {
             "title": "AMD Jumps 8% on Waymo Deal. Its Robotaxi Chips Live in a $1.1 Billion Segment",
@@ -4401,38 +4413,6 @@
             ],
             "tags": [
               "deal"
-            ]
-          },
-          {
-            "title": "AMD's Waymo Deal Is Bigger Than It Looks - The Motley Fool",
-            "headline": "AMD's Waymo Deal Is Bigger Than It Looks - The Motley Fool",
-            "time": "Tue, 01 Dec 2026 18:07:12 GMT",
-            "source": "The Motley Fool",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV1BPRndfZnQ5d1dieVgyMS1YX0Y5RVRIUjYzNGl1c1RXSWJqNXdneFFnTFEteXRLNklQeC13LW5vM1gyTG5wd1RvSXJ6YjByUmo2eEVFZkoyTy1WWlVvOWxuU3Q2YnNjUmJXbHlNcE0xeXdfdm9MalZzbFF1V2VKNEs0MmNOSE00Vk11WDh3?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV1BPRndfZnQ5d1dieVgyMS1YX0Y5RVRIUjYzNGl1c1RXSWJqNXdneFFnTFEteXRLNklQeC13LW5vM1gyTG5wd1RvSXJ6YjByUmo2eEVFZkoyTy1WWlVvOWxuU3Q2YnNjUmJXbHlNcE0xeXdfdm9MalZzbFF1V2VKNEs0MmNOSE00Vk11WDh3?oc=5",
-            "ticker": "AMD",
-            "tickers": [
-              "AMD"
-            ],
-            "tags": [
-              "live-news",
-              "AMD"
-            ]
-          },
-          {
-            "title": "AMD stock climbs on Waymo self-driving deal - Yahoo Finance",
-            "headline": "AMD stock climbs on Waymo self-driving deal - Yahoo Finance",
-            "time": "Tue, 01 Dec 2026 16:43:53 GMT",
-            "source": "Yahoo Finance",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTXpJV05zLTE4WUNSQWFfSGpNTHdhN1k1cXhIZnRYM1dXNVBaY0xHTlFSR3lFUlZQZjZFR3pReFUxbWlqOEQ2SW9zVmFCYm5CaWxDNDZKLVlJVW5WM3lNWmxYc2MtUmRiZEFaSjNhMWFDcW1uVkJobXhHZmp1QzR1TE9DUTEtVnZfZ1FfTEJfTHhXcWZGOGZ0YU16X2dTWFFMR2lVR3NR?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTXpJV05zLTE4WUNSQWFfSGpNTHdhN1k1cXhIZnRYM1dXNVBaY0xHTlFSR3lFUlZQZjZFR3pReFUxbWlqOEQ2SW9zVmFCYm5CaWxDNDZKLVlJVW5WM3lNWmxYc2MtUmRiZEFaSjNhMWFDcW1uVkJobXhHZmp1QzR1TE9DUTEtVnZfZ1FfTEJfTHhXcWZGOGZ0YU16X2dTWFFMR2lVR3NR?oc=5",
-            "ticker": "AMD",
-            "tickers": [
-              "AMD"
-            ],
-            "tags": [
-              "live-news",
-              "AMD"
             ]
           },
           {
@@ -4495,35 +4475,80 @@
             ]
           },
           {
-            "title": "Why AMD Stock Is Up Today - The Motley Fool",
-            "headline": "Why AMD Stock Is Up Today - The Motley Fool",
-            "time": "Tue, 01 Dec 2026 18:15:01 GMT",
-            "source": "The Motley Fool",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBlTngtdFdGNWpJU0tRNzFNR0F4TVNSWW5kZ2xZb216aHlDWlhFbHB2UTJHZ0RVb3J1dUM3bVhNOXhZOWF6dHdIUUdXOHhqd2Ruc0NfcFFYeV8xelVZNmR1UWFHZmQtU0dkUnMwZmh6SHpyZTRZSnJr?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBlTngtdFdGNWpJU0tRNzFNR0F4TVNSWW5kZ2xZb216aHlDWlhFbHB2UTJHZ0RVb3J1dUM3bVhNOXhZOWF6dHdIUUdXOHhqd2Ruc0NfcFFYeV8xelVZNmR1UWFHZmQtU0dkUnMwZmh6SHpyZTRZSnJr?oc=5",
+            "title": "Advanced Micro (AMD) Down 6.4% Since Last Earnings Report: Can It Rebound?",
+            "headline": "Advanced Micro (AMD) Down 6.4% Since Last Earnings Report: Can It Rebound?",
+            "summary": "Advanced Micro (AMD) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+            "time": "2026-12-03T15:30:07+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-amd-down-6-153007249.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-amd-down-6-153007249.html?.tsrc=rss",
             "ticker": "AMD",
             "tickers": [
               "AMD"
             ],
             "tags": [
-              "live-news",
-              "AMD"
+              "earnings"
             ]
           },
           {
-            "title": "AMD Stock Is Positioned for a Major Rally in 2027 - 24/7 Wall St.",
-            "headline": "AMD Stock Is Positioned for a Major Rally in 2027 - 24/7 Wall St.",
-            "time": "Mon, 30 Nov 2026 17:04:00 GMT",
-            "source": "24/7 Wall St.",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc1BZRjE4V1lBODV3RnpncGRxcUJydTlMajRZcjRpVVRLbmZwRHJnV0VZZnB5clotOGZOVktVTjJRTDhLOWVJQVQzRVdXUjFJdXhlT0RzWXZqZnlicUJqdi1WWjBGYUFLQWxrWTRTcElBVG4yTi1VWmtfT0xscFdFZWM0ZDFNbHNnVGR0ZkMzNmR5Mk5vZ1BKZw?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc1BZRjE4V1lBODV3RnpncGRxcUJydTlMajRZcjRpVVRLbmZwRHJnV0VZZnB5clotOGZOVktVTjJRTDhLOWVJQVQzRVdXUjFJdXhlT0RzWXZqZnlicUJqdi1WWjBGYUFLQWxrWTRTcElBVG4yTi1VWmtfT0xscFdFZWM0ZDFNbHNnVGR0ZkMzNmR5Mk5vZ1BKZw?oc=5",
+            "title": "Broadcom\u2019s (AVGO) AI Growth Looks Underpriced Ahead of Earnings",
+            "headline": "Broadcom\u2019s (AVGO) AI Growth Looks Underpriced Ahead of Earnings",
+            "summary": "Broadcom (AVGO) stock looks underpriced ahead of Q4 2026 earnings, in my view, as its custom-chip and networking businesses enter a much larger growth phase. The chip and software supplier trades below 17.7x FY2027 earnings as its biggest customers expand their artificial intelligence (AI) plans. In the Q3 2026 earnings call, CEO Hock Tan said, \u201cDemand for our custom AI accelerators and networking continues to be very strong.\u201d I expect next week\u2019s results to reinforce that message, with newer ac",
+            "time": "2026-12-03T21:42:00+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-ai-growth-looks-214200610.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-ai-growth-looks-214200610.html?.tsrc=rss",
             "ticker": "AMD",
             "tickers": [
               "AMD"
             ],
             "tags": [
-              "live-news",
+              "earnings",
+              "people"
+            ]
+          },
+          {
+            "title": "Key takeaways from Nvidia CEO Jensen Huang's day on Capitol Hill",
+            "headline": "Key takeaways from Nvidia CEO Jensen Huang's day on Capitol Hill",
+            "summary": "Following Nvidia (NVDA) CEO Jensen Huang's three-and-a-half-hour Senate Banking Committee hearing, the Yahoo Finance team hits the set to share their main takeaways. The panel includes Yahoo Finance Executive Editor Brian Sozzi, \"The 8:30\" Hosts Julie Hyman, Pras Subramanian, and Jake Conley, and Senior Business Reporter Brooke DiPalma.",
+            "time": "2026-12-03T18:51:11+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://finance.yahoo.com/video/key-takeaways-from-nvidia-ceo-jensen-huangs-day-on-capitol-hill-185111735.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/video/key-takeaways-from-nvidia-ceo-jensen-huangs-day-on-capitol-hill-185111735.html?.tsrc=rss",
+            "ticker": "AMD",
+            "tickers": [
               "AMD"
+            ],
+            "tags": [
+              "people"
+            ]
+          },
+          {
+            "title": "Stock market today: Dow, S&P 500, Nasdaq fall as OpenAI report revives AI fears, with jobs report on deck",
+            "headline": "Stock market today: Dow, S&P 500, Nasdaq fall as OpenAI report revives AI fears, with jobs report on deck",
+            "summary": "Fears over artificial intelligence flared following an OpenAI (OPAI.PVT) report, while investors awaited November jobs data.",
+            "time": "2026-12-04T09:04:32+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html?.tsrc=rss",
+            "ticker": "AMD",
+            "tickers": [
+              "AMD"
+            ],
+            "tags": [
+              "macro"
             ]
           }
         ],
@@ -5186,7 +5211,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796374022.7658985,
+      "cached_at": 1796378471.2097976,
       "cache_age_seconds": 0.0
     },
     "PLTR": {
@@ -5236,7 +5261,7 @@
         "reward_risk": 3.0,
         "flat_by": "15:55",
         "stop_detail": "($183.86 + $180.96) / 2 = $182.41",
-        "created_at": "2026-12-04T08:47:03Z",
+        "created_at": "2026-12-04T10:01:11Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -5352,7 +5377,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-04T08:47:03.394607+00:00",
+        "timestamp": "2026-12-04T10:01:12.060840+00:00",
         "news_items": [
           {
             "title": "Palantir\u2019s Revenue Jumped 96%. Its Bookings Grew 6%. February\u2019s Report Has to Close That Gap",
@@ -5485,16 +5510,16 @@
             ]
           },
           {
-            "title": "Ondas Gains 5% as It Unveils Palantir-Backed AI Battle Planning Platform; Red Cat Climbs 7%, Unusual Machines Rises 6%",
-            "headline": "Ondas Gains 5% as It Unveils Palantir-Backed AI Battle Planning Platform; Red Cat Climbs 7%, Unusual Machines Rises 6%",
-            "summary": "Ondas just wired Palantir's platforms into a battlefield AI planner, yet the stock still sits far below where the year began. Can software finally fix the thin margins that come with selling drones, or is a looming rate decision the bigger threat?",
-            "time": "2026-12-03T17:51:02+00:00",
+            "title": "Cathie Wood Just Sold $7 Million of Palantir Across 2 ARK Funds",
+            "headline": "Cathie Wood Just Sold $7 Million of Palantir Across 2 ARK Funds",
+            "summary": "Key TakeawaysCathie Wood\u2019s ARK Invest sold 39,703 Palantir shares across two ETFs on Thursday, about $7 million at that day\u2019s close. It\u2019s ARK\u2019s third Palantir sale in about 10 days.",
+            "time": "2026-12-04T08:48:01+00:00",
             "source": "Yahoo Finance",
             "kind": "headline",
             "items": [],
             "important": false,
-            "url": "https://247wallst.com/investing/2026/12/03/ondas-gains-5-as-it-unveils-palantir-backed-ai-battle-planning-platform-red-cat-climbs-7-unusual-machines-rises-6/?.tsrc=rss",
-            "link": "https://247wallst.com/investing/2026/12/03/ondas-gains-5-as-it-unveils-palantir-backed-ai-battle-planning-platform-red-cat-climbs-7-unusual-machines-rises-6/?.tsrc=rss",
+            "url": "https://www.tikr.com/blog/cathie-wood-just-sold-7-million-of-palantir-across-2-ark-funds?ref=yahoofinance&tlnk=yf-261204-jgh5pxr7&.tsrc=rss",
+            "link": "https://www.tikr.com/blog/cathie-wood-just-sold-7-million-of-palantir-across-2-ark-funds?ref=yahoofinance&tlnk=yf-261204-jgh5pxr7&.tsrc=rss",
             "ticker": "PLTR",
             "tickers": [
               "PLTR"
@@ -6162,7 +6187,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796374024.119179,
+      "cached_at": 1796378472.6099896,
       "cache_age_seconds": 0.0
     },
     "SOFI": {
@@ -6212,7 +6237,7 @@
         "reward_risk": 3.0,
         "flat_by": "15:55",
         "stop_detail": "($13.52 + $13.32) / 2 = $13.42",
-        "created_at": "2026-12-04T08:47:04Z",
+        "created_at": "2026-12-04T10:01:12Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -6319,14 +6344,14 @@
         "summary": "SOFI: BUY \u2014 SoFi's Selloff Overlooks Its Earnings Power. No trading halts, SEC warnings, or risky share dilution found.",
         "plain_english": {
           "headline": "SOFI: BUY \u2014 Price broke higher cleanly and SEC risk checks are clear.",
-          "what_happened": "SOFI is at $13.48 (down 2.18% today). Today's main news: SoFi's Selloff Overlooks Its Earnings Power. Also: Why SoFi Technologies Fell 51% Even As Profit Rose. No trading halts, SEC warnings, or risky share dilution found.",
+          "what_happened": "SOFI is at $13.48 (down 2.18% today). Today's main news: SoFi's Selloff Overlooks Its Earnings Power. Also: SoFi vs. Block: Which Fintech Stock is the Smarter Buy Right Now?. No trading halts, SEC warnings, or risky share dilution found.",
           "risk_explained": "Midpoint stop at $13.42 caps your loss inside the $1.50 limit, and positions auto-close before 09:55 AM NZDT with zero overnight risk.",
           "target_explained": "Profit target at $13.94 leaves net profit after paying Tiger NZ fees.",
           "action_plan": "Action: BUY SOFI @ $13.55 (Stop $13.42, 3R Target $13.94, Est. Net $+0.11)."
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-04T08:47:04.743882+00:00",
+        "timestamp": "2026-12-04T10:01:13.451814+00:00",
         "news_items": [
           {
             "title": "SoFi's Selloff Overlooks Its Earnings Power - Seeking Alpha",
@@ -6335,38 +6360,6 @@
             "source": "Seeking Alpha",
             "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYWJINkdWdDNoVGFnWEd4NG1vSmtZdEVWRTlpaVpRS1cyakdJOVpKemU0U2xzNnFCZTJnVzhFakNUSUVYMnZqdGQ4STVZZzdac2V5LWg5SUthd2lCYjVRSThBSFRSc25EZnJHRGxRMklHMmNWdHZrVjRaTmxzeDhTU09nUUdTTVZQbC1R?oc=5",
             "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYWJINkdWdDNoVGFnWEd4NG1vSmtZdEVWRTlpaVpRS1cyakdJOVpKemU0U2xzNnFCZTJnVzhFakNUSUVYMnZqdGQ4STVZZzdac2V5LWg5SUthd2lCYjVRSThBSFRSc25EZnJHRGxRMklHMmNWdHZrVjRaTmxzeDhTU09nUUdTTVZQbC1R?oc=5",
-            "ticker": "SOFI",
-            "tickers": [
-              "SOFI"
-            ],
-            "tags": [
-              "live-news",
-              "SOFI"
-            ]
-          },
-          {
-            "title": "Why SoFi Technologies Fell 51% Even As Profit Rose - Yahoo Finance",
-            "headline": "Why SoFi Technologies Fell 51% Even As Profit Rose - Yahoo Finance",
-            "time": "Sat, 28 Nov 2026 17:10:02 GMT",
-            "source": "Yahoo Finance",
-            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTS1DZ2FOZ3ZTZHNxMDUzNzVvd3R3RVhYcDlna1ktb2hxN3BIV0ZZNFJYWEdYSTMycDZ0V2ZjY1BGX3Q1Ui0yeENxQWVDZ2dpdTRadE1TdUlKMnYxR3hWeW02ajZ2eGptSXh5R2Fkb1RMdnJ2ckZDSXI5bnBGdmRtQm13NFZqNEVEX3RleU5PN3kzRzk1cW5GMXln?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTS1DZ2FOZ3ZTZHNxMDUzNzVvd3R3RVhYcDlna1ktb2hxN3BIV0ZZNFJYWEdYSTMycDZ0V2ZjY1BGX3Q1Ui0yeENxQWVDZ2dpdTRadE1TdUlKMnYxR3hWeW02ajZ2eGptSXh5R2Fkb1RMdnJ2ckZDSXI5bnBGdmRtQm13NFZqNEVEX3RleU5PN3kzRzk1cW5GMXln?oc=5",
-            "ticker": "SOFI",
-            "tickers": [
-              "SOFI"
-            ],
-            "tags": [
-              "live-news",
-              "SOFI"
-            ]
-          },
-          {
-            "title": "SOFI 261204 14.50P (SOFI261204P14500) Stock Options Chain | Quotes & News - Moomoo",
-            "headline": "SOFI 261204 14.50P (SOFI261204P14500) Stock Options Chain | Quotes & News - Moomoo",
-            "time": "Thu, 03 Dec 2026 20:56:00 GMT",
-            "source": "Moomoo",
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoUldnZlVJM0psWHc3LWdfekNQUjE3dEcxSEpqS09XUWZUNnRpNUtkT1hMbnpBaG5McURsUWF0TkY2R0RuOXFMQmc4TnpJZ0gwSEJvU200YWhDb1A3VGlj?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoUldnZlVJM0psWHc3LWdfekNQUjE3dEcxSEpqS09XUWZUNnRpNUtkT1hMbnpBaG5McURsUWF0TkY2R0RuOXFMQmc4TnpJZ0gwSEJvU200YWhDb1A3VGlj?oc=5",
             "ticker": "SOFI",
             "tickers": [
               "SOFI"
@@ -6397,12 +6390,12 @@
             ]
           },
           {
-            "title": "SOFI TECHNOLOGIES INC (SOFI) Stock Chart - ChartMill",
-            "headline": "SOFI TECHNOLOGIES INC (SOFI) Stock Chart - ChartMill",
-            "time": "Mon, 30 Nov 2026 22:52:47 GMT",
-            "source": "ChartMill",
-            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13MlFMQmtSODFXOWtBcGI5RDllTkF5U1E2X1QtMl8wV2VxalA0WUlMS01RTS1GOEJHMVloU24tcXl0VkF5d1UwelN5SW5aNmt6MkpRS1hRQnp4SmpJVEdMSU9uN0Y?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13MlFMQmtSODFXOWtBcGI5RDllTkF5U1E2X1QtMl8wV2VxalA0WUlMS01RTS1GOEJHMVloU24tcXl0VkF5d1UwelN5SW5aNmt6MkpRS1hRQnp4SmpJVEdMSU9uN0Y?oc=5",
+            "title": "Circle vs. SoFi: Which Fintech Stock Is a Better Investment Right Now? - Zacks Investment Research",
+            "headline": "Circle vs. SoFi: Which Fintech Stock Is a Better Investment Right Now? - Zacks Investment Research",
+            "time": "Mon, 30 Nov 2026 18:11:45 GMT",
+            "source": "Zacks Investment Research",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ0lnUVJLMUVNUFpUaXIwemNIWWZKOXVpcUh3T0l4b3J6RmVPQUptcWtvNjJOSjhxUHRQd3dsMTgtWnpVVGM1dUltY09MR0dLUVl2amVOZ0NCNUpfa240cXJPUklIeG5hcVJ5NkQxZ2JxSUpac2N4cDJEVU5ESWF4SnpnLV81b0QzRldPOGtUbDJEYnpNLS12MjlrTmN4WHlBSGxQYnlBVHQ4dllm?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ0lnUVJLMUVNUFpUaXIwemNIWWZKOXVpcUh3T0l4b3J6RmVPQUptcWtvNjJOSjhxUHRQd3dsMTgtWnpVVGM1dUltY09MR0dLUVl2amVOZ0NCNUpfa240cXJPUklIeG5hcVJ5NkQxZ2JxSUpac2N4cDJEVU5ESWF4SnpnLV81b0QzRldPOGtUbDJEYnpNLS12MjlrTmN4WHlBSGxQYnlBVHQ4dllm?oc=5",
             "ticker": "SOFI",
             "tickers": [
               "SOFI"
@@ -6455,6 +6448,41 @@
             "important": false,
             "url": "https://www.fool.com/investing/2026/12/03/could-investing-usd10-000-in-sofi-make-you-a-millionaire/?.tsrc=rss",
             "link": "https://www.fool.com/investing/2026/12/03/could-investing-usd10-000-in-sofi-make-you-a-millionaire/?.tsrc=rss",
+            "ticker": "SOFI",
+            "tickers": [
+              "SOFI"
+            ],
+            "tags": [
+              "live-news",
+              "SOFI"
+            ]
+          },
+          {
+            "title": "Prediction: SoFi Could Have a New Growth Engine by 2027",
+            "headline": "Prediction: SoFi Could Have a New Growth Engine by 2027",
+            "summary": "SoFi built eight businesses that each top $100 million in revenue, yet the stock keeps sliding. Management's new 2027 guidance hints at a reversal, but the plan depends on a few risky bets and one worrying credit number.",
+            "time": "2026-12-03T12:47:24+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://247wallst.com/investing/2026/12/03/prediction-sofi-could-have-a-new-growth-engine-by-2027/?.tsrc=rss",
+            "link": "https://247wallst.com/investing/2026/12/03/prediction-sofi-could-have-a-new-growth-engine-by-2027/?.tsrc=rss",
+            "ticker": "SOFI",
+            "tickers": [
+              "SOFI"
+            ],
+            "tags": [
+              "earnings"
+            ]
+          },
+          {
+            "title": "SoFi Stock Near 52-Week Low: Is the Sell-Off Overdone? - Yahoo Finance",
+            "headline": "SoFi Stock Near 52-Week Low: Is the Sell-Off Overdone? - Yahoo Finance",
+            "time": "Fri, 27 Nov 2026 12:19:00 GMT",
+            "source": "Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcmVoUi01MUJoYWRKQzU5Vy1yNFEzbXJvcHRPenI2aFdkWGJ2QjRQWmRkZXpjRnVvU2F3WDZMXzJIV2RsUTFuNXlERE1KSUM4aHRDbnBVU0FrM3llUW93bmFqTTFLZEhfZ1c3eEdCWlR2SUNGemdaVVVETVlQM0lKSU9WRURtNzdCZ3JrN3Z6cWpKUQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcmVoUi01MUJoYWRKQzU5Vy1yNFEzbXJvcHRPenI2aFdkWGJ2QjRQWmRkZXpjRnVvU2F3WDZMXzJIV2RsUTFuNXlERE1KSUM4aHRDbnBVU0FrM3llUW93bmFqTTFLZEhfZ1c3eEdCWlR2SUNGemdaVVVETVlQM0lKSU9WRURtNzdCZ3JrN3Z6cWpKUQ?oc=5",
             "ticker": "SOFI",
             "tickers": [
               "SOFI"
@@ -7118,7 +7146,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796374025.3081381,
+      "cached_at": 1796378474.0670087,
       "cache_age_seconds": 0.0
     },
     "GME": {
@@ -7168,7 +7196,7 @@
         "reward_risk": 3.0,
         "flat_by": "15:55",
         "stop_detail": "($25.26 + $24.93) / 2 = $25.095, rounded down",
-        "created_at": "2026-12-04T08:47:05Z",
+        "created_at": "2026-12-04T10:01:14Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -7268,22 +7296,39 @@
         "news_verdict": "BUY",
         "catalyst_status": "PASS",
         "danger_flag": false,
-        "confidence": 77,
+        "confidence": 76,
         "themes": [
-          "Legal & Regulatory"
+          "Legal & Regulatory",
+          "Analyst Ratings"
         ],
-        "summary": "GME: BUY \u2014 'Neither Credible nor Attractive': GameStop CEO Ryan Cohen Fires Back at eBay Over the Game Informer Vault Bidding Limit. No trading halts, SEC warnings, or risky share dilution found.",
+        "summary": "GME: BUY \u2014 GME: GameStop proposes $125 per share cash and stock deal for eBay. No trading halts, SEC warnings, or risky share dilution found.",
         "plain_english": {
           "headline": "GME: BUY \u2014 Positive company news backs up today's upward breakout.",
-          "what_happened": "GME is at $25.43 (down 1.01% today). Today's main news: 'Neither Credible nor Attractive': GameStop CEO Ryan Cohen Fires Back at eBay Over the Game Informer Vault Bidding Limit. Also: GME Stock Quote Price and Forecast. No trading halts, SEC warnings, or risky share dilution found.",
+          "what_happened": "GME is at $25.43 (down 1.01% today). Today's main news: GME: GameStop proposes $125 per share cash and stock deal for eBay. Also: 'Neither Credible nor Attractive': GameStop CEO Ryan Cohen Fires Back at eBay Over the Game Informer Vault Bidding Limit. No trading halts, SEC warnings, or risky share dilution found.",
           "risk_explained": "Midpoint stop at $25.09 caps your loss inside the $1.50 limit, and positions auto-close before 09:55 AM NZDT with zero overnight risk.",
           "target_explained": "Profit target at $26.01 leaves net profit after paying Tiger NZ fees.",
           "action_plan": "Action: BUY GME @ $25.32 (Stop $25.09, 3R Target $26.01, Est. Net $+0.17)."
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-04T08:47:05.944292+00:00",
+        "timestamp": "2026-12-04T10:01:14.867415+00:00",
         "news_items": [
+          {
+            "title": "GME: GameStop proposes $125 per share cash and stock deal for eBay - Quantisnow",
+            "headline": "GME: GameStop proposes $125 per share cash and stock deal for eBay - Quantisnow",
+            "time": "Thu, 03 Dec 2026 21:34:20 GMT",
+            "source": "Quantisnow",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWktHY2RTeF9XTml4ZGliV0pxa3NHQy1fTHIwd1VuR25mdXFkYWI1QzdWT2dKLVphYTFwbVpVd0l1VXJDZ1JJUlFDNW5qa3JDY1ZnVTRyNXV2OXJQb05RWlczR0VHM28za3I4NXg2SmpsaGdaR2Q0ZFFuRjd4NDdGV3dab05xMXQtQThNU3Zn?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWktHY2RTeF9XTml4ZGliV0pxa3NHQy1fTHIwd1VuR25mdXFkYWI1QzdWT2dKLVphYTFwbVpVd0l1VXJDZ1JJUlFDNW5qa3JDY1ZnVTRyNXV2OXJQb05RWlczR0VHM28za3I4NXg2SmpsaGdaR2Q0ZFFuRjd4NDdGV3dab05xMXQtQThNU3Zn?oc=5",
+            "ticker": "GME",
+            "tickers": [
+              "GME"
+            ],
+            "tags": [
+              "live-news",
+              "GME"
+            ]
+          },
           {
             "title": "'Neither Credible nor Attractive': GameStop CEO Ryan Cohen Fires Back at eBay Over the Game Informer Vault Bidding Limit",
             "headline": "'Neither Credible nor Attractive': GameStop CEO Ryan Cohen Fires Back at eBay Over the Game Informer Vault Bidding Limit",
@@ -7310,6 +7355,22 @@
             "source": "CNN",
             "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JWDk1Sk1jckU1R2JpbndFZjJoUlJJd0FrSHI1MzFhcE1keGowSG5PX0JCc0R6YWVINHZLRmV1ZG1GNkkwYjFIWWpqNjZmVk0?oc=5",
             "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JWDk1Sk1jckU1R2JpbndFZjJoUlJJd0FrSHI1MzFhcE1keGowSG5PX0JCc0R6YWVINHZLRmV1ZG1GNkkwYjFIWWpqNjZmVk0?oc=5",
+            "ticker": "GME",
+            "tickers": [
+              "GME"
+            ],
+            "tags": [
+              "live-news",
+              "GME"
+            ]
+          },
+          {
+            "title": "GameStop (NYSE:GME) Stock Rating Cut to Sell at Wall Street Zen - MarketBeat",
+            "headline": "GameStop (NYSE:GME) Stock Rating Cut to Sell at Wall Street Zen - MarketBeat",
+            "time": "Sat, 28 Nov 2026 06:14:33 GMT",
+            "source": "MarketBeat",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVl8xNU1PNXlQb1Q5OF9hSktSVXhNd083WlFYUUszS1VyU1p3T0ZJelZDSm1Da19DRGFiaWRoZlpWVWFlcGh4Tk16NkFaOWlkLXN4UWZja0FXUjl1RWVCMHRseElnRkY1YjI5SzN1T2FjRUwyZzhUVEdSQ3hWNlg3dmtfdVhKSUJCMzVqaFJvQ2ktN2k3WExiaURLRUlPMGFhWFhOWDdqaTB3NFROdGZjdmhtYkdRVVBLVFRreW5CUUE?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVl8xNU1PNXlQb1Q5OF9hSktSVXhNd083WlFYUUszS1VyU1p3T0ZJelZDSm1Da19DRGFiaWRoZlpWVWFlcGh4Tk16NkFaOWlkLXN4UWZja0FXUjl1RWVCMHRseElnRkY1YjI5SzN1T2FjRUwyZzhUVEdSQ3hWNlg3dmtfdVhKSUJCMzVqaFJvQ2ktN2k3WExiaURLRUlPMGFhWFhOWDdqaTB3NFROdGZjdmhtYkdRVVBLVFRreW5CUUE?oc=5",
             "ticker": "GME",
             "tickers": [
               "GME"
@@ -7380,44 +7441,12 @@
             ]
           },
           {
-            "title": "GME Jul 2027 35.000 call (GME270716C00035000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "headline": "GME Jul 2027 35.000 call (GME270716C00035000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "time": "Wed, 02 Dec 2026 22:37:08 GMT",
-            "source": "Yahoo! Finance Canada",
-            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91YXZTSTZtNWM4TDNpY0RkRVZtS2FhUDJfOV84ZFdQRTZyS1Z0SHdRcVlqakJrR09kNU1NOS0yVGYtVC1VZ3k4R2ktQ1NUS2pCRk5jcUxfSEdpUE15aHl1V21YYmg?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91YXZTSTZtNWM4TDNpY0RkRVZtS2FhUDJfOV84ZFdQRTZyS1Z0SHdRcVlqakJrR09kNU1NOS0yVGYtVC1VZ3k4R2ktQ1NUS2pCRk5jcUxfSEdpUE15aHl1V21YYmg?oc=5",
-            "ticker": "GME",
-            "tickers": [
-              "GME"
-            ],
-            "tags": [
-              "live-news",
-              "GME"
-            ]
-          },
-          {
-            "title": "GameStop Corporation (GME) Stock Forecasts - Yahoo Finance",
-            "headline": "GameStop Corporation (GME) Stock Forecasts - Yahoo Finance",
-            "time": "Wed, 02 Dec 2026 18:54:43 GMT",
-            "source": "Yahoo Finance",
-            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORWdYVUZIY1U0akhNcGg4eGFCcnhHdjdXWXl1M3NHQzJVOHZDc3lXYmo3Z0NqZHVBeW9lWUI4OEdCVmx4QTNPd1M5dmlpLWVoNUZHQkZoLVdkRXdidHdoNDFLT1g5QncyVjJubUFaTzNoU0RlcGwxTHBETDZSdGh4Zlo2SE9ONXpsdmdqVUZYb3M?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORWdYVUZIY1U0akhNcGg4eGFCcnhHdjdXWXl1M3NHQzJVOHZDc3lXYmo3Z0NqZHVBeW9lWUI4OEdCVmx4QTNPd1M5dmlpLWVoNUZHQkZoLVdkRXdidHdoNDFLT1g5QncyVjJubUFaTzNoU0RlcGwxTHBETDZSdGh4Zlo2SE9ONXpsdmdqVUZYb3M?oc=5",
-            "ticker": "GME",
-            "tickers": [
-              "GME"
-            ],
-            "tags": [
-              "live-news",
-              "GME"
-            ]
-          },
-          {
-            "title": "GME Dec 2026 23.000 call (GME261204C00023000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "headline": "GME Dec 2026 23.000 call (GME261204C00023000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "time": "Wed, 02 Dec 2026 06:50:32 GMT",
-            "source": "Yahoo! Finance Canada",
-            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkeE5Pb1F4M3I5b096UVB4MF9DRDI0T2hIME1zUGZDNmxQTXVXOUNET2Nuc2NTMHg5dHhfU0lMWlZ3QVFoVnhzRzJlY1hNclFOMmVqSE9NYmR6bzhRR2JxdHFtSkI?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkeE5Pb1F4M3I5b096UVB4MF9DRDI0T2hIME1zUGZDNmxQTXVXOUNET2Nuc2NTMHg5dHhfU0lMWlZ3QVFoVnhzRzJlY1hNclFOMmVqSE9NYmR6bzhRR2JxdHFtSkI?oc=5",
+            "title": "Crypto slump could weigh on GameStop's Bitcoin-linked assets (GME:NYSE) - Seeking Alpha",
+            "headline": "Crypto slump could weigh on GameStop's Bitcoin-linked assets (GME:NYSE) - Seeking Alpha",
+            "time": "Thu, 03 Dec 2026 14:44:31 GMT",
+            "source": "Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTGxDeDhkRU5sUzJsUmFYU20xc1FrWU02NHdJc3N4a0d0dmtZM2JETFFaUG5lcWF3b2tibUFMTWFiUEw5ZkowdExEeGVxUGVBWXlDVmxiVGxhTUdOb2lNa1lVSzdMV21aQWl0TVVGbmhXQXdQcTh4bV9UX3g5Q2Rpc0xxQmlLbnplU2JpZ0FoVHpDWWpfNFExMmk1dWdSdw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTGxDeDhkRU5sUzJsUmFYU20xc1FrWU02NHdJc3N4a0d0dmtZM2JETFFaUG5lcWF3b2tibUFMTWFiUEw5ZkowdExEeGVxUGVBWXlDVmxiVGxhTUdOb2lNa1lVSzdMV21aQWl0TVVGbmhXQXdQcTh4bV9UX3g5Q2Rpc0xxQmlLbnplU2JpZ0FoVHpDWWpfNFExMmk1dWdSdw?oc=5",
             "ticker": "GME",
             "tickers": [
               "GME"
@@ -7804,9 +7833,9 @@
           "status": "PASS",
           "badge": "CATALYST: PASS",
           "badge_color": "jade",
-          "metric": "Sentiment: Bullish (Confidence: 77%)",
+          "metric": "Sentiment: Bullish (Confidence: 76%)",
           "verdict": "GEMINI 3.5 AI RADAR: CLEARED",
-          "details": "GME: BUY \u2014 'Neither Credible nor Attractive': GameStop CEO Ryan Cohen Fires Back at eBay Over the Game Informer Vault Bidding Limit. No trading halts, SEC warnings, or risky share dilution found."
+          "details": "GME: BUY \u2014 GME: GameStop proposes $125 per share cash and stock deal for eBay. No trading halts, SEC warnings, or risky share dilution found."
         },
         {
           "id": "trader-broker",
@@ -8087,7 +8116,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796374026.7192373,
+      "cached_at": 1796378475.4932928,
       "cache_age_seconds": 0.0
     },
     "INTC": {
@@ -8137,7 +8166,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($62.39 + $60.95) / 2 = $61.67",
-        "created_at": "2026-12-04T08:47:07Z",
+        "created_at": "2026-12-04T10:01:15Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -8252,7 +8281,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-04T08:47:07.370288+00:00",
+        "timestamp": "2026-12-04T10:01:16.346795+00:00",
         "news_items": [
           {
             "title": "AMD Rises 6%, Intel Advances 4% as Chip Traders Pick Winners; NVIDIA Dips as Jensen Huang Faces Senate Hearing",
@@ -8284,22 +8313,6 @@
             "important": false,
             "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-fall-3-02-113034023.html?.tsrc=rss",
             "link": "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-fall-3-02-113034023.html?.tsrc=rss",
-            "ticker": "INTC",
-            "tickers": [
-              "INTC"
-            ],
-            "tags": [
-              "live-news",
-              "INTC"
-            ]
-          },
-          {
-            "title": "Intel Is Down 58% From Its 52-Week High. Is INTC Stock Destined to Double in 2027? - 24/7 Wall St.",
-            "headline": "Intel Is Down 58% From Its 52-Week High. Is INTC Stock Destined to Double in 2027? - 24/7 Wall St.",
-            "time": "Wed, 02 Dec 2026 16:52:00 GMT",
-            "source": "24/7 Wall St.",
-            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUlpIVms0Y1dNbFdfQ0NSQzZ5c0o4UElHTEhxaXRURW1nZUtLdGRkNHlUU1pWTkVPWGlDbFVucEQyOTZFbF9waHdiVjREb19KN0JBdHdsdzhickozM2VGTzRTY1lTcEphTGZFN21JUDJ0eVBmcS11c2pzc1Fhb1pRaTZ5ckhvam4zdGM4NUFqUTlndU01NzJkWUVGRFRYZjhUYVVrb0VmZThQajJWQWRwRnJsSEFYd1hEdUxrRFpmU3g?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUlpIVms0Y1dNbFdfQ0NSQzZ5c0o4UElHTEhxaXRURW1nZUtLdGRkNHlUU1pWTkVPWGlDbFVucEQyOTZFbF9waHdiVjREb19KN0JBdHdsdzhickozM2VGTzRTY1lTcEphTGZFN21JUDJ0eVBmcS11c2pzc1Fhb1pRaTZ5ckhvam4zdGM4NUFqUTlndU01NzJkWUVGRFRYZjhUYVVrb0VmZThQajJWQWRwRnJsSEFYd1hEdUxrRFpmU3g?oc=5",
             "ticker": "INTC",
             "tickers": [
               "INTC"
@@ -8369,12 +8382,16 @@
             ]
           },
           {
-            "title": "INTC Stock Could Win as Tesla Reportedly Looks to Intel for AI Chip Help - Barchart.com",
-            "headline": "INTC Stock Could Win as Tesla Reportedly Looks to Intel for AI Chip Help - Barchart.com",
-            "time": "Wed, 02 Dec 2026 22:13:51 GMT",
-            "source": "Barchart.com",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUWhkN3RaVnZxUkM2eXRmTEZKQ1dvOGgtaTJaelVmd0l6RDFMbVVJVTVZdFBSTVczWF9NTm11WkZGa285VzZpU2J3bFhTRk9udVZTdjJ5dDVMMUQ0ekdrczBQRzFpSUJvOFJVWnZKVk5UYmx4ZmtHZ2lnLTZ3NVB6N1RFSVBhTkhEa1NzZmFLQjRyZm1NZG80TnZRMEFnNWpnT0tzNjFsVTc4ZE5yZmVDNHhTYkF0QlU?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUWhkN3RaVnZxUkM2eXRmTEZKQ1dvOGgtaTJaelVmd0l6RDFMbVVJVTVZdFBSTVczWF9NTm11WkZGa285VzZpU2J3bFhTRk9udVZTdjJ5dDVMMUQ0ekdrczBQRzFpSUJvOFJVWnZKVk5UYmx4ZmtHZ2lnLTZ3NVB6N1RFSVBhTkhEa1NzZmFLQjRyZm1NZG80TnZRMEFnNWpnT0tzNjFsVTc4ZE5yZmVDNHhTYkF0QlU?oc=5",
+            "title": "3 AI Stocks With Revenue Growth Over 14%",
+            "headline": "3 AI Stocks With Revenue Growth Over 14%",
+            "summary": "Bitcoin recently hit a two year low as worries grow that AI could weaken today\u2019s online security. That same push to rethink digital defenses is pushing investors to look harder at the physical side of AI: robots that sense, move and act in the real world. This article walks through three automation leaders from our screener that are tightly linked to that shift. The three stocks in this article are only a starter set from the robotics and automation idea, and the full screen surfaced 7 more...",
+            "time": "2026-12-04T05:18:40+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-051840083.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-051840083.html?.tsrc=rss",
             "ticker": "INTC",
             "tickers": [
               "INTC"
@@ -8385,19 +8402,42 @@
             ]
           },
           {
-            "title": "18A Yield Worries Drag Intel Shares Lower. How to Play INTC Stock Now. - Barchart.com",
-            "headline": "18A Yield Worries Drag Intel Shares Lower. How to Play INTC Stock Now. - Barchart.com",
-            "time": "Wed, 02 Dec 2026 20:40:03 GMT",
-            "source": "Barchart.com",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORURGUTdVZ0R3U1o2UXFMZmpzUHpVNzU4bEZPWFNXUktCdTBLMjV4VWp4U2RGZFVtQUgtQU03SU5CUDloOHo5Z0RPTUlXZTdsZjNISmFBaDJ5a3RXNFZqSFZMMEZfOV82dlExM3JnVEpweWhIWjNLcEYxT1d2N2VBb0JISlJMWkZucDYzUVRzcGVuWEptUHE4MDFLWlhocU9hZWV3Z1hrVDRfUVZqWk4xYUFB?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORURGUTdVZ0R3U1o2UXFMZmpzUHpVNzU4bEZPWFNXUktCdTBLMjV4VWp4U2RGZFVtQUgtQU03SU5CUDloOHo5Z0RPTUlXZTdsZjNISmFBaDJ5a3RXNFZqSFZMMEZfOV82dlExM3JnVEpweWhIWjNLcEYxT1d2N2VBb0JISlJMWkZucDYzUVRzcGVuWEptUHE4MDFLWlhocU9hZWV3Z1hrVDRfUVZqWk4xYUFB?oc=5",
+            "title": "3 Top Automation Stocks With Up To 82% Earnings Growth",
+            "headline": "3 Top Automation Stocks With Up To 82% Earnings Growth",
+            "summary": "Quantum safe encryption is suddenly urgent. The NSA is calling for a rapid shift away from vulnerable cryptography, and big tech is backing the move. That kind of security overhaul cannot happen without smarter machines and automated systems that can handle complex, physical work. This is where the new wave of robotics leaders comes in. In this article, you will see three standouts from our automation focused stock screen. The three companies below are just a small sample from this theme, and...",
+            "time": "2026-12-03T23:16:08+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://finance.yahoo.com/markets/stocks/articles/3-top-automation-stocks-82-231608832.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/3-top-automation-stocks-82-231608832.html?.tsrc=rss",
             "ticker": "INTC",
             "tickers": [
               "INTC"
             ],
             "tags": [
-              "live-news",
+              "earnings"
+            ]
+          },
+          {
+            "title": "AMD Soars 13% in a Week on Waymo Deal as CFO Sees 2027 Revenue Growing More Than 80%",
+            "headline": "AMD Soars 13% in a Week on Waymo Deal as CFO Sees 2027 Revenue Growing More Than 80%",
+            "summary": "Key TakeawaysAMD shares rose 13% in the past week as chip stocks rebounded and Alphabet\u2019s Waymo chose AMD processors for its robotaxis, a market Intel also chases. CFO Jean Hu expects revenue to grow more than 80% in 2027, close to the 83% analysts already expected.",
+            "time": "2026-12-03T10:19:24+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://www.tikr.com/blog/amd-soars-13-in-a-week-on-waymo-deal-as-cfo-sees-2027-revenue-growing-more-than-80?ref=yahoofinance&tlnk=yf-261203-x9gvcvjq&.tsrc=rss",
+            "link": "https://www.tikr.com/blog/amd-soars-13-in-a-week-on-waymo-deal-as-cfo-sees-2027-revenue-growing-more-than-80?ref=yahoofinance&tlnk=yf-261203-x9gvcvjq&.tsrc=rss",
+            "ticker": "INTC",
+            "tickers": [
               "INTC"
+            ],
+            "tags": [
+              "deal",
+              "people"
             ]
           }
         ],
@@ -9058,7 +9098,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796374027.9927144,
+      "cached_at": 1796378476.8983376,
       "cache_age_seconds": 0.0
     },
     "ACN": {
@@ -9108,7 +9148,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($234.59 + $230.45) / 2 = $232.52",
-        "created_at": "2026-12-04T08:47:08Z",
+        "created_at": "2026-12-04T10:01:17Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -9224,7 +9264,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-04T08:47:08.636030+00:00",
+        "timestamp": "2026-12-04T10:01:17.741991+00:00",
         "news_items": [
           {
             "title": "ACN Stock Quote Price and Forecast - CNN",
@@ -9243,44 +9283,12 @@
             ]
           },
           {
-            "title": "Accenture gets price target lift at Citi on hopes of continued momentum (ACN:NYSE) - Seeking Alpha",
-            "headline": "Accenture gets price target lift at Citi on hopes of continued momentum (ACN:NYSE) - Seeking Alpha",
-            "time": "Tue, 01 Dec 2026 14:26:45 GMT",
-            "source": "Seeking Alpha",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONWg1QWpFekdlaUdDeEtDXzR3TVdwRjZpZUVXSjVEdnJ0NUkydjIydG9MYk1tM25lVkN2VGFDTGF1S0R2czBycXA4VGQtT25xUk1oQmNfblpkanVuN0ZFMWVlVFpKVDA4UjctaGYybDJVTVAwUm9kZmtRZThaRExtNVdXcGdBTi1lSUlUbXVTaGUyZzVJeW9GLV9tLUpJUHR0RkFuNWNiZEw4WFVmN2c?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONWg1QWpFekdlaUdDeEtDXzR3TVdwRjZpZUVXSjVEdnJ0NUkydjIydG9MYk1tM25lVkN2VGFDTGF1S0R2czBycXA4VGQtT25xUk1oQmNfblpkanVuN0ZFMWVlVFpKVDA4UjctaGYybDJVTVAwUm9kZmtRZThaRExtNVdXcGdBTi1lSUlUbXVTaGUyZzVJeW9GLV9tLUpJUHR0RkFuNWNiZEw4WFVmN2c?oc=5",
-            "ticker": "ACN",
-            "tickers": [
-              "ACN"
-            ],
-            "tags": [
-              "live-news",
-              "ACN"
-            ]
-          },
-          {
             "title": "Accenture (ACN) Stock Forecast and Price Target 2026 $ACN - MarketBeat",
             "headline": "Accenture (ACN) Stock Forecast and Price Target 2026 $ACN - MarketBeat",
             "time": "Tue, 01 Dec 2026 08:00:00 GMT",
             "source": "MarketBeat",
             "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MRFFUVjZzcTdwVTdXU2FyNkpNQWdQNUV0LThoaXc5OWxtc09xUmdadWNXcXR5SnVudUk3bjMzcms0TDBxcFNTR29GZFFrREJabGdYYm1QNVRVZHg1UmdjTWdn?oc=5",
             "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MRFFUVjZzcTdwVTdXU2FyNkpNQWdQNUV0LThoaXc5OWxtc09xUmdadWNXcXR5SnVudUk3bjMzcms0TDBxcFNTR29GZFFrREJabGdYYm1QNVRVZHg1UmdjTWdn?oc=5",
-            "ticker": "ACN",
-            "tickers": [
-              "ACN"
-            ],
-            "tags": [
-              "live-news",
-              "ACN"
-            ]
-          },
-          {
-            "title": "Accenture (NYSE:ACN) Stock Forecast & Analyst Predictions - Simply Wall St",
-            "headline": "Accenture (NYSE:ACN) Stock Forecast & Analyst Predictions - Simply Wall St",
-            "time": "Tue, 01 Dec 2026 08:00:00 GMT",
-            "source": "Simply Wall St",
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jd2RMN1VrOVZ0ekpjbk1BMi1DMWF6OE9sU3NPdFVrQThyZDBfR01zamdZVDJwRUFyWUFCQnNGLV9JWTZGdzJDbjhDa3Y4M1dYY1k4b2UxeVMzbGNxUkFpNUsxV2hVb3ljSjhPc0xrdW53dnIt?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jd2RMN1VrOVZ0ekpjbk1BMi1DMWF6OE9sU3NPdFVrQThyZDBfR01zamdZVDJwRUFyWUFCQnNGLV9JWTZGdzJDbjhDa3Y4M1dYY1k4b2UxeVMzbGNxUkFpNUsxV2hVb3ljSjhPc0xrdW53dnIt?oc=5",
             "ticker": "ACN",
             "tickers": [
               "ACN"
@@ -9353,6 +9361,41 @@
             "source": "Quiver Quantitative",
             "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9hb3B5TWVJeEpScUo1cm1DMW80bHN2MF8wNGJQMHp1YXB3VUNHSEFHVXRDQ0luNHo2TEs0VGRmWkp6cXR3aDRfSFQ2bHA3ckZOUmkzb3MxSW1vMGZsTUpRTVpraDRpTlVUTThkMXFGVnp6VGhzNWRTS29idWY?oc=5",
             "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9hb3B5TWVJeEpScUo1cm1DMW80bHN2MF8wNGJQMHp1YXB3VUNHSEFHVXRDQ0luNHo2TEs0VGRmWkp6cXR3aDRfSFQ2bHA3ckZOUmkzb3MxSW1vMGZsTUpRTVpraDRpTlVUTThkMXFGVnp6VGhzNWRTS29idWY?oc=5",
+            "ticker": "ACN",
+            "tickers": [
+              "ACN"
+            ],
+            "tags": [
+              "live-news",
+              "ACN"
+            ]
+          },
+          {
+            "title": "Accenture\u2019s (ACN) AI Boom Meets Insider Buying: Is Its Dividend Overlooked?",
+            "headline": "Accenture\u2019s (ACN) AI Boom Meets Insider Buying: Is Its Dividend Overlooked?",
+            "summary": "We just published our list of the 10 Dividend Stocks with High Insider Buying, and Accenture plc (NYSE:ACN) ranked 10th on this list. A CNBC report identified dividend stocks as one of the areas that investors are now looking at as the tech sector continues to be volatile and the market rethinks who is in [\u2026]",
+            "time": "2026-12-03T01:12:07+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://finance.yahoo.com/technology/ai/articles/accenture-acn-ai-boom-meets-011207073.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/technology/ai/articles/accenture-acn-ai-boom-meets-011207073.html?.tsrc=rss",
+            "ticker": "ACN",
+            "tickers": [
+              "ACN"
+            ],
+            "tags": [
+              "capital"
+            ]
+          },
+          {
+            "title": "ACN Stock Rises 25.6% in Three Months: Here's What You Should Know - Yahoo Finance",
+            "headline": "ACN Stock Rises 25.6% in Three Months: Here's What You Should Know - Yahoo Finance",
+            "time": "Tue, 01 Dec 2026 13:35:00 GMT",
+            "source": "Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb0V3S2ZGRnlfR1I5X2M4M3JHdzczVnZ3MFZ5eHdOXzVoOTFnbDFSMEEwbHVPUG1lVjFpbTRRdWdIM0RQcFF5Rm1uUzZmUmZSU1E2OUdnX0trWWZ1aS1QTlI5c3htNW10QWdqU1A1ekU5a09VV09LWWk2YmlIdWxDMFgtNzdHZ1I5RGlRQmFn?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb0V3S2ZGRnlfR1I5X2M4M3JHdzczVnZ3MFZ5eHdOXzVoOTFnbDFSMEEwbHVPUG1lVjFpbTRRdWdIM0RQcFF5Rm1uUzZmUmZSU1E2OUdnX0trWWZ1aS1QTlI5c3htNW10QWdqU1A1ekU5a09VV09LWWk2YmlIdWxDMFgtNzdHZ1I5RGlRQmFn?oc=5",
             "ticker": "ACN",
             "tickers": [
               "ACN"
@@ -10017,7 +10060,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796374029.242008,
+      "cached_at": 1796378478.3148646,
       "cache_age_seconds": 0.0
     },
     "ARM": {
@@ -10067,7 +10110,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($179.68 + $174.11) / 2 = $176.895, rounded down",
-        "created_at": "2026-12-04T08:47:09Z",
+        "created_at": "2026-12-04T10:01:18Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -10176,14 +10219,14 @@
         "summary": "ARM: BUY \u2014 ARM's Annualized Contract Value Hits $1.79B: More Growth Ahead?. No trading halts, SEC warnings, or risky share dilution found.",
         "plain_english": {
           "headline": "ARM: BUY \u2014 Positive company news backs up today's upward breakout.",
-          "what_happened": "ARM is at $179.63 (up 3.34% today). Today's main news: ARM's Annualized Contract Value Hits $1.79B: More Growth Ahead?. Also: ARM Stock Quote Price and Forecast. No trading halts, SEC warnings, or risky share dilution found.",
+          "what_happened": "ARM is at $179.63 (up 3.34% today). Today's main news: ARM's Annualized Contract Value Hits $1.79B: More Growth Ahead?. Also: Arm Holdings (NasdaqGS:ARM) Stock Forecast & Analyst Predictions. No trading halts, SEC warnings, or risky share dilution found.",
           "risk_explained": "Midpoint stop at $176.89 caps your loss inside the $1.50 limit, and positions auto-close before 09:55 AM NZDT with zero overnight risk.",
           "target_explained": "Profit target at $185.95 leaves net profit after paying Tiger NZ fees.",
           "action_plan": "Action: BUY ARM @ $179.91 (Stop $176.89, 2R Target $185.95, Est. Net $+0.33)."
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-04T08:47:09.923064+00:00",
+        "timestamp": "2026-12-04T10:01:19.145915+00:00",
         "news_items": [
           {
             "title": "ARM's Annualized Contract Value Hits $1.79B: More Growth Ahead?",
@@ -10206,12 +10249,12 @@
             ]
           },
           {
-            "title": "ARM Stock Quote Price and Forecast - CNN",
-            "headline": "ARM Stock Quote Price and Forecast - CNN",
-            "time": "Wed, 02 Dec 2026 22:59:59 GMT",
-            "source": "CNN",
-            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiM05XWHp1em9fQ3o1ZUlBbENhRUJqOERhbUxkNE1SSzJZVzE0ZDJuMUhMcXNTa0N0RHk5VXJFYlJSUXhZR1pLaVNhZ3E4bmc?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiM05XWHp1em9fQ3o1ZUlBbENhRUJqOERhbUxkNE1SSzJZVzE0ZDJuMUhMcXNTa0N0RHk5VXJFYlJSUXhZR1pLaVNhZ3E4bmc?oc=5",
+            "title": "Arm Holdings (NasdaqGS:ARM) Stock Forecast & Analyst Predictions - Simply Wall St",
+            "headline": "Arm Holdings (NasdaqGS:ARM) Stock Forecast & Analyst Predictions - Simply Wall St",
+            "time": "Tue, 01 Dec 2026 08:00:00 GMT",
+            "source": "Simply Wall St",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2d2bldPYTFWbms3QnlTelRlQmVOV0czd0NHN2ljdzBrbHZIWEplbVV5aDhJM1BGUXBzVlgtQzJNc1puaFRqTmZQT0o3NWlCT1FjUkRsWXRaVlBybTVlbmVyNE1odW1sQWloS09WQkQxbmFpVmF3MXdxNE4zTHBjbndFOA?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2d2bldPYTFWbms3QnlTelRlQmVOV0czd0NHN2ljdzBrbHZIWEplbVV5aDhJM1BGUXBzVlgtQzJNc1puaFRqTmZQT0o3NWlCT1FjUkRsWXRaVlBybTVlbmVyNE1odW1sQWloS09WQkQxbmFpVmF3MXdxNE4zTHBjbndFOA?oc=5",
             "ticker": "ARM",
             "tickers": [
               "ARM"
@@ -10222,12 +10265,12 @@
             ]
           },
           {
-            "title": "Arm Holdings (NasdaqGS:ARM) Stock Forecast & Analyst Predictions - Simply Wall St",
-            "headline": "Arm Holdings (NasdaqGS:ARM) Stock Forecast & Analyst Predictions - Simply Wall St",
-            "time": "Tue, 01 Dec 2026 08:00:00 GMT",
-            "source": "Simply Wall St",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2d2bldPYTFWbms3QnlTelRlQmVOV0czd0NHN2ljdzBrbHZIWEplbVV5aDhJM1BGUXBzVlgtQzJNc1puaFRqTmZQT0o3NWlCT1FjUkRsWXRaVlBybTVlbmVyNE1odW1sQWloS09WQkQxbmFpVmF3MXdxNE4zTHBjbndFOA?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2d2bldPYTFWbms3QnlTelRlQmVOV0czd0NHN2ljdzBrbHZIWEplbVV5aDhJM1BGUXBzVlgtQzJNc1puaFRqTmZQT0o3NWlCT1FjUkRsWXRaVlBybTVlbmVyNE1odW1sQWloS09WQkQxbmFpVmF3MXdxNE4zTHBjbndFOA?oc=5",
+            "title": "Arm Holdings Stock Forecast | Haas Flags AI Demand - Capital.com",
+            "headline": "Arm Holdings Stock Forecast | Haas Flags AI Demand - Capital.com",
+            "time": "Sat, 28 Nov 2026 17:19:28 GMT",
+            "source": "Capital.com",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RbWlmR1NLZnJNcWVrTExqUmxwbHJGOXJsNnRneEJLN0gtV0w5c1VzMjRTeTlhWWlqVU43Rnk4SFltakZkMGg3bm1XNXNZRGZZclFwWHA2NnV0Mk5OU0ZEbTMzMFR3SXFyN0JIUVQyS24?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RbWlmR1NLZnJNcWVrTExqUmxwbHJGOXJsNnRneEJLN0gtV0w5c1VzMjRTeTlhWWlqVU43Rnk4SFltakZkMGg3bm1XNXNZRGZZclFwWHA2NnV0Mk5OU0ZEbTMzMFR3SXFyN0JIUVQyS24?oc=5",
             "ticker": "ARM",
             "tickers": [
               "ARM"
@@ -10297,22 +10340,6 @@
             ]
           },
           {
-            "title": "Arm Holdings plc (ARM) stock price, news, quote and history - Yahoo Finance UK",
-            "headline": "Arm Holdings plc (ARM) stock price, news, quote and history - Yahoo Finance UK",
-            "time": "Tue, 01 Dec 2026 23:13:50 GMT",
-            "source": "Yahoo Finance UK",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50QTdYbUhVNmhLeWhWLVZOOExUYkVReVZYajdPOW9rME1IRlJubUNQRE1vaUJ4VklaRU81RVN0UUhVdWlHc0p6ZDFzUmlLZWM2?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50QTdYbUhVNmhLeWhWLVZOOExUYkVReVZYajdPOW9rME1IRlJubUNQRE1vaUJ4VklaRU81RVN0UUhVdWlHc0p6ZDFzUmlLZWM2?oc=5",
-            "ticker": "ARM",
-            "tickers": [
-              "ARM"
-            ],
-            "tags": [
-              "live-news",
-              "ARM"
-            ]
-          },
-          {
             "title": "Arm Holdings\u2019 New Chip Could Change the Math on Jim Cramer\u2019s Pick",
             "headline": "Arm Holdings\u2019 New Chip Could Change the Math on Jim Cramer\u2019s Pick",
             "summary": "We just published the list of 10 Worst Jim Cramer Stock Picks To Buy Now, and Arm Holdings plc (NASDAQ:ARM) ranked 6th on this list. The S&P 500 fell to 6,910 on November 20, 2026, then rebounded 5.6% the following week to 7,297, its strongest week since April 2025. Through November 27, the benchmark was [\u2026]",
@@ -10323,6 +10350,22 @@
             "important": false,
             "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-chip-could-change-163917713.html?.tsrc=rss",
             "link": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-chip-could-change-163917713.html?.tsrc=rss",
+            "ticker": "ARM",
+            "tickers": [
+              "ARM"
+            ],
+            "tags": [
+              "live-news",
+              "ARM"
+            ]
+          },
+          {
+            "title": "COHR vs. ARM: Which Tech Stock Offers More Upside Now? - Zacks Investment Research",
+            "headline": "COHR vs. ARM: Which Tech Stock Offers More Upside Now? - Zacks Investment Research",
+            "time": "Mon, 30 Nov 2026 16:30:40 GMT",
+            "source": "Zacks Investment Research",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLTJNYkprRGdCYzhfNDRYRjZOZWZVNWMwZ3d5R0ctZ21LOFFUMFVaOE1ZcWNWTnEwcHpfQmlSWGdYVVpNenZrRXI3dUFiZTFkVl9lNjZXclFpMWpQMXg0c2JtVDJBbVlJTFZybURaZDJGZDVXV0xQOVFzXzJ6VDRFMHdraXhvQTBwQzdWVmRRWDJaNlJBcEEw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLTJNYkprRGdCYzhfNDRYRjZOZWZVNWMwZ3d5R0ctZ21LOFFUMFVaOE1ZcWNWTnEwcHpfQmlSWGdYVVpNenZrRXI3dUFiZTFkVl9lNjZXclFpMWpQMXg0c2JtVDJBbVlJTFZybURaZDJGZDVXV0xQOVFzXzJ6VDRFMHdraXhvQTBwQzdWVmRRWDJaNlJBcEEw?oc=5",
             "ticker": "ARM",
             "tickers": [
               "ARM"
@@ -10816,7 +10859,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796374030.2235746,
+      "cached_at": 1796378479.4254398,
       "cache_age_seconds": 0.0
     },
     "SMCI": {
@@ -10866,7 +10909,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($26.46 + $25.93) / 2 = $26.195, rounded down",
-        "created_at": "2026-12-04T08:47:10Z",
+        "created_at": "2026-12-04T10:01:19Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -10981,7 +11024,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-04T08:47:10.885512+00:00",
+        "timestamp": "2026-12-04T10:01:20.325458+00:00",
         "news_items": [
           {
             "title": "Supermicro Just Reported $19.9 Billion in Quarterly Sales. Its Growth Story Is Far From Over",
@@ -11787,7 +11830,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796374031.5337186,
+      "cached_at": 1796378480.904869,
       "cache_age_seconds": 0.0
     },
     "AGI": {
@@ -11837,7 +11880,7 @@
         "reward_risk": 3.0,
         "flat_by": "15:55",
         "stop_detail": "($29.28 + $28.86) / 2 = $29.07",
-        "created_at": "2026-12-04T08:47:11Z",
+        "created_at": "2026-12-04T10:01:21Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -11939,57 +11982,48 @@
         "danger_flag": false,
         "confidence": 76,
         "themes": [],
-        "summary": "AGI: BUY \u2014 Alamos Gold Inc. (AGI.TO) Stock Price, News, Quote & History. No trading halts, SEC warnings, or risky share dilution found.",
+        "summary": "AGI: BUY \u2014 No company-specific breaking news or SEC warnings; decision is driven by price levels and fee math.",
         "plain_english": {
-          "headline": "AGI: BUY \u2014 Positive company news backs up today's upward breakout.",
-          "what_happened": "AGI is at $29.21 (up 3.77% today). Today's main news: Alamos Gold Inc. (AGI.TO) Stock Price, News, Quote & History. Also: AGI270115C00035000 Interactive Stock Chart | AGI Jan 2027 35.000 call Stock. No trading halts, SEC warnings, or risky share dilution found.",
+          "headline": "AGI: BUY \u2014 Price broke higher on strong volume with no risky company news.",
+          "what_happened": "AGI is at $29.21 (up 3.77% today). Only general market opinion articles appeared today with no major AGI announcements. No trading halts, SEC warnings, or risky share dilution found.",
           "risk_explained": "Midpoint stop at $29.07 caps your loss inside the $1.50 limit, and positions auto-close before 09:55 AM NZDT with zero overnight risk.",
           "target_explained": "Profit target at $30.31 leaves net profit after paying Tiger NZ fees.",
           "action_plan": "Action: BUY AGI @ $29.38 (Stop $29.07, 3R Target $30.31, Est. Net $+0.28)."
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-04T08:47:12.258518+00:00",
+        "timestamp": "2026-12-04T10:01:21.764531+00:00",
         "news_items": [
           {
-            "title": "Alamos Gold Inc. (AGI.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "headline": "Alamos Gold Inc. (AGI.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "time": "Thu, 03 Dec 2026 00:08:14 GMT",
-            "source": "Yahoo! Finance Canada",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50VlRSZkd1OXJLd0hxaFBCTHB5NzBEc2MtVnp4RE1WMDJIN05qZkRfRU5PWlpDQXlYNnRKazY4MDNUZ19USVB2R1NZa3hIRkdOOHI5Zw?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50VlRSZkd1OXJLd0hxaFBCTHB5NzBEc2MtVnp4RE1WMDJIN05qZkRfRU5PWlpDQXlYNnRKazY4MDNUZ19USVB2R1NZa3hIRkdOOHI5Zw?oc=5",
-            "ticker": "AGI",
-            "tickers": [
-              "AGI"
-            ],
-            "tags": [
-              "live-news",
-              "AGI"
-            ]
-          },
-          {
-            "title": "AGI270115C00035000 Interactive Stock Chart | AGI Jan 2027 35.000 call Stock - Yahoo Finance",
-            "headline": "AGI270115C00035000 Interactive Stock Chart | AGI Jan 2027 35.000 call Stock - Yahoo Finance",
-            "time": "Wed, 02 Dec 2026 15:20:28 GMT",
+            "title": "How Large Gold Discovery Will Impact Alamos Gold Stock Investors",
+            "headline": "How Large Gold Discovery Will Impact Alamos Gold Stock Investors",
+            "summary": "Alamos Gold reported 2026 drilling results at Island Gold that extended high grade mineralization over three kilometres of strike and to nearly two kilometres depth, with exploration focused on expanding Mineral Reserves and Resources near existing infrastructure. The scale of the Island West extension and deep E1EN intercepts may indicate a larger underground mining footprint that could influence how Alamos Gold sequences ore into the Magino mill and allocates future capital. This article...",
+            "time": "2026-12-02T23:20:21+00:00",
             "source": "Yahoo Finance",
-            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyME1GM3NmY3JHckhuaDRpc0FueE1ZcjV2T3lfaUVkYUE1ZEdlVEEwNVBGNnlyT2Y4NkF6b3Blb085RG9XWTdsR09EbktwVllzdFhFU1B4QjZCYV85TjY2MA?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyME1GM3NmY3JHckhuaDRpc0FueE1ZcjV2T3lfaUVkYUE1ZEdlVEEwNVBGNnlyT2Y4NkF6b3Blb085RG9XWTdsR09EbktwVllzdFhFU1B4QjZCYV85TjY2MA?oc=5",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://finance.yahoo.com/markets/stocks/articles/large-gold-discovery-impact-alamos-232021318.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/large-gold-discovery-impact-alamos-232021318.html?.tsrc=rss",
             "ticker": "AGI",
             "tickers": [
               "AGI"
             ],
             "tags": [
-              "live-news",
-              "AGI"
+              "earnings"
             ]
           },
           {
-            "title": "AGI270319C00015000 Interactive Stock Chart | AGI Mar 2027 15.000 call Stock - Yahoo Finance",
-            "headline": "AGI270319C00015000 Interactive Stock Chart | AGI Mar 2027 15.000 call Stock - Yahoo Finance",
-            "time": "Tue, 01 Dec 2026 19:57:21 GMT",
+            "title": "Alamos Gold: 3 Key Takeaways for Long-Term Investors",
+            "headline": "Alamos Gold: 3 Key Takeaways for Long-Term Investors",
+            "summary": "Execution on shaft commissioning at Island Gold will determine whether the company can sustain record free cash flow while doubling production.",
+            "time": "2026-12-01T22:30:40+00:00",
             "source": "Yahoo Finance",
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aeUNZTzk5Z0gxVWRyei1idnZnQ3NUc2lVM2hRVUNadFVUQzQyZjBlUzRyamZsaWZvQVc1dVBhLVltRWQ2bDJfMjRFNXFrcXNBeDFmZXNCRHJUZFhOOXB3?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aeUNZTzk5Z0gxVWRyei1idnZnQ3NUc2lVM2hRVUNadFVUQzQyZjBlUzRyamZsaWZvQVc1dVBhLVltRWQ2bDJfMjRFNXFrcXNBeDFmZXNCRHJUZFhOOXB3?oc=5",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://www.fool.com/earnings/takeaways/2026/12/01/alamos-gold-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+            "link": "https://www.fool.com/earnings/takeaways/2026/12/01/alamos-gold-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
             "ticker": "AGI",
             "tickers": [
               "AGI"
@@ -12000,83 +12034,22 @@
             ]
           },
           {
-            "title": "AGI261218C00047000 Interactive Stock Chart | AGI Dec 2026 47.000 call Stock - Yahoo Finance",
-            "headline": "AGI261218C00047000 Interactive Stock Chart | AGI Dec 2026 47.000 call Stock - Yahoo Finance",
-            "time": "Tue, 01 Dec 2026 16:47:09 GMT",
+            "title": "Alamos Gold Extends High-Grade Mineralization Across Island Gold Deposit Including Wide Step Out Holes to the West, East, and at Depth Demonstrating the Significant Potential for Near and Long-Term Growth",
+            "headline": "Alamos Gold Extends High-Grade Mineralization Across Island Gold Deposit Including Wide Step Out Holes to the West, East, and at Depth Demonstrating the Significant Potential for Near and Long-Term Growth",
+            "summary": "Ongoing success expected to drive additional growth in total Mineral Reserves and Resources in year-end update for 11th consecutive yearTORONTO, Dec. 01, 2026 (GLOBE NEWSWIRE) -- Alamos Gold Inc. (TSX:AGI; NYSE:AGI) (\u201cAlamos\u201d or the \u201cCompany\u201d) today reported new results from underground and surface exploration drilling at the Island Gold Mine. These results continue to demonstrate the significant near and longer-term expansion potential of the deposit, with high-grade mineralization intersected",
+            "time": "2026-12-01T11:55:00+00:00",
             "source": "Yahoo Finance",
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqdHN6d191cmwtWmcySGFxZGxPVnhLSnM1U3Y5dFpMSDh0cjQ2UXNETXRBQm40UHhVZ2FUY1lzekRIcG5FeFN3WTZDbUNSS3lHa3FpWDN1QTNmX3RYTFhJ?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqdHN6d191cmwtWmcySGFxZGxPVnhLSnM1U3Y5dFpMSDh0cjQ2UXNETXRBQm40UHhVZ2FUY1lzekRIcG5FeFN3WTZDbUNSS3lHa3FpWDN1QTNmX3RYTFhJ?oc=5",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://finance.yahoo.com/markets/commodities/articles/alamos-gold-extends-high-grade-115500740.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/markets/commodities/articles/alamos-gold-extends-high-grade-115500740.html?.tsrc=rss",
             "ticker": "AGI",
             "tickers": [
               "AGI"
             ],
             "tags": [
-              "live-news",
-              "AGI"
-            ]
-          },
-          {
-            "title": "AGI290119P00015000 Interactive Stock Chart | AGI Jan 2029 15.000 put Stock - Yahoo Finance",
-            "headline": "AGI290119P00015000 Interactive Stock Chart | AGI Jan 2029 15.000 put Stock - Yahoo Finance",
-            "time": "Tue, 01 Dec 2026 16:14:09 GMT",
-            "source": "Yahoo Finance",
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zcmotRURGTFlqUHVQSmJobmJYTkpoS0h2bG12czdJT1hSNW5VSV9TU1Q4QVB5QTZVN2ZHbnZRZ3E0cjN5N1FmS0RCWENQR3BrM1lHMlJLaVBEeXRYNGV3?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zcmotRURGTFlqUHVQSmJobmJYTkpoS0h2bG12czdJT1hSNW5VSV9TU1Q4QVB5QTZVN2ZHbnZRZ3E0cjN5N1FmS0RCWENQR3BrM1lHMlJLaVBEeXRYNGV3?oc=5",
-            "ticker": "AGI",
-            "tickers": [
-              "AGI"
-            ],
-            "tags": [
-              "live-news",
-              "AGI"
-            ]
-          },
-          {
-            "title": "AGI270319P00015000 Interactive Stock Chart | AGI Mar 2027 15.000 put Stock - Yahoo Finance",
-            "headline": "AGI270319P00015000 Interactive Stock Chart | AGI Mar 2027 15.000 put Stock - Yahoo Finance",
-            "time": "Tue, 01 Dec 2026 15:31:22 GMT",
-            "source": "Yahoo Finance",
-            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VQ3lLUTVTbDA2UndEZzUtWXlOdEhLNEx2YjM0LU9sejhZTjVJSFVVTjhnc1VkT0U0bWZaTFNRRTVxZzVscE9ialpoMGVnbGVwZTFZOGxjM25vR21hS0FnUg?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VQ3lLUTVTbDA2UndEZzUtWXlOdEhLNEx2YjM0LU9sejhZTjVJSFVVTjhnc1VkT0U0bWZaTFNRRTVxZzVscE9ialpoMGVnbGVwZTFZOGxjM25vR21hS0FnUg?oc=5",
-            "ticker": "AGI",
-            "tickers": [
-              "AGI"
-            ],
-            "tags": [
-              "live-news",
-              "AGI"
-            ]
-          },
-          {
-            "title": "AGI280121C00015000 Interactive Stock Chart | AGI Jan 2028 15.000 call Stock - Yahoo Finance",
-            "headline": "AGI280121C00015000 Interactive Stock Chart | AGI Jan 2028 15.000 call Stock - Yahoo Finance",
-            "time": "Tue, 01 Dec 2026 06:16:07 GMT",
-            "source": "Yahoo Finance",
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NVi1aZkplam9VVXIwMTJxVGpBZjlEVElfZjNMY05IeklnS25YeHJfOE9TZEdzMnFJX2lsMVBIajBHdFhES0F4WWdYMUZoWjE2cWZ2LXR2WDU0SC0xcTJF?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NVi1aZkplam9VVXIwMTJxVGpBZjlEVElfZjNMY05IeklnS25YeHJfOE9TZEdzMnFJX2lsMVBIajBHdFhES0F4WWdYMUZoWjE2cWZ2LXR2WDU0SC0xcTJF?oc=5",
-            "ticker": "AGI",
-            "tickers": [
-              "AGI"
-            ],
-            "tags": [
-              "live-news",
-              "AGI"
-            ]
-          },
-          {
-            "title": "AGI 261218 15.00P (AGI261218P15000) Stock Options Chain | Quotes & News - Moomoo",
-            "headline": "AGI 261218 15.00P (AGI261218P15000) Stock Options Chain | Quotes & News - Moomoo",
-            "time": "Mon, 30 Nov 2026 14:30:00 GMT",
-            "source": "Moomoo",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RUVpqUmc5RHNlOVhucjZGN1J3a1NKNnZaRDJlZzAwUzJJRGNmNjNORG90SlFHNHViaXlWcUxweWoyRWwzRUZ6VVFKWUdzektfWEpvTnlHWFFDYmt1a3c?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RUVpqUmc5RHNlOVhucjZGN1J3a1NKNnZaRDJlZzAwUzJJRGNmNjNORG90SlFHNHViaXlWcUxweWoyRWwzRUZ6VVFKWUdzektfWEpvTnlHWFFDYmt1a3c?oc=5",
-            "ticker": "AGI",
-            "tickers": [
-              "AGI"
-            ],
-            "tags": [
-              "live-news",
-              "AGI"
+              "earnings"
             ]
           }
         ],
@@ -12282,7 +12255,7 @@
           "badge_color": "jade",
           "metric": "Sentiment: Bullish (Confidence: 76%)",
           "verdict": "GEMINI 3.5 AI RADAR: CLEARED",
-          "details": "AGI: BUY \u2014 Alamos Gold Inc. (AGI.TO) Stock Price, News, Quote & History. No trading halts, SEC warnings, or risky share dilution found."
+          "details": "AGI: BUY \u2014 No company-specific breaking news or SEC warnings; decision is driven by price levels and fee math."
         },
         {
           "id": "trader-broker",
@@ -12563,7 +12536,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796374032.685159,
+      "cached_at": 1796378482.1508203,
       "cache_age_seconds": 0.0
     }
   },
@@ -50068,6 +50041,22 @@
         ]
       },
       {
+        "title": "TSLA Stock Soaring Over $420 Could Make Tesla, SpaceX Merger Trickier, Warns Ross Gerber: \u2018Just Merge and - Benzinga",
+        "headline": "TSLA Stock Soaring Over $420 Could Make Tesla, SpaceX Merger Trickier, Warns Ross Gerber: \u2018Just Merge and - Benzinga",
+        "time": "Thu, 03 Dec 2026 07:00:38 GMT",
+        "source": "Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYkxTN2ZPb1h3bVMxZURlZ3RKMnplUUxlaGM4Sjg2bDBXQkNQWWpLX2tNSVVuY0kzUFAtaDVaVjFNMElPTktjZVBZdXZaNlp0MGpya3VqZzN4aXVwR05jTnpsS2ZSdlo3a1JsX0xtTWlENHZHLWNIN0FoZE1ST2xoTTRab3ZDWW5VLXg0c2d5akF5Z2s3WHpNcnJ4S0tKeWxSTzBHYVhmbVVPaW9hLXd4ZjZ1SEVWTmJSTTlzSFRiUlBrdw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYkxTN2ZPb1h3bVMxZURlZ3RKMnplUUxlaGM4Sjg2bDBXQkNQWWpLX2tNSVVuY0kzUFAtaDVaVjFNMElPTktjZVBZdXZaNlp0MGpya3VqZzN4aXVwR05jTnpsS2ZSdlo3a1JsX0xtTWlENHZHLWNIN0FoZE1ST2xoTTRab3ZDWW5VLXg0c2d5akF5Z2s3WHpNcnJ4S0tKeWxSTzBHYVhmbVVPaW9hLXd4ZjZ1SEVWTmJSTTlzSFRiUlBrdw?oc=5",
+        "ticker": "TSLA",
+        "tickers": [
+          "TSLA"
+        ],
+        "tags": [
+          "live-news",
+          "TSLA"
+        ]
+      },
+      {
         "title": "SPCX vs. TSLA: What a Potential $3.5 Trillion SpaceX-Tesla Deal Means for Both Stocks - Barchart.com",
         "headline": "SPCX vs. TSLA: What a Potential $3.5 Trillion SpaceX-Tesla Deal Means for Both Stocks - Barchart.com",
         "time": "Tue, 01 Dec 2026 16:56:26 GMT",
@@ -50157,28 +50146,12 @@
         ]
       },
       {
-        "title": "Tesla Upgraded For 'Speeding Toward A Merger' With SpaceX - Investor's Business Daily",
-        "headline": "Tesla Upgraded For 'Speeding Toward A Merger' With SpaceX - Investor's Business Daily",
-        "time": "Mon, 30 Nov 2026 21:04:00 GMT",
+        "title": "Tesla To Release Cybercab In Miami - Investor's Business Daily",
+        "headline": "Tesla To Release Cybercab In Miami - Investor's Business Daily",
+        "time": "Wed, 02 Dec 2026 21:02:00 GMT",
         "source": "Investor's Business Daily",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Tm1OMS1ZX1NwVUwwOTloUHJVZTFKUFVsc05IZjVpc0pMWnFVRzlRcVZvVFhHQ3JCSVpEWXVIQUpFblptMmdOVVhTLUdndVk4dndFckhZOFVzdVNNcXBDdmNZTDhuSUFwcjlFcU4wQXBJdVBKRVc1MmRBYw?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Tm1OMS1ZX1NwVUwwOTloUHJVZTFKUFVsc05IZjVpc0pMWnFVRzlRcVZvVFhHQ3JCSVpEWXVIQUpFblptMmdOVVhTLUdndVk4dndFckhZOFVzdVNNcXBDdmNZTDhuSUFwcjlFcU4wQXBJdVBKRVc1MmRBYw?oc=5",
-        "ticker": "TSLA",
-        "tickers": [
-          "TSLA"
-        ],
-        "tags": [
-          "live-news",
-          "TSLA"
-        ]
-      },
-      {
-        "title": "Tesla stock rises, SpaceX shares slip as merger talks advance - Yahoo Finance",
-        "headline": "Tesla stock rises, SpaceX shares slip as merger talks advance - Yahoo Finance",
-        "time": "Mon, 30 Nov 2026 13:59:50 GMT",
-        "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTWhSZHprT2ZybTU4cTN6MGRkTmsydFRtTTF1X0djMTlPbDNQMEMxQ2drRlZSYWFFQklkR2gtR1dCeTFJSENUNjFydVp2WkVJanMxdGhDVHNEUmw0YllBRUxvYnhzVENpd01kTjRNaDZhMjh1ZDNqaEI3MGdKNG1yR3N3dTdYMVh6TGpCYlhkeFd0VTdnb1Y0R1hiQ0dsUER3X1B2Nk81UzVTZ3o5TGk4cmcxZ19UNnNXQ0l4SzYtWUk3UQ?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTWhSZHprT2ZybTU4cTN6MGRkTmsydFRtTTF1X0djMTlPbDNQMEMxQ2drRlZSYWFFQklkR2gtR1dCeTFJSENUNjFydVp2WkVJanMxdGhDVHNEUmw0YllBRUxvYnhzVENpd01kTjRNaDZhMjh1ZDNqaEI3MGdKNG1yR3N3dTdYMVh6TGpCYlhkeFd0VTdnb1Y0R1hiQ0dsUER3X1B2Nk81UzVTZ3o5TGk4cmcxZ19UNnNXQ0l4SzYtWUk3UQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU2hqY2RMNWw0YmNLMnV5R2NkSmhEazR6S2NaSmFoc0FFTzJDci0xZHptcmVFbWdaUzZ3Z29GUGNHWVFjbGJBb2JwT1RSLTNuWEdoUWROUEMwZ05pUU81QXh4MEFKOTY5NkF1WldvY1Q1aFM0VGtISWphWWVEVGRkZENnWGtLV0ktRlE?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU2hqY2RMNWw0YmNLMnV5R2NkSmhEazR6S2NaSmFoc0FFTzJDci0xZHptcmVFbWdaUzZ3Z29GUGNHWVFjbGJBb2JwT1RSLTNuWEdoUWROUEMwZ05pUU81QXh4MEFKOTY5NkF1WldvY1Q1aFM0VGtISWphWWVEVGRkZENnWGtLV0ktRlE?oc=5",
         "ticker": "TSLA",
         "tickers": [
           "TSLA"
@@ -50191,127 +50164,93 @@
     ],
     "NVDA": [
       {
-        "title": "Unstoppable NVDA Stock? Jensen Huang is Back, and Nvidia Is Eyeing 75% Revenue Growth in FY 2028. - Barchart.com",
-        "headline": "Unstoppable NVDA Stock? Jensen Huang is Back, and Nvidia Is Eyeing 75% Revenue Growth in FY 2028. - Barchart.com",
-        "time": "Fri, 27 Nov 2026 20:30:03 GMT",
-        "source": "Barchart.com",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQS1oUmpYRnQzOTJyUjlBZWgzN3QtdTZWd1RzVV9qVEd0YjFiSE4zQkszVUdmOEJaZlE1c1NUOXg1dU9nZExlYjRJajBCZ0JuM0FjTnRPZFMxTzFMNkhNQnp6c2xwSUVyZHNBNEt0U0psb0FtMks4SnUyVlVkSTNqUlpPb3RYMmtkcWtrZk9WbUFKRUZ1YUg4MC1ZRGVoSkxPRUxMWXNXbkg1ejFUYUpyTFcybmxYR1JWUENneWR2WVhjdFJ4T0dENmlYOG14OS1BdFdr?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQS1oUmpYRnQzOTJyUjlBZWgzN3QtdTZWd1RzVV9qVEd0YjFiSE4zQkszVUdmOEJaZlE1c1NUOXg1dU9nZExlYjRJajBCZ0JuM0FjTnRPZFMxTzFMNkhNQnp6c2xwSUVyZHNBNEt0U0psb0FtMks4SnUyVlVkSTNqUlpPb3RYMmtkcWtrZk9WbUFKRUZ1YUg4MC1ZRGVoSkxPRUxMWXNXbkg1ejFUYUpyTFcybmxYR1JWUENneWR2WVhjdFJ4T0dENmlYOG14OS1BdFdr?oc=5",
-        "ticker": "NVDA",
-        "tickers": [
-          "NVDA"
-        ],
-        "tags": [
-          "live-news",
-          "NVDA"
-        ]
-      },
-      {
-        "title": "SpaceX\u2019s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks \u2014 But RKLB, FLY And ASTS Leave It In The Dust",
-        "headline": "SpaceX\u2019s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks \u2014 But RKLB, FLY And ASTS Leave It In The Dust",
-        "summary": "Rocket Lab has 16 Neutron flights booked before its debut. Deutsche Bank sees a launch opportunity for RKLB and FLY as SpaceX shifts to Starship.",
-        "time": "2026-12-04T05:23:20+00:00",
+        "title": "Nvidia Export Rules Could Lift Dell Stock And Other AI Data Center Picks",
+        "headline": "Nvidia Export Rules Could Lift Dell Stock And Other AI Data Center Picks",
+        "summary": "AI data centers are suddenly in the political spotlight, with US and Singapore regulators probing alleged Nvidia chip smuggling and tightening export rules that could reshape where computing power gets built. That kind of disruption can punish some stocks while opening doors for others. This piece looks at three companies exposed to the same headlines as Nvidia and explains why their AI infrastructure stories might deserve a closer look today. The stocks covered below are just a small sample,...",
+        "time": "2026-12-04T09:13:42+00:00",
         "source": "Yahoo Finance",
         "kind": "headline",
         "items": [],
         "important": false,
-        "url": "https://stocktwits.com/news-articles/markets/equity/spacex-week-nvidia-orbital-computer-tesla-merger-talks-rklb-fly-asts-leave-it-in-dust/cN54ZeMR9re?.tsrc=rss",
-        "link": "https://stocktwits.com/news-articles/markets/equity/spacex-week-nvidia-orbital-computer-tesla-merger-talks-rklb-fly-asts-leave-it-in-dust/cN54ZeMR9re?.tsrc=rss",
+        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-export-rules-could-lift-091342724.html?.tsrc=rss",
+        "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-export-rules-could-lift-091342724.html?.tsrc=rss",
         "ticker": "NVDA",
         "tickers": [
           "NVDA"
         ],
         "tags": [
-          "deal"
+          "live-news",
+          "NVDA"
         ]
       },
       {
-        "title": "NVIDIA Partnership Could Be A Game Changer For Corsair Stock (CRSR)",
-        "headline": "NVIDIA Partnership Could Be A Game Changer For Corsair Stock (CRSR)",
-        "summary": "Corsair Gaming announced that its CORSAIR PRO FlexGrid VisionStream 4U server platform has been validated within NVIDIA's RTX PRO ecosystem for enterprise extended reality and on premises AI deployments, supporting multi user XR streaming without cloud reliance and scaling from tens to thousands of concurrent users. The collaboration positions Corsair Gaming directly in enterprise XR and AI infrastructure, linking its hardware to NVIDIA validated architectures, pre tested GPU virtualization...",
-        "time": "2026-12-04T05:14:22+00:00",
+        "title": "European shares slip as AI doubts and Nvidia grilling snap six-day streak",
+        "headline": "European shares slip as AI doubts and Nvidia grilling snap six-day streak",
+        "summary": "Investing.com - European equities retreated on Friday, poised to snap a six-session winning streak as fresh cracks in the artificial intelligence narrative battered semiconductor stocks and caution gripped trading floors ahead of a U.S. jobs report that could fuel wagers for steeper interest rate hikes.",
+        "time": "2026-12-04T08:40:44+00:00",
         "source": "Yahoo Finance",
         "kind": "headline",
         "items": [],
         "important": false,
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-partnership-could-game-changer-051422129.html?.tsrc=rss",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-partnership-could-game-changer-051422129.html?.tsrc=rss",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-slip-ai-doubts-084044560.html?.tsrc=rss",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/european-shares-slip-ai-doubts-084044560.html?.tsrc=rss",
         "ticker": "NVDA",
         "tickers": [
           "NVDA"
         ],
         "tags": [
-          "live-news",
-          "NVDA"
+          "macro"
         ]
       },
       {
-        "title": "Will Nvidia Stock Go Back Up? Here's the Math on a Return to $243. - Nasdaq",
-        "headline": "Will Nvidia Stock Go Back Up? Here's the Math on a Return to $243. - Nasdaq",
-        "time": "Wed, 02 Dec 2026 17:42:00 GMT",
-        "source": "Nasdaq",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb0tQYnd1dzdFSzJNQ2ZFVU13czNvWTRqcTlXdU9ITmtZaUNvMDcxUHBPRDBpeEJ1MmdYMkdXbjRTSUwta3JkYXBYR0g0ZXBhQm9oa2taSmdHSWROcU5DOE9JakoydmFpUkFNZjhLOEZ1a09PMnpUVUlIeDJ0VnlBZEZSVmFHdw?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb0tQYnd1dzdFSzJNQ2ZFVU13czNvWTRqcTlXdU9ITmtZaUNvMDcxUHBPRDBpeEJ1MmdYMkdXbjRTSUwta3JkYXBYR0g0ZXBhQm9oa2taSmdHSWROcU5DOE9JakoydmFpUkFNZjhLOEZ1a09PMnpUVUlIeDJ0VnlBZEZSVmFHdw?oc=5",
-        "ticker": "NVDA",
-        "tickers": [
-          "NVDA"
-        ],
-        "tags": [
-          "live-news",
-          "NVDA"
-        ]
-      },
-      {
-        "title": "NVDA Stock Tumbles Overnight: Morningstar Says Nvidia\u2019s November Selloff Sent Shockwaves Through ETFs",
-        "headline": "NVDA Stock Tumbles Overnight: Morningstar Says Nvidia\u2019s November Selloff Sent Shockwaves Through ETFs",
-        "summary": "Nvidia\u2019s November selloff rattled global equity ETFs, while investors favored large-cap and low-volatility funds.",
-        "time": "2026-12-04T07:20:03+00:00",
+        "title": "Is Nvidia Still a Millionaire-Maker Stock?",
+        "headline": "Is Nvidia Still a Millionaire-Maker Stock?",
+        "summary": "The stock trades at about 9 times next year's earnings after a 36% drop, but it might be asking too much for this $3.7 trillion company to turn a small investment into $1 million.",
+        "time": "2026-12-04T09:25:02+00:00",
         "source": "Yahoo Finance",
         "kind": "headline",
         "items": [],
         "important": false,
-        "url": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-tumbles-overnight-morningstar-says-nvidia-november-selloff-sent-shockwaves-through-et-fs/cN548Q9R9rK?.tsrc=rss",
-        "link": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-tumbles-overnight-morningstar-says-nvidia-november-selloff-sent-shockwaves-through-et-fs/cN548Q9R9rK?.tsrc=rss",
+        "url": "https://www.fool.com/investing/2026/12/04/is-nvidia-still-a-millionaire-maker-stock/?.tsrc=rss",
+        "link": "https://www.fool.com/investing/2026/12/04/is-nvidia-still-a-millionaire-maker-stock/?.tsrc=rss",
         "ticker": "NVDA",
         "tickers": [
           "NVDA"
         ],
         "tags": [
-          "live-news",
-          "NVDA"
+          "earnings"
         ]
       },
       {
-        "title": "Passport Portfolio: Wall Street Weathers Nvidia Fallout This Week As Korean Stocks Lead Asian Peers Amid AI Frenzy",
-        "headline": "Passport Portfolio: Wall Street Weathers Nvidia Fallout This Week As Korean Stocks Lead Asian Peers Amid AI Frenzy",
-        "summary": "All three U.S. benchmark indexes are on track to close the week in green, with the Invesco QQQ Trust in the lead.",
-        "time": "2026-12-04T06:54:01+00:00",
+        "title": "Jensen Huang\u2019s Grilling By Congress, AI Encryption Warning And Salesforce Results Kept Investors Busy",
+        "headline": "Jensen Huang\u2019s Grilling By Congress, AI Encryption Warning And Salesforce Results Kept Investors Busy",
+        "summary": "Huang told lawmakers that it\u2019s hard for Nvidia to determine with accuracy where its AI chips end up due to the long customer chain, although he vowed to tighten controls.",
+        "time": "2026-12-04T09:42:08+00:00",
         "source": "Yahoo Finance",
         "kind": "headline",
         "items": [],
         "important": false,
-        "url": "https://stocktwits.com/news-articles/markets/equity/spy-qqq-dia-asian-markets-south-korea-leads-ai-frenzy/cN54nVtR9r0?.tsrc=rss",
-        "link": "https://stocktwits.com/news-articles/markets/equity/spy-qqq-dia-asian-markets-south-korea-leads-ai-frenzy/cN54nVtR9r0?.tsrc=rss",
+        "url": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-s-grilling-by-congress-ai-encryption-warning-and-salesforce-results-kept-investors-busy/cN54r5LR9rn?.tsrc=rss",
+        "link": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-s-grilling-by-congress-ai-encryption-warning-and-salesforce-results-kept-investors-busy/cN54r5LR9rn?.tsrc=rss",
         "ticker": "NVDA",
         "tickers": [
           "NVDA"
         ],
         "tags": [
-          "live-news",
-          "NVDA"
+          "earnings"
         ]
       },
       {
-        "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
-        "headline": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
-        "summary": "OpenAI has reportedly struggled to increase its revenue in part due to the lackluster debut of its latest model, GPT-6.2, The Wall Street Journal reported.",
-        "time": "2026-12-04T06:10:13+00:00",
+        "title": "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall",
+        "headline": "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall",
+        "summary": "OpenAI revenue reportedly is stalling, below the AI startup's internal targets, reviving concerns about artificial intelligence demand.",
+        "time": "2026-12-04T09:29:24+00:00",
         "source": "Yahoo Finance",
         "kind": "headline",
         "items": [],
         "important": false,
-        "url": "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW?.tsrc=rss",
-        "link": "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW?.tsrc=rss",
+        "url": "https://finance.yahoo.com/m/efed5da5-0a61-3c28-b0f3-42ca1bd67437/openai-revenue-report-revives.html?.tsrc=rss",
+        "link": "https://finance.yahoo.com/m/efed5da5-0a61-3c28-b0f3-42ca1bd67437/openai-revenue-report-revives.html?.tsrc=rss",
         "ticker": "NVDA",
         "tickers": [
           "NVDA"
@@ -50322,12 +50261,16 @@
         ]
       },
       {
-        "title": "Nvidia stock falls ahead of Jensen Huang's testimony before Congress - Yahoo Finance",
-        "headline": "Nvidia stock falls ahead of Jensen Huang's testimony before Congress - Yahoo Finance",
-        "time": "Thu, 03 Dec 2026 14:35:42 GMT",
+        "title": "Rockwell Automation (ROK) Unveils Fully Offline AI For Factories With A New Partnership",
+        "headline": "Rockwell Automation (ROK) Unveils Fully Offline AI For Factories With A New Partnership",
+        "summary": "Rockwell Automation (NYSE:ROK) and NVIDIA announced a partnership to deliver fully offline AI solutions for industrial automation, highlighted at NVIDIA GTC 2026. The new systems run AI models on local NVIDIA hardware inside factories, removing reliance on external cloud connections for real time control. Rockwell is pitching the on site approach as a way for manufacturers to keep proprietary production data and process IP within their own facilities. The move into secure offline industrial...",
+        "time": "2026-12-04T08:15:35+00:00",
         "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMkhYN1p4ZEVZM1dySWE4LTMxMV9LcC1HTVlHRTg4LUVtOEZpR0VNLVR0OGVmVHh2SFNpbFJHcnh2NzJJeW04LTVKOElIdWZwd3VEYzFRYzJaYkNrWkN6SUtpbkxWc2V1cktkNlp5T1RIbGpUdnkybkJRNF8zd2ZMNHBkQ2RtZzBxazRUWnFKc0dCcTdaVkM0ckNocUg4NFh5QkZkRkllRkFPZXNmbzlmYlRwUXJKSFE1dXpubGhLeXB4UQ?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMkhYN1p4ZEVZM1dySWE4LTMxMV9LcC1HTVlHRTg4LUVtOEZpR0VNLVR0OGVmVHh2SFNpbFJHcnh2NzJJeW04LTVKOElIdWZwd3VEYzFRYzJaYkNrWkN6SUtpbkxWc2V1cktkNlp5T1RIbGpUdnkybkJRNF8zd2ZMNHBkQ2RtZzBxazRUWnFKc0dCcTdaVkM0ckNocUg4NFh5QkZkRkllRkFPZXNmbzlmYlRwUXJKSFE1dXpubGhLeXB4UQ?oc=5",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://finance.yahoo.com/technology/ai/articles/rockwell-automation-rok-unveils-fully-081535112.html?.tsrc=rss",
+        "link": "https://finance.yahoo.com/technology/ai/articles/rockwell-automation-rok-unveils-fully-081535112.html?.tsrc=rss",
         "ticker": "NVDA",
         "tickers": [
           "NVDA"
@@ -50335,6 +50278,45 @@
         "tags": [
           "live-news",
           "NVDA"
+        ]
+      },
+      {
+        "title": "XRP Lending Was Days From Launch. What Happens to the Token Now?",
+        "headline": "XRP Lending Was Days From Launch. What Happens to the Token Now?",
+        "summary": "The XRP Ledger's built-in lending feature was days from launch before Ripple pulled its support.",
+        "time": "2026-12-04T08:10:02+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://www.fool.com/investing/2026/12/04/xrp-lending-was-days-from-launch-what-happens-to-the-token-now/?.tsrc=rss",
+        "link": "https://www.fool.com/investing/2026/12/04/xrp-lending-was-days-from-launch-what-happens-to-the-token-now/?.tsrc=rss",
+        "ticker": "NVDA",
+        "tickers": [
+          "NVDA"
+        ],
+        "tags": [
+          "live-news",
+          "NVDA"
+        ]
+      },
+      {
+        "title": "Warren Buffett's $377 Billion Warning to Wall Street Looms Larger Than Ever After His Passing",
+        "headline": "Warren Buffett's $377 Billion Warning to Wall Street Looms Larger Than Ever After His Passing",
+        "summary": "The Oracle of Omaha\u2019s actions leading up to his retirement as CEO put a spotlight on stock valuations.",
+        "time": "2026-12-04T09:26:02+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://www.fool.com/investing/2026/12/04/warren-buffett-377-billion-warning-to-wall-street-looms-larger-than-ever-after-his-passing/?.tsrc=rss",
+        "link": "https://www.fool.com/investing/2026/12/04/warren-buffett-377-billion-warning-to-wall-street-looms-larger-than-ever-after-his-passing/?.tsrc=rss",
+        "ticker": "NVDA",
+        "tickers": [
+          "NVDA"
+        ],
+        "tags": [
+          "people"
         ]
       }
     ],
@@ -50392,25 +50374,9 @@
         ]
       },
       {
-        "title": "Apple: The Most Expensive Safe Haven In Big Tech - Seeking Alpha",
-        "headline": "Apple: The Most Expensive Safe Haven In Big Tech - Seeking Alpha",
-        "time": "Wed, 02 Dec 2026 13:30:30 GMT",
-        "source": "Seeking Alpha",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT2VIdklnTktWUzRYZXdoZk1hOGx5aktZSGRCMDN5LWVyal9PZWdCZGlSTGFiV2RUQi1VcEhvLTg3eGZmRVJvODNxSVhXSjRUOGpHVkZPck1uUmxNLTRUNHBVODV0UXM0S2luUEZ2RUNnSEZMMllqVVBraS04RHU1bjVocVlzdHMtdWNpRW1lTmM3QQ?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT2VIdklnTktWUzRYZXdoZk1hOGx5aktZSGRCMDN5LWVyal9PZWdCZGlSTGFiV2RUQi1VcEhvLTg3eGZmRVJvODNxSVhXSjRUOGpHVkZPck1uUmxNLTRUNHBVODV0UXM0S2luUEZ2RUNnSEZMMllqVVBraS04RHU1bjVocVlzdHMtdWNpRW1lTmM3QQ?oc=5",
-        "ticker": "AAPL",
-        "tickers": [
-          "AAPL"
-        ],
-        "tags": [
-          "live-news",
-          "AAPL"
-        ]
-      },
-      {
         "title": "Apple Inc. (AAPL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
         "headline": "Apple Inc. (AAPL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "time": "Wed, 02 Dec 2026 07:49:43 GMT",
+        "time": "Wed, 02 Dec 2026 08:52:38 GMT",
         "source": "Yahoo! Finance Canada",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TSWlVaERqVVBsb2hTVzZaa3l2bkpRTGZVT0lzaGo2TDNNRzVKMkttcFRXV2U1T1RDLVBLNktsRmxVcTNtbXpmTGFLUHdsT3VmR1E?oc=5",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TSWlVaERqVVBsb2hTVzZaa3l2bkpRTGZVT0lzaGo2TDNNRzVKMkttcFRXV2U1T1RDLVBLNktsRmxVcTNtbXpmTGFLUHdsT3VmR1E?oc=5",
@@ -50456,6 +50422,22 @@
         ]
       },
       {
+        "title": "If You Invested $100 In Apple Stock 10 Years Ago, You Would Have This Much Today - Benzinga",
+        "headline": "If You Invested $100 In Apple Stock 10 Years Ago, You Would Have This Much Today - Benzinga",
+        "time": "Wed, 02 Dec 2026 15:30:16 GMT",
+        "source": "Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQakRoWjYzWXdldmxNVEdEWV9EVUV1RHoybm4xSlRZZFdkaTRRNERjRUdhUGFLYzczNDRQbmpEN3N0Z2I1YlFGTlRHTW5aYzJwamJQdk43S0I0aWtIZUdLbFJ4ejlRdmdyUXhnbXFXcHpGcmhvR1JuVEFXblhmeE05NFI5a2c5RUEtVUtXNnE1NDBST1RUVzZWaTJsREpFTTdEYmFKRFpyb0NWMmtuTkNqOTJyQmRBQQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQakRoWjYzWXdldmxNVEdEWV9EVUV1RHoybm4xSlRZZFdkaTRRNERjRUdhUGFLYzczNDRQbmpEN3N0Z2I1YlFGTlRHTW5aYzJwamJQdk43S0I0aWtIZUdLbFJ4ejlRdmdyUXhnbXFXcHpGcmhvR1JuVEFXblhmeE05NFI5a2c5RUEtVUtXNnE1NDBST1RUVzZWaTJsREpFTTdEYmFKRFpyb0NWMmtuTkNqOTJyQmRBQQ?oc=5",
+        "ticker": "AAPL",
+        "tickers": [
+          "AAPL"
+        ],
+        "tags": [
+          "live-news",
+          "AAPL"
+        ]
+      },
+      {
         "title": "Is Apple Stock Still a Buy After Its 32% Run? - The Motley Fool",
         "headline": "Is Apple Stock Still a Buy After Its 32% Run? - The Motley Fool",
         "time": "Mon, 30 Nov 2026 13:57:01 GMT",
@@ -50490,38 +50472,6 @@
         ],
         "tags": [
           "deal"
-        ]
-      },
-      {
-        "title": "AMD's Waymo Deal Is Bigger Than It Looks - The Motley Fool",
-        "headline": "AMD's Waymo Deal Is Bigger Than It Looks - The Motley Fool",
-        "time": "Tue, 01 Dec 2026 18:07:12 GMT",
-        "source": "The Motley Fool",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV1BPRndfZnQ5d1dieVgyMS1YX0Y5RVRIUjYzNGl1c1RXSWJqNXdneFFnTFEteXRLNklQeC13LW5vM1gyTG5wd1RvSXJ6YjByUmo2eEVFZkoyTy1WWlVvOWxuU3Q2YnNjUmJXbHlNcE0xeXdfdm9MalZzbFF1V2VKNEs0MmNOSE00Vk11WDh3?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV1BPRndfZnQ5d1dieVgyMS1YX0Y5RVRIUjYzNGl1c1RXSWJqNXdneFFnTFEteXRLNklQeC13LW5vM1gyTG5wd1RvSXJ6YjByUmo2eEVFZkoyTy1WWlVvOWxuU3Q2YnNjUmJXbHlNcE0xeXdfdm9MalZzbFF1V2VKNEs0MmNOSE00Vk11WDh3?oc=5",
-        "ticker": "AMD",
-        "tickers": [
-          "AMD"
-        ],
-        "tags": [
-          "live-news",
-          "AMD"
-        ]
-      },
-      {
-        "title": "AMD stock climbs on Waymo self-driving deal - Yahoo Finance",
-        "headline": "AMD stock climbs on Waymo self-driving deal - Yahoo Finance",
-        "time": "Tue, 01 Dec 2026 16:43:53 GMT",
-        "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTXpJV05zLTE4WUNSQWFfSGpNTHdhN1k1cXhIZnRYM1dXNVBaY0xHTlFSR3lFUlZQZjZFR3pReFUxbWlqOEQ2SW9zVmFCYm5CaWxDNDZKLVlJVW5WM3lNWmxYc2MtUmRiZEFaSjNhMWFDcW1uVkJobXhHZmp1QzR1TE9DUTEtVnZfZ1FfTEJfTHhXcWZGOGZ0YU16X2dTWFFMR2lVR3NR?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTXpJV05zLTE4WUNSQWFfSGpNTHdhN1k1cXhIZnRYM1dXNVBaY0xHTlFSR3lFUlZQZjZFR3pReFUxbWlqOEQ2SW9zVmFCYm5CaWxDNDZKLVlJVW5WM3lNWmxYc2MtUmRiZEFaSjNhMWFDcW1uVkJobXhHZmp1QzR1TE9DUTEtVnZfZ1FfTEJfTHhXcWZGOGZ0YU16X2dTWFFMR2lVR3NR?oc=5",
-        "ticker": "AMD",
-        "tickers": [
-          "AMD"
-        ],
-        "tags": [
-          "live-news",
-          "AMD"
         ]
       },
       {
@@ -50584,35 +50534,80 @@
         ]
       },
       {
-        "title": "Why AMD Stock Is Up Today - The Motley Fool",
-        "headline": "Why AMD Stock Is Up Today - The Motley Fool",
-        "time": "Tue, 01 Dec 2026 18:15:01 GMT",
-        "source": "The Motley Fool",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBlTngtdFdGNWpJU0tRNzFNR0F4TVNSWW5kZ2xZb216aHlDWlhFbHB2UTJHZ0RVb3J1dUM3bVhNOXhZOWF6dHdIUUdXOHhqd2Ruc0NfcFFYeV8xelVZNmR1UWFHZmQtU0dkUnMwZmh6SHpyZTRZSnJr?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBlTngtdFdGNWpJU0tRNzFNR0F4TVNSWW5kZ2xZb216aHlDWlhFbHB2UTJHZ0RVb3J1dUM3bVhNOXhZOWF6dHdIUUdXOHhqd2Ruc0NfcFFYeV8xelVZNmR1UWFHZmQtU0dkUnMwZmh6SHpyZTRZSnJr?oc=5",
+        "title": "Advanced Micro (AMD) Down 6.4% Since Last Earnings Report: Can It Rebound?",
+        "headline": "Advanced Micro (AMD) Down 6.4% Since Last Earnings Report: Can It Rebound?",
+        "summary": "Advanced Micro (AMD) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+        "time": "2026-12-03T15:30:07+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-amd-down-6-153007249.html?.tsrc=rss",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-amd-down-6-153007249.html?.tsrc=rss",
         "ticker": "AMD",
         "tickers": [
           "AMD"
         ],
         "tags": [
-          "live-news",
-          "AMD"
+          "earnings"
         ]
       },
       {
-        "title": "AMD Stock Is Positioned for a Major Rally in 2027 - 24/7 Wall St.",
-        "headline": "AMD Stock Is Positioned for a Major Rally in 2027 - 24/7 Wall St.",
-        "time": "Mon, 30 Nov 2026 17:04:00 GMT",
-        "source": "24/7 Wall St.",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc1BZRjE4V1lBODV3RnpncGRxcUJydTlMajRZcjRpVVRLbmZwRHJnV0VZZnB5clotOGZOVktVTjJRTDhLOWVJQVQzRVdXUjFJdXhlT0RzWXZqZnlicUJqdi1WWjBGYUFLQWxrWTRTcElBVG4yTi1VWmtfT0xscFdFZWM0ZDFNbHNnVGR0ZkMzNmR5Mk5vZ1BKZw?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc1BZRjE4V1lBODV3RnpncGRxcUJydTlMajRZcjRpVVRLbmZwRHJnV0VZZnB5clotOGZOVktVTjJRTDhLOWVJQVQzRVdXUjFJdXhlT0RzWXZqZnlicUJqdi1WWjBGYUFLQWxrWTRTcElBVG4yTi1VWmtfT0xscFdFZWM0ZDFNbHNnVGR0ZkMzNmR5Mk5vZ1BKZw?oc=5",
+        "title": "Broadcom\u2019s (AVGO) AI Growth Looks Underpriced Ahead of Earnings",
+        "headline": "Broadcom\u2019s (AVGO) AI Growth Looks Underpriced Ahead of Earnings",
+        "summary": "Broadcom (AVGO) stock looks underpriced ahead of Q4 2026 earnings, in my view, as its custom-chip and networking businesses enter a much larger growth phase. The chip and software supplier trades below 17.7x FY2027 earnings as its biggest customers expand their artificial intelligence (AI) plans. In the Q3 2026 earnings call, CEO Hock Tan said, \u201cDemand for our custom AI accelerators and networking continues to be very strong.\u201d I expect next week\u2019s results to reinforce that message, with newer ac",
+        "time": "2026-12-03T21:42:00+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-ai-growth-looks-214200610.html?.tsrc=rss",
+        "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-ai-growth-looks-214200610.html?.tsrc=rss",
         "ticker": "AMD",
         "tickers": [
           "AMD"
         ],
         "tags": [
-          "live-news",
+          "earnings",
+          "people"
+        ]
+      },
+      {
+        "title": "Key takeaways from Nvidia CEO Jensen Huang's day on Capitol Hill",
+        "headline": "Key takeaways from Nvidia CEO Jensen Huang's day on Capitol Hill",
+        "summary": "Following Nvidia (NVDA) CEO Jensen Huang's three-and-a-half-hour Senate Banking Committee hearing, the Yahoo Finance team hits the set to share their main takeaways. The panel includes Yahoo Finance Executive Editor Brian Sozzi, \"The 8:30\" Hosts Julie Hyman, Pras Subramanian, and Jake Conley, and Senior Business Reporter Brooke DiPalma.",
+        "time": "2026-12-03T18:51:11+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://finance.yahoo.com/video/key-takeaways-from-nvidia-ceo-jensen-huangs-day-on-capitol-hill-185111735.html?.tsrc=rss",
+        "link": "https://finance.yahoo.com/video/key-takeaways-from-nvidia-ceo-jensen-huangs-day-on-capitol-hill-185111735.html?.tsrc=rss",
+        "ticker": "AMD",
+        "tickers": [
           "AMD"
+        ],
+        "tags": [
+          "people"
+        ]
+      },
+      {
+        "title": "Stock market today: Dow, S&P 500, Nasdaq fall as OpenAI report revives AI fears, with jobs report on deck",
+        "headline": "Stock market today: Dow, S&P 500, Nasdaq fall as OpenAI report revives AI fears, with jobs report on deck",
+        "summary": "Fears over artificial intelligence flared following an OpenAI (OPAI.PVT) report, while investors awaited November jobs data.",
+        "time": "2026-12-04T09:04:32+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html?.tsrc=rss",
+        "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html?.tsrc=rss",
+        "ticker": "AMD",
+        "tickers": [
+          "AMD"
+        ],
+        "tags": [
+          "macro"
         ]
       }
     ],
@@ -50748,16 +50743,16 @@
         ]
       },
       {
-        "title": "Ondas Gains 5% as It Unveils Palantir-Backed AI Battle Planning Platform; Red Cat Climbs 7%, Unusual Machines Rises 6%",
-        "headline": "Ondas Gains 5% as It Unveils Palantir-Backed AI Battle Planning Platform; Red Cat Climbs 7%, Unusual Machines Rises 6%",
-        "summary": "Ondas just wired Palantir's platforms into a battlefield AI planner, yet the stock still sits far below where the year began. Can software finally fix the thin margins that come with selling drones, or is a looming rate decision the bigger threat?",
-        "time": "2026-12-03T17:51:02+00:00",
+        "title": "Cathie Wood Just Sold $7 Million of Palantir Across 2 ARK Funds",
+        "headline": "Cathie Wood Just Sold $7 Million of Palantir Across 2 ARK Funds",
+        "summary": "Key TakeawaysCathie Wood\u2019s ARK Invest sold 39,703 Palantir shares across two ETFs on Thursday, about $7 million at that day\u2019s close. It\u2019s ARK\u2019s third Palantir sale in about 10 days.",
+        "time": "2026-12-04T08:48:01+00:00",
         "source": "Yahoo Finance",
         "kind": "headline",
         "items": [],
         "important": false,
-        "url": "https://247wallst.com/investing/2026/12/03/ondas-gains-5-as-it-unveils-palantir-backed-ai-battle-planning-platform-red-cat-climbs-7-unusual-machines-rises-6/?.tsrc=rss",
-        "link": "https://247wallst.com/investing/2026/12/03/ondas-gains-5-as-it-unveils-palantir-backed-ai-battle-planning-platform-red-cat-climbs-7-unusual-machines-rises-6/?.tsrc=rss",
+        "url": "https://www.tikr.com/blog/cathie-wood-just-sold-7-million-of-palantir-across-2-ark-funds?ref=yahoofinance&tlnk=yf-261204-jgh5pxr7&.tsrc=rss",
+        "link": "https://www.tikr.com/blog/cathie-wood-just-sold-7-million-of-palantir-across-2-ark-funds?ref=yahoofinance&tlnk=yf-261204-jgh5pxr7&.tsrc=rss",
         "ticker": "PLTR",
         "tickers": [
           "PLTR"
@@ -50776,38 +50771,6 @@
         "source": "Seeking Alpha",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYWJINkdWdDNoVGFnWEd4NG1vSmtZdEVWRTlpaVpRS1cyakdJOVpKemU0U2xzNnFCZTJnVzhFakNUSUVYMnZqdGQ4STVZZzdac2V5LWg5SUthd2lCYjVRSThBSFRSc25EZnJHRGxRMklHMmNWdHZrVjRaTmxzeDhTU09nUUdTTVZQbC1R?oc=5",
         "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYWJINkdWdDNoVGFnWEd4NG1vSmtZdEVWRTlpaVpRS1cyakdJOVpKemU0U2xzNnFCZTJnVzhFakNUSUVYMnZqdGQ4STVZZzdac2V5LWg5SUthd2lCYjVRSThBSFRSc25EZnJHRGxRMklHMmNWdHZrVjRaTmxzeDhTU09nUUdTTVZQbC1R?oc=5",
-        "ticker": "SOFI",
-        "tickers": [
-          "SOFI"
-        ],
-        "tags": [
-          "live-news",
-          "SOFI"
-        ]
-      },
-      {
-        "title": "Why SoFi Technologies Fell 51% Even As Profit Rose - Yahoo Finance",
-        "headline": "Why SoFi Technologies Fell 51% Even As Profit Rose - Yahoo Finance",
-        "time": "Sat, 28 Nov 2026 17:10:02 GMT",
-        "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTS1DZ2FOZ3ZTZHNxMDUzNzVvd3R3RVhYcDlna1ktb2hxN3BIV0ZZNFJYWEdYSTMycDZ0V2ZjY1BGX3Q1Ui0yeENxQWVDZ2dpdTRadE1TdUlKMnYxR3hWeW02ajZ2eGptSXh5R2Fkb1RMdnJ2ckZDSXI5bnBGdmRtQm13NFZqNEVEX3RleU5PN3kzRzk1cW5GMXln?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTS1DZ2FOZ3ZTZHNxMDUzNzVvd3R3RVhYcDlna1ktb2hxN3BIV0ZZNFJYWEdYSTMycDZ0V2ZjY1BGX3Q1Ui0yeENxQWVDZ2dpdTRadE1TdUlKMnYxR3hWeW02ajZ2eGptSXh5R2Fkb1RMdnJ2ckZDSXI5bnBGdmRtQm13NFZqNEVEX3RleU5PN3kzRzk1cW5GMXln?oc=5",
-        "ticker": "SOFI",
-        "tickers": [
-          "SOFI"
-        ],
-        "tags": [
-          "live-news",
-          "SOFI"
-        ]
-      },
-      {
-        "title": "SOFI 261204 14.50P (SOFI261204P14500) Stock Options Chain | Quotes & News - Moomoo",
-        "headline": "SOFI 261204 14.50P (SOFI261204P14500) Stock Options Chain | Quotes & News - Moomoo",
-        "time": "Thu, 03 Dec 2026 20:56:00 GMT",
-        "source": "Moomoo",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoUldnZlVJM0psWHc3LWdfekNQUjE3dEcxSEpqS09XUWZUNnRpNUtkT1hMbnpBaG5McURsUWF0TkY2R0RuOXFMQmc4TnpJZ0gwSEJvU200YWhDb1A3VGlj?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoUldnZlVJM0psWHc3LWdfekNQUjE3dEcxSEpqS09XUWZUNnRpNUtkT1hMbnpBaG5McURsUWF0TkY2R0RuOXFMQmc4TnpJZ0gwSEJvU200YWhDb1A3VGlj?oc=5",
         "ticker": "SOFI",
         "tickers": [
           "SOFI"
@@ -50838,12 +50801,12 @@
         ]
       },
       {
-        "title": "SOFI TECHNOLOGIES INC (SOFI) Stock Chart - ChartMill",
-        "headline": "SOFI TECHNOLOGIES INC (SOFI) Stock Chart - ChartMill",
-        "time": "Mon, 30 Nov 2026 22:52:47 GMT",
-        "source": "ChartMill",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13MlFMQmtSODFXOWtBcGI5RDllTkF5U1E2X1QtMl8wV2VxalA0WUlMS01RTS1GOEJHMVloU24tcXl0VkF5d1UwelN5SW5aNmt6MkpRS1hRQnp4SmpJVEdMSU9uN0Y?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13MlFMQmtSODFXOWtBcGI5RDllTkF5U1E2X1QtMl8wV2VxalA0WUlMS01RTS1GOEJHMVloU24tcXl0VkF5d1UwelN5SW5aNmt6MkpRS1hRQnp4SmpJVEdMSU9uN0Y?oc=5",
+        "title": "Circle vs. SoFi: Which Fintech Stock Is a Better Investment Right Now? - Zacks Investment Research",
+        "headline": "Circle vs. SoFi: Which Fintech Stock Is a Better Investment Right Now? - Zacks Investment Research",
+        "time": "Mon, 30 Nov 2026 18:11:45 GMT",
+        "source": "Zacks Investment Research",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ0lnUVJLMUVNUFpUaXIwemNIWWZKOXVpcUh3T0l4b3J6RmVPQUptcWtvNjJOSjhxUHRQd3dsMTgtWnpVVGM1dUltY09MR0dLUVl2amVOZ0NCNUpfa240cXJPUklIeG5hcVJ5NkQxZ2JxSUpac2N4cDJEVU5ESWF4SnpnLV81b0QzRldPOGtUbDJEYnpNLS12MjlrTmN4WHlBSGxQYnlBVHQ4dllm?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ0lnUVJLMUVNUFpUaXIwemNIWWZKOXVpcUh3T0l4b3J6RmVPQUptcWtvNjJOSjhxUHRQd3dsMTgtWnpVVGM1dUltY09MR0dLUVl2amVOZ0NCNUpfa240cXJPUklIeG5hcVJ5NkQxZ2JxSUpac2N4cDJEVU5ESWF4SnpnLV81b0QzRldPOGtUbDJEYnpNLS12MjlrTmN4WHlBSGxQYnlBVHQ4dllm?oc=5",
         "ticker": "SOFI",
         "tickers": [
           "SOFI"
@@ -50904,9 +50867,60 @@
           "live-news",
           "SOFI"
         ]
+      },
+      {
+        "title": "Prediction: SoFi Could Have a New Growth Engine by 2027",
+        "headline": "Prediction: SoFi Could Have a New Growth Engine by 2027",
+        "summary": "SoFi built eight businesses that each top $100 million in revenue, yet the stock keeps sliding. Management's new 2027 guidance hints at a reversal, but the plan depends on a few risky bets and one worrying credit number.",
+        "time": "2026-12-03T12:47:24+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://247wallst.com/investing/2026/12/03/prediction-sofi-could-have-a-new-growth-engine-by-2027/?.tsrc=rss",
+        "link": "https://247wallst.com/investing/2026/12/03/prediction-sofi-could-have-a-new-growth-engine-by-2027/?.tsrc=rss",
+        "ticker": "SOFI",
+        "tickers": [
+          "SOFI"
+        ],
+        "tags": [
+          "earnings"
+        ]
+      },
+      {
+        "title": "SoFi Stock Near 52-Week Low: Is the Sell-Off Overdone? - Yahoo Finance",
+        "headline": "SoFi Stock Near 52-Week Low: Is the Sell-Off Overdone? - Yahoo Finance",
+        "time": "Fri, 27 Nov 2026 12:19:00 GMT",
+        "source": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcmVoUi01MUJoYWRKQzU5Vy1yNFEzbXJvcHRPenI2aFdkWGJ2QjRQWmRkZXpjRnVvU2F3WDZMXzJIV2RsUTFuNXlERE1KSUM4aHRDbnBVU0FrM3llUW93bmFqTTFLZEhfZ1c3eEdCWlR2SUNGemdaVVVETVlQM0lKSU9WRURtNzdCZ3JrN3Z6cWpKUQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcmVoUi01MUJoYWRKQzU5Vy1yNFEzbXJvcHRPenI2aFdkWGJ2QjRQWmRkZXpjRnVvU2F3WDZMXzJIV2RsUTFuNXlERE1KSUM4aHRDbnBVU0FrM3llUW93bmFqTTFLZEhfZ1c3eEdCWlR2SUNGemdaVVVETVlQM0lKSU9WRURtNzdCZ3JrN3Z6cWpKUQ?oc=5",
+        "ticker": "SOFI",
+        "tickers": [
+          "SOFI"
+        ],
+        "tags": [
+          "live-news",
+          "SOFI"
+        ]
       }
     ],
     "GME": [
+      {
+        "title": "GME: GameStop proposes $125 per share cash and stock deal for eBay - Quantisnow",
+        "headline": "GME: GameStop proposes $125 per share cash and stock deal for eBay - Quantisnow",
+        "time": "Thu, 03 Dec 2026 21:34:20 GMT",
+        "source": "Quantisnow",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWktHY2RTeF9XTml4ZGliV0pxa3NHQy1fTHIwd1VuR25mdXFkYWI1QzdWT2dKLVphYTFwbVpVd0l1VXJDZ1JJUlFDNW5qa3JDY1ZnVTRyNXV2OXJQb05RWlczR0VHM28za3I4NXg2SmpsaGdaR2Q0ZFFuRjd4NDdGV3dab05xMXQtQThNU3Zn?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWktHY2RTeF9XTml4ZGliV0pxa3NHQy1fTHIwd1VuR25mdXFkYWI1QzdWT2dKLVphYTFwbVpVd0l1VXJDZ1JJUlFDNW5qa3JDY1ZnVTRyNXV2OXJQb05RWlczR0VHM28za3I4NXg2SmpsaGdaR2Q0ZFFuRjd4NDdGV3dab05xMXQtQThNU3Zn?oc=5",
+        "ticker": "GME",
+        "tickers": [
+          "GME"
+        ],
+        "tags": [
+          "live-news",
+          "GME"
+        ]
+      },
       {
         "title": "'Neither Credible nor Attractive': GameStop CEO Ryan Cohen Fires Back at eBay Over the Game Informer Vault Bidding Limit",
         "headline": "'Neither Credible nor Attractive': GameStop CEO Ryan Cohen Fires Back at eBay Over the Game Informer Vault Bidding Limit",
@@ -50933,6 +50947,22 @@
         "source": "CNN",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JWDk1Sk1jckU1R2JpbndFZjJoUlJJd0FrSHI1MzFhcE1keGowSG5PX0JCc0R6YWVINHZLRmV1ZG1GNkkwYjFIWWpqNjZmVk0?oc=5",
         "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JWDk1Sk1jckU1R2JpbndFZjJoUlJJd0FrSHI1MzFhcE1keGowSG5PX0JCc0R6YWVINHZLRmV1ZG1GNkkwYjFIWWpqNjZmVk0?oc=5",
+        "ticker": "GME",
+        "tickers": [
+          "GME"
+        ],
+        "tags": [
+          "live-news",
+          "GME"
+        ]
+      },
+      {
+        "title": "GameStop (NYSE:GME) Stock Rating Cut to Sell at Wall Street Zen - MarketBeat",
+        "headline": "GameStop (NYSE:GME) Stock Rating Cut to Sell at Wall Street Zen - MarketBeat",
+        "time": "Sat, 28 Nov 2026 06:14:33 GMT",
+        "source": "MarketBeat",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVl8xNU1PNXlQb1Q5OF9hSktSVXhNd083WlFYUUszS1VyU1p3T0ZJelZDSm1Da19DRGFiaWRoZlpWVWFlcGh4Tk16NkFaOWlkLXN4UWZja0FXUjl1RWVCMHRseElnRkY1YjI5SzN1T2FjRUwyZzhUVEdSQ3hWNlg3dmtfdVhKSUJCMzVqaFJvQ2ktN2k3WExiaURLRUlPMGFhWFhOWDdqaTB3NFROdGZjdmhtYkdRVVBLVFRreW5CUUE?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVl8xNU1PNXlQb1Q5OF9hSktSVXhNd083WlFYUUszS1VyU1p3T0ZJelZDSm1Da19DRGFiaWRoZlpWVWFlcGh4Tk16NkFaOWlkLXN4UWZja0FXUjl1RWVCMHRseElnRkY1YjI5SzN1T2FjRUwyZzhUVEdSQ3hWNlg3dmtfdVhKSUJCMzVqaFJvQ2ktN2k3WExiaURLRUlPMGFhWFhOWDdqaTB3NFROdGZjdmhtYkdRVVBLVFRreW5CUUE?oc=5",
         "ticker": "GME",
         "tickers": [
           "GME"
@@ -51003,44 +51033,12 @@
         ]
       },
       {
-        "title": "GME Jul 2027 35.000 call (GME270716C00035000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "headline": "GME Jul 2027 35.000 call (GME270716C00035000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "time": "Wed, 02 Dec 2026 22:37:08 GMT",
-        "source": "Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91YXZTSTZtNWM4TDNpY0RkRVZtS2FhUDJfOV84ZFdQRTZyS1Z0SHdRcVlqakJrR09kNU1NOS0yVGYtVC1VZ3k4R2ktQ1NUS2pCRk5jcUxfSEdpUE15aHl1V21YYmg?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91YXZTSTZtNWM4TDNpY0RkRVZtS2FhUDJfOV84ZFdQRTZyS1Z0SHdRcVlqakJrR09kNU1NOS0yVGYtVC1VZ3k4R2ktQ1NUS2pCRk5jcUxfSEdpUE15aHl1V21YYmg?oc=5",
-        "ticker": "GME",
-        "tickers": [
-          "GME"
-        ],
-        "tags": [
-          "live-news",
-          "GME"
-        ]
-      },
-      {
-        "title": "GameStop Corporation (GME) Stock Forecasts - Yahoo Finance",
-        "headline": "GameStop Corporation (GME) Stock Forecasts - Yahoo Finance",
-        "time": "Wed, 02 Dec 2026 18:54:43 GMT",
-        "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORWdYVUZIY1U0akhNcGg4eGFCcnhHdjdXWXl1M3NHQzJVOHZDc3lXYmo3Z0NqZHVBeW9lWUI4OEdCVmx4QTNPd1M5dmlpLWVoNUZHQkZoLVdkRXdidHdoNDFLT1g5QncyVjJubUFaTzNoU0RlcGwxTHBETDZSdGh4Zlo2SE9ONXpsdmdqVUZYb3M?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORWdYVUZIY1U0akhNcGg4eGFCcnhHdjdXWXl1M3NHQzJVOHZDc3lXYmo3Z0NqZHVBeW9lWUI4OEdCVmx4QTNPd1M5dmlpLWVoNUZHQkZoLVdkRXdidHdoNDFLT1g5QncyVjJubUFaTzNoU0RlcGwxTHBETDZSdGh4Zlo2SE9ONXpsdmdqVUZYb3M?oc=5",
-        "ticker": "GME",
-        "tickers": [
-          "GME"
-        ],
-        "tags": [
-          "live-news",
-          "GME"
-        ]
-      },
-      {
-        "title": "GME Dec 2026 23.000 call (GME261204C00023000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "headline": "GME Dec 2026 23.000 call (GME261204C00023000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "time": "Wed, 02 Dec 2026 06:50:32 GMT",
-        "source": "Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkeE5Pb1F4M3I5b096UVB4MF9DRDI0T2hIME1zUGZDNmxQTXVXOUNET2Nuc2NTMHg5dHhfU0lMWlZ3QVFoVnhzRzJlY1hNclFOMmVqSE9NYmR6bzhRR2JxdHFtSkI?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkeE5Pb1F4M3I5b096UVB4MF9DRDI0T2hIME1zUGZDNmxQTXVXOUNET2Nuc2NTMHg5dHhfU0lMWlZ3QVFoVnhzRzJlY1hNclFOMmVqSE9NYmR6bzhRR2JxdHFtSkI?oc=5",
+        "title": "Crypto slump could weigh on GameStop's Bitcoin-linked assets (GME:NYSE) - Seeking Alpha",
+        "headline": "Crypto slump could weigh on GameStop's Bitcoin-linked assets (GME:NYSE) - Seeking Alpha",
+        "time": "Thu, 03 Dec 2026 14:44:31 GMT",
+        "source": "Seeking Alpha",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTGxDeDhkRU5sUzJsUmFYU20xc1FrWU02NHdJc3N4a0d0dmtZM2JETFFaUG5lcWF3b2tibUFMTWFiUEw5ZkowdExEeGVxUGVBWXlDVmxiVGxhTUdOb2lNa1lVSzdMV21aQWl0TVVGbmhXQXdQcTh4bV9UX3g5Q2Rpc0xxQmlLbnplU2JpZ0FoVHpDWWpfNFExMmk1dWdSdw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTGxDeDhkRU5sUzJsUmFYU20xc1FrWU02NHdJc3N4a0d0dmtZM2JETFFaUG5lcWF3b2tibUFMTWFiUEw5ZkowdExEeGVxUGVBWXlDVmxiVGxhTUdOb2lNa1lVSzdMV21aQWl0TVVGbmhXQXdQcTh4bV9UX3g5Q2Rpc0xxQmlLbnplU2JpZ0FoVHpDWWpfNFExMmk1dWdSdw?oc=5",
         "ticker": "GME",
         "tickers": [
           "GME"
@@ -51082,22 +51080,6 @@
         "important": false,
         "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-fall-3-02-113034023.html?.tsrc=rss",
         "link": "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-fall-3-02-113034023.html?.tsrc=rss",
-        "ticker": "INTC",
-        "tickers": [
-          "INTC"
-        ],
-        "tags": [
-          "live-news",
-          "INTC"
-        ]
-      },
-      {
-        "title": "Intel Is Down 58% From Its 52-Week High. Is INTC Stock Destined to Double in 2027? - 24/7 Wall St.",
-        "headline": "Intel Is Down 58% From Its 52-Week High. Is INTC Stock Destined to Double in 2027? - 24/7 Wall St.",
-        "time": "Wed, 02 Dec 2026 16:52:00 GMT",
-        "source": "24/7 Wall St.",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUlpIVms0Y1dNbFdfQ0NSQzZ5c0o4UElHTEhxaXRURW1nZUtLdGRkNHlUU1pWTkVPWGlDbFVucEQyOTZFbF9waHdiVjREb19KN0JBdHdsdzhickozM2VGTzRTY1lTcEphTGZFN21JUDJ0eVBmcS11c2pzc1Fhb1pRaTZ5ckhvam4zdGM4NUFqUTlndU01NzJkWUVGRFRYZjhUYVVrb0VmZThQajJWQWRwRnJsSEFYd1hEdUxrRFpmU3g?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUlpIVms0Y1dNbFdfQ0NSQzZ5c0o4UElHTEhxaXRURW1nZUtLdGRkNHlUU1pWTkVPWGlDbFVucEQyOTZFbF9waHdiVjREb19KN0JBdHdsdzhickozM2VGTzRTY1lTcEphTGZFN21JUDJ0eVBmcS11c2pzc1Fhb1pRaTZ5ckhvam4zdGM4NUFqUTlndU01NzJkWUVGRFRYZjhUYVVrb0VmZThQajJWQWRwRnJsSEFYd1hEdUxrRFpmU3g?oc=5",
         "ticker": "INTC",
         "tickers": [
           "INTC"
@@ -51167,12 +51149,16 @@
         ]
       },
       {
-        "title": "INTC Stock Could Win as Tesla Reportedly Looks to Intel for AI Chip Help - Barchart.com",
-        "headline": "INTC Stock Could Win as Tesla Reportedly Looks to Intel for AI Chip Help - Barchart.com",
-        "time": "Wed, 02 Dec 2026 22:13:51 GMT",
-        "source": "Barchart.com",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUWhkN3RaVnZxUkM2eXRmTEZKQ1dvOGgtaTJaelVmd0l6RDFMbVVJVTVZdFBSTVczWF9NTm11WkZGa285VzZpU2J3bFhTRk9udVZTdjJ5dDVMMUQ0ekdrczBQRzFpSUJvOFJVWnZKVk5UYmx4ZmtHZ2lnLTZ3NVB6N1RFSVBhTkhEa1NzZmFLQjRyZm1NZG80TnZRMEFnNWpnT0tzNjFsVTc4ZE5yZmVDNHhTYkF0QlU?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUWhkN3RaVnZxUkM2eXRmTEZKQ1dvOGgtaTJaelVmd0l6RDFMbVVJVTVZdFBSTVczWF9NTm11WkZGa285VzZpU2J3bFhTRk9udVZTdjJ5dDVMMUQ0ekdrczBQRzFpSUJvOFJVWnZKVk5UYmx4ZmtHZ2lnLTZ3NVB6N1RFSVBhTkhEa1NzZmFLQjRyZm1NZG80TnZRMEFnNWpnT0tzNjFsVTc4ZE5yZmVDNHhTYkF0QlU?oc=5",
+        "title": "3 AI Stocks With Revenue Growth Over 14%",
+        "headline": "3 AI Stocks With Revenue Growth Over 14%",
+        "summary": "Bitcoin recently hit a two year low as worries grow that AI could weaken today\u2019s online security. That same push to rethink digital defenses is pushing investors to look harder at the physical side of AI: robots that sense, move and act in the real world. This article walks through three automation leaders from our screener that are tightly linked to that shift. The three stocks in this article are only a starter set from the robotics and automation idea, and the full screen surfaced 7 more...",
+        "time": "2026-12-04T05:18:40+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-051840083.html?.tsrc=rss",
+        "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-051840083.html?.tsrc=rss",
         "ticker": "INTC",
         "tickers": [
           "INTC"
@@ -51183,19 +51169,42 @@
         ]
       },
       {
-        "title": "18A Yield Worries Drag Intel Shares Lower. How to Play INTC Stock Now. - Barchart.com",
-        "headline": "18A Yield Worries Drag Intel Shares Lower. How to Play INTC Stock Now. - Barchart.com",
-        "time": "Wed, 02 Dec 2026 20:40:03 GMT",
-        "source": "Barchart.com",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORURGUTdVZ0R3U1o2UXFMZmpzUHpVNzU4bEZPWFNXUktCdTBLMjV4VWp4U2RGZFVtQUgtQU03SU5CUDloOHo5Z0RPTUlXZTdsZjNISmFBaDJ5a3RXNFZqSFZMMEZfOV82dlExM3JnVEpweWhIWjNLcEYxT1d2N2VBb0JISlJMWkZucDYzUVRzcGVuWEptUHE4MDFLWlhocU9hZWV3Z1hrVDRfUVZqWk4xYUFB?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORURGUTdVZ0R3U1o2UXFMZmpzUHpVNzU4bEZPWFNXUktCdTBLMjV4VWp4U2RGZFVtQUgtQU03SU5CUDloOHo5Z0RPTUlXZTdsZjNISmFBaDJ5a3RXNFZqSFZMMEZfOV82dlExM3JnVEpweWhIWjNLcEYxT1d2N2VBb0JISlJMWkZucDYzUVRzcGVuWEptUHE4MDFLWlhocU9hZWV3Z1hrVDRfUVZqWk4xYUFB?oc=5",
+        "title": "3 Top Automation Stocks With Up To 82% Earnings Growth",
+        "headline": "3 Top Automation Stocks With Up To 82% Earnings Growth",
+        "summary": "Quantum safe encryption is suddenly urgent. The NSA is calling for a rapid shift away from vulnerable cryptography, and big tech is backing the move. That kind of security overhaul cannot happen without smarter machines and automated systems that can handle complex, physical work. This is where the new wave of robotics leaders comes in. In this article, you will see three standouts from our automation focused stock screen. The three companies below are just a small sample from this theme, and...",
+        "time": "2026-12-03T23:16:08+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://finance.yahoo.com/markets/stocks/articles/3-top-automation-stocks-82-231608832.html?.tsrc=rss",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/3-top-automation-stocks-82-231608832.html?.tsrc=rss",
         "ticker": "INTC",
         "tickers": [
           "INTC"
         ],
         "tags": [
-          "live-news",
+          "earnings"
+        ]
+      },
+      {
+        "title": "AMD Soars 13% in a Week on Waymo Deal as CFO Sees 2027 Revenue Growing More Than 80%",
+        "headline": "AMD Soars 13% in a Week on Waymo Deal as CFO Sees 2027 Revenue Growing More Than 80%",
+        "summary": "Key TakeawaysAMD shares rose 13% in the past week as chip stocks rebounded and Alphabet\u2019s Waymo chose AMD processors for its robotaxis, a market Intel also chases. CFO Jean Hu expects revenue to grow more than 80% in 2027, close to the 83% analysts already expected.",
+        "time": "2026-12-03T10:19:24+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://www.tikr.com/blog/amd-soars-13-in-a-week-on-waymo-deal-as-cfo-sees-2027-revenue-growing-more-than-80?ref=yahoofinance&tlnk=yf-261203-x9gvcvjq&.tsrc=rss",
+        "link": "https://www.tikr.com/blog/amd-soars-13-in-a-week-on-waymo-deal-as-cfo-sees-2027-revenue-growing-more-than-80?ref=yahoofinance&tlnk=yf-261203-x9gvcvjq&.tsrc=rss",
+        "ticker": "INTC",
+        "tickers": [
           "INTC"
+        ],
+        "tags": [
+          "deal",
+          "people"
         ]
       }
     ],
@@ -51217,44 +51226,12 @@
         ]
       },
       {
-        "title": "Accenture gets price target lift at Citi on hopes of continued momentum (ACN:NYSE) - Seeking Alpha",
-        "headline": "Accenture gets price target lift at Citi on hopes of continued momentum (ACN:NYSE) - Seeking Alpha",
-        "time": "Tue, 01 Dec 2026 14:26:45 GMT",
-        "source": "Seeking Alpha",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONWg1QWpFekdlaUdDeEtDXzR3TVdwRjZpZUVXSjVEdnJ0NUkydjIydG9MYk1tM25lVkN2VGFDTGF1S0R2czBycXA4VGQtT25xUk1oQmNfblpkanVuN0ZFMWVlVFpKVDA4UjctaGYybDJVTVAwUm9kZmtRZThaRExtNVdXcGdBTi1lSUlUbXVTaGUyZzVJeW9GLV9tLUpJUHR0RkFuNWNiZEw4WFVmN2c?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONWg1QWpFekdlaUdDeEtDXzR3TVdwRjZpZUVXSjVEdnJ0NUkydjIydG9MYk1tM25lVkN2VGFDTGF1S0R2czBycXA4VGQtT25xUk1oQmNfblpkanVuN0ZFMWVlVFpKVDA4UjctaGYybDJVTVAwUm9kZmtRZThaRExtNVdXcGdBTi1lSUlUbXVTaGUyZzVJeW9GLV9tLUpJUHR0RkFuNWNiZEw4WFVmN2c?oc=5",
-        "ticker": "ACN",
-        "tickers": [
-          "ACN"
-        ],
-        "tags": [
-          "live-news",
-          "ACN"
-        ]
-      },
-      {
         "title": "Accenture (ACN) Stock Forecast and Price Target 2026 $ACN - MarketBeat",
         "headline": "Accenture (ACN) Stock Forecast and Price Target 2026 $ACN - MarketBeat",
         "time": "Tue, 01 Dec 2026 08:00:00 GMT",
         "source": "MarketBeat",
         "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MRFFUVjZzcTdwVTdXU2FyNkpNQWdQNUV0LThoaXc5OWxtc09xUmdadWNXcXR5SnVudUk3bjMzcms0TDBxcFNTR29GZFFrREJabGdYYm1QNVRVZHg1UmdjTWdn?oc=5",
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MRFFUVjZzcTdwVTdXU2FyNkpNQWdQNUV0LThoaXc5OWxtc09xUmdadWNXcXR5SnVudUk3bjMzcms0TDBxcFNTR29GZFFrREJabGdYYm1QNVRVZHg1UmdjTWdn?oc=5",
-        "ticker": "ACN",
-        "tickers": [
-          "ACN"
-        ],
-        "tags": [
-          "live-news",
-          "ACN"
-        ]
-      },
-      {
-        "title": "Accenture (NYSE:ACN) Stock Forecast & Analyst Predictions - Simply Wall St",
-        "headline": "Accenture (NYSE:ACN) Stock Forecast & Analyst Predictions - Simply Wall St",
-        "time": "Tue, 01 Dec 2026 08:00:00 GMT",
-        "source": "Simply Wall St",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jd2RMN1VrOVZ0ekpjbk1BMi1DMWF6OE9sU3NPdFVrQThyZDBfR01zamdZVDJwRUFyWUFCQnNGLV9JWTZGdzJDbjhDa3Y4M1dYY1k4b2UxeVMzbGNxUkFpNUsxV2hVb3ljSjhPc0xrdW53dnIt?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jd2RMN1VrOVZ0ekpjbk1BMi1DMWF6OE9sU3NPdFVrQThyZDBfR01zamdZVDJwRUFyWUFCQnNGLV9JWTZGdzJDbjhDa3Y4M1dYY1k4b2UxeVMzbGNxUkFpNUsxV2hVb3ljSjhPc0xrdW53dnIt?oc=5",
         "ticker": "ACN",
         "tickers": [
           "ACN"
@@ -51335,6 +51312,41 @@
           "live-news",
           "ACN"
         ]
+      },
+      {
+        "title": "Accenture\u2019s (ACN) AI Boom Meets Insider Buying: Is Its Dividend Overlooked?",
+        "headline": "Accenture\u2019s (ACN) AI Boom Meets Insider Buying: Is Its Dividend Overlooked?",
+        "summary": "We just published our list of the 10 Dividend Stocks with High Insider Buying, and Accenture plc (NYSE:ACN) ranked 10th on this list. A CNBC report identified dividend stocks as one of the areas that investors are now looking at as the tech sector continues to be volatile and the market rethinks who is in [\u2026]",
+        "time": "2026-12-03T01:12:07+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://finance.yahoo.com/technology/ai/articles/accenture-acn-ai-boom-meets-011207073.html?.tsrc=rss",
+        "link": "https://finance.yahoo.com/technology/ai/articles/accenture-acn-ai-boom-meets-011207073.html?.tsrc=rss",
+        "ticker": "ACN",
+        "tickers": [
+          "ACN"
+        ],
+        "tags": [
+          "capital"
+        ]
+      },
+      {
+        "title": "ACN Stock Rises 25.6% in Three Months: Here's What You Should Know - Yahoo Finance",
+        "headline": "ACN Stock Rises 25.6% in Three Months: Here's What You Should Know - Yahoo Finance",
+        "time": "Tue, 01 Dec 2026 13:35:00 GMT",
+        "source": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb0V3S2ZGRnlfR1I5X2M4M3JHdzczVnZ3MFZ5eHdOXzVoOTFnbDFSMEEwbHVPUG1lVjFpbTRRdWdIM0RQcFF5Rm1uUzZmUmZSU1E2OUdnX0trWWZ1aS1QTlI5c3htNW10QWdqU1A1ekU5a09VV09LWWk2YmlIdWxDMFgtNzdHZ1I5RGlRQmFn?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb0V3S2ZGRnlfR1I5X2M4M3JHdzczVnZ3MFZ5eHdOXzVoOTFnbDFSMEEwbHVPUG1lVjFpbTRRdWdIM0RQcFF5Rm1uUzZmUmZSU1E2OUdnX0trWWZ1aS1QTlI5c3htNW10QWdqU1A1ekU5a09VV09LWWk2YmlIdWxDMFgtNzdHZ1I5RGlRQmFn?oc=5",
+        "ticker": "ACN",
+        "tickers": [
+          "ACN"
+        ],
+        "tags": [
+          "live-news",
+          "ACN"
+        ]
       }
     ],
     "ARM": [
@@ -51359,12 +51371,12 @@
         ]
       },
       {
-        "title": "ARM Stock Quote Price and Forecast - CNN",
-        "headline": "ARM Stock Quote Price and Forecast - CNN",
-        "time": "Wed, 02 Dec 2026 22:59:59 GMT",
-        "source": "CNN",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiM05XWHp1em9fQ3o1ZUlBbENhRUJqOERhbUxkNE1SSzJZVzE0ZDJuMUhMcXNTa0N0RHk5VXJFYlJSUXhZR1pLaVNhZ3E4bmc?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiM05XWHp1em9fQ3o1ZUlBbENhRUJqOERhbUxkNE1SSzJZVzE0ZDJuMUhMcXNTa0N0RHk5VXJFYlJSUXhZR1pLaVNhZ3E4bmc?oc=5",
+        "title": "Arm Holdings (NasdaqGS:ARM) Stock Forecast & Analyst Predictions - Simply Wall St",
+        "headline": "Arm Holdings (NasdaqGS:ARM) Stock Forecast & Analyst Predictions - Simply Wall St",
+        "time": "Tue, 01 Dec 2026 08:00:00 GMT",
+        "source": "Simply Wall St",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2d2bldPYTFWbms3QnlTelRlQmVOV0czd0NHN2ljdzBrbHZIWEplbVV5aDhJM1BGUXBzVlgtQzJNc1puaFRqTmZQT0o3NWlCT1FjUkRsWXRaVlBybTVlbmVyNE1odW1sQWloS09WQkQxbmFpVmF3MXdxNE4zTHBjbndFOA?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2d2bldPYTFWbms3QnlTelRlQmVOV0czd0NHN2ljdzBrbHZIWEplbVV5aDhJM1BGUXBzVlgtQzJNc1puaFRqTmZQT0o3NWlCT1FjUkRsWXRaVlBybTVlbmVyNE1odW1sQWloS09WQkQxbmFpVmF3MXdxNE4zTHBjbndFOA?oc=5",
         "ticker": "ARM",
         "tickers": [
           "ARM"
@@ -51375,12 +51387,12 @@
         ]
       },
       {
-        "title": "Arm Holdings (NasdaqGS:ARM) Stock Forecast & Analyst Predictions - Simply Wall St",
-        "headline": "Arm Holdings (NasdaqGS:ARM) Stock Forecast & Analyst Predictions - Simply Wall St",
-        "time": "Tue, 01 Dec 2026 08:00:00 GMT",
-        "source": "Simply Wall St",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2d2bldPYTFWbms3QnlTelRlQmVOV0czd0NHN2ljdzBrbHZIWEplbVV5aDhJM1BGUXBzVlgtQzJNc1puaFRqTmZQT0o3NWlCT1FjUkRsWXRaVlBybTVlbmVyNE1odW1sQWloS09WQkQxbmFpVmF3MXdxNE4zTHBjbndFOA?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2d2bldPYTFWbms3QnlTelRlQmVOV0czd0NHN2ljdzBrbHZIWEplbVV5aDhJM1BGUXBzVlgtQzJNc1puaFRqTmZQT0o3NWlCT1FjUkRsWXRaVlBybTVlbmVyNE1odW1sQWloS09WQkQxbmFpVmF3MXdxNE4zTHBjbndFOA?oc=5",
+        "title": "Arm Holdings Stock Forecast | Haas Flags AI Demand - Capital.com",
+        "headline": "Arm Holdings Stock Forecast | Haas Flags AI Demand - Capital.com",
+        "time": "Sat, 28 Nov 2026 17:19:28 GMT",
+        "source": "Capital.com",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RbWlmR1NLZnJNcWVrTExqUmxwbHJGOXJsNnRneEJLN0gtV0w5c1VzMjRTeTlhWWlqVU43Rnk4SFltakZkMGg3bm1XNXNZRGZZclFwWHA2NnV0Mk5OU0ZEbTMzMFR3SXFyN0JIUVQyS24?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RbWlmR1NLZnJNcWVrTExqUmxwbHJGOXJsNnRneEJLN0gtV0w5c1VzMjRTeTlhWWlqVU43Rnk4SFltakZkMGg3bm1XNXNZRGZZclFwWHA2NnV0Mk5OU0ZEbTMzMFR3SXFyN0JIUVQyS24?oc=5",
         "ticker": "ARM",
         "tickers": [
           "ARM"
@@ -51450,22 +51462,6 @@
         ]
       },
       {
-        "title": "Arm Holdings plc (ARM) stock price, news, quote and history - Yahoo Finance UK",
-        "headline": "Arm Holdings plc (ARM) stock price, news, quote and history - Yahoo Finance UK",
-        "time": "Tue, 01 Dec 2026 23:13:50 GMT",
-        "source": "Yahoo Finance UK",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50QTdYbUhVNmhLeWhWLVZOOExUYkVReVZYajdPOW9rME1IRlJubUNQRE1vaUJ4VklaRU81RVN0UUhVdWlHc0p6ZDFzUmlLZWM2?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50QTdYbUhVNmhLeWhWLVZOOExUYkVReVZYajdPOW9rME1IRlJubUNQRE1vaUJ4VklaRU81RVN0UUhVdWlHc0p6ZDFzUmlLZWM2?oc=5",
-        "ticker": "ARM",
-        "tickers": [
-          "ARM"
-        ],
-        "tags": [
-          "live-news",
-          "ARM"
-        ]
-      },
-      {
         "title": "Arm Holdings\u2019 New Chip Could Change the Math on Jim Cramer\u2019s Pick",
         "headline": "Arm Holdings\u2019 New Chip Could Change the Math on Jim Cramer\u2019s Pick",
         "summary": "We just published the list of 10 Worst Jim Cramer Stock Picks To Buy Now, and Arm Holdings plc (NASDAQ:ARM) ranked 6th on this list. The S&P 500 fell to 6,910 on November 20, 2026, then rebounded 5.6% the following week to 7,297, its strongest week since April 2025. Through November 27, the benchmark was [\u2026]",
@@ -51476,6 +51472,22 @@
         "important": false,
         "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-chip-could-change-163917713.html?.tsrc=rss",
         "link": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-chip-could-change-163917713.html?.tsrc=rss",
+        "ticker": "ARM",
+        "tickers": [
+          "ARM"
+        ],
+        "tags": [
+          "live-news",
+          "ARM"
+        ]
+      },
+      {
+        "title": "COHR vs. ARM: Which Tech Stock Offers More Upside Now? - Zacks Investment Research",
+        "headline": "COHR vs. ARM: Which Tech Stock Offers More Upside Now? - Zacks Investment Research",
+        "time": "Mon, 30 Nov 2026 16:30:40 GMT",
+        "source": "Zacks Investment Research",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLTJNYkprRGdCYzhfNDRYRjZOZWZVNWMwZ3d5R0ctZ21LOFFUMFVaOE1ZcWNWTnEwcHpfQmlSWGdYVVpNenZrRXI3dUFiZTFkVl9lNjZXclFpMWpQMXg0c2JtVDJBbVlJTFZybURaZDJGZDVXV0xQOVFzXzJ6VDRFMHdraXhvQTBwQzdWVmRRWDJaNlJBcEEw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLTJNYkprRGdCYzhfNDRYRjZOZWZVNWMwZ3d5R0ctZ21LOFFUMFVaOE1ZcWNWTnEwcHpfQmlSWGdYVVpNenZrRXI3dUFiZTFkVl9lNjZXclFpMWpQMXg0c2JtVDJBbVlJTFZybURaZDJGZDVXV0xQOVFzXzJ6VDRFMHdraXhvQTBwQzdWVmRRWDJaNlJBcEEw?oc=5",
         "ticker": "ARM",
         "tickers": [
           "ARM"
@@ -51636,44 +51648,35 @@
     ],
     "AGI": [
       {
-        "title": "Alamos Gold Inc. (AGI.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "headline": "Alamos Gold Inc. (AGI.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "time": "Thu, 03 Dec 2026 00:08:14 GMT",
-        "source": "Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50VlRSZkd1OXJLd0hxaFBCTHB5NzBEc2MtVnp4RE1WMDJIN05qZkRfRU5PWlpDQXlYNnRKazY4MDNUZ19USVB2R1NZa3hIRkdOOHI5Zw?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50VlRSZkd1OXJLd0hxaFBCTHB5NzBEc2MtVnp4RE1WMDJIN05qZkRfRU5PWlpDQXlYNnRKazY4MDNUZ19USVB2R1NZa3hIRkdOOHI5Zw?oc=5",
-        "ticker": "AGI",
-        "tickers": [
-          "AGI"
-        ],
-        "tags": [
-          "live-news",
-          "AGI"
-        ]
-      },
-      {
-        "title": "AGI270115C00035000 Interactive Stock Chart | AGI Jan 2027 35.000 call Stock - Yahoo Finance",
-        "headline": "AGI270115C00035000 Interactive Stock Chart | AGI Jan 2027 35.000 call Stock - Yahoo Finance",
-        "time": "Wed, 02 Dec 2026 15:20:28 GMT",
+        "title": "How Large Gold Discovery Will Impact Alamos Gold Stock Investors",
+        "headline": "How Large Gold Discovery Will Impact Alamos Gold Stock Investors",
+        "summary": "Alamos Gold reported 2026 drilling results at Island Gold that extended high grade mineralization over three kilometres of strike and to nearly two kilometres depth, with exploration focused on expanding Mineral Reserves and Resources near existing infrastructure. The scale of the Island West extension and deep E1EN intercepts may indicate a larger underground mining footprint that could influence how Alamos Gold sequences ore into the Magino mill and allocates future capital. This article...",
+        "time": "2026-12-02T23:20:21+00:00",
         "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyME1GM3NmY3JHckhuaDRpc0FueE1ZcjV2T3lfaUVkYUE1ZEdlVEEwNVBGNnlyT2Y4NkF6b3Blb085RG9XWTdsR09EbktwVllzdFhFU1B4QjZCYV85TjY2MA?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyME1GM3NmY3JHckhuaDRpc0FueE1ZcjV2T3lfaUVkYUE1ZEdlVEEwNVBGNnlyT2Y4NkF6b3Blb085RG9XWTdsR09EbktwVllzdFhFU1B4QjZCYV85TjY2MA?oc=5",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://finance.yahoo.com/markets/stocks/articles/large-gold-discovery-impact-alamos-232021318.html?.tsrc=rss",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/large-gold-discovery-impact-alamos-232021318.html?.tsrc=rss",
         "ticker": "AGI",
         "tickers": [
           "AGI"
         ],
         "tags": [
-          "live-news",
-          "AGI"
+          "earnings"
         ]
       },
       {
-        "title": "AGI270319C00015000 Interactive Stock Chart | AGI Mar 2027 15.000 call Stock - Yahoo Finance",
-        "headline": "AGI270319C00015000 Interactive Stock Chart | AGI Mar 2027 15.000 call Stock - Yahoo Finance",
-        "time": "Tue, 01 Dec 2026 19:57:21 GMT",
+        "title": "Alamos Gold: 3 Key Takeaways for Long-Term Investors",
+        "headline": "Alamos Gold: 3 Key Takeaways for Long-Term Investors",
+        "summary": "Execution on shaft commissioning at Island Gold will determine whether the company can sustain record free cash flow while doubling production.",
+        "time": "2026-12-01T22:30:40+00:00",
         "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aeUNZTzk5Z0gxVWRyei1idnZnQ3NUc2lVM2hRVUNadFVUQzQyZjBlUzRyamZsaWZvQVc1dVBhLVltRWQ2bDJfMjRFNXFrcXNBeDFmZXNCRHJUZFhOOXB3?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aeUNZTzk5Z0gxVWRyei1idnZnQ3NUc2lVM2hRVUNadFVUQzQyZjBlUzRyamZsaWZvQVc1dVBhLVltRWQ2bDJfMjRFNXFrcXNBeDFmZXNCRHJUZFhOOXB3?oc=5",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://www.fool.com/earnings/takeaways/2026/12/01/alamos-gold-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+        "link": "https://www.fool.com/earnings/takeaways/2026/12/01/alamos-gold-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
         "ticker": "AGI",
         "tickers": [
           "AGI"
@@ -51684,83 +51687,22 @@
         ]
       },
       {
-        "title": "AGI261218C00047000 Interactive Stock Chart | AGI Dec 2026 47.000 call Stock - Yahoo Finance",
-        "headline": "AGI261218C00047000 Interactive Stock Chart | AGI Dec 2026 47.000 call Stock - Yahoo Finance",
-        "time": "Tue, 01 Dec 2026 16:47:09 GMT",
+        "title": "Alamos Gold Extends High-Grade Mineralization Across Island Gold Deposit Including Wide Step Out Holes to the West, East, and at Depth Demonstrating the Significant Potential for Near and Long-Term Growth",
+        "headline": "Alamos Gold Extends High-Grade Mineralization Across Island Gold Deposit Including Wide Step Out Holes to the West, East, and at Depth Demonstrating the Significant Potential for Near and Long-Term Growth",
+        "summary": "Ongoing success expected to drive additional growth in total Mineral Reserves and Resources in year-end update for 11th consecutive yearTORONTO, Dec. 01, 2026 (GLOBE NEWSWIRE) -- Alamos Gold Inc. (TSX:AGI; NYSE:AGI) (\u201cAlamos\u201d or the \u201cCompany\u201d) today reported new results from underground and surface exploration drilling at the Island Gold Mine. These results continue to demonstrate the significant near and longer-term expansion potential of the deposit, with high-grade mineralization intersected",
+        "time": "2026-12-01T11:55:00+00:00",
         "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqdHN6d191cmwtWmcySGFxZGxPVnhLSnM1U3Y5dFpMSDh0cjQ2UXNETXRBQm40UHhVZ2FUY1lzekRIcG5FeFN3WTZDbUNSS3lHa3FpWDN1QTNmX3RYTFhJ?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqdHN6d191cmwtWmcySGFxZGxPVnhLSnM1U3Y5dFpMSDh0cjQ2UXNETXRBQm40UHhVZ2FUY1lzekRIcG5FeFN3WTZDbUNSS3lHa3FpWDN1QTNmX3RYTFhJ?oc=5",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://finance.yahoo.com/markets/commodities/articles/alamos-gold-extends-high-grade-115500740.html?.tsrc=rss",
+        "link": "https://finance.yahoo.com/markets/commodities/articles/alamos-gold-extends-high-grade-115500740.html?.tsrc=rss",
         "ticker": "AGI",
         "tickers": [
           "AGI"
         ],
         "tags": [
-          "live-news",
-          "AGI"
-        ]
-      },
-      {
-        "title": "AGI290119P00015000 Interactive Stock Chart | AGI Jan 2029 15.000 put Stock - Yahoo Finance",
-        "headline": "AGI290119P00015000 Interactive Stock Chart | AGI Jan 2029 15.000 put Stock - Yahoo Finance",
-        "time": "Tue, 01 Dec 2026 16:14:09 GMT",
-        "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zcmotRURGTFlqUHVQSmJobmJYTkpoS0h2bG12czdJT1hSNW5VSV9TU1Q4QVB5QTZVN2ZHbnZRZ3E0cjN5N1FmS0RCWENQR3BrM1lHMlJLaVBEeXRYNGV3?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zcmotRURGTFlqUHVQSmJobmJYTkpoS0h2bG12czdJT1hSNW5VSV9TU1Q4QVB5QTZVN2ZHbnZRZ3E0cjN5N1FmS0RCWENQR3BrM1lHMlJLaVBEeXRYNGV3?oc=5",
-        "ticker": "AGI",
-        "tickers": [
-          "AGI"
-        ],
-        "tags": [
-          "live-news",
-          "AGI"
-        ]
-      },
-      {
-        "title": "AGI270319P00015000 Interactive Stock Chart | AGI Mar 2027 15.000 put Stock - Yahoo Finance",
-        "headline": "AGI270319P00015000 Interactive Stock Chart | AGI Mar 2027 15.000 put Stock - Yahoo Finance",
-        "time": "Tue, 01 Dec 2026 15:31:22 GMT",
-        "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VQ3lLUTVTbDA2UndEZzUtWXlOdEhLNEx2YjM0LU9sejhZTjVJSFVVTjhnc1VkT0U0bWZaTFNRRTVxZzVscE9ialpoMGVnbGVwZTFZOGxjM25vR21hS0FnUg?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VQ3lLUTVTbDA2UndEZzUtWXlOdEhLNEx2YjM0LU9sejhZTjVJSFVVTjhnc1VkT0U0bWZaTFNRRTVxZzVscE9ialpoMGVnbGVwZTFZOGxjM25vR21hS0FnUg?oc=5",
-        "ticker": "AGI",
-        "tickers": [
-          "AGI"
-        ],
-        "tags": [
-          "live-news",
-          "AGI"
-        ]
-      },
-      {
-        "title": "AGI280121C00015000 Interactive Stock Chart | AGI Jan 2028 15.000 call Stock - Yahoo Finance",
-        "headline": "AGI280121C00015000 Interactive Stock Chart | AGI Jan 2028 15.000 call Stock - Yahoo Finance",
-        "time": "Tue, 01 Dec 2026 06:16:07 GMT",
-        "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NVi1aZkplam9VVXIwMTJxVGpBZjlEVElfZjNMY05IeklnS25YeHJfOE9TZEdzMnFJX2lsMVBIajBHdFhES0F4WWdYMUZoWjE2cWZ2LXR2WDU0SC0xcTJF?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NVi1aZkplam9VVXIwMTJxVGpBZjlEVElfZjNMY05IeklnS25YeHJfOE9TZEdzMnFJX2lsMVBIajBHdFhES0F4WWdYMUZoWjE2cWZ2LXR2WDU0SC0xcTJF?oc=5",
-        "ticker": "AGI",
-        "tickers": [
-          "AGI"
-        ],
-        "tags": [
-          "live-news",
-          "AGI"
-        ]
-      },
-      {
-        "title": "AGI 261218 15.00P (AGI261218P15000) Stock Options Chain | Quotes & News - Moomoo",
-        "headline": "AGI 261218 15.00P (AGI261218P15000) Stock Options Chain | Quotes & News - Moomoo",
-        "time": "Mon, 30 Nov 2026 14:30:00 GMT",
-        "source": "Moomoo",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RUVpqUmc5RHNlOVhucjZGN1J3a1NKNnZaRDJlZzAwUzJJRGNmNjNORG90SlFHNHViaXlWcUxweWoyRWwzRUZ6VVFKWUdzektfWEpvTnlHWFFDYmt1a3c?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RUVpqUmc5RHNlOVhucjZGN1J3a1NKNnZaRDJlZzAwUzJJRGNmNjNORG90SlFHNHViaXlWcUxweWoyRWwzRUZ6VVFKWUdzektfWEpvTnlHWFFDYmt1a3c?oc=5",
-        "ticker": "AGI",
-        "tickers": [
-          "AGI"
-        ],
-        "tags": [
-          "live-news",
-          "AGI"
+          "earnings"
         ]
       }
     ]
