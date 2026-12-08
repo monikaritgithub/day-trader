@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-08T02:45:04Z",
-  "generated_nzdt": "2026-12-08 03:45:04 PM NZDT",
-  "generated_et": "2026-12-07 09:45:04 PM ET",
+  "generated_at": "2026-12-08T05:29:45Z",
+  "generated_nzdt": "2026-12-08 06:29:45 PM NZDT",
+  "generated_et": "2026-12-08 12:29:45 AM ET",
   "universe_count": 5902,
   "cycle": {
     "status": "cycle_completed",
-    "last_cycle_at": "2026-12-08T02:44:34Z",
-    "nz_time": "2026-12-08 03:44:34 PM NZDT",
-    "ny_time": "2026-12-07 09:44:34 PM ET",
+    "last_cycle_at": "2026-12-08T05:29:06Z",
+    "nz_time": "2026-12-08 06:29:06 PM NZDT",
+    "ny_time": "2026-12-08 12:29:06 AM ET",
     "is_open": false,
     "is_orb_active": false,
     "auto_trading_enabled": true,
@@ -19,7 +19,7 @@
     "cash": 197.78
   },
   "prices": {
-    "as_of": "2026-12-08T02:44:33Z",
+    "as_of": "2026-12-08T05:29:02Z",
     "source": "yahoo",
     "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
     "prices": {
@@ -97,61 +97,63 @@
       "A": 184.95,
       "AGEN": 7.59,
       "AGIO": 33.04,
-      "ABT": 106.47
+      "ABT": 106.47,
+      "AG": 12.76,
+      "ACI": 12.71
     },
     "detail": {
       "SOFI": {
         "prev_close": 12.94,
         "pct": -1.93,
-        "fetched": "2026-12-08T02:44:33Z",
+        "fetched": "2026-12-08T05:29:02Z",
         "source": "yahoo"
       },
       "NVDA": {
         "prev_close": 138.81,
         "pct": -5.72,
-        "fetched": "2026-12-08T02:44:33Z",
+        "fetched": "2026-12-08T05:29:02Z",
         "source": "yahoo"
       },
       "AAPL": {
         "prev_close": 345.87,
         "pct": 1.04,
-        "fetched": "2026-12-08T02:44:33Z",
+        "fetched": "2026-12-08T05:29:02Z",
         "source": "yahoo"
       },
       "TSLA": {
         "prev_close": 410.65,
         "pct": -10.36,
-        "fetched": "2026-12-08T02:44:33Z",
+        "fetched": "2026-12-08T05:29:02Z",
         "source": "yahoo"
       },
       "PLTR": {
         "prev_close": 177.92,
         "pct": -0.2,
-        "fetched": "2026-12-08T02:44:33Z",
+        "fetched": "2026-12-08T05:29:02Z",
         "source": "yahoo"
       },
       "INTC": {
         "prev_close": 58.51,
         "pct": -4.91,
-        "fetched": "2026-12-08T02:44:33Z",
+        "fetched": "2026-12-08T05:29:02Z",
         "source": "yahoo"
       },
       "GME": {
         "prev_close": 25.2,
         "pct": 1.98,
-        "fetched": "2026-12-08T02:44:33Z",
+        "fetched": "2026-12-08T05:29:02Z",
         "source": "yahoo"
       },
       "SMCI": {
         "prev_close": 24.53,
         "pct": -5.91,
-        "fetched": "2026-12-08T02:44:33Z",
+        "fetched": "2026-12-08T05:29:02Z",
         "source": "yahoo"
       },
       "COIN": {
         "prev_close": 91.32,
         "pct": 7.92,
-        "fetched": "2026-12-08T02:44:33Z",
+        "fetched": "2026-12-08T05:29:02Z",
         "source": "yahoo"
       },
       "RIVN": {
@@ -175,37 +177,37 @@
       "AMD": {
         "prev_close": 451.14,
         "pct": -4.98,
-        "fetched": "2026-12-08T02:44:33Z",
+        "fetched": "2026-12-08T05:29:02Z",
         "source": "yahoo"
       },
       "MSFT": {
         "prev_close": 450.0,
         "pct": 1.9,
-        "fetched": "2026-12-08T02:44:33Z",
+        "fetched": "2026-12-08T05:29:02Z",
         "source": "yahoo"
       },
       "AMZN": {
         "prev_close": 254.52,
         "pct": 0.29,
-        "fetched": "2026-12-08T02:44:33Z",
+        "fetched": "2026-12-08T05:29:02Z",
         "source": "yahoo"
       },
       "META": {
         "prev_close": 625.7,
         "pct": 3.98,
-        "fetched": "2026-12-08T02:44:33Z",
+        "fetched": "2026-12-08T05:29:02Z",
         "source": "yahoo"
       },
       "GOOGL": {
         "prev_close": 285.17,
         "pct": 0.9,
-        "fetched": "2026-12-08T02:44:33Z",
+        "fetched": "2026-12-08T05:29:02Z",
         "source": "yahoo"
       },
       "MARA": {
         "prev_close": 5.08,
         "pct": -6.4,
-        "fetched": "2026-12-08T02:44:33Z",
+        "fetched": "2026-12-08T05:29:02Z",
         "source": "yahoo"
       },
       "ANT": {
@@ -223,7 +225,7 @@
       "ABNB": {
         "prev_close": 180.46,
         "pct": 2.06,
-        "fetched": "2026-12-08T02:44:33Z",
+        "fetched": "2026-12-08T05:29:02Z",
         "source": "yahoo"
       },
       "PYPL": {
@@ -491,7 +493,7 @@
       "ADP": {
         "prev_close": 320.06,
         "pct": 0.16,
-        "fetched": "2026-12-08T02:44:33Z",
+        "fetched": "2026-12-08T05:29:02Z",
         "source": "yahoo"
       },
       "ADTN": {
@@ -533,7 +535,7 @@
       "CRM": {
         "prev_close": 180.23,
         "pct": -0.01,
-        "fetched": "2026-12-08T02:44:33Z",
+        "fetched": "2026-12-08T05:29:02Z",
         "source": "yahoo"
       },
       "F": {
@@ -556,7 +558,7 @@
       "A": {
         "prev_close": 184.37,
         "pct": 0.31,
-        "fetched": "2026-12-08T02:44:33Z",
+        "fetched": "2026-12-08T05:29:02Z",
         "source": "yahoo"
       },
       "AGEN": {
@@ -572,14 +574,24 @@
       "ABT": {
         "prev_close": 103.81,
         "pct": 2.56,
-        "fetched": "2026-12-08T02:44:33Z",
+        "fetched": "2026-12-08T05:29:02Z",
+        "source": "yahoo"
+      },
+      "AG": {
+        "prev_close": 12.62,
+        "fetched": "2026-12-08T02:44:35Z",
+        "source": "yahoo"
+      },
+      "ACI": {
+        "prev_close": 12.4,
+        "fetched": "2026-12-08T02:44:35Z",
         "source": "yahoo"
       }
     }
   },
   "watchlist": {
     "created_by": "trader-scanner",
-    "created_at": "2026-12-08T02:44:29Z",
+    "created_at": "2026-12-08T05:28:56Z",
     "mode": "daily",
     "as_of": "2026-12-07 close",
     "universe": 5902,
@@ -840,13 +852,13 @@
     {
       "symbol": "COIN",
       "name": "COIN",
-      "price": 98.51,
-      "change_pct": 7.87,
+      "price": 98.06,
+      "change_pct": 7.38,
       "verdict": "BUY",
       "skills_passed": 11,
       "skills_total": 11,
       "status": "APPROVED",
-      "session_preview": false,
+      "session_preview": true,
       "setup": "oversold_bounce",
       "entry": 93.79,
       "stop": 91.9,
@@ -863,13 +875,13 @@
     {
       "symbol": "ABNB",
       "name": "ABNB",
-      "price": 184.25,
-      "change_pct": 2.1,
+      "price": 183.76,
+      "change_pct": 1.83,
       "verdict": "BUY",
       "skills_passed": 11,
       "skills_total": 11,
       "status": "APPROVED",
-      "session_preview": false,
+      "session_preview": true,
       "setup": "reclaim_ma20",
       "entry": 184.96,
       "stop": 182.96,
@@ -886,13 +898,13 @@
     {
       "symbol": "ABT",
       "name": "ABT",
-      "price": 106.47,
-      "change_pct": 2.56,
+      "price": 106.18,
+      "change_pct": 2.28,
       "verdict": "BUY",
       "skills_passed": 11,
       "skills_total": 11,
       "status": "APPROVED",
-      "session_preview": false,
+      "session_preview": true,
       "setup": "reclaim_ma20",
       "entry": 106.73,
       "stop": 105.75,
@@ -909,13 +921,13 @@
     {
       "symbol": "A",
       "name": "A",
-      "price": 184.95,
-      "change_pct": 0.31,
+      "price": 183.71,
+      "change_pct": -0.36,
       "verdict": "BUY",
       "skills_passed": 11,
       "skills_total": 11,
       "status": "APPROVED",
-      "session_preview": false,
+      "session_preview": true,
       "setup": "breakout_20d",
       "entry": 184.91,
       "stop": 183.36,
@@ -932,13 +944,13 @@
     {
       "symbol": "AG",
       "name": "AG",
-      "price": 12.76,
-      "change_pct": 1.11,
+      "price": 12.66,
+      "change_pct": 0.32,
       "verdict": "BUY",
       "skills_passed": 11,
       "skills_total": 11,
       "status": "APPROVED",
-      "session_preview": false,
+      "session_preview": true,
       "setup": "reclaim_ma20",
       "entry": 12.51,
       "stop": 12.36,
@@ -955,13 +967,13 @@
     {
       "symbol": "ADPT",
       "name": "ADPT",
-      "price": 31.64,
-      "change_pct": 2.03,
+      "price": 31.3,
+      "change_pct": 0.94,
       "verdict": "BUY",
       "skills_passed": 11,
       "skills_total": 11,
       "status": "APPROVED",
-      "session_preview": false,
+      "session_preview": true,
       "setup": "breakout_20d",
       "entry": 31.11,
       "stop": 30.65,
@@ -978,13 +990,13 @@
     {
       "symbol": "AGLT",
       "name": "AGLT",
-      "price": 8.86,
-      "change_pct": 3.75,
+      "price": 8.75,
+      "change_pct": 2.46,
       "verdict": "BUY",
       "skills_passed": 11,
       "skills_total": 11,
       "status": "APPROVED",
-      "session_preview": false,
+      "session_preview": true,
       "setup": "bull_flag",
       "entry": 8.96,
       "stop": 8.45,
@@ -1001,13 +1013,13 @@
     {
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
-      "price": 130.83,
-      "change_pct": -5.75,
+      "price": 130.02,
+      "change_pct": -6.33,
       "verdict": "BUY",
       "skills_passed": 11,
       "skills_total": 11,
       "status": "APPROVED",
-      "session_preview": false,
+      "session_preview": true,
       "setup": "15m Opening Range Breakout",
       "entry": 130.41,
       "stop": 128.41,
@@ -1329,7 +1341,7 @@
       "shares_held": 0,
       "entry": {
         "status": "expired",
-        "session_preview": false,
+        "session_preview": true,
         "price": 371.44,
         "or_high": 371.43,
         "or_low": 357.7,
@@ -1339,7 +1351,7 @@
         "created_by": "trader-exit",
         "symbol": "TSLA",
         "side": "buy",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "setup": "orb",
         "entry": 371.44,
         "entry_time": "10:00 AM",
@@ -1360,7 +1372,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($371.43 + $357.70) / 2 = $364.565, rounded down",
-        "created_at": "2026-12-08T02:44:44Z",
+        "created_at": "2026-12-08T05:29:18Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -1455,12 +1467,12 @@
         ]
       },
       "gemini_news": {
-        "sentiment": "Bullish",
+        "sentiment": "Neutral",
         "verdict": "HOLD",
-        "news_verdict": "BUY",
+        "news_verdict": "HOLD",
         "catalyst_status": "PASS",
         "danger_flag": false,
-        "confidence": 79,
+        "confidence": 62,
         "themes": [
           "SEC Filings",
           "Earnings & Guidance",
@@ -1469,7 +1481,7 @@
         ],
         "summary": "TSLA: HOLD \u2014 Tesla, Inc. filed a 8-K: other events. 1 recent SEC filing(s) reviewed with no trading halts or dilution alerts.",
         "plain_english": {
-          "headline": "TSLA: HOLD \u2014 Positive company news, waiting for a confirmed price breakout.",
+          "headline": "TSLA: HOLD \u2014 Mixed company updates; wait for a cleaner breakout setup.",
           "what_happened": "TSLA is at $368.12 (down 10.36% today). Today's main news: Tesla, Inc. filed a 8-K: other events. Also: Tesla's $29,990 Cybercab \"Only Moves With a $299-a-Month Subscription,\" per Electrek. Problem for Consumers, Recurring Revenue for Tesla. 1 recent SEC filing(s) reviewed with no trading halts or dilution alerts.",
           "risk_explained": "Midpoint stop at $364.56 caps your loss inside the $1.50 limit, and positions auto-close before 09:55 AM NZDT with zero overnight risk.",
           "target_explained": "Profit target at $385.20 leaves net profit after paying Tiger NZ fees.",
@@ -1477,7 +1489,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-08T02:44:45.199220+00:00",
+        "timestamp": "2026-12-08T05:29:18.934976+00:00",
         "news_items": [
           {
             "title": "Tesla, Inc. filed a 8-K: other events",
@@ -1553,6 +1565,64 @@
             ]
           },
           {
+            "title": "TSLA Stock Turns Green Overnight: Tesla\u2019s Price Tag Reportedly Stalled SpaceX Merger \u2014 ARK Sees Talks Resuming After Earnings",
+            "headline": "TSLA Stock Turns Green Overnight: Tesla\u2019s Price Tag Reportedly Stalled SpaceX Merger \u2014 ARK Sees Talks Resuming After Earnings",
+            "summary": "If strong results lift SpaceX shares, Tesla holders could receive a higher premium but own less of the combined company, ARK's Winton said.",
+            "time": "2026-12-08T04:36:50+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://stocktwits.com/news-articles/markets/equity/tsla-stock-tesla-price-tag-stalled-spacex-merger-ark-talks-resuming-earnings/cN50flPR9uS?.tsrc=rss",
+            "link": "https://stocktwits.com/news-articles/markets/equity/tsla-stock-tesla-price-tag-stalled-spacex-merger-ark-talks-resuming-earnings/cN50flPR9uS?.tsrc=rss",
+            "ticker": "TSLA",
+            "tickers": [
+              "TSLA"
+            ],
+            "tags": [
+              "earnings",
+              "deal"
+            ]
+          },
+          {
+            "title": "Why the Tesla-SpaceX Merger Failed and What Comes Next for Both",
+            "headline": "Why the Tesla-SpaceX Merger Failed and What Comes Next for Both",
+            "summary": "The Tesla-SpaceX merger stalled over price. Here is what went wrong and what it means for both companies next.",
+            "time": "2026-12-08T04:00:00+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://beincrypto.com/why-tesla-spacex-merger-failed/?.tsrc=rss",
+            "link": "https://beincrypto.com/why-tesla-spacex-merger-failed/?.tsrc=rss",
+            "ticker": "TSLA",
+            "tickers": [
+              "TSLA"
+            ],
+            "tags": [
+              "deal"
+            ]
+          },
+          {
+            "title": "Tesla Stock Plunged After the SpaceX Merger Talks Ended. History Says What Usually Follows a Drop This Steep.",
+            "headline": "Tesla Stock Plunged After the SpaceX Merger Talks Ended. History Says What Usually Follows a Drop This Steep.",
+            "summary": "The EV company has seen 33 other days this rough since 2010, and four of them left the shares down a year later.",
+            "time": "2026-12-08T02:57:02+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://www.fool.com/investing/2026/12/07/tesla-stock-plunged-after-the-spacex-merger-talks-ended-history-says-what-usually-follows-a-drop-this-steep/?.tsrc=rss",
+            "link": "https://www.fool.com/investing/2026/12/07/tesla-stock-plunged-after-the-spacex-merger-talks-ended-history-says-what-usually-follows-a-drop-this-steep/?.tsrc=rss",
+            "ticker": "TSLA",
+            "tickers": [
+              "TSLA"
+            ],
+            "tags": [
+              "deal"
+            ]
+          },
+          {
             "title": "TSLA Stock \u2018Definitely Moving Lower\u2019 Without SpaceX Deal, Analyst Warns \u2014 CFO Plans Share Sale, Retail Sees More Long-Term Trouble",
             "headline": "TSLA Stock \u2018Definitely Moving Lower\u2019 Without SpaceX Deal, Analyst Warns \u2014 CFO Plans Share Sale, Retail Sees More Long-Term Trouble",
             "summary": "Tesla CFO Vaibhav Taneja filed to sell 2,898 shares worth about $1.06 million.",
@@ -1570,60 +1640,6 @@
             "tags": [
               "deal",
               "people"
-            ]
-          },
-          {
-            "title": "Tesla Battery Chief Reportedly Exits As Cell Constraints Persist, SpaceX Merger Talks Collapse",
-            "headline": "Tesla Battery Chief Reportedly Exits As Cell Constraints Persist, SpaceX Merger Talks Collapse",
-            "summary": "Bonne Eggleston, a Tesla vice president, exited about a month ago, Bloomberg reported, citing people familiar with the matter.",
-            "time": "2026-12-07T23:34:40+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://stocktwits.com/news-articles/markets/equity/tesla-battery-chief-reportedly-exits-as-cell-constraints-persist-space-x-merger-talks-collapse/cN5WUsIR9uR?.tsrc=rss",
-            "link": "https://stocktwits.com/news-articles/markets/equity/tesla-battery-chief-reportedly-exits-as-cell-constraints-persist-space-x-merger-talks-collapse/cN5WUsIR9uR?.tsrc=rss",
-            "ticker": "TSLA",
-            "tickers": [
-              "TSLA"
-            ],
-            "tags": [
-              "deal"
-            ]
-          },
-          {
-            "title": "SpaceX Dodged the Tesla Deal. Does That Make Its Stock a Buy?",
-            "headline": "SpaceX Dodged the Tesla Deal. Does That Make Its Stock a Buy?",
-            "summary": "One source of shareholder dilution is gone, but another one arrives this week.",
-            "time": "2026-12-07T23:05:55+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://www.fool.com/investing/2026/12/07/spacex-dodged-tesla-deal-does-that-make-its-stock-a-buy/?.tsrc=rss",
-            "link": "https://www.fool.com/investing/2026/12/07/spacex-dodged-tesla-deal-does-that-make-its-stock-a-buy/?.tsrc=rss",
-            "ticker": "TSLA",
-            "tickers": [
-              "TSLA"
-            ],
-            "tags": [
-              "deal"
-            ]
-          },
-          {
-            "title": "TSLA Stock Falls, SPCX Shares Rise After Elon Musk\u2019s Companies Scrap Merger Plans Over Valuation - Yahoo Finance",
-            "headline": "TSLA Stock Falls, SPCX Shares Rise After Elon Musk\u2019s Companies Scrap Merger Plans Over Valuation - Yahoo Finance",
-            "time": "Mon, 07 Dec 2026 12:26:13 GMT",
-            "source": "Yahoo Finance",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVW50RjJSbU5RbWNSYXk1V00tR3BYa1pkaEF3cnlwcFFZM0dBbkkxYVAzaDN1dFk1VFdCNms2QmVBci1tWGhoX2xLY3FCTENEUTFUSkJWbkZNZDAtaWFLdG1wWGhqWlZFU0l0TllTclctekd6ZjluS2hkNS01OWVXSkwyTUt4eWFfZ0JESGRKLWF1WHhFTnE4Yg?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVW50RjJSbU5RbWNSYXk1V00tR3BYa1pkaEF3cnlwcFFZM0dBbkkxYVAzaDN1dFk1VFdCNms2QmVBci1tWGhoX2xLY3FCTENEUTFUSkJWbkZNZDAtaWFLdG1wWGhqWlZFU0l0TllTclctekd6ZjluS2hkNS01OWVXSkwyTUt4eWFfZ0JESGRKLWF1WHhFTnE4Yg?oc=5",
-            "ticker": "TSLA",
-            "tickers": [
-              "TSLA"
-            ],
-            "tags": [
-              "live-news",
-              "TSLA"
             ]
           }
         ],
@@ -1890,7 +1906,7 @@
             "gate": "3. Gemini AI Radar",
             "status": "PASS",
             "passed": true,
-            "detail": "Sentiment Bullish (No adverse 8-K filings)"
+            "detail": "Sentiment Neutral (No adverse 8-K filings)"
           },
           {
             "gate": "4. Time Machine Odds",
@@ -2002,7 +2018,7 @@
           "status": "PASS",
           "badge": "CATALYST: PASS",
           "badge_color": "jade",
-          "metric": "Sentiment: Bullish (Confidence: 79%)",
+          "metric": "Sentiment: Neutral (Confidence: 62%)",
           "verdict": "GEMINI 3.5 AI RADAR: CLEARED",
           "details": "TSLA: HOLD \u2014 Tesla, Inc. filed a 8-K: other events. 1 recent SEC filing(s) reviewed with no trading halts or dilution alerts."
         },
@@ -2033,13 +2049,13 @@
         {
           "symbol": "COIN",
           "name": "COIN",
-          "price": 98.51,
-          "change_pct": 7.87,
+          "price": 98.06,
+          "change_pct": 7.38,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "oversold_bounce",
           "entry": 93.79,
           "stop": 91.9,
@@ -2056,13 +2072,13 @@
         {
           "symbol": "ABNB",
           "name": "ABNB",
-          "price": 184.25,
-          "change_pct": 2.1,
+          "price": 183.76,
+          "change_pct": 1.83,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 184.96,
           "stop": 182.96,
@@ -2079,13 +2095,13 @@
         {
           "symbol": "ABT",
           "name": "ABT",
-          "price": 106.47,
-          "change_pct": 2.56,
+          "price": 106.18,
+          "change_pct": 2.28,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 106.73,
           "stop": 105.75,
@@ -2102,13 +2118,13 @@
         {
           "symbol": "A",
           "name": "A",
-          "price": 184.95,
-          "change_pct": 0.31,
+          "price": 183.71,
+          "change_pct": -0.36,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 184.91,
           "stop": 183.36,
@@ -2125,13 +2141,13 @@
         {
           "symbol": "AG",
           "name": "AG",
-          "price": 12.76,
-          "change_pct": 1.11,
+          "price": 12.66,
+          "change_pct": 0.32,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 12.51,
           "stop": 12.36,
@@ -2148,13 +2164,13 @@
         {
           "symbol": "ADPT",
           "name": "ADPT",
-          "price": 31.64,
-          "change_pct": 2.03,
+          "price": 31.3,
+          "change_pct": 0.94,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 31.11,
           "stop": 30.65,
@@ -2171,13 +2187,13 @@
         {
           "symbol": "AGLT",
           "name": "AGLT",
-          "price": 8.86,
-          "change_pct": 3.75,
+          "price": 8.75,
+          "change_pct": 2.46,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "bull_flag",
           "entry": 8.96,
           "stop": 8.45,
@@ -2194,13 +2210,13 @@
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corporation",
-          "price": 130.83,
-          "change_pct": -5.75,
+          "price": 130.02,
+          "change_pct": -6.33,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "15m Opening Range Breakout",
           "entry": 130.41,
           "stop": 128.41,
@@ -2216,7 +2232,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796697885.8691401,
+      "cached_at": 1796707759.939078,
       "cache_age_seconds": 0.0
     },
     "NVDA": {
@@ -2228,14 +2244,14 @@
       "verdict": "BUY",
       "verdict_color": "jade",
       "verdict_action": "ACTIONABLE BUY",
-      "confidence": 70,
+      "confidence": 69,
       "is_approved": true,
       "approved_reason": "Approved by Day Trader Skills: Confirmed ORB trigger, 0.1917 sh (fractional), net profit $+0.26 after $0.51 Tiger NZ fees.",
       "is_held": false,
       "shares_held": 0,
       "entry": {
         "status": "triggered",
-        "session_preview": false,
+        "session_preview": true,
         "price": 130.41,
         "or_high": 130.28,
         "or_low": 126.54,
@@ -2245,7 +2261,7 @@
         "created_by": "trader-exit",
         "symbol": "NVDA",
         "side": "buy",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "setup": "orb",
         "entry": 130.41,
         "entry_time": "10:00 AM",
@@ -2266,7 +2282,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($130.28 + $126.54) / 2 = $128.41",
-        "created_at": "2026-12-08T02:44:46Z",
+        "created_at": "2026-12-08T05:29:20Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -2366,7 +2382,7 @@
         "news_verdict": "SELL",
         "catalyst_status": "WARN",
         "danger_flag": false,
-        "confidence": 88,
+        "confidence": 87,
         "themes": [
           "Analyst Ratings",
           "Product & Contracts",
@@ -2376,14 +2392,14 @@
         "summary": "NVDA: BUY \u2014 Nvidia stock warning: Citi cuts price target 20% on governance worries and AI chip curbs. No trading halts, SEC warnings, or risky share dilution found.",
         "plain_english": {
           "headline": "NVDA: BUY \u2014 Price broke higher cleanly and SEC risk checks are clear.",
-          "what_happened": "NVDA is at $130.87 (down 5.72% today). Today's main news: Nvidia stock warning: Citi cuts price target 20% on governance worries and AI chip curbs. Also: A Delayed 10-Q Filing Is Pushing NVDA Stock to a Death Cross on the Chart. How to Play Nvidia Here. No trading halts, SEC warnings, or risky share dilution found.",
+          "what_happened": "NVDA is at $130.87 (down 5.72% today). Today's main news: Nvidia stock warning: Citi cuts price target 20% on governance worries and AI chip curbs. Also: Some Nvidia directors want more time to submit delayed 10-Q, Semafor reports. No trading halts, SEC warnings, or risky share dilution found.",
           "risk_explained": "Midpoint stop at $128.41 caps your loss inside the $1.50 limit, and positions auto-close before 09:55 AM NZDT with zero overnight risk.",
           "target_explained": "Profit target at $134.41 leaves net profit after paying Tiger NZ fees.",
           "action_plan": "Action: BUY NVDA @ $130.41 (Stop $128.41, 2R Target $134.41, Est. Net $+0.26)."
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-08T02:44:46.797168+00:00",
+        "timestamp": "2026-12-08T05:29:21.665465+00:00",
         "news_items": [
           {
             "title": "Nvidia stock warning: Citi cuts price target 20% on governance worries and AI chip curbs - Yahoo Finance",
@@ -2392,6 +2408,26 @@
             "source": "Yahoo Finance",
             "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWE93X2lYeFhOVWdKWnFuRzJLOG9nUUVqLUU4TUhQUWoxNnJXOFNKdDlHZmZzMERtaTNocjBuclZISElJaTVWREZMZ2VxM3BfcnFmT2FHbjNCTk93Q3IwZWx5NWZyQ3l0TjhQSmwwN0NMa25tR3luck4zZm9sOHh2T0Qxa1UyNmUySUdDcEVVQS1zV3hBc0ktSGVQSkVJSm43MkxzMHd2RVhnaHc5LWUzTm0yYmtNNWhGN1d1Y2RlYWlaNjJhTE9mdXJIc3A3U1lDSlpCRWNpWFYtNlpPTzFhRXVNTm0?oc=5",
             "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWE93X2lYeFhOVWdKWnFuRzJLOG9nUUVqLUU4TUhQUWoxNnJXOFNKdDlHZmZzMERtaTNocjBuclZISElJaTVWREZMZ2VxM3BfcnFmT2FHbjNCTk93Q3IwZWx5NWZyQ3l0TjhQSmwwN0NMa25tR3luck4zZm9sOHh2T0Qxa1UyNmUySUdDcEVVQS1zV3hBc0ktSGVQSkVJSm43MkxzMHd2RVhnaHc5LWUzTm0yYmtNNWhGN1d1Y2RlYWlaNjJhTE9mdXJIc3A3U1lDSlpCRWNpWFYtNlpPTzFhRXVNTm0?oc=5",
+            "ticker": "NVDA",
+            "tickers": [
+              "NVDA"
+            ],
+            "tags": [
+              "live-news",
+              "NVDA"
+            ]
+          },
+          {
+            "title": "Some Nvidia directors want more time to submit delayed 10-Q, Semafor reports",
+            "headline": "Some Nvidia directors want more time to submit delayed 10-Q, Semafor reports",
+            "summary": "Investing.com-- Some Nvidia board members are cautious over meeting a Wednesday deadline to submit the company\u2019s delayed Form 10-Q filing and would rather take more time for the filing, Semafor reported on Tuesday.",
+            "time": "2026-12-08T03:27:45+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-directors-want-more-time-032745864.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-directors-want-more-time-032745864.html?.tsrc=rss",
             "ticker": "NVDA",
             "tickers": [
               "NVDA"
@@ -2418,12 +2454,16 @@
             ]
           },
           {
-            "title": "NVDA Stock Drops On Another 10-Q Delay: \u2018No Explanation Will Make It Look Good,\u2019 Says Futurum Chief Analyst - Yahoo Finance",
-            "headline": "NVDA Stock Drops On Another 10-Q Delay: \u2018No Explanation Will Make It Look Good,\u2019 Says Futurum Chief Analyst - Yahoo Finance",
-            "time": "Fri, 04 Dec 2026 17:11:58 GMT",
+            "title": "NVDA Dips 14% In December: Nvidia Lawyer Reveals Chipmaker Did Not Inform OEMs After Blacklisting Megaspeed, Blocked Some Super Micro Deals",
+            "headline": "NVDA Dips 14% In December: Nvidia Lawyer Reveals Chipmaker Did Not Inform OEMs After Blacklisting Megaspeed, Blocked Some Super Micro Deals",
+            "summary": "Tim Teter confirmed several blocked deals with server-computer provider Super Micro over concerns about the potential end users of the chipmaker\u2019s technology.",
+            "time": "2026-12-08T02:43:28+00:00",
             "source": "Yahoo Finance",
-            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMnNrRjlfQ1pyZWRKUHlEbVo2TnlIZ2V0QU1oTkYtSFYxM3J0XzFvZnJia05WcTljMDBwMVNod180ejdKbUtWWlpZaVBmcE9lOW4tbHE2blNmMmRxUjZrai0tVFdWSjY3LW9yTXJPbDNwY1dZTEhjaElCUndDam5saHdBZGlTb21ZQXRaZkhpWnhHcmRVZnlZ?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMnNrRjlfQ1pyZWRKUHlEbVo2TnlIZ2V0QU1oTkYtSFYxM3J0XzFvZnJia05WcTljMDBwMVNod180ejdKbUtWWlpZaVBmcE9lOW4tbHE2blNmMmRxUjZrai0tVFdWSjY3LW9yTXJPbDNwY1dZTEhjaElCUndDam5saHdBZGlTb21ZQXRaZkhpWnhHcmRVZnlZ?oc=5",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://stocktwits.com/news-articles/markets/equity/nvda-dips-14-in-december-nvidia-lawyer-reveals-chipmaker-did-not-inform-oe-ms-after-blacklisting-megaspeed-blocked-some-super-micro-deals/cN50Jj0R9u9?.tsrc=rss",
+            "link": "https://stocktwits.com/news-articles/markets/equity/nvda-dips-14-in-december-nvidia-lawyer-reveals-chipmaker-did-not-inform-oe-ms-after-blacklisting-megaspeed-blocked-some-super-micro-deals/cN50Jj0R9u9?.tsrc=rss",
             "ticker": "NVDA",
             "tickers": [
               "NVDA"
@@ -2431,45 +2471,6 @@
             "tags": [
               "live-news",
               "NVDA"
-            ]
-          },
-          {
-            "title": "Jensen Huang\u2019s Nvidia Stake Has Lost $81 Billion Since October. He Hasn\u2019t Sold a Share on the Market Since March",
-            "headline": "Jensen Huang\u2019s Nvidia Stake Has Lost $81 Billion Since October. He Hasn\u2019t Sold a Share on the Market Since March",
-            "summary": "Key TakeawaysJensen Huang\u2019s Nvidia shares were worth $81. 46 billion less at the Nov.",
-            "time": "2026-12-08T00:50:16+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://www.tikr.com/blog/jensen-huangs-nvidia-stake-has-lost-82-billion-since-october-he-hasnt-sold-a-share-on-the-market-since-march?ref=yahoofinance&tlnk=yf-261207-q3j9jmp9&.tsrc=rss",
-            "link": "https://www.tikr.com/blog/jensen-huangs-nvidia-stake-has-lost-82-billion-since-october-he-hasnt-sold-a-share-on-the-market-since-march?ref=yahoofinance&tlnk=yf-261207-q3j9jmp9&.tsrc=rss",
-            "ticker": "NVDA",
-            "tickers": [
-              "NVDA"
-            ],
-            "tags": [
-              "live-news",
-              "NVDA"
-            ]
-          },
-          {
-            "title": "Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030",
-            "headline": "Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030",
-            "summary": "Key TakeawaysBloomberg Intelligence now expects neoclouds such as CoreWeave and Nebius to spend $515 billion less through 2030 than it forecast before. That\u2019s bad news for Nvidia, since analysts expect its revenue to reach $727 billion in fiscal 2028.",
-            "time": "2026-12-07T23:35:25+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://www.tikr.com/blog/bad-news-for-nvidia-neoclouds-are-now-expected-to-spend-515-billion-less-through-2030?ref=yahoofinance&tlnk=yf-261207-292hh4vx&.tsrc=rss",
-            "link": "https://www.tikr.com/blog/bad-news-for-nvidia-neoclouds-are-now-expected-to-spend-515-billion-less-through-2030?ref=yahoofinance&tlnk=yf-261207-292hh4vx&.tsrc=rss",
-            "ticker": "NVDA",
-            "tickers": [
-              "NVDA"
-            ],
-            "tags": [
-              "earnings"
             ]
           },
           {
@@ -2505,23 +2506,41 @@
             ]
           },
           {
-            "title": "Robert Kiyosaki Says a Crash Worse Than 1929 Has Begun \u2014 and Nvidia Is the 'First AI Major to Fall'",
-            "headline": "Robert Kiyosaki Says a Crash Worse Than 1929 Has Begun \u2014 and Nvidia Is the 'First AI Major to Fall'",
-            "summary": "Quick Read Rich Dad Poor Dad author Robert Kiyosaki says a market crash worse than 1929 has already begun, naming Nvidia as the first major AI company to fall. He points to declines in gold, silver, Bitcoin and U.S. bonds...",
-            "time": "2026-12-08T00:30:05+00:00",
+            "title": "Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower",
+            "headline": "Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower",
+            "summary": "HONG KONG (AP) \u2014 Asian shares were mostly higher Tuesday after stocks fell on Wall Street as Nvidia and other artificial intelligence stocks dragged benchmarks lower. futures climbed and oil prices fell.",
+            "time": "2026-12-08T05:10:09+00:00",
             "source": "Yahoo Finance",
             "kind": "headline",
             "items": [],
             "important": false,
-            "url": "https://finance.yahoo.com/markets/stocks/articles/robert-kiyosaki-says-crash-worse-003005984.html?.tsrc=rss",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/robert-kiyosaki-says-crash-worse-003005984.html?.tsrc=rss",
+            "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-nvidia-other-051009080.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-nvidia-other-051009080.html?.tsrc=rss",
             "ticker": "NVDA",
             "tickers": [
               "NVDA"
             ],
             "tags": [
-              "live-news",
+              "macro"
+            ]
+          },
+          {
+            "title": "Nvidia Lawyer Saw \u2018No Red Flags\u2019 On Megaspeed, Where Alleged Chinese Intelligence-Linked Alice Huang Worked",
+            "headline": "Nvidia Lawyer Saw \u2018No Red Flags\u2019 On Megaspeed, Where Alleged Chinese Intelligence-Linked Alice Huang Worked",
+            "summary": "Nvidia Corp.\u2019s (NASDAQ:NVDA) top lawyer defended the company\u2019s 2023 decision to onboard cloud provider Megaspeed. Nvidia Lawyer Defends Megaspeed Deal In a closed-door interview with two House committees on Dec. 2, Nvidia Chief Legal Officer Tim Teter said the company\u2019s due diligence did not uncover any warning signs about Megaspeed, despite concerns surrounding its lack of revenue and ownership structure. \u201cIt is fair to say that the diligence process did not find any red flags and onboarded the",
+            "time": "2026-12-08T03:29:23+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-lawyer-saw-no-red-032923851.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-lawyer-saw-no-red-032923851.html?.tsrc=rss",
+            "ticker": "NVDA",
+            "tickers": [
               "NVDA"
+            ],
+            "tags": [
+              "deal"
             ]
           }
         ],
@@ -2899,7 +2918,7 @@
           "status": "PASS",
           "badge": "CATALYST: WARN",
           "badge_color": "jade",
-          "metric": "Sentiment: Bearish (Confidence: 88%)",
+          "metric": "Sentiment: Bearish (Confidence: 87%)",
           "verdict": "GEMINI 3.5 AI RADAR: CLEARED",
           "details": "NVDA: BUY \u2014 Nvidia stock warning: Citi cuts price target 20% on governance worries and AI chip curbs. No trading halts, SEC warnings, or risky share dilution found."
         },
@@ -2930,13 +2949,13 @@
         {
           "symbol": "COIN",
           "name": "COIN",
-          "price": 98.51,
-          "change_pct": 7.87,
+          "price": 98.06,
+          "change_pct": 7.38,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "oversold_bounce",
           "entry": 93.79,
           "stop": 91.9,
@@ -2953,13 +2972,13 @@
         {
           "symbol": "ABNB",
           "name": "ABNB",
-          "price": 184.25,
-          "change_pct": 2.1,
+          "price": 183.76,
+          "change_pct": 1.83,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 184.96,
           "stop": 182.96,
@@ -2976,13 +2995,13 @@
         {
           "symbol": "ABT",
           "name": "ABT",
-          "price": 106.47,
-          "change_pct": 2.56,
+          "price": 106.18,
+          "change_pct": 2.28,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 106.73,
           "stop": 105.75,
@@ -2999,13 +3018,13 @@
         {
           "symbol": "A",
           "name": "A",
-          "price": 184.95,
-          "change_pct": 0.31,
+          "price": 183.71,
+          "change_pct": -0.36,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 184.91,
           "stop": 183.36,
@@ -3022,13 +3041,13 @@
         {
           "symbol": "AG",
           "name": "AG",
-          "price": 12.76,
-          "change_pct": 1.11,
+          "price": 12.66,
+          "change_pct": 0.32,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 12.51,
           "stop": 12.36,
@@ -3045,13 +3064,13 @@
         {
           "symbol": "ADPT",
           "name": "ADPT",
-          "price": 31.64,
-          "change_pct": 2.03,
+          "price": 31.3,
+          "change_pct": 0.94,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 31.11,
           "stop": 30.65,
@@ -3068,13 +3087,13 @@
         {
           "symbol": "AGLT",
           "name": "AGLT",
-          "price": 8.86,
-          "change_pct": 3.75,
+          "price": 8.75,
+          "change_pct": 2.46,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "bull_flag",
           "entry": 8.96,
           "stop": 8.45,
@@ -3091,13 +3110,13 @@
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corporation",
-          "price": 130.83,
-          "change_pct": -5.75,
+          "price": 130.02,
+          "change_pct": -6.33,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "15m Opening Range Breakout",
           "entry": 130.41,
           "stop": 128.41,
@@ -3113,7 +3132,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796697887.4290574,
+      "cached_at": 1796707762.3869717,
       "cache_age_seconds": 0.0
     },
     "AAPL": {
@@ -3132,7 +3151,7 @@
       "shares_held": 0,
       "entry": {
         "status": "expired",
-        "session_preview": false,
+        "session_preview": true,
         "price": 352.17,
         "or_high": 352.16,
         "or_low": 347.45,
@@ -3142,7 +3161,7 @@
         "created_by": "trader-exit",
         "symbol": "AAPL",
         "side": "buy",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "setup": "orb",
         "entry": 352.17,
         "entry_time": "10:00 AM",
@@ -3163,7 +3182,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($352.16 + $347.45) / 2 = $349.805, rounded down",
-        "created_at": "2026-12-08T02:44:47Z",
+        "created_at": "2026-12-08T05:29:23Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -3263,41 +3282,40 @@
         "news_verdict": "BUY",
         "catalyst_status": "PASS",
         "danger_flag": false,
-        "confidence": 83,
+        "confidence": 88,
         "themes": [
-          "Legal & Regulatory",
-          "Analyst Ratings",
-          "Earnings & Guidance"
+          "Analyst Ratings"
         ],
-        "summary": "AAPL: HOLD \u2014 Apple maneuvers in wallet lawsuit. No trading halts, SEC warnings, or risky share dilution found.",
+        "summary": "AAPL: HOLD \u2014 Silicon Labs launches Find Ecosystem solutions with certification for Apple Find My and planned support for Google's Find Hub. No trading halts, SEC warnings, or risky share dilution found.",
         "plain_english": {
           "headline": "AAPL: HOLD \u2014 Positive company news, waiting for a confirmed price breakout.",
-          "what_happened": "AAPL is at $349.46 (up 1.04% today). Today's main news: Apple maneuvers in wallet lawsuit. Also: iPhone owners can claim a piece of Apple's $250 million Siri settlement - and the fewer people who file by Dec. 21, the more everyone gets. No trading halts, SEC warnings, or risky share dilution found.",
+          "what_happened": "AAPL is at $349.46 (up 1.04% today). Today's main news: Silicon Labs launches Find Ecosystem solutions with certification for Apple Find My and planned support for Google's Find Hub. Also: iPhone owners can claim a piece of Apple's $250 million Siri settlement - and the fewer people who file by Dec. 21, the more everyone gets. No trading halts, SEC warnings, or risky share dilution found.",
           "risk_explained": "Midpoint stop at $349.80 caps your loss inside the $1.50 limit, and positions auto-close before 09:55 AM NZDT with zero overnight risk.",
           "target_explained": "Profit target at $356.91 leaves net profit after paying Tiger NZ fees.",
           "action_plan": "Action: HOLD / Stand aside on AAPL (STAND ASIDE (Fee / Risk / News Gate))."
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-08T02:44:48.389415+00:00",
+        "timestamp": "2026-12-08T05:29:23.913309+00:00",
         "news_items": [
           {
-            "title": "Apple maneuvers in wallet lawsuit",
-            "headline": "Apple maneuvers in wallet lawsuit",
-            "summary": "The tech giant lost a bid to appeal a class action in a lawsuit over Apple Pay fees, but may ask a court to reconsider, given one judge\u2019s dissent.",
-            "time": "2026-12-07T15:39:00+00:00",
+            "title": "Silicon Labs launches Find Ecosystem solutions with certification for Apple Find My and planned support for Google's Find Hub",
+            "headline": "Silicon Labs launches Find Ecosystem solutions with certification for Apple Find My and planned support for Google's Find Hub",
+            "summary": "Silicon Labs (NASDAQ: SLAB), the leading innovator in low-power wireless connectivity, today launched their Find Ecosystem solutions, a comprehensive development platform and suite of products that enable device makers to build secure, low-power products for today's leading location services ecosystems. The first Find Ecosystem solutions are BG24 and BG27 Bluetooth\u00ae LE SoCs and modules, certified for the Apple Find My network using a Find Ecosystems codebase. Support is also planned for Google's",
+            "time": "2026-12-08T05:01:00+00:00",
             "source": "Yahoo Finance",
             "kind": "headline",
             "items": [],
             "important": false,
-            "url": "https://www.paymentsdive.com/news/apple-maneuvers-in-wallet-lawsuit/876553/?.tsrc=rss",
-            "link": "https://www.paymentsdive.com/news/apple-maneuvers-in-wallet-lawsuit/876553/?.tsrc=rss",
+            "url": "https://finance.yahoo.com/technology/articles/silicon-labs-launches-ecosystem-solutions-050100794.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/technology/articles/silicon-labs-launches-ecosystem-solutions-050100794.html?.tsrc=rss",
             "ticker": "AAPL",
             "tickers": [
               "AAPL"
             ],
             "tags": [
-              "legal"
+              "live-news",
+              "AAPL"
             ]
           },
           {
@@ -3376,12 +3394,16 @@
             ]
           },
           {
-            "title": "How Apple\u2019s stock earned the title of \u2018super\u2019 staple within your portfolio, according to an analyst - MarketWatch",
-            "headline": "How Apple\u2019s stock earned the title of \u2018super\u2019 staple within your portfolio, according to an analyst - MarketWatch",
-            "time": "Tue, 08 Dec 2026 00:38:00 GMT",
-            "source": "MarketWatch",
-            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUHY0aHpZWWFZb3J5SDZQMl80NGxuejVxcVVDTFM0LW9LV0dwb0ktdVpxcnlLRzVTRnVFMzl6cXphVkt3bGNCZVhrWjRyRjRlSklrcWdHQk9adUZUVEFRdU9KN2VUUmJHM3JEM1ZwUDNxWHdocWhZemY3c20xMHNQZnEwUHhzczVsNnhWSEF0SXJjUllRdmZCeEVxZ2lXUUVRYi1OQ2pjV2ZRTnBZMkIzNlFIRzJvby1xT0M1Z3BnUmw2ZTZ2bVBQX0lyWmFWeHZzMTRxeg?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUHY0aHpZWWFZb3J5SDZQMl80NGxuejVxcVVDTFM0LW9LV0dwb0ktdVpxcnlLRzVTRnVFMzl6cXphVkt3bGNCZVhrWjRyRjRlSklrcWdHQk9adUZUVEFRdU9KN2VUUmJHM3JEM1ZwUDNxWHdocWhZemY3c20xMHNQZnEwUHhzczVsNnhWSEF0SXJjUllRdmZCeEVxZ2lXUUVRYi1OQ2pjV2ZRTnBZMkIzNlFIRzJvby1xT0M1Z3BnUmw2ZTZ2bVBQX0lyWmFWeHZzMTRxeg?oc=5",
+            "title": "\u2018Big Short\u2019 Investor Steve Eisman Won\u2019t Sell \u2018Very Expensive\u2019 Apple Stock \u2014 Weighs Musk\u2019s \u2018Telepocalypse\u2019 And Meta\u2019s Soaring Costs",
+            "headline": "\u2018Big Short\u2019 Investor Steve Eisman Won\u2019t Sell \u2018Very Expensive\u2019 Apple Stock \u2014 Weighs Musk\u2019s \u2018Telepocalypse\u2019 And Meta\u2019s Soaring Costs",
+            "summary": "Eisman won\u2019t sell his \u201cvery expensive\u201d Apple shares because taxes could take 30% to 35% of his gains.",
+            "time": "2026-12-08T03:34:38+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://stocktwits.com/news-articles/markets/equity/big-short-steve-eisman-wont-sell-apple-musk-telepocalypse-meta--costs/cN509DWR9ug?.tsrc=rss",
+            "link": "https://stocktwits.com/news-articles/markets/equity/big-short-steve-eisman-wont-sell-apple-musk-telepocalypse-meta--costs/cN509DWR9ug?.tsrc=rss",
             "ticker": "AAPL",
             "tickers": [
               "AAPL"
@@ -3392,35 +3414,32 @@
             ]
           },
           {
-            "title": "Apple Stock Is Expensive. Don\u2019t Sell It.",
-            "headline": "Apple Stock Is Expensive. Don\u2019t Sell It.",
-            "summary": "Apple stock is trading at 36 times earnings expected over the next 12 months. Does that mean it should be treated like a consumer staple?",
-            "time": "2026-12-07T21:24:00+00:00",
+            "title": "Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes \u2013 AAPL, AMZN Also Make The List, Says Eric Balchunas",
+            "headline": "Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes \u2013 AAPL, AMZN Also Make The List, Says Eric Balchunas",
+            "summary": "He asked followers to name other assets that belong in what he called the \"Rocky Balboa Club.\"",
+            "time": "2026-12-08T02:33:19+00:00",
             "source": "Yahoo Finance",
             "kind": "headline",
             "items": [],
             "important": false,
-            "url": "https://finance.yahoo.com/m/f36ce493-3d90-3b22-a5dd-3fd38b8f0d82/apple-stock-is-expensive..html?.tsrc=rss",
-            "link": "https://finance.yahoo.com/m/f36ce493-3d90-3b22-a5dd-3fd38b8f0d82/apple-stock-is-expensive..html?.tsrc=rss",
+            "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-is-the-king-of-comebacks-after-7-major-crashes-aapl-amzn-also-make-the-list-says-eric-balchunas/cN50JB4R9uB?.tsrc=rss",
+            "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-is-the-king-of-comebacks-after-7-major-crashes-aapl-amzn-also-make-the-list-says-eric-balchunas/cN50JB4R9uB?.tsrc=rss",
             "ticker": "AAPL",
             "tickers": [
               "AAPL"
             ],
             "tags": [
-              "earnings"
+              "live-news",
+              "AAPL"
             ]
           },
           {
-            "title": "Apple Stock Rises as Evercore Calls It a Rare Safe Haven in Big Tech",
-            "headline": "Apple Stock Rises as Evercore Calls It a Rare Safe Haven in Big Tech",
-            "summary": "Apple Stock Gets a $380 Vote of Confidence, but One Big Risk Remains",
-            "time": "2026-12-07T19:05:56+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-rises-evercore-calls-190556119.html?.tsrc=rss",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-rises-evercore-calls-190556119.html?.tsrc=rss",
+            "title": "How Apple\u2019s stock earned the title of \u2018super\u2019 staple within your portfolio, according to an analyst - MarketWatch",
+            "headline": "How Apple\u2019s stock earned the title of \u2018super\u2019 staple within your portfolio, according to an analyst - MarketWatch",
+            "time": "Tue, 08 Dec 2026 00:38:00 GMT",
+            "source": "MarketWatch",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUHY0aHpZWWFZb3J5SDZQMl80NGxuejVxcVVDTFM0LW9LV0dwb0ktdVpxcnlLRzVTRnVFMzl6cXphVkt3bGNCZVhrWjRyRjRlSklrcWdHQk9adUZUVEFRdU9KN2VUUmJHM3JEM1ZwUDNxWHdocWhZemY3c20xMHNQZnEwUHhzczVsNnhWSEF0SXJjUllRdmZCeEVxZ2lXUUVRYi1OQ2pjV2ZRTnBZMkIzNlFIRzJvby1xT0M1Z3BnUmw2ZTZ2bVBQX0lyWmFWeHZzMTRxeg?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUHY0aHpZWWFZb3J5SDZQMl80NGxuejVxcVVDTFM0LW9LV0dwb0ktdVpxcnlLRzVTRnVFMzl6cXphVkt3bGNCZVhrWjRyRjRlSklrcWdHQk9adUZUVEFRdU9KN2VUUmJHM3JEM1ZwUDNxWHdocWhZemY3c20xMHNQZnEwUHhzczVsNnhWSEF0SXJjUllRdmZCeEVxZ2lXUUVRYi1OQ2pjV2ZRTnBZMkIzNlFIRzJvby1xT0M1Z3BnUmw2ZTZ2bVBQX0lyWmFWeHZzMTRxeg?oc=5",
             "ticker": "AAPL",
             "tickers": [
               "AAPL"
@@ -3805,9 +3824,9 @@
           "status": "PASS",
           "badge": "CATALYST: PASS",
           "badge_color": "jade",
-          "metric": "Sentiment: Bullish (Confidence: 83%)",
+          "metric": "Sentiment: Bullish (Confidence: 88%)",
           "verdict": "GEMINI 3.5 AI RADAR: CLEARED",
-          "details": "AAPL: HOLD \u2014 Apple maneuvers in wallet lawsuit. No trading halts, SEC warnings, or risky share dilution found."
+          "details": "AAPL: HOLD \u2014 Silicon Labs launches Find Ecosystem solutions with certification for Apple Find My and planned support for Google's Find Hub. No trading halts, SEC warnings, or risky share dilution found."
         },
         {
           "id": "trader-broker",
@@ -3836,13 +3855,13 @@
         {
           "symbol": "COIN",
           "name": "COIN",
-          "price": 98.51,
-          "change_pct": 7.87,
+          "price": 98.06,
+          "change_pct": 7.38,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "oversold_bounce",
           "entry": 93.79,
           "stop": 91.9,
@@ -3859,13 +3878,13 @@
         {
           "symbol": "ABNB",
           "name": "ABNB",
-          "price": 184.25,
-          "change_pct": 2.1,
+          "price": 183.76,
+          "change_pct": 1.83,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 184.96,
           "stop": 182.96,
@@ -3882,13 +3901,13 @@
         {
           "symbol": "ABT",
           "name": "ABT",
-          "price": 106.47,
-          "change_pct": 2.56,
+          "price": 106.18,
+          "change_pct": 2.28,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 106.73,
           "stop": 105.75,
@@ -3905,13 +3924,13 @@
         {
           "symbol": "A",
           "name": "A",
-          "price": 184.95,
-          "change_pct": 0.31,
+          "price": 183.71,
+          "change_pct": -0.36,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 184.91,
           "stop": 183.36,
@@ -3928,13 +3947,13 @@
         {
           "symbol": "AG",
           "name": "AG",
-          "price": 12.76,
-          "change_pct": 1.11,
+          "price": 12.66,
+          "change_pct": 0.32,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 12.51,
           "stop": 12.36,
@@ -3951,13 +3970,13 @@
         {
           "symbol": "ADPT",
           "name": "ADPT",
-          "price": 31.64,
-          "change_pct": 2.03,
+          "price": 31.3,
+          "change_pct": 0.94,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 31.11,
           "stop": 30.65,
@@ -3974,13 +3993,13 @@
         {
           "symbol": "AGLT",
           "name": "AGLT",
-          "price": 8.86,
-          "change_pct": 3.75,
+          "price": 8.75,
+          "change_pct": 2.46,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "bull_flag",
           "entry": 8.96,
           "stop": 8.45,
@@ -3997,13 +4016,13 @@
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corporation",
-          "price": 130.83,
-          "change_pct": -5.75,
+          "price": 130.02,
+          "change_pct": -6.33,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "15m Opening Range Breakout",
           "entry": 130.41,
           "stop": 128.41,
@@ -4019,7 +4038,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796697888.9755673,
+      "cached_at": 1796707764.5874734,
       "cache_age_seconds": 0.0
     },
     "AMD": {
@@ -4038,7 +4057,7 @@
       "shares_held": 0,
       "entry": {
         "status": "triggered",
-        "session_preview": false,
+        "session_preview": true,
         "price": 427.8,
         "or_high": 427.3,
         "or_low": 417.72,
@@ -4048,7 +4067,7 @@
         "created_by": "trader-exit",
         "symbol": "AMD",
         "side": "buy",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "setup": "orb",
         "entry": 427.8,
         "entry_time": "10:00 AM",
@@ -4069,7 +4088,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($427.30 + $417.72) / 2 = $422.51",
-        "created_at": "2026-12-08T02:44:49Z",
+        "created_at": "2026-12-08T05:29:25Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -4171,23 +4190,42 @@
         "danger_flag": false,
         "confidence": 88,
         "themes": [
-          "Earnings & Guidance",
           "Product & Contracts",
+          "Earnings & Guidance",
           "SEC Filings",
           "Analyst Ratings"
         ],
-        "summary": "AMD: BUY \u2014 AMD Stock Sinks as OpenAI Misses Q4 Targets. No trading halts, SEC warnings, or risky share dilution found.",
+        "summary": "AMD: BUY \u2014 Cathie Wood's ARK Invest Buys AMD Shares Worth Over $7M: Advanced Micro Devices Expands Into Physical AI With Robotec Deal. No trading halts, SEC warnings, or risky share dilution found.",
         "plain_english": {
           "headline": "AMD: BUY \u2014 Price broke higher cleanly and SEC risk checks are clear.",
-          "what_happened": "AMD is at $428.69 (down 4.98% today). Today's main news: AMD Stock Sinks as OpenAI Misses Q4 Targets. Also: AMD Stocks Fall 6.01% as Overbought Warning Meets AI Spending Doubts. No trading halts, SEC warnings, or risky share dilution found.",
+          "what_happened": "AMD is at $428.69 (down 4.98% today). Today's main news: Cathie Wood's ARK Invest Buys AMD Shares Worth Over $7M: Advanced Micro Devices Expands Into Physical AI With Robotec Deal. Also: AMD Stock Sinks as OpenAI Misses Q4 Targets. No trading halts, SEC warnings, or risky share dilution found.",
           "risk_explained": "Midpoint stop at $422.51 caps your loss inside the $1.50 limit, and positions auto-close before 09:55 AM NZDT with zero overnight risk.",
           "target_explained": "Profit target at $438.38 leaves net profit after paying Tiger NZ fees.",
           "action_plan": "Action: BUY AMD @ $427.80 (Stop $422.51, 2R Target $438.38, Est. Net $+0.11)."
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-08T02:44:49.949997+00:00",
+        "timestamp": "2026-12-08T05:29:26.013464+00:00",
         "news_items": [
+          {
+            "title": "Cathie Wood\u2019s ARK Invest Buys AMD Shares Worth Over $7M: Advanced Micro Devices Expands Into Physical AI With Robotec Deal",
+            "headline": "Cathie Wood\u2019s ARK Invest Buys AMD Shares Worth Over $7M: Advanced Micro Devices Expands Into Physical AI With Robotec Deal",
+            "summary": "ARK Invest bought 18,358 AMD shares worth over $7.8 million.",
+            "time": "2026-12-08T04:35:51+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-invest-buys-amd-shares-advanced-micro-devices-physical-ai-robotec/cN50fjSR9u1?.tsrc=rss",
+            "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-invest-buys-amd-shares-advanced-micro-devices-physical-ai-robotec/cN50fjSR9u1?.tsrc=rss",
+            "ticker": "AMD",
+            "tickers": [
+              "AMD"
+            ],
+            "tags": [
+              "deal"
+            ]
+          },
           {
             "title": "AMD Stock Sinks as OpenAI Misses Q4 Targets - Benzinga",
             "headline": "AMD Stock Sinks as OpenAI Misses Q4 Targets - Benzinga",
@@ -4287,26 +4325,6 @@
             "source": "CNBC",
             "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00TnFLRlh4ZnY5c2o2VFBiNzgyeFRSMmk2ckNENUgwdzA2YnN4RWlpTC1aS0UycFF1X2JmYXJsc245MjVnSTA2VFVSQ2RHdnc3MW9uUFY1NkxaSjk2MEE1WF9nbWlmbGxKV3A4RTdhV0JhMkY5clNIcdIBfkFVX3lxTE53UG5VUnktMjB4dDhuaUQ3VUozMXRpVFNOcl9Ram9ZNDRNUkJyN3p0Y3hDNmwxU0duSEZxVmZtYnVpQ184ejhBMTc0UkFYTThnUXB6NEhBb2owaWk5VG12RTN6TERLdkJTWC1mbmxzMmNHWG4wbjlSN0dyQ25qUQ?oc=5",
             "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00TnFLRlh4ZnY5c2o2VFBiNzgyeFRSMmk2ckNENUgwdzA2YnN4RWlpTC1aS0UycFF1X2JmYXJsc245MjVnSTA2VFVSQ2RHdnc3MW9uUFY1NkxaSjk2MEE1WF9nbWlmbGxKV3A4RTdhV0JhMkY5clNIcdIBfkFVX3lxTE53UG5VUnktMjB4dDhuaUQ3VUozMXRpVFNOcl9Ram9ZNDRNUkJyN3p0Y3hDNmwxU0duSEZxVmZtYnVpQ184ejhBMTc0UkFYTThnUXB6NEhBb2owaWk5VG12RTN6TERLdkJTWC1mbmxzMmNHWG4wbjlSN0dyQ25qUQ?oc=5",
-            "ticker": "AMD",
-            "tickers": [
-              "AMD"
-            ],
-            "tags": [
-              "live-news",
-              "AMD"
-            ]
-          },
-          {
-            "title": "AI Built Jalape\u00f1o in 9 Months and Moved Claude to AMD in 3 Days. Are Chip Designers Like Broadcom and Nvidia Going to Zero?",
-            "headline": "AI Built Jalape\u00f1o in 9 Months and Moved Claude to AMD in 3 Days. Are Chip Designers Like Broadcom and Nvidia Going to Zero?",
-            "summary": "AI is helping iterate the chip design process faster, leaving many to think the traditional moat of chip designers is just not as strong as before.",
-            "time": "2026-12-07T17:10:01+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://www.barchart.com/story/news/9172338/ai-built-jalapeno-in-9-months-and-moved-claude-to-amd-in-3-days-are-chip-designers-like-broadcom-and-nvidia-going-to-zero?.tsrc=rss",
-            "link": "https://www.barchart.com/story/news/9172338/ai-built-jalapeno-in-9-months-and-moved-claude-to-amd-in-3-days-are-chip-designers-like-broadcom-and-nvidia-going-to-zero?.tsrc=rss",
             "ticker": "AMD",
             "tickers": [
               "AMD"
@@ -4711,7 +4729,7 @@
           "badge_color": "jade",
           "metric": "Sentiment: Bearish (Confidence: 88%)",
           "verdict": "GEMINI 3.5 AI RADAR: CLEARED",
-          "details": "AMD: BUY \u2014 AMD Stock Sinks as OpenAI Misses Q4 Targets. No trading halts, SEC warnings, or risky share dilution found."
+          "details": "AMD: BUY \u2014 Cathie Wood's ARK Invest Buys AMD Shares Worth Over $7M: Advanced Micro Devices Expands Into Physical AI With Robotec Deal. No trading halts, SEC warnings, or risky share dilution found."
         },
         {
           "id": "trader-broker",
@@ -4740,13 +4758,13 @@
         {
           "symbol": "COIN",
           "name": "COIN",
-          "price": 98.51,
-          "change_pct": 7.87,
+          "price": 98.06,
+          "change_pct": 7.38,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "oversold_bounce",
           "entry": 93.79,
           "stop": 91.9,
@@ -4763,13 +4781,13 @@
         {
           "symbol": "ABNB",
           "name": "ABNB",
-          "price": 184.25,
-          "change_pct": 2.1,
+          "price": 183.76,
+          "change_pct": 1.83,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 184.96,
           "stop": 182.96,
@@ -4786,13 +4804,13 @@
         {
           "symbol": "ABT",
           "name": "ABT",
-          "price": 106.47,
-          "change_pct": 2.56,
+          "price": 106.18,
+          "change_pct": 2.28,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 106.73,
           "stop": 105.75,
@@ -4809,13 +4827,13 @@
         {
           "symbol": "A",
           "name": "A",
-          "price": 184.95,
-          "change_pct": 0.31,
+          "price": 183.71,
+          "change_pct": -0.36,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 184.91,
           "stop": 183.36,
@@ -4832,13 +4850,13 @@
         {
           "symbol": "AG",
           "name": "AG",
-          "price": 12.76,
-          "change_pct": 1.11,
+          "price": 12.66,
+          "change_pct": 0.32,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 12.51,
           "stop": 12.36,
@@ -4855,13 +4873,13 @@
         {
           "symbol": "ADPT",
           "name": "ADPT",
-          "price": 31.64,
-          "change_pct": 2.03,
+          "price": 31.3,
+          "change_pct": 0.94,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 31.11,
           "stop": 30.65,
@@ -4878,13 +4896,13 @@
         {
           "symbol": "AGLT",
           "name": "AGLT",
-          "price": 8.86,
-          "change_pct": 3.75,
+          "price": 8.75,
+          "change_pct": 2.46,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "bull_flag",
           "entry": 8.96,
           "stop": 8.45,
@@ -4901,13 +4919,13 @@
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corporation",
-          "price": 130.83,
-          "change_pct": -5.75,
+          "price": 130.02,
+          "change_pct": -6.33,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "15m Opening Range Breakout",
           "entry": 130.41,
           "stop": 128.41,
@@ -4923,7 +4941,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796697890.649166,
+      "cached_at": 1796707766.704871,
       "cache_age_seconds": 0.0
     },
     "PLTR": {
@@ -4942,7 +4960,7 @@
       "shares_held": 0,
       "entry": {
         "status": "triggered",
-        "session_preview": false,
+        "session_preview": true,
         "price": 180.4,
         "or_high": 179.15,
         "or_low": 174.36,
@@ -4952,7 +4970,7 @@
         "created_by": "trader-exit",
         "symbol": "PLTR",
         "side": "buy",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "setup": "orb",
         "entry": 180.4,
         "entry_time": "10:00 AM",
@@ -4973,7 +4991,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($179.15 + $174.36) / 2 = $176.755, rounded down",
-        "created_at": "2026-12-08T02:44:50Z",
+        "created_at": "2026-12-08T05:29:27Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -5088,7 +5106,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-08T02:44:51.640932+00:00",
+        "timestamp": "2026-12-08T05:29:28.155316+00:00",
         "news_items": [
           {
             "title": "British rival to Palantir backed by Schroders in $30m funding deal",
@@ -5643,13 +5661,13 @@
         {
           "symbol": "COIN",
           "name": "COIN",
-          "price": 98.51,
-          "change_pct": 7.87,
+          "price": 98.06,
+          "change_pct": 7.38,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "oversold_bounce",
           "entry": 93.79,
           "stop": 91.9,
@@ -5666,13 +5684,13 @@
         {
           "symbol": "ABNB",
           "name": "ABNB",
-          "price": 184.25,
-          "change_pct": 2.1,
+          "price": 183.76,
+          "change_pct": 1.83,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 184.96,
           "stop": 182.96,
@@ -5689,13 +5707,13 @@
         {
           "symbol": "ABT",
           "name": "ABT",
-          "price": 106.47,
-          "change_pct": 2.56,
+          "price": 106.18,
+          "change_pct": 2.28,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 106.73,
           "stop": 105.75,
@@ -5712,13 +5730,13 @@
         {
           "symbol": "A",
           "name": "A",
-          "price": 184.95,
-          "change_pct": 0.31,
+          "price": 183.71,
+          "change_pct": -0.36,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 184.91,
           "stop": 183.36,
@@ -5735,13 +5753,13 @@
         {
           "symbol": "AG",
           "name": "AG",
-          "price": 12.76,
-          "change_pct": 1.11,
+          "price": 12.66,
+          "change_pct": 0.32,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 12.51,
           "stop": 12.36,
@@ -5758,13 +5776,13 @@
         {
           "symbol": "ADPT",
           "name": "ADPT",
-          "price": 31.64,
-          "change_pct": 2.03,
+          "price": 31.3,
+          "change_pct": 0.94,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 31.11,
           "stop": 30.65,
@@ -5781,13 +5799,13 @@
         {
           "symbol": "AGLT",
           "name": "AGLT",
-          "price": 8.86,
-          "change_pct": 3.75,
+          "price": 8.75,
+          "change_pct": 2.46,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "bull_flag",
           "entry": 8.96,
           "stop": 8.45,
@@ -5804,13 +5822,13 @@
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corporation",
-          "price": 130.83,
-          "change_pct": -5.75,
+          "price": 130.02,
+          "change_pct": -6.33,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "15m Opening Range Breakout",
           "entry": 130.41,
           "stop": 128.41,
@@ -5826,7 +5844,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796697892.232969,
+      "cached_at": 1796707768.7977157,
       "cache_age_seconds": 0.0
     },
     "SOFI": {
@@ -5845,7 +5863,7 @@
       "shares_held": 0,
       "entry": {
         "status": "expired",
-        "session_preview": false,
+        "session_preview": true,
         "price": 12.86,
         "or_high": 12.85,
         "or_low": 12.64,
@@ -5855,7 +5873,7 @@
         "created_by": "trader-exit",
         "symbol": "SOFI",
         "side": "buy",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "setup": "orb",
         "entry": 12.86,
         "entry_time": "10:00 AM",
@@ -5876,7 +5894,7 @@
         "reward_risk": 3.0,
         "flat_by": "15:55",
         "stop_detail": "($12.85 + $12.64) / 2 = $12.745, rounded down",
-        "created_at": "2026-12-08T02:44:52Z",
+        "created_at": "2026-12-08T05:29:29Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -5990,7 +6008,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-08T02:44:53.188989+00:00",
+        "timestamp": "2026-12-08T05:29:30.435872+00:00",
         "news_items": [
           {
             "title": "SoFi Stock Forecast 2027 | Can SoFi Earn $1 per Share? - Northwise",
@@ -6533,13 +6551,13 @@
         {
           "symbol": "COIN",
           "name": "COIN",
-          "price": 98.51,
-          "change_pct": 7.87,
+          "price": 98.06,
+          "change_pct": 7.38,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "oversold_bounce",
           "entry": 93.79,
           "stop": 91.9,
@@ -6556,13 +6574,13 @@
         {
           "symbol": "ABNB",
           "name": "ABNB",
-          "price": 184.25,
-          "change_pct": 2.1,
+          "price": 183.76,
+          "change_pct": 1.83,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 184.96,
           "stop": 182.96,
@@ -6579,13 +6597,13 @@
         {
           "symbol": "ABT",
           "name": "ABT",
-          "price": 106.47,
-          "change_pct": 2.56,
+          "price": 106.18,
+          "change_pct": 2.28,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 106.73,
           "stop": 105.75,
@@ -6602,13 +6620,13 @@
         {
           "symbol": "A",
           "name": "A",
-          "price": 184.95,
-          "change_pct": 0.31,
+          "price": 183.71,
+          "change_pct": -0.36,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 184.91,
           "stop": 183.36,
@@ -6625,13 +6643,13 @@
         {
           "symbol": "AG",
           "name": "AG",
-          "price": 12.76,
-          "change_pct": 1.11,
+          "price": 12.66,
+          "change_pct": 0.32,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 12.51,
           "stop": 12.36,
@@ -6648,13 +6666,13 @@
         {
           "symbol": "ADPT",
           "name": "ADPT",
-          "price": 31.64,
-          "change_pct": 2.03,
+          "price": 31.3,
+          "change_pct": 0.94,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 31.11,
           "stop": 30.65,
@@ -6671,13 +6689,13 @@
         {
           "symbol": "AGLT",
           "name": "AGLT",
-          "price": 8.86,
-          "change_pct": 3.75,
+          "price": 8.75,
+          "change_pct": 2.46,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "bull_flag",
           "entry": 8.96,
           "stop": 8.45,
@@ -6694,13 +6712,13 @@
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corporation",
-          "price": 130.83,
-          "change_pct": -5.75,
+          "price": 130.02,
+          "change_pct": -6.33,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "15m Opening Range Breakout",
           "entry": 130.41,
           "stop": 128.41,
@@ -6716,7 +6734,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796697893.7780626,
+      "cached_at": 1796707771.7752416,
       "cache_age_seconds": 0.0
     },
     "GME": {
@@ -6728,14 +6746,14 @@
       "verdict": "BUY",
       "verdict_color": "jade",
       "verdict_action": "ACTIONABLE BUY",
-      "confidence": 64,
+      "confidence": 68,
       "is_approved": true,
       "approved_reason": "Approved by Day Trader Skills: Confirmed ORB trigger, 0.9773 sh (fractional), net profit $+0.25 after $0.51 Tiger NZ fees.",
       "is_held": false,
       "shares_held": 0,
       "entry": {
         "status": "triggered",
-        "session_preview": false,
+        "session_preview": true,
         "price": 25.58,
         "or_high": 25.55,
         "or_low": 25.1,
@@ -6745,7 +6763,7 @@
         "created_by": "trader-exit",
         "symbol": "GME",
         "side": "buy",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "setup": "orb",
         "entry": 25.58,
         "entry_time": "10:00 AM",
@@ -6766,7 +6784,7 @@
         "reward_risk": 3.0,
         "flat_by": "15:55",
         "stop_detail": "($25.55 + $25.10) / 2 = $25.325, rounded down",
-        "created_at": "2026-12-08T02:44:53Z",
+        "created_at": "2026-12-08T05:29:32Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -6866,7 +6884,7 @@
         "news_verdict": "BUY",
         "catalyst_status": "PASS",
         "danger_flag": false,
-        "confidence": 76,
+        "confidence": 85,
         "themes": [
           "Earnings & Guidance"
         ],
@@ -6880,7 +6898,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-08T02:44:54.767469+00:00",
+        "timestamp": "2026-12-08T05:29:33.396626+00:00",
         "news_items": [
           {
             "title": "What To Expect In Markets This Week: AVGO, GME, ADBE, LULU, COST Earnings, Fed Meeting, CPI And More",
@@ -6974,6 +6992,27 @@
             ]
           },
           {
+            "title": "GameStop (GME) Clears Legal Overhang, Is The Stock Fairly Valued?",
+            "headline": "GameStop (GME) Clears Legal Overhang, Is The Stock Fairly Valued?",
+            "summary": "Legal overhang from class action now largely resolved GameStop (GME) enters its upcoming earnings release with a recent legal chapter effectively closed after the Delaware Court approved dismissal of a stockholder class action tied to the July 2026 shareholder meeting. The complaint had targeted two proposals related to a performance based stock option grant for CEO Ryan Cohen and a sizable increase in authorized Class A shares to 2,500,000,000. Management and directors denied any wrongdoing...",
+            "time": "2026-12-08T03:19:45+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://finance.yahoo.com/markets/stocks/articles/gamestop-gme-clears-legal-overhang-031945207.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/gamestop-gme-clears-legal-overhang-031945207.html?.tsrc=rss",
+            "ticker": "GME",
+            "tickers": [
+              "GME"
+            ],
+            "tags": [
+              "earnings",
+              "legal",
+              "people"
+            ]
+          },
+          {
             "title": "GME Dec 2026 15.000 call (GME261211C00015000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
             "headline": "GME Dec 2026 15.000 call (GME261211C00015000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
             "time": "Mon, 07 Dec 2026 19:21:37 GMT",
@@ -6996,22 +7035,6 @@
             "source": "Yahoo! Finance Canada",
             "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RWXh6LWY4NkdNRTRxdDNIanluMlZNZHBYOTBrZGN1eFZYTERnTjItbWdNM3J3eDk3OG9aaWlYYmxGcGJFT2RBMk5XOC01MG9vLTRpN0xjRG9hQlBSMFZHSWw4TDY?oc=5",
             "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RWXh6LWY4NkdNRTRxdDNIanluMlZNZHBYOTBrZGN1eFZYTERnTjItbWdNM3J3eDk3OG9aaWlYYmxGcGJFT2RBMk5XOC01MG9vLTRpN0xjRG9hQlBSMFZHSWw4TDY?oc=5",
-            "ticker": "GME",
-            "tickers": [
-              "GME"
-            ],
-            "tags": [
-              "live-news",
-              "GME"
-            ]
-          },
-          {
-            "title": "GameStop Corp. (GME) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "headline": "GameStop Corp. (GME) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "time": "Mon, 07 Dec 2026 11:33:48 GMT",
-            "source": "Yahoo! Finance Canada",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qbTB6ZXNidW12TnlwTHI1TWt2OFBhSjBFNHdVSVRzMzg2RHBnakVXYzZBbjZfTW15U3VCWmE3aDltWndCRHNfZTF0a1d1dzc4?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qbTB6ZXNidW12TnlwTHI1TWt2OFBhSjBFNHdVSVRzMzg2RHBnakVXYzZBbjZfTW15U3VCWmE3aDltWndCRHNfZTF0a1d1dzc4?oc=5",
             "ticker": "GME",
             "tickers": [
               "GME"
@@ -7398,7 +7421,7 @@
           "status": "PASS",
           "badge": "CATALYST: PASS",
           "badge_color": "jade",
-          "metric": "Sentiment: Bullish (Confidence: 76%)",
+          "metric": "Sentiment: Bullish (Confidence: 85%)",
           "verdict": "GEMINI 3.5 AI RADAR: CLEARED",
           "details": "GME: BUY \u2014 What To Expect In Markets This Week: AVGO, GME, ADBE, LULU, COST Earnings, Fed Meeting, CPI And More. No trading halts, SEC warnings, or risky share dilution found."
         },
@@ -7429,13 +7452,13 @@
         {
           "symbol": "COIN",
           "name": "COIN",
-          "price": 98.51,
-          "change_pct": 7.87,
+          "price": 98.06,
+          "change_pct": 7.38,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "oversold_bounce",
           "entry": 93.79,
           "stop": 91.9,
@@ -7452,13 +7475,13 @@
         {
           "symbol": "ABNB",
           "name": "ABNB",
-          "price": 184.25,
-          "change_pct": 2.1,
+          "price": 183.76,
+          "change_pct": 1.83,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 184.96,
           "stop": 182.96,
@@ -7475,13 +7498,13 @@
         {
           "symbol": "ABT",
           "name": "ABT",
-          "price": 106.47,
-          "change_pct": 2.56,
+          "price": 106.18,
+          "change_pct": 2.28,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 106.73,
           "stop": 105.75,
@@ -7498,13 +7521,13 @@
         {
           "symbol": "A",
           "name": "A",
-          "price": 184.95,
-          "change_pct": 0.31,
+          "price": 183.71,
+          "change_pct": -0.36,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 184.91,
           "stop": 183.36,
@@ -7521,13 +7544,13 @@
         {
           "symbol": "AG",
           "name": "AG",
-          "price": 12.76,
-          "change_pct": 1.11,
+          "price": 12.66,
+          "change_pct": 0.32,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 12.51,
           "stop": 12.36,
@@ -7544,13 +7567,13 @@
         {
           "symbol": "ADPT",
           "name": "ADPT",
-          "price": 31.64,
-          "change_pct": 2.03,
+          "price": 31.3,
+          "change_pct": 0.94,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 31.11,
           "stop": 30.65,
@@ -7567,13 +7590,13 @@
         {
           "symbol": "AGLT",
           "name": "AGLT",
-          "price": 8.86,
-          "change_pct": 3.75,
+          "price": 8.75,
+          "change_pct": 2.46,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "bull_flag",
           "entry": 8.96,
           "stop": 8.45,
@@ -7590,13 +7613,13 @@
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corporation",
-          "price": 130.83,
-          "change_pct": -5.75,
+          "price": 130.02,
+          "change_pct": -6.33,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "15m Opening Range Breakout",
           "entry": 130.41,
           "stop": 128.41,
@@ -7612,7 +7635,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796697895.5234346,
+      "cached_at": 1796707774.1022236,
       "cache_age_seconds": 0.0
     },
     "COIN": {
@@ -7631,7 +7654,7 @@
       "shares_held": 0,
       "entry": {
         "status": "triggered",
-        "session_preview": false,
+        "session_preview": true,
         "price": 93.79,
         "or_high": 93.49,
         "or_low": 90.32,
@@ -7641,7 +7664,7 @@
         "created_by": "trader-exit",
         "symbol": "COIN",
         "side": "buy",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "setup": "orb",
         "entry": 93.79,
         "entry_time": "10:00 AM",
@@ -7662,7 +7685,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($93.49 + $90.32) / 2 = $91.905, rounded down",
-        "created_at": "2026-12-08T02:44:55Z",
+        "created_at": "2026-12-08T05:29:34Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -7767,18 +7790,37 @@
           "Analyst Ratings",
           "Product & Contracts"
         ],
-        "summary": "COIN: BUY \u2014 Chamath's Top Pair Trade Is \"Short Crypto.\" Coinbase's CEO Pushes Back. Who's Right?. No trading halts, SEC warnings, or risky share dilution found.",
+        "summary": "COIN: BUY \u2014 Coinbase CFO Calls Quantum Threat A 'Y2K Moment' For Banks And Crypto: 'No One Should Lose Sleep'. No trading halts, SEC warnings, or risky share dilution found.",
         "plain_english": {
           "headline": "COIN: BUY \u2014 Positive company news backs up today's upward breakout.",
-          "what_happened": "COIN is at $98.55 (up 7.92% today). Today's main news: Chamath's Top Pair Trade Is \"Short Crypto.\" Coinbase's CEO Pushes Back. Who's Right?. Also: COIN Stock Quote Price and Forecast. No trading halts, SEC warnings, or risky share dilution found.",
+          "what_happened": "COIN is at $98.55 (up 7.92% today). Today's main news: Coinbase CFO Calls Quantum Threat A 'Y2K Moment' For Banks And Crypto: 'No One Should Lose Sleep'. Also: Chamath's Top Pair Trade Is \"Short Crypto.\" Coinbase's CEO Pushes Back. Who's Right?. No trading halts, SEC warnings, or risky share dilution found.",
           "risk_explained": "Midpoint stop at $91.90 caps your loss inside the $1.50 limit, and positions auto-close before 09:55 AM NZDT with zero overnight risk.",
           "target_explained": "Profit target at $97.57 leaves net profit after paying Tiger NZ fees.",
           "action_plan": "Action: BUY COIN @ $93.79 (Stop $91.90, 2R Target $97.57, Est. Net $+0.50)."
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-08T02:44:56.514419+00:00",
+        "timestamp": "2026-12-08T05:29:35.560637+00:00",
         "news_items": [
+          {
+            "title": "Coinbase CFO Calls Quantum Threat A 'Y2K Moment' For Banks And Crypto: 'No One Should Lose Sleep'",
+            "headline": "Coinbase CFO Calls Quantum Threat A 'Y2K Moment' For Banks And Crypto: 'No One Should Lose Sleep'",
+            "summary": "Haas said its custody platform has seen inflows over the past week, as clients look for a safe place to store crypto.",
+            "time": "2026-12-08T04:22:10+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://stocktwits.com/news-articles/markets/equity/coinbase-cfo-calls-quantum-threat-a-y2-k-moment-for-banks-and-crypto-no-one-should-lose-sleep/cN50fEwR9uL?.tsrc=rss",
+            "link": "https://stocktwits.com/news-articles/markets/equity/coinbase-cfo-calls-quantum-threat-a-y2-k-moment-for-banks-and-crypto-no-one-should-lose-sleep/cN50fEwR9uL?.tsrc=rss",
+            "ticker": "COIN",
+            "tickers": [
+              "COIN"
+            ],
+            "tags": [
+              "people"
+            ]
+          },
           {
             "title": "Chamath\u2019s Top Pair Trade Is \u201cShort Crypto.\u201d Coinbase\u2019s CEO Pushes Back. Who\u2019s Right?",
             "headline": "Chamath\u2019s Top Pair Trade Is \u201cShort Crypto.\u201d Coinbase\u2019s CEO Pushes Back. Who\u2019s Right?",
@@ -7868,16 +7910,16 @@
             ]
           },
           {
-            "title": "Publicly listed company trims Bitcoin exposure to repay Coinbase",
-            "headline": "Publicly listed company trims Bitcoin exposure to repay Coinbase",
-            "summary": "The public company says its loan wasn\u2019t at risk, but the market turned too fast to take the chance.",
-            "time": "2026-12-07T22:50:00+00:00",
+            "title": "Tempo Announces Post-Quantum Alliance With Stripe, Coinbase and Uniswap",
+            "headline": "Tempo Announces Post-Quantum Alliance With Stripe, Coinbase and Uniswap",
+            "summary": "Tempo, the stablecoin payments blockchain incubated by Stripe and crypto venture firm Paradigm, said Monday it has ...",
+            "time": "2026-12-08T03:44:00+00:00",
             "source": "Yahoo Finance",
             "kind": "headline",
             "items": [],
             "important": false,
-            "url": "https://www.thestreet.com/crypto/markets/publicly-listed-company-trims-bitcoin-exposure-to-repay-coinbase?.tsrc=rss",
-            "link": "https://www.thestreet.com/crypto/markets/publicly-listed-company-trims-bitcoin-exposure-to-repay-coinbase?.tsrc=rss",
+            "url": "https://www.cryptoprowl.com/releases/tempo-announces-post-quantum-alliance-with-stripe-coinbase-and-uniswap-8270?.tsrc=rss",
+            "link": "https://www.cryptoprowl.com/releases/tempo-announces-post-quantum-alliance-with-stripe-coinbase-and-uniswap-8270?.tsrc=rss",
             "ticker": "COIN",
             "tickers": [
               "COIN"
@@ -7888,35 +7930,16 @@
             ]
           },
           {
-            "title": "Cathie Wood Is Selling Cloudflare, Amazon and Shopify and Buying Coinbase",
-            "headline": "Cathie Wood Is Selling Cloudflare, Amazon and Shopify and Buying Coinbase",
-            "summary": "Cloudflare hit a record close while ARK kept unloading shares into the rally, and one price level could decide whether that selling looks brilliant or premature. The Fed meeting next week may settle it.",
-            "time": "2026-12-07T18:42:22+00:00",
+            "title": "Publicly listed company trims Bitcoin exposure to repay Coinbase",
+            "headline": "Publicly listed company trims Bitcoin exposure to repay Coinbase",
+            "summary": "The public company says its loan wasn\u2019t at risk, but the market turned too fast to take the chance.",
+            "time": "2026-12-07T22:50:00+00:00",
             "source": "Yahoo Finance",
             "kind": "headline",
             "items": [],
             "important": false,
-            "url": "https://247wallst.com/investing/2026/12/07/cathie-wood-is-selling-cloudflare-amazon-and-shopify-and-buying-coinbase/?.tsrc=rss",
-            "link": "https://247wallst.com/investing/2026/12/07/cathie-wood-is-selling-cloudflare-amazon-and-shopify-and-buying-coinbase/?.tsrc=rss",
-            "ticker": "COIN",
-            "tickers": [
-              "COIN"
-            ],
-            "tags": [
-              "macro"
-            ]
-          },
-          {
-            "title": "BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan",
-            "headline": "BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan",
-            "summary": "The Bitcoin Security Consortium pledged to fund, review and test developers' plan to add post-quantum signatures, while respecting Bitcoin's open development process.",
-            "time": "2026-12-07T17:46:04+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan?.tsrc=rss",
-            "link": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan?.tsrc=rss",
+            "url": "https://www.thestreet.com/crypto/markets/publicly-listed-company-trims-bitcoin-exposure-to-repay-coinbase?.tsrc=rss",
+            "link": "https://www.thestreet.com/crypto/markets/publicly-listed-company-trims-bitcoin-exposure-to-repay-coinbase?.tsrc=rss",
             "ticker": "COIN",
             "tickers": [
               "COIN"
@@ -8297,7 +8320,7 @@
           "badge_color": "jade",
           "metric": "Sentiment: Bullish (Confidence: 92%)",
           "verdict": "GEMINI 3.5 AI RADAR: CLEARED",
-          "details": "COIN: BUY \u2014 Chamath's Top Pair Trade Is \"Short Crypto.\" Coinbase's CEO Pushes Back. Who's Right?. No trading halts, SEC warnings, or risky share dilution found."
+          "details": "COIN: BUY \u2014 Coinbase CFO Calls Quantum Threat A 'Y2K Moment' For Banks And Crypto: 'No One Should Lose Sleep'. No trading halts, SEC warnings, or risky share dilution found."
         },
         {
           "id": "trader-broker",
@@ -8326,13 +8349,13 @@
         {
           "symbol": "COIN",
           "name": "COIN",
-          "price": 98.51,
-          "change_pct": 7.87,
+          "price": 98.06,
+          "change_pct": 7.38,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "oversold_bounce",
           "entry": 93.79,
           "stop": 91.9,
@@ -8349,13 +8372,13 @@
         {
           "symbol": "ABNB",
           "name": "ABNB",
-          "price": 184.25,
-          "change_pct": 2.1,
+          "price": 183.76,
+          "change_pct": 1.83,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 184.96,
           "stop": 182.96,
@@ -8372,13 +8395,13 @@
         {
           "symbol": "ABT",
           "name": "ABT",
-          "price": 106.47,
-          "change_pct": 2.56,
+          "price": 106.18,
+          "change_pct": 2.28,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 106.73,
           "stop": 105.75,
@@ -8395,13 +8418,13 @@
         {
           "symbol": "A",
           "name": "A",
-          "price": 184.95,
-          "change_pct": 0.31,
+          "price": 183.71,
+          "change_pct": -0.36,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 184.91,
           "stop": 183.36,
@@ -8418,13 +8441,13 @@
         {
           "symbol": "AG",
           "name": "AG",
-          "price": 12.76,
-          "change_pct": 1.11,
+          "price": 12.66,
+          "change_pct": 0.32,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 12.51,
           "stop": 12.36,
@@ -8441,13 +8464,13 @@
         {
           "symbol": "ADPT",
           "name": "ADPT",
-          "price": 31.64,
-          "change_pct": 2.03,
+          "price": 31.3,
+          "change_pct": 0.94,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 31.11,
           "stop": 30.65,
@@ -8464,13 +8487,13 @@
         {
           "symbol": "AGLT",
           "name": "AGLT",
-          "price": 8.86,
-          "change_pct": 3.75,
+          "price": 8.75,
+          "change_pct": 2.46,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "bull_flag",
           "entry": 8.96,
           "stop": 8.45,
@@ -8487,13 +8510,13 @@
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corporation",
-          "price": 130.83,
-          "change_pct": -5.75,
+          "price": 130.02,
+          "change_pct": -6.33,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "15m Opening Range Breakout",
           "entry": 130.41,
           "stop": 128.41,
@@ -8509,7 +8532,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796697897.2022738,
+      "cached_at": 1796707776.2413812,
       "cache_age_seconds": 0.0
     },
     "ABNB": {
@@ -8528,7 +8551,7 @@
       "shares_held": 0,
       "entry": {
         "status": "triggered",
-        "session_preview": false,
+        "session_preview": true,
         "price": 184.96,
         "or_high": 184.36,
         "or_low": 181.57,
@@ -8538,7 +8561,7 @@
         "created_by": "trader-exit",
         "symbol": "ABNB",
         "side": "buy",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "setup": "orb",
         "entry": 184.96,
         "entry_time": "10:00 AM",
@@ -8559,7 +8582,7 @@
         "reward_risk": 3.0,
         "flat_by": "15:55",
         "stop_detail": "($184.36 + $181.57) / 2 = $182.965, rounded down",
-        "created_at": "2026-12-08T02:44:57Z",
+        "created_at": "2026-12-08T05:29:36Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -8661,29 +8684,28 @@
         "danger_flag": false,
         "confidence": 81,
         "themes": [
-          "Analyst Ratings",
           "Earnings & Guidance",
           "Deals & Insider Moves"
         ],
-        "summary": "ABNB: BUY \u2014 Airbnb (NasdaqGS:ABNB) Stock Forecast & Analyst Predictions. No trading halts, SEC warnings, or risky share dilution found.",
+        "summary": "ABNB: BUY \u2014 ABNB Stock Quote Price and Forecast. No trading halts, SEC warnings, or risky share dilution found.",
         "plain_english": {
           "headline": "ABNB: BUY \u2014 Positive company news backs up today's upward breakout.",
-          "what_happened": "ABNB is at $184.18 (up 2.06% today). Today's main news: Airbnb (NasdaqGS:ABNB) Stock Forecast & Analyst Predictions. Also: Airbnb(ABNB.US) 10% Shareholder Sells US$44.24 Million in Common Stock. No trading halts, SEC warnings, or risky share dilution found.",
+          "what_happened": "ABNB is at $184.18 (up 2.06% today). Today's main news: ABNB Stock Quote Price and Forecast. Also: Airbnb(ABNB.US) 10% Shareholder Sells US$44.24 Million in Common Stock. No trading halts, SEC warnings, or risky share dilution found.",
           "risk_explained": "Midpoint stop at $182.96 caps your loss inside the $1.50 limit, and positions auto-close before 09:55 AM NZDT with zero overnight risk.",
           "target_explained": "Profit target at $190.96 leaves net profit after paying Tiger NZ fees.",
           "action_plan": "Action: BUY ABNB @ $184.96 (Stop $182.96, 3R Target $190.96, Est. Net $+0.30)."
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-08T02:44:58.171728+00:00",
+        "timestamp": "2026-12-08T05:29:37.682888+00:00",
         "news_items": [
           {
-            "title": "Airbnb (NasdaqGS:ABNB) Stock Forecast & Analyst Predictions - Simply Wall St",
-            "headline": "Airbnb (NasdaqGS:ABNB) Stock Forecast & Analyst Predictions - Simply Wall St",
-            "time": "Wed, 02 Dec 2026 08:00:00 GMT",
-            "source": "Simply Wall St",
-            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTFdCLUdQb3hxUkY0TjQ4WTMzbXRrQVpOY01aQVRiZjJmd0xYNjkyRGtUTDhCVDJjVk94UWxuMlVEbERYdUtTeFF6UVl1MVh3THRIZGRfYVVLampyMVlreFprWHpvczVucGFaMFI1ckZvZHp6YVotVkU1d3ZualktVg?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTFdCLUdQb3hxUkY0TjQ4WTMzbXRrQVpOY01aQVRiZjJmd0xYNjkyRGtUTDhCVDJjVk94UWxuMlVEbERYdUtTeFF6UVl1MVh3THRIZGRfYVVLampyMVlreFprWHpvczVucGFaMFI1ckZvZHp6YVotVkU1d3ZualktVg?oc=5",
+            "title": "ABNB Stock Quote Price and Forecast - CNN",
+            "headline": "ABNB Stock Quote Price and Forecast - CNN",
+            "time": "Mon, 07 Dec 2026 03:30:21 GMT",
+            "source": "CNN",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YOWJ4dUszWl92T3p4U1BQZEhVYk1CMDFteng4dHRXZ1hQMllmVHJlWDAwQzluZFN0aU41OFgyX1BwN3N1ZWFrdjZOZ2E2c1JY?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YOWJ4dUszWl92T3p4U1BQZEhVYk1CMDFteng4dHRXZ1hQMllmVHJlWDAwQzluZFN0aU41OFgyX1BwN3N1ZWFrdjZOZ2E2c1JY?oc=5",
             "ticker": "ABNB",
             "tickers": [
               "ABNB"
@@ -9182,7 +9204,7 @@
           "badge_color": "jade",
           "metric": "Sentiment: Bullish (Confidence: 81%)",
           "verdict": "GEMINI 3.5 AI RADAR: CLEARED",
-          "details": "ABNB: BUY \u2014 Airbnb (NasdaqGS:ABNB) Stock Forecast & Analyst Predictions. No trading halts, SEC warnings, or risky share dilution found."
+          "details": "ABNB: BUY \u2014 ABNB Stock Quote Price and Forecast. No trading halts, SEC warnings, or risky share dilution found."
         },
         {
           "id": "trader-broker",
@@ -9211,13 +9233,13 @@
         {
           "symbol": "COIN",
           "name": "COIN",
-          "price": 98.51,
-          "change_pct": 7.87,
+          "price": 98.06,
+          "change_pct": 7.38,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "oversold_bounce",
           "entry": 93.79,
           "stop": 91.9,
@@ -9234,13 +9256,13 @@
         {
           "symbol": "ABNB",
           "name": "ABNB",
-          "price": 184.25,
-          "change_pct": 2.1,
+          "price": 183.76,
+          "change_pct": 1.83,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 184.96,
           "stop": 182.96,
@@ -9257,13 +9279,13 @@
         {
           "symbol": "ABT",
           "name": "ABT",
-          "price": 106.47,
-          "change_pct": 2.56,
+          "price": 106.18,
+          "change_pct": 2.28,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 106.73,
           "stop": 105.75,
@@ -9280,13 +9302,13 @@
         {
           "symbol": "A",
           "name": "A",
-          "price": 184.95,
-          "change_pct": 0.31,
+          "price": 183.71,
+          "change_pct": -0.36,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 184.91,
           "stop": 183.36,
@@ -9303,13 +9325,13 @@
         {
           "symbol": "AG",
           "name": "AG",
-          "price": 12.76,
-          "change_pct": 1.11,
+          "price": 12.66,
+          "change_pct": 0.32,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 12.51,
           "stop": 12.36,
@@ -9326,13 +9348,13 @@
         {
           "symbol": "ADPT",
           "name": "ADPT",
-          "price": 31.64,
-          "change_pct": 2.03,
+          "price": 31.3,
+          "change_pct": 0.94,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 31.11,
           "stop": 30.65,
@@ -9349,13 +9371,13 @@
         {
           "symbol": "AGLT",
           "name": "AGLT",
-          "price": 8.86,
-          "change_pct": 3.75,
+          "price": 8.75,
+          "change_pct": 2.46,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "bull_flag",
           "entry": 8.96,
           "stop": 8.45,
@@ -9372,13 +9394,13 @@
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corporation",
-          "price": 130.83,
-          "change_pct": -5.75,
+          "price": 130.02,
+          "change_pct": -6.33,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "15m Opening Range Breakout",
           "entry": 130.41,
           "stop": 128.41,
@@ -9394,7 +9416,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796697898.7686608,
+      "cached_at": 1796707778.4140744,
       "cache_age_seconds": 0.0
     },
     "ABT": {
@@ -9413,7 +9435,7 @@
       "shares_held": 0,
       "entry": {
         "status": "triggered",
-        "session_preview": false,
+        "session_preview": true,
         "price": 106.73,
         "or_high": 106.61,
         "or_low": 104.9,
@@ -9423,7 +9445,7 @@
         "created_by": "trader-exit",
         "symbol": "ABT",
         "side": "buy",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "setup": "orb",
         "entry": 106.73,
         "entry_time": "10:00 AM",
@@ -9444,7 +9466,7 @@
         "reward_risk": 3.0,
         "flat_by": "15:55",
         "stop_detail": "($106.61 + $104.90) / 2 = $105.755, rounded down",
-        "created_at": "2026-12-08T02:44:58Z",
+        "created_at": "2026-12-08T05:29:39Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -9558,7 +9580,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-08T02:44:59.786241+00:00",
+        "timestamp": "2026-12-08T05:29:39.879832+00:00",
         "news_items": [
           {
             "title": "Abbott Laboratories (NYSE:ABT) Stock Forecast & Analyst Predictions - Simply Wall St",
@@ -9593,12 +9615,12 @@
             ]
           },
           {
-            "title": "Why the Market Dipped But Abbott (ABT) Gained Today - Yahoo Finance",
-            "headline": "Why the Market Dipped But Abbott (ABT) Gained Today - Yahoo Finance",
-            "time": "Fri, 04 Dec 2026 21:50:01 GMT",
-            "source": "Yahoo Finance",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTnlXWUJoSmZUdC1GUVhJZXBsWkw3OUZfWUk2TVNmMTR6S21jYTNwbk5ZOUxfcnZQa3NJUmlQVWI4R3F4Y2FkZExlWlFiLUdWOGNpSXZaTjVqWTM4ZlpKVDFYMnBBbG5LRndxbTlCZmZpOHNZaXNBdzBNZnN4SklHWjZjdUd3VW92RGtiUDBWeWMzeUNLNW4zVw?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTnlXWUJoSmZUdC1GUVhJZXBsWkw3OUZfWUk2TVNmMTR6S21jYTNwbk5ZOUxfcnZQa3NJUmlQVWI4R3F4Y2FkZExlWlFiLUdWOGNpSXZaTjVqWTM4ZlpKVDFYMnBBbG5LRndxbTlCZmZpOHNZaXNBdzBNZnN4SklHWjZjdUd3VW92RGtiUDBWeWMzeUNLNW4zVw?oc=5",
+            "title": "ABT Dec 2026 100.000 call (ABT261231C00100000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "headline": "ABT Dec 2026 100.000 call (ABT261231C00100000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "time": "Sat, 05 Dec 2026 09:12:09 GMT",
+            "source": "Yahoo! Finance Canada",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGMDdUc21uM2o1d2czcXBtN1M5RFgxbmZ3SmNRQW9zT1dZYzRWNGJTQmlvUkZkeUF2SkVfUEtRaWFsdGNyTC04eXVjTlRLeUJQMWw5V0YweUk5d0s0eUJkYnY1REg?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGMDdUc21uM2o1d2czcXBtN1M5RFgxbmZ3SmNRQW9zT1dZYzRWNGJTQmlvUkZkeUF2SkVfUEtRaWFsdGNyTC04eXVjTlRLeUJQMWw5V0YweUk5d0s0eUJkYnY1REg?oc=5",
             "ticker": "ABT",
             "tickers": [
               "ABT"
@@ -9609,12 +9631,12 @@
             ]
           },
           {
-            "title": "Abbott Laboratories Stock Price Forecast. Should You Buy ABT? - StockInvest.us",
-            "headline": "Abbott Laboratories Stock Price Forecast. Should You Buy ABT? - StockInvest.us",
-            "time": "Thu, 03 Dec 2026 08:00:00 GMT",
-            "source": "StockInvest.us",
-            "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1SYk1vU3JCazVZVWg0dldWNUNpTkdrbDM5MW92Y0lldnl6V3NCNmp0SkUyVHBHNVluUFA0YkRmcFExVUdWUm1n?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1SYk1vU3JCazVZVWg0dldWNUNpTkdrbDM5MW92Y0lldnl6V3NCNmp0SkUyVHBHNVluUFA0YkRmcFExVUdWUm1n?oc=5",
+            "title": "Why the Market Dipped But Abbott (ABT) Gained Today - Yahoo Finance",
+            "headline": "Why the Market Dipped But Abbott (ABT) Gained Today - Yahoo Finance",
+            "time": "Fri, 04 Dec 2026 21:50:01 GMT",
+            "source": "Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTnlXWUJoSmZUdC1GUVhJZXBsWkw3OUZfWUk2TVNmMTR6S21jYTNwbk5ZOUxfcnZQa3NJUmlQVWI4R3F4Y2FkZExlWlFiLUdWOGNpSXZaTjVqWTM4ZlpKVDFYMnBBbG5LRndxbTlCZmZpOHNZaXNBdzBNZnN4SklHWjZjdUd3VW92RGtiUDBWeWMzeUNLNW4zVw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTnlXWUJoSmZUdC1GUVhJZXBsWkw3OUZfWUk2TVNmMTR6S21jYTNwbk5ZOUxfcnZQa3NJUmlQVWI4R3F4Y2FkZExlWlFiLUdWOGNpSXZaTjVqWTM4ZlpKVDFYMnBBbG5LRndxbTlCZmZpOHNZaXNBdzBNZnN4SklHWjZjdUd3VW92RGtiUDBWeWMzeUNLNW4zVw?oc=5",
             "ticker": "ABT",
             "tickers": [
               "ABT"
@@ -10107,13 +10129,13 @@
         {
           "symbol": "COIN",
           "name": "COIN",
-          "price": 98.51,
-          "change_pct": 7.87,
+          "price": 98.06,
+          "change_pct": 7.38,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "oversold_bounce",
           "entry": 93.79,
           "stop": 91.9,
@@ -10130,13 +10152,13 @@
         {
           "symbol": "ABNB",
           "name": "ABNB",
-          "price": 184.25,
-          "change_pct": 2.1,
+          "price": 183.76,
+          "change_pct": 1.83,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 184.96,
           "stop": 182.96,
@@ -10153,13 +10175,13 @@
         {
           "symbol": "ABT",
           "name": "ABT",
-          "price": 106.47,
-          "change_pct": 2.56,
+          "price": 106.18,
+          "change_pct": 2.28,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 106.73,
           "stop": 105.75,
@@ -10176,13 +10198,13 @@
         {
           "symbol": "A",
           "name": "A",
-          "price": 184.95,
-          "change_pct": 0.31,
+          "price": 183.71,
+          "change_pct": -0.36,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 184.91,
           "stop": 183.36,
@@ -10199,13 +10221,13 @@
         {
           "symbol": "AG",
           "name": "AG",
-          "price": 12.76,
-          "change_pct": 1.11,
+          "price": 12.66,
+          "change_pct": 0.32,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 12.51,
           "stop": 12.36,
@@ -10222,13 +10244,13 @@
         {
           "symbol": "ADPT",
           "name": "ADPT",
-          "price": 31.64,
-          "change_pct": 2.03,
+          "price": 31.3,
+          "change_pct": 0.94,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 31.11,
           "stop": 30.65,
@@ -10245,13 +10267,13 @@
         {
           "symbol": "AGLT",
           "name": "AGLT",
-          "price": 8.86,
-          "change_pct": 3.75,
+          "price": 8.75,
+          "change_pct": 2.46,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "bull_flag",
           "entry": 8.96,
           "stop": 8.45,
@@ -10268,13 +10290,13 @@
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corporation",
-          "price": 130.83,
-          "change_pct": -5.75,
+          "price": 130.02,
+          "change_pct": -6.33,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "15m Opening Range Breakout",
           "entry": 130.41,
           "stop": 128.41,
@@ -10290,7 +10312,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796697900.6437094,
+      "cached_at": 1796707780.8713527,
       "cache_age_seconds": 0.0
     },
     "A": {
@@ -10309,7 +10331,7 @@
       "shares_held": 0,
       "entry": {
         "status": "triggered",
-        "session_preview": false,
+        "session_preview": true,
         "price": 184.91,
         "or_high": 184.08,
         "or_low": 182.64,
@@ -10319,7 +10341,7 @@
         "created_by": "trader-exit",
         "symbol": "A",
         "side": "buy",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "setup": "orb",
         "entry": 184.91,
         "entry_time": "10:00 AM",
@@ -10340,7 +10362,7 @@
         "reward_risk": 3.0,
         "flat_by": "15:55",
         "stop_detail": "($184.08 + $182.64) / 2 = $183.36",
-        "created_at": "2026-12-08T02:45:00Z",
+        "created_at": "2026-12-08T05:29:41Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -10456,7 +10478,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-08T02:45:01.598599+00:00",
+        "timestamp": "2026-12-08T05:29:42.337669+00:00",
         "news_items": [
           {
             "title": "CRISPR Technology Market Forecast to Grow from $1.1 Billion (2025) to $5 Billion by 2032, Profiling Agilent, GenScript, Merck KGaA, Synthego & Other Key Players",
@@ -10551,22 +10573,6 @@
             ]
           },
           {
-            "title": "If a Stock Market Crash Is Coming, Warren Buffett Says This Is the Mistake to Avoid - Yahoo Finance",
-            "headline": "If a Stock Market Crash Is Coming, Warren Buffett Says This Is the Mistake to Avoid - Yahoo Finance",
-            "time": "Tue, 01 Dec 2026 04:08:00 GMT",
-            "source": "Yahoo Finance",
-            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeEhKMWM5VVE0cWJLVnVHMGF2Y1g0WWtXdmxmWDlhVU1UNnJUblpmaDdKRFhCbjlXWkJKVGVkVjJZVkRPb1VXN0hEMVB2YTZTVmhQRnJCaDNGV0hHRGk5bWoyQWNaVWFlR1NhT0VxclBVVk1lOWdLdGpYR1g0MlpYSTlVZGl5c3dCN1RQS2VnZzdkNDRLYWdFVi10MVMzZw?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeEhKMWM5VVE0cWJLVnVHMGF2Y1g0WWtXdmxmWDlhVU1UNnJUblpmaDdKRFhCbjlXWkJKVGVkVjJZVkRPb1VXN0hEMVB2YTZTVmhQRnJCaDNGV0hHRGk5bWoyQWNaVWFlR1NhT0VxclBVVk1lOWdLdGpYR1g0MlpYSTlVZGl5c3dCN1RQS2VnZzdkNDRLYWdFVi10MVMzZw?oc=5",
-            "ticker": "A",
-            "tickers": [
-              "A"
-            ],
-            "tags": [
-              "live-news",
-              "A"
-            ]
-          },
-          {
             "title": "Eli Lilly Stock Is Near $1,400 a Share. Is a Stock Split Next? - The Motley Fool",
             "headline": "Eli Lilly Stock Is Near $1,400 a Share. Is a Stock Split Next? - The Motley Fool",
             "time": "Sat, 05 Dec 2026 20:30:02 GMT",
@@ -10583,12 +10589,28 @@
             ]
           },
           {
-            "title": "If a Stock Market Crash Is Coming -- and Even if It's Not -- Warren Buffett's Successor Is Sitting on $352 Billion - Nasdaq",
-            "headline": "If a Stock Market Crash Is Coming -- and Even if It's Not -- Warren Buffett's Successor Is Sitting on $352 Billion - Nasdaq",
-            "time": "Thu, 03 Dec 2026 13:37:00 GMT",
-            "source": "Nasdaq",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMzc5bU1EOUJibnJzNHJLb29Vcm1uWE9KSkgtQ2lDd1NEaDlFbmx4Si1DbHk2OXBkWDFGdVNHOFBGUjhMcU0xUWl6eGV0NTJYbUVoTnZKVjIzVDFVSXliSHZneGF5dzVmdlVUZVBIbk15a2RFUHpSektQeGpGOVBSLWROdEF5dGdfRVlKYjZFNGJzbEV2bkRvU1p5Z2d5SVhrQXRRS3dZb0ZjNExWTk9zWUZyMXZONDd4NlE?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMzc5bU1EOUJibnJzNHJLb29Vcm1uWE9KSkgtQ2lDd1NEaDlFbmx4Si1DbHk2OXBkWDFGdVNHOFBGUjhMcU0xUWl6eGV0NTJYbUVoTnZKVjIzVDFVSXliSHZneGF5dzVmdlVUZVBIbk15a2RFUHpSektQeGpGOVBSLWROdEF5dGdfRVlKYjZFNGJzbEV2bkRvU1p5Z2d5SVhrQXRRS3dZb0ZjNExWTk9zWUZyMXZONDd4NlE?oc=5",
+            "title": "If a Stock Market Crash Is Coming -- and Even if It's Not -- Warren Buffett's Successor Is Sitting on $352 Billion - Yahoo Finance",
+            "headline": "If a Stock Market Crash Is Coming -- and Even if It's Not -- Warren Buffett's Successor Is Sitting on $352 Billion - Yahoo Finance",
+            "time": "Thu, 03 Dec 2026 13:37:01 GMT",
+            "source": "Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ25tT3ZWdGstNTg0UFhsSHNtVWpXNzhHU2NuWVhmeXBEQWpzVDJaWmp5ZTVkR3lYdnFBOUNqRi16dzh3WUt2R2ZiZF9aZjM4X0drZ0YtQ3ByaDBEdU0zZ3JOejRWeTVyVE9qMDU3X2Nnem5qOHZhaHVjTVktRk9IWEV1SHFwRlM4bGg5QVVHZFF0b0pCc01sNUFNUQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ25tT3ZWdGstNTg0UFhsSHNtVWpXNzhHU2NuWVhmeXBEQWpzVDJaWmp5ZTVkR3lYdnFBOUNqRi16dzh3WUt2R2ZiZF9aZjM4X0drZ0YtQ3ByaDBEdU0zZ3JOejRWeTVyVE9qMDU3X2Nnem5qOHZhaHVjTVktRk9IWEV1SHFwRlM4bGg5QVVHZFF0b0pCc01sNUFNUQ?oc=5",
+            "ticker": "A",
+            "tickers": [
+              "A"
+            ],
+            "tags": [
+              "live-news",
+              "A"
+            ]
+          },
+          {
+            "title": "Why 5 major U.S. stock exchanges are extending trading hours - NPR",
+            "headline": "Why 5 major U.S. stock exchanges are extending trading hours - NPR",
+            "time": "Mon, 07 Dec 2026 09:43:47 GMT",
+            "source": "NPR",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOWQ1TWxWV3ItaEw5VVUwc29kbDBHa0s2SHhUdjBBbHdXU19YZnhVOFlKd2tpOG5tejY3VFF4T1BvaUREWVh0RFRfQlFtV0cxV1ZBbDVUU2JVY1VQZzNDS0hCUXFLSEU0dzh6RzJqSmx6YWZMSmlzWFJYNXpyaW1iN3BYQWlWOFZ4d0pWeFV0ZjlyZUZoVDc3bk5zWklrdXZRdUF2cGljbw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOWQ1TWxWV3ItaEw5VVUwc29kbDBHa0s2SHhUdjBBbHdXU19YZnhVOFlKd2tpOG5tejY3VFF4T1BvaUREWVh0RFRfQlFtV0cxV1ZBbDVUU2JVY1VQZzNDS0hCUXFLSEU0dzh6RzJqSmx6YWZMSmlzWFJYNXpyaW1iN3BYQWlWOFZ4d0pWeFV0ZjlyZUZoVDc3bk5zWklrdXZRdUF2cGljbw?oc=5",
             "ticker": "A",
             "tickers": [
               "A"
@@ -11003,13 +11025,13 @@
         {
           "symbol": "COIN",
           "name": "COIN",
-          "price": 98.51,
-          "change_pct": 7.87,
+          "price": 98.06,
+          "change_pct": 7.38,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "oversold_bounce",
           "entry": 93.79,
           "stop": 91.9,
@@ -11026,13 +11048,13 @@
         {
           "symbol": "ABNB",
           "name": "ABNB",
-          "price": 184.25,
-          "change_pct": 2.1,
+          "price": 183.76,
+          "change_pct": 1.83,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 184.96,
           "stop": 182.96,
@@ -11049,13 +11071,13 @@
         {
           "symbol": "ABT",
           "name": "ABT",
-          "price": 106.47,
-          "change_pct": 2.56,
+          "price": 106.18,
+          "change_pct": 2.28,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 106.73,
           "stop": 105.75,
@@ -11072,13 +11094,13 @@
         {
           "symbol": "A",
           "name": "A",
-          "price": 184.95,
-          "change_pct": 0.31,
+          "price": 183.71,
+          "change_pct": -0.36,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 184.91,
           "stop": 183.36,
@@ -11095,13 +11117,13 @@
         {
           "symbol": "AG",
           "name": "AG",
-          "price": 12.76,
-          "change_pct": 1.11,
+          "price": 12.66,
+          "change_pct": 0.32,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 12.51,
           "stop": 12.36,
@@ -11118,13 +11140,13 @@
         {
           "symbol": "ADPT",
           "name": "ADPT",
-          "price": 31.64,
-          "change_pct": 2.03,
+          "price": 31.3,
+          "change_pct": 0.94,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 31.11,
           "stop": 30.65,
@@ -11141,13 +11163,13 @@
         {
           "symbol": "AGLT",
           "name": "AGLT",
-          "price": 8.86,
-          "change_pct": 3.75,
+          "price": 8.75,
+          "change_pct": 2.46,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "bull_flag",
           "entry": 8.96,
           "stop": 8.45,
@@ -11164,13 +11186,13 @@
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corporation",
-          "price": 130.83,
-          "change_pct": -5.75,
+          "price": 130.02,
+          "change_pct": -6.33,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "15m Opening Range Breakout",
           "entry": 130.41,
           "stop": 128.41,
@@ -11186,7 +11208,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796697903.57867,
+      "cached_at": 1796707783.400127,
       "cache_age_seconds": 0.0
     },
     "AG": {
@@ -11205,7 +11227,7 @@
       "shares_held": 0,
       "entry": {
         "status": "triggered",
-        "session_preview": false,
+        "session_preview": true,
         "price": 12.51,
         "or_high": 12.49,
         "or_low": 12.24,
@@ -11215,7 +11237,7 @@
         "created_by": "trader-exit",
         "symbol": "AG",
         "side": "buy",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "setup": "orb",
         "entry": 12.51,
         "entry_time": "10:00 AM",
@@ -11236,7 +11258,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($12.49 + $12.24) / 2 = $12.365, rounded down",
-        "created_at": "2026-12-08T02:45:03Z",
+        "created_at": "2026-12-08T05:29:44Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -11338,25 +11360,25 @@
         "danger_flag": false,
         "confidence": 62,
         "themes": [],
-        "summary": "AG: BUY \u2014 Deutsche B\u00f6rse AG (DB1.DE) Stock Price, News, Quote & History. No trading halts, SEC warnings, or risky share dilution found.",
+        "summary": "AG: BUY \u2014 Deutsche Telekom AG (DTE.DE) Stock Price, News, Quote & History. No trading halts, SEC warnings, or risky share dilution found.",
         "plain_english": {
           "headline": "AG: BUY \u2014 Price broke higher cleanly and SEC risk checks are clear.",
-          "what_happened": "AG is at $12.76 (up 1.11% today). Today's main news: Deutsche B\u00f6rse AG (DB1.DE) Stock Price, News, Quote & History. No trading halts, SEC warnings, or risky share dilution found.",
+          "what_happened": "AG is at $12.76 (up 1.11% today). Today's main news: Deutsche Telekom AG (DTE.DE) Stock Price, News, Quote & History. No trading halts, SEC warnings, or risky share dilution found.",
           "risk_explained": "Midpoint stop at $12.36 caps your loss inside the $1.50 limit, and positions auto-close before 09:55 AM NZDT with zero overnight risk.",
           "target_explained": "Profit target at $12.81 leaves net profit after paying Tiger NZ fees.",
           "action_plan": "Action: BUY AG @ $12.51 (Stop $12.36, 2R Target $12.81, Est. Net $+0.05)."
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-08T02:45:04.526173+00:00",
+        "timestamp": "2026-12-08T05:29:45.185930+00:00",
         "news_items": [
           {
-            "title": "Deutsche B\u00f6rse AG (DB1.DE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "headline": "Deutsche B\u00f6rse AG (DB1.DE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "time": "Mon, 07 Dec 2026 16:19:07 GMT",
+            "title": "Deutsche Telekom AG (DTE.DE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "headline": "Deutsche Telekom AG (DTE.DE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "time": "Mon, 07 Dec 2026 11:58:13 GMT",
             "source": "Yahoo! Finance Canada",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2Q3pQWVhFWTRwMXpXRkJqQ1lvcWE4Z19Fc2dpd0hKd3BNeW1WTDd5cDh5dXRLanl5ejd3S0MtOEFzLVBjOUdOb0pvWTIzaDFYMDEtaw?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2Q3pQWVhFWTRwMXpXRkJqQ1lvcWE4Z19Fc2dpd0hKd3BNeW1WTDd5cDh5dXRLanl5ejd3S0MtOEFzLVBjOUdOb0pvWTIzaDFYMDEtaw?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YLWFnQmxROGtEZ3RjSFMydWVpbGdoTWNrdUc2cXF3Y3dmc01CRzUtYVVsZ3c4MmVINlpPM2o0bHJpRHgzZ0VBWXU4SFQ4OW5vbV9GQQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YLWFnQmxROGtEZ3RjSFMydWVpbGdoTWNrdUc2cXF3Y3dmc01CRzUtYVVsZ3c4MmVINlpPM2o0bHJpRHgzZ0VBWXU4SFQ4OW5vbV9GQQ?oc=5",
             "ticker": "AG",
             "tickers": [
               "AG"
@@ -11367,12 +11389,12 @@
             ]
           },
           {
-            "title": "Deutsche Telekom AG (DTE.DE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "headline": "Deutsche Telekom AG (DTE.DE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "time": "Mon, 07 Dec 2026 11:58:13 GMT",
+            "title": "RENK Group AG (R3NK.DE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "headline": "RENK Group AG (R3NK.DE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "time": "Mon, 07 Dec 2026 10:58:15 GMT",
             "source": "Yahoo! Finance Canada",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YLWFnQmxROGtEZ3RjSFMydWVpbGdoTWNrdUc2cXF3Y3dmc01CRzUtYVVsZ3c4MmVINlpPM2o0bHJpRHgzZ0VBWXU4SFQ4OW5vbV9GQQ?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YLWFnQmxROGtEZ3RjSFMydWVpbGdoTWNrdUc2cXF3Y3dmc01CRzUtYVVsZ3c4MmVINlpPM2o0bHJpRHgzZ0VBWXU4SFQ4OW5vbV9GQQ?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pLW1qTE5icUJtSHNPX1pJeEtwMlotTGk2bVoxTkhwQ19OT3pCbVBjclpIbkZLQVlOUE5nNDhPeDVhS3FDbWgzRFp0Q0hqSlV2aEFwUmpB?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pLW1qTE5icUJtSHNPX1pJeEtwMlotTGk2bVoxTkhwQ19OT3pCbVBjclpIbkZLQVlOUE5nNDhPeDVhS3FDbWgzRFp0Q0hqSlV2aEFwUmpB?oc=5",
             "ticker": "AG",
             "tickers": [
               "AG"
@@ -11401,7 +11423,7 @@
           {
             "title": "First Majestic Silver Corp. (AG) Stock Price, News, Quote & History - Yahoo! Finance Canada",
             "headline": "First Majestic Silver Corp. (AG) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "time": "Mon, 07 Dec 2026 02:51:51 GMT",
+            "time": "Mon, 07 Dec 2026 03:20:07 GMT",
             "source": "Yahoo! Finance Canada",
             "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TWDU4d1ZQRzZFVE1taWFoX2NpSk1aZG5yWmdNdlJ2Z2xiM3RfRkIzWm9HQ1FLeURNTTd0UnU1U0QwMnhnY1h6LXU0THdrU3M?oc=5",
             "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TWDU4d1ZQRzZFVE1taWFoX2NpSk1aZG5yWmdNdlJ2Z2xiM3RfRkIzWm9HQ1FLeURNTTd0UnU1U0QwMnhnY1h6LXU0THdrU3M?oc=5",
@@ -11415,12 +11437,12 @@
             ]
           },
           {
-            "title": "First Majestic Silver Corp. (AG) stock price, news, quote and history - Yahoo Finance UK",
-            "headline": "First Majestic Silver Corp. (AG) stock price, news, quote and history - Yahoo Finance UK",
-            "time": "Mon, 07 Dec 2026 01:14:17 GMT",
-            "source": "Yahoo Finance UK",
-            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlUHQwTGRGTHlROWp0bjJCdXRWUmRDZ2hmOG5aWGZzMlZ1UVhsSVkwQWVKYVVGeWpVUUZNREI4TEs0TThtV2pST3NtaG52Zmc?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlUHQwTGRGTHlROWp0bjJCdXRWUmRDZ2hmOG5aWGZzMlZ1UVhsSVkwQWVKYVVGeWpVUUZNREI4TEs0TThtV2pST3NtaG52Zmc?oc=5",
+            "title": "UBS Group AG (UBS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "headline": "UBS Group AG (UBS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "time": "Mon, 07 Dec 2026 03:17:45 GMT",
+            "source": "Yahoo! Finance Canada",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13SUJNTmhkb0lrSFltbkR0eVpyXzZET2tIZ09FYWlwd2NYS1NEdllpRXFCRXhjN0tOQWlqbUlaRlVVSnctblRNdGtydk9RaVYt?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13SUJNTmhkb0lrSFltbkR0eVpyXzZET2tIZ09FYWlwd2NYS1NEdllpRXFCRXhjN0tOQWlqbUlaRlVVSnctblRNdGtydk9RaVYt?oc=5",
             "ticker": "AG",
             "tickers": [
               "AG"
@@ -11431,12 +11453,12 @@
             ]
           },
           {
-            "title": "Commerzbank AG (CBK.DE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "headline": "Commerzbank AG (CBK.DE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "time": "Mon, 07 Dec 2026 00:00:15 GMT",
-            "source": "Yahoo! Finance Canada",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mZWRGUXhfYnBrVlVJbWdIZUR2LW42VHAxU1ByaUpzVVZXMjdvT3A1VFo2cWVqQXhPalJubUtjTTViWjkwcl9OcEY1WkIyY1VzcEJJdw?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mZWRGUXhfYnBrVlVJbWdIZUR2LW42VHAxU1ByaUpzVVZXMjdvT3A1VFo2cWVqQXhPalJubUtjTTViWjkwcl9OcEY1WkIyY1VzcEJJdw?oc=5",
+            "title": "First Majestic Silver Corp. (AG) stock price, news, quote and history - Yahoo Finance Singapore",
+            "headline": "First Majestic Silver Corp. (AG) stock price, news, quote and history - Yahoo Finance Singapore",
+            "time": "Mon, 07 Dec 2026 01:17:15 GMT",
+            "source": "Yahoo Finance Singapore",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjamlFNklZU1VfS1I1Mk81b1R3R2lpeXpNaWhYd013VnIxN1JhUlNUakFnVFRhZGpnWU5qVmt0M0NRODBrV3A1ajJDMmhmVnc?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjamlFNklZU1VfS1I1Mk81b1R3R2lpeXpNaWhYd013VnIxN1JhUlNUakFnVFRhZGpnWU5qVmt0M0NRODBrV3A1ajJDMmhmVnc?oc=5",
             "ticker": "AG",
             "tickers": [
               "AG"
@@ -11681,7 +11703,7 @@
           "badge_color": "jade",
           "metric": "Sentiment: Neutral (Confidence: 62%)",
           "verdict": "GEMINI 3.5 AI RADAR: CLEARED",
-          "details": "AG: BUY \u2014 Deutsche B\u00f6rse AG (DB1.DE) Stock Price, News, Quote & History. No trading halts, SEC warnings, or risky share dilution found."
+          "details": "AG: BUY \u2014 Deutsche Telekom AG (DTE.DE) Stock Price, News, Quote & History. No trading halts, SEC warnings, or risky share dilution found."
         },
         {
           "id": "trader-broker",
@@ -11710,13 +11732,13 @@
         {
           "symbol": "COIN",
           "name": "COIN",
-          "price": 98.51,
-          "change_pct": 7.87,
+          "price": 98.06,
+          "change_pct": 7.38,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "oversold_bounce",
           "entry": 93.79,
           "stop": 91.9,
@@ -11733,13 +11755,13 @@
         {
           "symbol": "ABNB",
           "name": "ABNB",
-          "price": 184.25,
-          "change_pct": 2.1,
+          "price": 183.76,
+          "change_pct": 1.83,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 184.96,
           "stop": 182.96,
@@ -11756,13 +11778,13 @@
         {
           "symbol": "ABT",
           "name": "ABT",
-          "price": 106.47,
-          "change_pct": 2.56,
+          "price": 106.18,
+          "change_pct": 2.28,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 106.73,
           "stop": 105.75,
@@ -11779,13 +11801,13 @@
         {
           "symbol": "A",
           "name": "A",
-          "price": 184.95,
-          "change_pct": 0.31,
+          "price": 183.71,
+          "change_pct": -0.36,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 184.91,
           "stop": 183.36,
@@ -11802,13 +11824,13 @@
         {
           "symbol": "AG",
           "name": "AG",
-          "price": 12.76,
-          "change_pct": 1.11,
+          "price": 12.66,
+          "change_pct": 0.32,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "reclaim_ma20",
           "entry": 12.51,
           "stop": 12.36,
@@ -11825,13 +11847,13 @@
         {
           "symbol": "ADPT",
           "name": "ADPT",
-          "price": 31.64,
-          "change_pct": 2.03,
+          "price": 31.3,
+          "change_pct": 0.94,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "breakout_20d",
           "entry": 31.11,
           "stop": 30.65,
@@ -11848,13 +11870,13 @@
         {
           "symbol": "AGLT",
           "name": "AGLT",
-          "price": 8.86,
-          "change_pct": 3.75,
+          "price": 8.75,
+          "change_pct": 2.46,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "bull_flag",
           "entry": 8.96,
           "stop": 8.45,
@@ -11871,13 +11893,13 @@
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corporation",
-          "price": 130.83,
-          "change_pct": -5.75,
+          "price": 130.02,
+          "change_pct": -6.33,
           "verdict": "BUY",
           "skills_passed": 11,
           "skills_total": 11,
           "status": "APPROVED",
-          "session_preview": false,
+          "session_preview": true,
           "setup": "15m Opening Range Breakout",
           "entry": 130.41,
           "stop": 128.41,
@@ -11893,7 +11915,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1796697904.882342,
+      "cached_at": 1796707785.7040021,
       "cache_age_seconds": 0.0
     }
   },
@@ -50531,6 +50553,64 @@
         ]
       },
       {
+        "title": "TSLA Stock Turns Green Overnight: Tesla\u2019s Price Tag Reportedly Stalled SpaceX Merger \u2014 ARK Sees Talks Resuming After Earnings",
+        "headline": "TSLA Stock Turns Green Overnight: Tesla\u2019s Price Tag Reportedly Stalled SpaceX Merger \u2014 ARK Sees Talks Resuming After Earnings",
+        "summary": "If strong results lift SpaceX shares, Tesla holders could receive a higher premium but own less of the combined company, ARK's Winton said.",
+        "time": "2026-12-08T04:36:50+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://stocktwits.com/news-articles/markets/equity/tsla-stock-tesla-price-tag-stalled-spacex-merger-ark-talks-resuming-earnings/cN50flPR9uS?.tsrc=rss",
+        "link": "https://stocktwits.com/news-articles/markets/equity/tsla-stock-tesla-price-tag-stalled-spacex-merger-ark-talks-resuming-earnings/cN50flPR9uS?.tsrc=rss",
+        "ticker": "TSLA",
+        "tickers": [
+          "TSLA"
+        ],
+        "tags": [
+          "earnings",
+          "deal"
+        ]
+      },
+      {
+        "title": "Why the Tesla-SpaceX Merger Failed and What Comes Next for Both",
+        "headline": "Why the Tesla-SpaceX Merger Failed and What Comes Next for Both",
+        "summary": "The Tesla-SpaceX merger stalled over price. Here is what went wrong and what it means for both companies next.",
+        "time": "2026-12-08T04:00:00+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://beincrypto.com/why-tesla-spacex-merger-failed/?.tsrc=rss",
+        "link": "https://beincrypto.com/why-tesla-spacex-merger-failed/?.tsrc=rss",
+        "ticker": "TSLA",
+        "tickers": [
+          "TSLA"
+        ],
+        "tags": [
+          "deal"
+        ]
+      },
+      {
+        "title": "Tesla Stock Plunged After the SpaceX Merger Talks Ended. History Says What Usually Follows a Drop This Steep.",
+        "headline": "Tesla Stock Plunged After the SpaceX Merger Talks Ended. History Says What Usually Follows a Drop This Steep.",
+        "summary": "The EV company has seen 33 other days this rough since 2010, and four of them left the shares down a year later.",
+        "time": "2026-12-08T02:57:02+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://www.fool.com/investing/2026/12/07/tesla-stock-plunged-after-the-spacex-merger-talks-ended-history-says-what-usually-follows-a-drop-this-steep/?.tsrc=rss",
+        "link": "https://www.fool.com/investing/2026/12/07/tesla-stock-plunged-after-the-spacex-merger-talks-ended-history-says-what-usually-follows-a-drop-this-steep/?.tsrc=rss",
+        "ticker": "TSLA",
+        "tickers": [
+          "TSLA"
+        ],
+        "tags": [
+          "deal"
+        ]
+      },
+      {
         "title": "TSLA Stock \u2018Definitely Moving Lower\u2019 Without SpaceX Deal, Analyst Warns \u2014 CFO Plans Share Sale, Retail Sees More Long-Term Trouble",
         "headline": "TSLA Stock \u2018Definitely Moving Lower\u2019 Without SpaceX Deal, Analyst Warns \u2014 CFO Plans Share Sale, Retail Sees More Long-Term Trouble",
         "summary": "Tesla CFO Vaibhav Taneja filed to sell 2,898 shares worth about $1.06 million.",
@@ -50549,60 +50629,6 @@
           "deal",
           "people"
         ]
-      },
-      {
-        "title": "Tesla Battery Chief Reportedly Exits As Cell Constraints Persist, SpaceX Merger Talks Collapse",
-        "headline": "Tesla Battery Chief Reportedly Exits As Cell Constraints Persist, SpaceX Merger Talks Collapse",
-        "summary": "Bonne Eggleston, a Tesla vice president, exited about a month ago, Bloomberg reported, citing people familiar with the matter.",
-        "time": "2026-12-07T23:34:40+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://stocktwits.com/news-articles/markets/equity/tesla-battery-chief-reportedly-exits-as-cell-constraints-persist-space-x-merger-talks-collapse/cN5WUsIR9uR?.tsrc=rss",
-        "link": "https://stocktwits.com/news-articles/markets/equity/tesla-battery-chief-reportedly-exits-as-cell-constraints-persist-space-x-merger-talks-collapse/cN5WUsIR9uR?.tsrc=rss",
-        "ticker": "TSLA",
-        "tickers": [
-          "TSLA"
-        ],
-        "tags": [
-          "deal"
-        ]
-      },
-      {
-        "title": "SpaceX Dodged the Tesla Deal. Does That Make Its Stock a Buy?",
-        "headline": "SpaceX Dodged the Tesla Deal. Does That Make Its Stock a Buy?",
-        "summary": "One source of shareholder dilution is gone, but another one arrives this week.",
-        "time": "2026-12-07T23:05:55+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://www.fool.com/investing/2026/12/07/spacex-dodged-tesla-deal-does-that-make-its-stock-a-buy/?.tsrc=rss",
-        "link": "https://www.fool.com/investing/2026/12/07/spacex-dodged-tesla-deal-does-that-make-its-stock-a-buy/?.tsrc=rss",
-        "ticker": "TSLA",
-        "tickers": [
-          "TSLA"
-        ],
-        "tags": [
-          "deal"
-        ]
-      },
-      {
-        "title": "TSLA Stock Falls, SPCX Shares Rise After Elon Musk\u2019s Companies Scrap Merger Plans Over Valuation - Yahoo Finance",
-        "headline": "TSLA Stock Falls, SPCX Shares Rise After Elon Musk\u2019s Companies Scrap Merger Plans Over Valuation - Yahoo Finance",
-        "time": "Mon, 07 Dec 2026 12:26:13 GMT",
-        "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVW50RjJSbU5RbWNSYXk1V00tR3BYa1pkaEF3cnlwcFFZM0dBbkkxYVAzaDN1dFk1VFdCNms2QmVBci1tWGhoX2xLY3FCTENEUTFUSkJWbkZNZDAtaWFLdG1wWGhqWlZFU0l0TllTclctekd6ZjluS2hkNS01OWVXSkwyTUt4eWFfZ0JESGRKLWF1WHhFTnE4Yg?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVW50RjJSbU5RbWNSYXk1V00tR3BYa1pkaEF3cnlwcFFZM0dBbkkxYVAzaDN1dFk1VFdCNms2QmVBci1tWGhoX2xLY3FCTENEUTFUSkJWbkZNZDAtaWFLdG1wWGhqWlZFU0l0TllTclctekd6ZjluS2hkNS01OWVXSkwyTUt4eWFfZ0JESGRKLWF1WHhFTnE4Yg?oc=5",
-        "ticker": "TSLA",
-        "tickers": [
-          "TSLA"
-        ],
-        "tags": [
-          "live-news",
-          "TSLA"
-        ]
       }
     ],
     "NVDA": [
@@ -50613,6 +50639,26 @@
         "source": "Yahoo Finance",
         "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWE93X2lYeFhOVWdKWnFuRzJLOG9nUUVqLUU4TUhQUWoxNnJXOFNKdDlHZmZzMERtaTNocjBuclZISElJaTVWREZMZ2VxM3BfcnFmT2FHbjNCTk93Q3IwZWx5NWZyQ3l0TjhQSmwwN0NMa25tR3luck4zZm9sOHh2T0Qxa1UyNmUySUdDcEVVQS1zV3hBc0ktSGVQSkVJSm43MkxzMHd2RVhnaHc5LWUzTm0yYmtNNWhGN1d1Y2RlYWlaNjJhTE9mdXJIc3A3U1lDSlpCRWNpWFYtNlpPTzFhRXVNTm0?oc=5",
         "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWE93X2lYeFhOVWdKWnFuRzJLOG9nUUVqLUU4TUhQUWoxNnJXOFNKdDlHZmZzMERtaTNocjBuclZISElJaTVWREZMZ2VxM3BfcnFmT2FHbjNCTk93Q3IwZWx5NWZyQ3l0TjhQSmwwN0NMa25tR3luck4zZm9sOHh2T0Qxa1UyNmUySUdDcEVVQS1zV3hBc0ktSGVQSkVJSm43MkxzMHd2RVhnaHc5LWUzTm0yYmtNNWhGN1d1Y2RlYWlaNjJhTE9mdXJIc3A3U1lDSlpCRWNpWFYtNlpPTzFhRXVNTm0?oc=5",
+        "ticker": "NVDA",
+        "tickers": [
+          "NVDA"
+        ],
+        "tags": [
+          "live-news",
+          "NVDA"
+        ]
+      },
+      {
+        "title": "Some Nvidia directors want more time to submit delayed 10-Q, Semafor reports",
+        "headline": "Some Nvidia directors want more time to submit delayed 10-Q, Semafor reports",
+        "summary": "Investing.com-- Some Nvidia board members are cautious over meeting a Wednesday deadline to submit the company\u2019s delayed Form 10-Q filing and would rather take more time for the filing, Semafor reported on Tuesday.",
+        "time": "2026-12-08T03:27:45+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-directors-want-more-time-032745864.html?.tsrc=rss",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-directors-want-more-time-032745864.html?.tsrc=rss",
         "ticker": "NVDA",
         "tickers": [
           "NVDA"
@@ -50639,12 +50685,16 @@
         ]
       },
       {
-        "title": "NVDA Stock Drops On Another 10-Q Delay: \u2018No Explanation Will Make It Look Good,\u2019 Says Futurum Chief Analyst - Yahoo Finance",
-        "headline": "NVDA Stock Drops On Another 10-Q Delay: \u2018No Explanation Will Make It Look Good,\u2019 Says Futurum Chief Analyst - Yahoo Finance",
-        "time": "Fri, 04 Dec 2026 17:11:58 GMT",
+        "title": "NVDA Dips 14% In December: Nvidia Lawyer Reveals Chipmaker Did Not Inform OEMs After Blacklisting Megaspeed, Blocked Some Super Micro Deals",
+        "headline": "NVDA Dips 14% In December: Nvidia Lawyer Reveals Chipmaker Did Not Inform OEMs After Blacklisting Megaspeed, Blocked Some Super Micro Deals",
+        "summary": "Tim Teter confirmed several blocked deals with server-computer provider Super Micro over concerns about the potential end users of the chipmaker\u2019s technology.",
+        "time": "2026-12-08T02:43:28+00:00",
         "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMnNrRjlfQ1pyZWRKUHlEbVo2TnlIZ2V0QU1oTkYtSFYxM3J0XzFvZnJia05WcTljMDBwMVNod180ejdKbUtWWlpZaVBmcE9lOW4tbHE2blNmMmRxUjZrai0tVFdWSjY3LW9yTXJPbDNwY1dZTEhjaElCUndDam5saHdBZGlTb21ZQXRaZkhpWnhHcmRVZnlZ?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMnNrRjlfQ1pyZWRKUHlEbVo2TnlIZ2V0QU1oTkYtSFYxM3J0XzFvZnJia05WcTljMDBwMVNod180ejdKbUtWWlpZaVBmcE9lOW4tbHE2blNmMmRxUjZrai0tVFdWSjY3LW9yTXJPbDNwY1dZTEhjaElCUndDam5saHdBZGlTb21ZQXRaZkhpWnhHcmRVZnlZ?oc=5",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://stocktwits.com/news-articles/markets/equity/nvda-dips-14-in-december-nvidia-lawyer-reveals-chipmaker-did-not-inform-oe-ms-after-blacklisting-megaspeed-blocked-some-super-micro-deals/cN50Jj0R9u9?.tsrc=rss",
+        "link": "https://stocktwits.com/news-articles/markets/equity/nvda-dips-14-in-december-nvidia-lawyer-reveals-chipmaker-did-not-inform-oe-ms-after-blacklisting-megaspeed-blocked-some-super-micro-deals/cN50Jj0R9u9?.tsrc=rss",
         "ticker": "NVDA",
         "tickers": [
           "NVDA"
@@ -50652,45 +50702,6 @@
         "tags": [
           "live-news",
           "NVDA"
-        ]
-      },
-      {
-        "title": "Jensen Huang\u2019s Nvidia Stake Has Lost $81 Billion Since October. He Hasn\u2019t Sold a Share on the Market Since March",
-        "headline": "Jensen Huang\u2019s Nvidia Stake Has Lost $81 Billion Since October. He Hasn\u2019t Sold a Share on the Market Since March",
-        "summary": "Key TakeawaysJensen Huang\u2019s Nvidia shares were worth $81. 46 billion less at the Nov.",
-        "time": "2026-12-08T00:50:16+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://www.tikr.com/blog/jensen-huangs-nvidia-stake-has-lost-82-billion-since-october-he-hasnt-sold-a-share-on-the-market-since-march?ref=yahoofinance&tlnk=yf-261207-q3j9jmp9&.tsrc=rss",
-        "link": "https://www.tikr.com/blog/jensen-huangs-nvidia-stake-has-lost-82-billion-since-october-he-hasnt-sold-a-share-on-the-market-since-march?ref=yahoofinance&tlnk=yf-261207-q3j9jmp9&.tsrc=rss",
-        "ticker": "NVDA",
-        "tickers": [
-          "NVDA"
-        ],
-        "tags": [
-          "live-news",
-          "NVDA"
-        ]
-      },
-      {
-        "title": "Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030",
-        "headline": "Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030",
-        "summary": "Key TakeawaysBloomberg Intelligence now expects neoclouds such as CoreWeave and Nebius to spend $515 billion less through 2030 than it forecast before. That\u2019s bad news for Nvidia, since analysts expect its revenue to reach $727 billion in fiscal 2028.",
-        "time": "2026-12-07T23:35:25+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://www.tikr.com/blog/bad-news-for-nvidia-neoclouds-are-now-expected-to-spend-515-billion-less-through-2030?ref=yahoofinance&tlnk=yf-261207-292hh4vx&.tsrc=rss",
-        "link": "https://www.tikr.com/blog/bad-news-for-nvidia-neoclouds-are-now-expected-to-spend-515-billion-less-through-2030?ref=yahoofinance&tlnk=yf-261207-292hh4vx&.tsrc=rss",
-        "ticker": "NVDA",
-        "tickers": [
-          "NVDA"
-        ],
-        "tags": [
-          "earnings"
         ]
       },
       {
@@ -50726,44 +50737,63 @@
         ]
       },
       {
-        "title": "Robert Kiyosaki Says a Crash Worse Than 1929 Has Begun \u2014 and Nvidia Is the 'First AI Major to Fall'",
-        "headline": "Robert Kiyosaki Says a Crash Worse Than 1929 Has Begun \u2014 and Nvidia Is the 'First AI Major to Fall'",
-        "summary": "Quick Read Rich Dad Poor Dad author Robert Kiyosaki says a market crash worse than 1929 has already begun, naming Nvidia as the first major AI company to fall. He points to declines in gold, silver, Bitcoin and U.S. bonds...",
-        "time": "2026-12-08T00:30:05+00:00",
+        "title": "Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower",
+        "headline": "Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower",
+        "summary": "HONG KONG (AP) \u2014 Asian shares were mostly higher Tuesday after stocks fell on Wall Street as Nvidia and other artificial intelligence stocks dragged benchmarks lower. futures climbed and oil prices fell.",
+        "time": "2026-12-08T05:10:09+00:00",
         "source": "Yahoo Finance",
         "kind": "headline",
         "items": [],
         "important": false,
-        "url": "https://finance.yahoo.com/markets/stocks/articles/robert-kiyosaki-says-crash-worse-003005984.html?.tsrc=rss",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/robert-kiyosaki-says-crash-worse-003005984.html?.tsrc=rss",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-nvidia-other-051009080.html?.tsrc=rss",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-nvidia-other-051009080.html?.tsrc=rss",
         "ticker": "NVDA",
         "tickers": [
           "NVDA"
         ],
         "tags": [
-          "live-news",
+          "macro"
+        ]
+      },
+      {
+        "title": "Nvidia Lawyer Saw \u2018No Red Flags\u2019 On Megaspeed, Where Alleged Chinese Intelligence-Linked Alice Huang Worked",
+        "headline": "Nvidia Lawyer Saw \u2018No Red Flags\u2019 On Megaspeed, Where Alleged Chinese Intelligence-Linked Alice Huang Worked",
+        "summary": "Nvidia Corp.\u2019s (NASDAQ:NVDA) top lawyer defended the company\u2019s 2023 decision to onboard cloud provider Megaspeed. Nvidia Lawyer Defends Megaspeed Deal In a closed-door interview with two House committees on Dec. 2, Nvidia Chief Legal Officer Tim Teter said the company\u2019s due diligence did not uncover any warning signs about Megaspeed, despite concerns surrounding its lack of revenue and ownership structure. \u201cIt is fair to say that the diligence process did not find any red flags and onboarded the",
+        "time": "2026-12-08T03:29:23+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-lawyer-saw-no-red-032923851.html?.tsrc=rss",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-lawyer-saw-no-red-032923851.html?.tsrc=rss",
+        "ticker": "NVDA",
+        "tickers": [
           "NVDA"
+        ],
+        "tags": [
+          "deal"
         ]
       }
     ],
     "AAPL": [
       {
-        "title": "Apple maneuvers in wallet lawsuit",
-        "headline": "Apple maneuvers in wallet lawsuit",
-        "summary": "The tech giant lost a bid to appeal a class action in a lawsuit over Apple Pay fees, but may ask a court to reconsider, given one judge\u2019s dissent.",
-        "time": "2026-12-07T15:39:00+00:00",
+        "title": "Silicon Labs launches Find Ecosystem solutions with certification for Apple Find My and planned support for Google's Find Hub",
+        "headline": "Silicon Labs launches Find Ecosystem solutions with certification for Apple Find My and planned support for Google's Find Hub",
+        "summary": "Silicon Labs (NASDAQ: SLAB), the leading innovator in low-power wireless connectivity, today launched their Find Ecosystem solutions, a comprehensive development platform and suite of products that enable device makers to build secure, low-power products for today's leading location services ecosystems. The first Find Ecosystem solutions are BG24 and BG27 Bluetooth\u00ae LE SoCs and modules, certified for the Apple Find My network using a Find Ecosystems codebase. Support is also planned for Google's",
+        "time": "2026-12-08T05:01:00+00:00",
         "source": "Yahoo Finance",
         "kind": "headline",
         "items": [],
         "important": false,
-        "url": "https://www.paymentsdive.com/news/apple-maneuvers-in-wallet-lawsuit/876553/?.tsrc=rss",
-        "link": "https://www.paymentsdive.com/news/apple-maneuvers-in-wallet-lawsuit/876553/?.tsrc=rss",
+        "url": "https://finance.yahoo.com/technology/articles/silicon-labs-launches-ecosystem-solutions-050100794.html?.tsrc=rss",
+        "link": "https://finance.yahoo.com/technology/articles/silicon-labs-launches-ecosystem-solutions-050100794.html?.tsrc=rss",
         "ticker": "AAPL",
         "tickers": [
           "AAPL"
         ],
         "tags": [
-          "legal"
+          "live-news",
+          "AAPL"
         ]
       },
       {
@@ -50842,6 +50872,46 @@
         ]
       },
       {
+        "title": "\u2018Big Short\u2019 Investor Steve Eisman Won\u2019t Sell \u2018Very Expensive\u2019 Apple Stock \u2014 Weighs Musk\u2019s \u2018Telepocalypse\u2019 And Meta\u2019s Soaring Costs",
+        "headline": "\u2018Big Short\u2019 Investor Steve Eisman Won\u2019t Sell \u2018Very Expensive\u2019 Apple Stock \u2014 Weighs Musk\u2019s \u2018Telepocalypse\u2019 And Meta\u2019s Soaring Costs",
+        "summary": "Eisman won\u2019t sell his \u201cvery expensive\u201d Apple shares because taxes could take 30% to 35% of his gains.",
+        "time": "2026-12-08T03:34:38+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://stocktwits.com/news-articles/markets/equity/big-short-steve-eisman-wont-sell-apple-musk-telepocalypse-meta--costs/cN509DWR9ug?.tsrc=rss",
+        "link": "https://stocktwits.com/news-articles/markets/equity/big-short-steve-eisman-wont-sell-apple-musk-telepocalypse-meta--costs/cN509DWR9ug?.tsrc=rss",
+        "ticker": "AAPL",
+        "tickers": [
+          "AAPL"
+        ],
+        "tags": [
+          "live-news",
+          "AAPL"
+        ]
+      },
+      {
+        "title": "Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes \u2013 AAPL, AMZN Also Make The List, Says Eric Balchunas",
+        "headline": "Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes \u2013 AAPL, AMZN Also Make The List, Says Eric Balchunas",
+        "summary": "He asked followers to name other assets that belong in what he called the \"Rocky Balboa Club.\"",
+        "time": "2026-12-08T02:33:19+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-is-the-king-of-comebacks-after-7-major-crashes-aapl-amzn-also-make-the-list-says-eric-balchunas/cN50JB4R9uB?.tsrc=rss",
+        "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-is-the-king-of-comebacks-after-7-major-crashes-aapl-amzn-also-make-the-list-says-eric-balchunas/cN50JB4R9uB?.tsrc=rss",
+        "ticker": "AAPL",
+        "tickers": [
+          "AAPL"
+        ],
+        "tags": [
+          "live-news",
+          "AAPL"
+        ]
+      },
+      {
         "title": "How Apple\u2019s stock earned the title of \u2018super\u2019 staple within your portfolio, according to an analyst - MarketWatch",
         "headline": "How Apple\u2019s stock earned the title of \u2018super\u2019 staple within your portfolio, according to an analyst - MarketWatch",
         "time": "Tue, 08 Dec 2026 00:38:00 GMT",
@@ -50856,48 +50926,28 @@
           "live-news",
           "AAPL"
         ]
-      },
-      {
-        "title": "Apple Stock Is Expensive. Don\u2019t Sell It.",
-        "headline": "Apple Stock Is Expensive. Don\u2019t Sell It.",
-        "summary": "Apple stock is trading at 36 times earnings expected over the next 12 months. Does that mean it should be treated like a consumer staple?",
-        "time": "2026-12-07T21:24:00+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://finance.yahoo.com/m/f36ce493-3d90-3b22-a5dd-3fd38b8f0d82/apple-stock-is-expensive..html?.tsrc=rss",
-        "link": "https://finance.yahoo.com/m/f36ce493-3d90-3b22-a5dd-3fd38b8f0d82/apple-stock-is-expensive..html?.tsrc=rss",
-        "ticker": "AAPL",
-        "tickers": [
-          "AAPL"
-        ],
-        "tags": [
-          "earnings"
-        ]
-      },
-      {
-        "title": "Apple Stock Rises as Evercore Calls It a Rare Safe Haven in Big Tech",
-        "headline": "Apple Stock Rises as Evercore Calls It a Rare Safe Haven in Big Tech",
-        "summary": "Apple Stock Gets a $380 Vote of Confidence, but One Big Risk Remains",
-        "time": "2026-12-07T19:05:56+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-rises-evercore-calls-190556119.html?.tsrc=rss",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-rises-evercore-calls-190556119.html?.tsrc=rss",
-        "ticker": "AAPL",
-        "tickers": [
-          "AAPL"
-        ],
-        "tags": [
-          "live-news",
-          "AAPL"
-        ]
       }
     ],
     "AMD": [
+      {
+        "title": "Cathie Wood\u2019s ARK Invest Buys AMD Shares Worth Over $7M: Advanced Micro Devices Expands Into Physical AI With Robotec Deal",
+        "headline": "Cathie Wood\u2019s ARK Invest Buys AMD Shares Worth Over $7M: Advanced Micro Devices Expands Into Physical AI With Robotec Deal",
+        "summary": "ARK Invest bought 18,358 AMD shares worth over $7.8 million.",
+        "time": "2026-12-08T04:35:51+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-invest-buys-amd-shares-advanced-micro-devices-physical-ai-robotec/cN50fjSR9u1?.tsrc=rss",
+        "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-invest-buys-amd-shares-advanced-micro-devices-physical-ai-robotec/cN50fjSR9u1?.tsrc=rss",
+        "ticker": "AMD",
+        "tickers": [
+          "AMD"
+        ],
+        "tags": [
+          "deal"
+        ]
+      },
       {
         "title": "AMD Stock Sinks as OpenAI Misses Q4 Targets - Benzinga",
         "headline": "AMD Stock Sinks as OpenAI Misses Q4 Targets - Benzinga",
@@ -50997,26 +51047,6 @@
         "source": "CNBC",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00TnFLRlh4ZnY5c2o2VFBiNzgyeFRSMmk2ckNENUgwdzA2YnN4RWlpTC1aS0UycFF1X2JmYXJsc245MjVnSTA2VFVSQ2RHdnc3MW9uUFY1NkxaSjk2MEE1WF9nbWlmbGxKV3A4RTdhV0JhMkY5clNIcdIBfkFVX3lxTE53UG5VUnktMjB4dDhuaUQ3VUozMXRpVFNOcl9Ram9ZNDRNUkJyN3p0Y3hDNmwxU0duSEZxVmZtYnVpQ184ejhBMTc0UkFYTThnUXB6NEhBb2owaWk5VG12RTN6TERLdkJTWC1mbmxzMmNHWG4wbjlSN0dyQ25qUQ?oc=5",
         "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00TnFLRlh4ZnY5c2o2VFBiNzgyeFRSMmk2ckNENUgwdzA2YnN4RWlpTC1aS0UycFF1X2JmYXJsc245MjVnSTA2VFVSQ2RHdnc3MW9uUFY1NkxaSjk2MEE1WF9nbWlmbGxKV3A4RTdhV0JhMkY5clNIcdIBfkFVX3lxTE53UG5VUnktMjB4dDhuaUQ3VUozMXRpVFNOcl9Ram9ZNDRNUkJyN3p0Y3hDNmwxU0duSEZxVmZtYnVpQ184ejhBMTc0UkFYTThnUXB6NEhBb2owaWk5VG12RTN6TERLdkJTWC1mbmxzMmNHWG4wbjlSN0dyQ25qUQ?oc=5",
-        "ticker": "AMD",
-        "tickers": [
-          "AMD"
-        ],
-        "tags": [
-          "live-news",
-          "AMD"
-        ]
-      },
-      {
-        "title": "AI Built Jalape\u00f1o in 9 Months and Moved Claude to AMD in 3 Days. Are Chip Designers Like Broadcom and Nvidia Going to Zero?",
-        "headline": "AI Built Jalape\u00f1o in 9 Months and Moved Claude to AMD in 3 Days. Are Chip Designers Like Broadcom and Nvidia Going to Zero?",
-        "summary": "AI is helping iterate the chip design process faster, leaving many to think the traditional moat of chip designers is just not as strong as before.",
-        "time": "2026-12-07T17:10:01+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://www.barchart.com/story/news/9172338/ai-built-jalapeno-in-9-months-and-moved-claude-to-amd-in-3-days-are-chip-designers-like-broadcom-and-nvidia-going-to-zero?.tsrc=rss",
-        "link": "https://www.barchart.com/story/news/9172338/ai-built-jalapeno-in-9-months-and-moved-claude-to-amd-in-3-days-are-chip-designers-like-broadcom-and-nvidia-going-to-zero?.tsrc=rss",
         "ticker": "AMD",
         "tickers": [
           "AMD"
@@ -51426,6 +51456,27 @@
         ]
       },
       {
+        "title": "GameStop (GME) Clears Legal Overhang, Is The Stock Fairly Valued?",
+        "headline": "GameStop (GME) Clears Legal Overhang, Is The Stock Fairly Valued?",
+        "summary": "Legal overhang from class action now largely resolved GameStop (GME) enters its upcoming earnings release with a recent legal chapter effectively closed after the Delaware Court approved dismissal of a stockholder class action tied to the July 2026 shareholder meeting. The complaint had targeted two proposals related to a performance based stock option grant for CEO Ryan Cohen and a sizable increase in authorized Class A shares to 2,500,000,000. Management and directors denied any wrongdoing...",
+        "time": "2026-12-08T03:19:45+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://finance.yahoo.com/markets/stocks/articles/gamestop-gme-clears-legal-overhang-031945207.html?.tsrc=rss",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/gamestop-gme-clears-legal-overhang-031945207.html?.tsrc=rss",
+        "ticker": "GME",
+        "tickers": [
+          "GME"
+        ],
+        "tags": [
+          "earnings",
+          "legal",
+          "people"
+        ]
+      },
+      {
         "title": "GME Dec 2026 15.000 call (GME261211C00015000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
         "headline": "GME Dec 2026 15.000 call (GME261211C00015000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
         "time": "Mon, 07 Dec 2026 19:21:37 GMT",
@@ -51456,25 +51507,28 @@
           "live-news",
           "GME"
         ]
-      },
-      {
-        "title": "GameStop Corp. (GME) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "headline": "GameStop Corp. (GME) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "time": "Mon, 07 Dec 2026 11:33:48 GMT",
-        "source": "Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qbTB6ZXNidW12TnlwTHI1TWt2OFBhSjBFNHdVSVRzMzg2RHBnakVXYzZBbjZfTW15U3VCWmE3aDltWndCRHNfZTF0a1d1dzc4?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qbTB6ZXNidW12TnlwTHI1TWt2OFBhSjBFNHdVSVRzMzg2RHBnakVXYzZBbjZfTW15U3VCWmE3aDltWndCRHNfZTF0a1d1dzc4?oc=5",
-        "ticker": "GME",
-        "tickers": [
-          "GME"
-        ],
-        "tags": [
-          "live-news",
-          "GME"
-        ]
       }
     ],
     "COIN": [
+      {
+        "title": "Coinbase CFO Calls Quantum Threat A 'Y2K Moment' For Banks And Crypto: 'No One Should Lose Sleep'",
+        "headline": "Coinbase CFO Calls Quantum Threat A 'Y2K Moment' For Banks And Crypto: 'No One Should Lose Sleep'",
+        "summary": "Haas said its custody platform has seen inflows over the past week, as clients look for a safe place to store crypto.",
+        "time": "2026-12-08T04:22:10+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://stocktwits.com/news-articles/markets/equity/coinbase-cfo-calls-quantum-threat-a-y2-k-moment-for-banks-and-crypto-no-one-should-lose-sleep/cN50fEwR9uL?.tsrc=rss",
+        "link": "https://stocktwits.com/news-articles/markets/equity/coinbase-cfo-calls-quantum-threat-a-y2-k-moment-for-banks-and-crypto-no-one-should-lose-sleep/cN50fEwR9uL?.tsrc=rss",
+        "ticker": "COIN",
+        "tickers": [
+          "COIN"
+        ],
+        "tags": [
+          "people"
+        ]
+      },
       {
         "title": "Chamath\u2019s Top Pair Trade Is \u201cShort Crypto.\u201d Coinbase\u2019s CEO Pushes Back. Who\u2019s Right?",
         "headline": "Chamath\u2019s Top Pair Trade Is \u201cShort Crypto.\u201d Coinbase\u2019s CEO Pushes Back. Who\u2019s Right?",
@@ -51564,6 +51618,26 @@
         ]
       },
       {
+        "title": "Tempo Announces Post-Quantum Alliance With Stripe, Coinbase and Uniswap",
+        "headline": "Tempo Announces Post-Quantum Alliance With Stripe, Coinbase and Uniswap",
+        "summary": "Tempo, the stablecoin payments blockchain incubated by Stripe and crypto venture firm Paradigm, said Monday it has ...",
+        "time": "2026-12-08T03:44:00+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://www.cryptoprowl.com/releases/tempo-announces-post-quantum-alliance-with-stripe-coinbase-and-uniswap-8270?.tsrc=rss",
+        "link": "https://www.cryptoprowl.com/releases/tempo-announces-post-quantum-alliance-with-stripe-coinbase-and-uniswap-8270?.tsrc=rss",
+        "ticker": "COIN",
+        "tickers": [
+          "COIN"
+        ],
+        "tags": [
+          "live-news",
+          "COIN"
+        ]
+      },
+      {
         "title": "Publicly listed company trims Bitcoin exposure to repay Coinbase",
         "headline": "Publicly listed company trims Bitcoin exposure to repay Coinbase",
         "summary": "The public company says its loan wasn\u2019t at risk, but the market turned too fast to take the chance.",
@@ -51582,55 +51656,16 @@
           "live-news",
           "COIN"
         ]
-      },
-      {
-        "title": "Cathie Wood Is Selling Cloudflare, Amazon and Shopify and Buying Coinbase",
-        "headline": "Cathie Wood Is Selling Cloudflare, Amazon and Shopify and Buying Coinbase",
-        "summary": "Cloudflare hit a record close while ARK kept unloading shares into the rally, and one price level could decide whether that selling looks brilliant or premature. The Fed meeting next week may settle it.",
-        "time": "2026-12-07T18:42:22+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://247wallst.com/investing/2026/12/07/cathie-wood-is-selling-cloudflare-amazon-and-shopify-and-buying-coinbase/?.tsrc=rss",
-        "link": "https://247wallst.com/investing/2026/12/07/cathie-wood-is-selling-cloudflare-amazon-and-shopify-and-buying-coinbase/?.tsrc=rss",
-        "ticker": "COIN",
-        "tickers": [
-          "COIN"
-        ],
-        "tags": [
-          "macro"
-        ]
-      },
-      {
-        "title": "BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan",
-        "headline": "BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan",
-        "summary": "The Bitcoin Security Consortium pledged to fund, review and test developers' plan to add post-quantum signatures, while respecting Bitcoin's open development process.",
-        "time": "2026-12-07T17:46:04+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan?.tsrc=rss",
-        "link": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan?.tsrc=rss",
-        "ticker": "COIN",
-        "tickers": [
-          "COIN"
-        ],
-        "tags": [
-          "live-news",
-          "COIN"
-        ]
       }
     ],
     "ABNB": [
       {
-        "title": "Airbnb (NasdaqGS:ABNB) Stock Forecast & Analyst Predictions - Simply Wall St",
-        "headline": "Airbnb (NasdaqGS:ABNB) Stock Forecast & Analyst Predictions - Simply Wall St",
-        "time": "Wed, 02 Dec 2026 08:00:00 GMT",
-        "source": "Simply Wall St",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTFdCLUdQb3hxUkY0TjQ4WTMzbXRrQVpOY01aQVRiZjJmd0xYNjkyRGtUTDhCVDJjVk94UWxuMlVEbERYdUtTeFF6UVl1MVh3THRIZGRfYVVLampyMVlreFprWHpvczVucGFaMFI1ckZvZHp6YVotVkU1d3ZualktVg?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTFdCLUdQb3hxUkY0TjQ4WTMzbXRrQVpOY01aQVRiZjJmd0xYNjkyRGtUTDhCVDJjVk94UWxuMlVEbERYdUtTeFF6UVl1MVh3THRIZGRfYVVLampyMVlreFprWHpvczVucGFaMFI1ckZvZHp6YVotVkU1d3ZualktVg?oc=5",
+        "title": "ABNB Stock Quote Price and Forecast - CNN",
+        "headline": "ABNB Stock Quote Price and Forecast - CNN",
+        "time": "Mon, 07 Dec 2026 03:30:21 GMT",
+        "source": "CNN",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YOWJ4dUszWl92T3p4U1BQZEhVYk1CMDFteng4dHRXZ1hQMllmVHJlWDAwQzluZFN0aU41OFgyX1BwN3N1ZWFrdjZOZ2E2c1JY?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YOWJ4dUszWl92T3p4U1BQZEhVYk1CMDFteng4dHRXZ1hQMllmVHJlWDAwQzluZFN0aU41OFgyX1BwN3N1ZWFrdjZOZ2E2c1JY?oc=5",
         "ticker": "ABNB",
         "tickers": [
           "ABNB"
@@ -51794,12 +51829,12 @@
         ]
       },
       {
-        "title": "Why the Market Dipped But Abbott (ABT) Gained Today - Yahoo Finance",
-        "headline": "Why the Market Dipped But Abbott (ABT) Gained Today - Yahoo Finance",
-        "time": "Fri, 04 Dec 2026 21:50:01 GMT",
-        "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTnlXWUJoSmZUdC1GUVhJZXBsWkw3OUZfWUk2TVNmMTR6S21jYTNwbk5ZOUxfcnZQa3NJUmlQVWI4R3F4Y2FkZExlWlFiLUdWOGNpSXZaTjVqWTM4ZlpKVDFYMnBBbG5LRndxbTlCZmZpOHNZaXNBdzBNZnN4SklHWjZjdUd3VW92RGtiUDBWeWMzeUNLNW4zVw?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTnlXWUJoSmZUdC1GUVhJZXBsWkw3OUZfWUk2TVNmMTR6S21jYTNwbk5ZOUxfcnZQa3NJUmlQVWI4R3F4Y2FkZExlWlFiLUdWOGNpSXZaTjVqWTM4ZlpKVDFYMnBBbG5LRndxbTlCZmZpOHNZaXNBdzBNZnN4SklHWjZjdUd3VW92RGtiUDBWeWMzeUNLNW4zVw?oc=5",
+        "title": "ABT Dec 2026 100.000 call (ABT261231C00100000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "headline": "ABT Dec 2026 100.000 call (ABT261231C00100000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "time": "Sat, 05 Dec 2026 09:12:09 GMT",
+        "source": "Yahoo! Finance Canada",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGMDdUc21uM2o1d2czcXBtN1M5RFgxbmZ3SmNRQW9zT1dZYzRWNGJTQmlvUkZkeUF2SkVfUEtRaWFsdGNyTC04eXVjTlRLeUJQMWw5V0YweUk5d0s0eUJkYnY1REg?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGMDdUc21uM2o1d2czcXBtN1M5RFgxbmZ3SmNRQW9zT1dZYzRWNGJTQmlvUkZkeUF2SkVfUEtRaWFsdGNyTC04eXVjTlRLeUJQMWw5V0YweUk5d0s0eUJkYnY1REg?oc=5",
         "ticker": "ABT",
         "tickers": [
           "ABT"
@@ -51810,12 +51845,12 @@
         ]
       },
       {
-        "title": "Abbott Laboratories Stock Price Forecast. Should You Buy ABT? - StockInvest.us",
-        "headline": "Abbott Laboratories Stock Price Forecast. Should You Buy ABT? - StockInvest.us",
-        "time": "Thu, 03 Dec 2026 08:00:00 GMT",
-        "source": "StockInvest.us",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1SYk1vU3JCazVZVWg0dldWNUNpTkdrbDM5MW92Y0lldnl6V3NCNmp0SkUyVHBHNVluUFA0YkRmcFExVUdWUm1n?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1SYk1vU3JCazVZVWg0dldWNUNpTkdrbDM5MW92Y0lldnl6V3NCNmp0SkUyVHBHNVluUFA0YkRmcFExVUdWUm1n?oc=5",
+        "title": "Why the Market Dipped But Abbott (ABT) Gained Today - Yahoo Finance",
+        "headline": "Why the Market Dipped But Abbott (ABT) Gained Today - Yahoo Finance",
+        "time": "Fri, 04 Dec 2026 21:50:01 GMT",
+        "source": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTnlXWUJoSmZUdC1GUVhJZXBsWkw3OUZfWUk2TVNmMTR6S21jYTNwbk5ZOUxfcnZQa3NJUmlQVWI4R3F4Y2FkZExlWlFiLUdWOGNpSXZaTjVqWTM4ZlpKVDFYMnBBbG5LRndxbTlCZmZpOHNZaXNBdzBNZnN4SklHWjZjdUd3VW92RGtiUDBWeWMzeUNLNW4zVw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTnlXWUJoSmZUdC1GUVhJZXBsWkw3OUZfWUk2TVNmMTR6S21jYTNwbk5ZOUxfcnZQa3NJUmlQVWI4R3F4Y2FkZExlWlFiLUdWOGNpSXZaTjVqWTM4ZlpKVDFYMnBBbG5LRndxbTlCZmZpOHNZaXNBdzBNZnN4SklHWjZjdUd3VW92RGtiUDBWeWMzeUNLNW4zVw?oc=5",
         "ticker": "ABT",
         "tickers": [
           "ABT"
@@ -51996,22 +52031,6 @@
         ]
       },
       {
-        "title": "If a Stock Market Crash Is Coming, Warren Buffett Says This Is the Mistake to Avoid - Yahoo Finance",
-        "headline": "If a Stock Market Crash Is Coming, Warren Buffett Says This Is the Mistake to Avoid - Yahoo Finance",
-        "time": "Tue, 01 Dec 2026 04:08:00 GMT",
-        "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeEhKMWM5VVE0cWJLVnVHMGF2Y1g0WWtXdmxmWDlhVU1UNnJUblpmaDdKRFhCbjlXWkJKVGVkVjJZVkRPb1VXN0hEMVB2YTZTVmhQRnJCaDNGV0hHRGk5bWoyQWNaVWFlR1NhT0VxclBVVk1lOWdLdGpYR1g0MlpYSTlVZGl5c3dCN1RQS2VnZzdkNDRLYWdFVi10MVMzZw?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeEhKMWM5VVE0cWJLVnVHMGF2Y1g0WWtXdmxmWDlhVU1UNnJUblpmaDdKRFhCbjlXWkJKVGVkVjJZVkRPb1VXN0hEMVB2YTZTVmhQRnJCaDNGV0hHRGk5bWoyQWNaVWFlR1NhT0VxclBVVk1lOWdLdGpYR1g0MlpYSTlVZGl5c3dCN1RQS2VnZzdkNDRLYWdFVi10MVMzZw?oc=5",
-        "ticker": "A",
-        "tickers": [
-          "A"
-        ],
-        "tags": [
-          "live-news",
-          "A"
-        ]
-      },
-      {
         "title": "Eli Lilly Stock Is Near $1,400 a Share. Is a Stock Split Next? - The Motley Fool",
         "headline": "Eli Lilly Stock Is Near $1,400 a Share. Is a Stock Split Next? - The Motley Fool",
         "time": "Sat, 05 Dec 2026 20:30:02 GMT",
@@ -52028,12 +52047,28 @@
         ]
       },
       {
-        "title": "If a Stock Market Crash Is Coming -- and Even if It's Not -- Warren Buffett's Successor Is Sitting on $352 Billion - Nasdaq",
-        "headline": "If a Stock Market Crash Is Coming -- and Even if It's Not -- Warren Buffett's Successor Is Sitting on $352 Billion - Nasdaq",
-        "time": "Thu, 03 Dec 2026 13:37:00 GMT",
-        "source": "Nasdaq",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMzc5bU1EOUJibnJzNHJLb29Vcm1uWE9KSkgtQ2lDd1NEaDlFbmx4Si1DbHk2OXBkWDFGdVNHOFBGUjhMcU0xUWl6eGV0NTJYbUVoTnZKVjIzVDFVSXliSHZneGF5dzVmdlVUZVBIbk15a2RFUHpSektQeGpGOVBSLWROdEF5dGdfRVlKYjZFNGJzbEV2bkRvU1p5Z2d5SVhrQXRRS3dZb0ZjNExWTk9zWUZyMXZONDd4NlE?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMzc5bU1EOUJibnJzNHJLb29Vcm1uWE9KSkgtQ2lDd1NEaDlFbmx4Si1DbHk2OXBkWDFGdVNHOFBGUjhMcU0xUWl6eGV0NTJYbUVoTnZKVjIzVDFVSXliSHZneGF5dzVmdlVUZVBIbk15a2RFUHpSektQeGpGOVBSLWROdEF5dGdfRVlKYjZFNGJzbEV2bkRvU1p5Z2d5SVhrQXRRS3dZb0ZjNExWTk9zWUZyMXZONDd4NlE?oc=5",
+        "title": "If a Stock Market Crash Is Coming -- and Even if It's Not -- Warren Buffett's Successor Is Sitting on $352 Billion - Yahoo Finance",
+        "headline": "If a Stock Market Crash Is Coming -- and Even if It's Not -- Warren Buffett's Successor Is Sitting on $352 Billion - Yahoo Finance",
+        "time": "Thu, 03 Dec 2026 13:37:01 GMT",
+        "source": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ25tT3ZWdGstNTg0UFhsSHNtVWpXNzhHU2NuWVhmeXBEQWpzVDJaWmp5ZTVkR3lYdnFBOUNqRi16dzh3WUt2R2ZiZF9aZjM4X0drZ0YtQ3ByaDBEdU0zZ3JOejRWeTVyVE9qMDU3X2Nnem5qOHZhaHVjTVktRk9IWEV1SHFwRlM4bGg5QVVHZFF0b0pCc01sNUFNUQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ25tT3ZWdGstNTg0UFhsSHNtVWpXNzhHU2NuWVhmeXBEQWpzVDJaWmp5ZTVkR3lYdnFBOUNqRi16dzh3WUt2R2ZiZF9aZjM4X0drZ0YtQ3ByaDBEdU0zZ3JOejRWeTVyVE9qMDU3X2Nnem5qOHZhaHVjTVktRk9IWEV1SHFwRlM4bGg5QVVHZFF0b0pCc01sNUFNUQ?oc=5",
+        "ticker": "A",
+        "tickers": [
+          "A"
+        ],
+        "tags": [
+          "live-news",
+          "A"
+        ]
+      },
+      {
+        "title": "Why 5 major U.S. stock exchanges are extending trading hours - NPR",
+        "headline": "Why 5 major U.S. stock exchanges are extending trading hours - NPR",
+        "time": "Mon, 07 Dec 2026 09:43:47 GMT",
+        "source": "NPR",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOWQ1TWxWV3ItaEw5VVUwc29kbDBHa0s2SHhUdjBBbHdXU19YZnhVOFlKd2tpOG5tejY3VFF4T1BvaUREWVh0RFRfQlFtV0cxV1ZBbDVUU2JVY1VQZzNDS0hCUXFLSEU0dzh6RzJqSmx6YWZMSmlzWFJYNXpyaW1iN3BYQWlWOFZ4d0pWeFV0ZjlyZUZoVDc3bk5zWklrdXZRdUF2cGljbw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOWQ1TWxWV3ItaEw5VVUwc29kbDBHa0s2SHhUdjBBbHdXU19YZnhVOFlKd2tpOG5tejY3VFF4T1BvaUREWVh0RFRfQlFtV0cxV1ZBbDVUU2JVY1VQZzNDS0hCUXFLSEU0dzh6RzJqSmx6YWZMSmlzWFJYNXpyaW1iN3BYQWlWOFZ4d0pWeFV0ZjlyZUZoVDc3bk5zWklrdXZRdUF2cGljbw?oc=5",
         "ticker": "A",
         "tickers": [
           "A"
@@ -52046,12 +52081,12 @@
     ],
     "AG": [
       {
-        "title": "Deutsche B\u00f6rse AG (DB1.DE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "headline": "Deutsche B\u00f6rse AG (DB1.DE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "time": "Mon, 07 Dec 2026 16:19:07 GMT",
+        "title": "Deutsche Telekom AG (DTE.DE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "headline": "Deutsche Telekom AG (DTE.DE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "time": "Mon, 07 Dec 2026 11:58:13 GMT",
         "source": "Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2Q3pQWVhFWTRwMXpXRkJqQ1lvcWE4Z19Fc2dpd0hKd3BNeW1WTDd5cDh5dXRLanl5ejd3S0MtOEFzLVBjOUdOb0pvWTIzaDFYMDEtaw?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2Q3pQWVhFWTRwMXpXRkJqQ1lvcWE4Z19Fc2dpd0hKd3BNeW1WTDd5cDh5dXRLanl5ejd3S0MtOEFzLVBjOUdOb0pvWTIzaDFYMDEtaw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YLWFnQmxROGtEZ3RjSFMydWVpbGdoTWNrdUc2cXF3Y3dmc01CRzUtYVVsZ3c4MmVINlpPM2o0bHJpRHgzZ0VBWXU4SFQ4OW5vbV9GQQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YLWFnQmxROGtEZ3RjSFMydWVpbGdoTWNrdUc2cXF3Y3dmc01CRzUtYVVsZ3c4MmVINlpPM2o0bHJpRHgzZ0VBWXU4SFQ4OW5vbV9GQQ?oc=5",
         "ticker": "AG",
         "tickers": [
           "AG"
@@ -52062,12 +52097,12 @@
         ]
       },
       {
-        "title": "Deutsche Telekom AG (DTE.DE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "headline": "Deutsche Telekom AG (DTE.DE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "time": "Mon, 07 Dec 2026 11:58:13 GMT",
+        "title": "RENK Group AG (R3NK.DE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "headline": "RENK Group AG (R3NK.DE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "time": "Mon, 07 Dec 2026 10:58:15 GMT",
         "source": "Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YLWFnQmxROGtEZ3RjSFMydWVpbGdoTWNrdUc2cXF3Y3dmc01CRzUtYVVsZ3c4MmVINlpPM2o0bHJpRHgzZ0VBWXU4SFQ4OW5vbV9GQQ?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YLWFnQmxROGtEZ3RjSFMydWVpbGdoTWNrdUc2cXF3Y3dmc01CRzUtYVVsZ3c4MmVINlpPM2o0bHJpRHgzZ0VBWXU4SFQ4OW5vbV9GQQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pLW1qTE5icUJtSHNPX1pJeEtwMlotTGk2bVoxTkhwQ19OT3pCbVBjclpIbkZLQVlOUE5nNDhPeDVhS3FDbWgzRFp0Q0hqSlV2aEFwUmpB?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pLW1qTE5icUJtSHNPX1pJeEtwMlotTGk2bVoxTkhwQ19OT3pCbVBjclpIbkZLQVlOUE5nNDhPeDVhS3FDbWgzRFp0Q0hqSlV2aEFwUmpB?oc=5",
         "ticker": "AG",
         "tickers": [
           "AG"
@@ -52096,7 +52131,7 @@
       {
         "title": "First Majestic Silver Corp. (AG) Stock Price, News, Quote & History - Yahoo! Finance Canada",
         "headline": "First Majestic Silver Corp. (AG) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "time": "Mon, 07 Dec 2026 02:51:51 GMT",
+        "time": "Mon, 07 Dec 2026 03:20:07 GMT",
         "source": "Yahoo! Finance Canada",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TWDU4d1ZQRzZFVE1taWFoX2NpSk1aZG5yWmdNdlJ2Z2xiM3RfRkIzWm9HQ1FLeURNTTd0UnU1U0QwMnhnY1h6LXU0THdrU3M?oc=5",
         "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TWDU4d1ZQRzZFVE1taWFoX2NpSk1aZG5yWmdNdlJ2Z2xiM3RfRkIzWm9HQ1FLeURNTTd0UnU1U0QwMnhnY1h6LXU0THdrU3M?oc=5",
@@ -52110,12 +52145,12 @@
         ]
       },
       {
-        "title": "First Majestic Silver Corp. (AG) stock price, news, quote and history - Yahoo Finance UK",
-        "headline": "First Majestic Silver Corp. (AG) stock price, news, quote and history - Yahoo Finance UK",
-        "time": "Mon, 07 Dec 2026 01:14:17 GMT",
-        "source": "Yahoo Finance UK",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlUHQwTGRGTHlROWp0bjJCdXRWUmRDZ2hmOG5aWGZzMlZ1UVhsSVkwQWVKYVVGeWpVUUZNREI4TEs0TThtV2pST3NtaG52Zmc?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlUHQwTGRGTHlROWp0bjJCdXRWUmRDZ2hmOG5aWGZzMlZ1UVhsSVkwQWVKYVVGeWpVUUZNREI4TEs0TThtV2pST3NtaG52Zmc?oc=5",
+        "title": "UBS Group AG (UBS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "headline": "UBS Group AG (UBS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "time": "Mon, 07 Dec 2026 03:17:45 GMT",
+        "source": "Yahoo! Finance Canada",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13SUJNTmhkb0lrSFltbkR0eVpyXzZET2tIZ09FYWlwd2NYS1NEdllpRXFCRXhjN0tOQWlqbUlaRlVVSnctblRNdGtydk9RaVYt?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13SUJNTmhkb0lrSFltbkR0eVpyXzZET2tIZ09FYWlwd2NYS1NEdllpRXFCRXhjN0tOQWlqbUlaRlVVSnctblRNdGtydk9RaVYt?oc=5",
         "ticker": "AG",
         "tickers": [
           "AG"
@@ -52126,12 +52161,12 @@
         ]
       },
       {
-        "title": "Commerzbank AG (CBK.DE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "headline": "Commerzbank AG (CBK.DE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "time": "Mon, 07 Dec 2026 00:00:15 GMT",
-        "source": "Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mZWRGUXhfYnBrVlVJbWdIZUR2LW42VHAxU1ByaUpzVVZXMjdvT3A1VFo2cWVqQXhPalJubUtjTTViWjkwcl9OcEY1WkIyY1VzcEJJdw?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mZWRGUXhfYnBrVlVJbWdIZUR2LW42VHAxU1ByaUpzVVZXMjdvT3A1VFo2cWVqQXhPalJubUtjTTViWjkwcl9OcEY1WkIyY1VzcEJJdw?oc=5",
+        "title": "First Majestic Silver Corp. (AG) stock price, news, quote and history - Yahoo Finance Singapore",
+        "headline": "First Majestic Silver Corp. (AG) stock price, news, quote and history - Yahoo Finance Singapore",
+        "time": "Mon, 07 Dec 2026 01:17:15 GMT",
+        "source": "Yahoo Finance Singapore",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjamlFNklZU1VfS1I1Mk81b1R3R2lpeXpNaWhYd013VnIxN1JhUlNUakFnVFRhZGpnWU5qVmt0M0NRODBrV3A1ajJDMmhmVnc?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjamlFNklZU1VfS1I1Mk81b1R3R2lpeXpNaWhYd013VnIxN1JhUlNUakFnVFRhZGpnWU5qVmt0M0NRODBrV3A1ajJDMmhmVnc?oc=5",
         "ticker": "AG",
         "tickers": [
           "AG"
