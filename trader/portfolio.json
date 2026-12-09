@@ -1,4 +1,53 @@
 {
-  "cash": 197.78,
-  "positions": []
+  "cash": 135.3,
+  "positions": [
+    {
+      "ticker": "AAL",
+      "shares": 0.999,
+      "lots": [
+        {
+          "id": "AAL-1796831574",
+          "date": "2026-12-09",
+          "shares": 0.999,
+          "cost": 11.97,
+          "entry_price": 11.86,
+          "stop_price": 11.57,
+          "target_price": 12.17,
+          "tiger_fee": 0.12
+        }
+      ]
+    },
+    {
+      "ticker": "ACM",
+      "shares": 0.2908,
+      "lots": [
+        {
+          "id": "ACM-1796831576",
+          "date": "2026-12-09",
+          "shares": 0.2908,
+          "cost": 25.25,
+          "entry_price": 85.98,
+          "stop_price": 84.63,
+          "target_price": 88.11,
+          "tiger_fee": 0.25
+        }
+      ]
+    },
+    {
+      "ticker": "ADSK",
+      "shares": 0.1035,
+      "lots": [
+        {
+          "id": "ADSK-1796831578",
+          "date": "2026-12-09",
+          "shares": 0.1035,
+          "cost": 25.26,
+          "entry_price": 241.62,
+          "stop_price": 239.05,
+          "target_price": 247.57,
+          "tiger_fee": 0.25
+        }
+      ]
+    }
+  ]
 }
