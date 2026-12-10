@@ -1,6 +1,40 @@
 {
   "trades": [
     {
+      "id": "TRD-1796924245",
+      "timestamp_nzdt": "2026-12-11 06:37:25 AM NZDT",
+      "timestamp_et": "2026-12-10 12:37:25 PM ET",
+      "symbol": "AGIO",
+      "side": "BUY",
+      "shares": 0.7526,
+      "price": 33.22,
+      "cost": 25.25,
+      "tiger_fee": 0.25,
+      "proceeds": 0.0,
+      "realized_pnl": 0.0,
+      "realized_pnl_pct": 0.0,
+      "status": "OPEN",
+      "exit_reason": null,
+      "notes": "Auto 15m ORB Entry at $33.22 (Midpoint Stop: $32.71, Target: $34.31)"
+    },
+    {
+      "id": "TRD-1796924233",
+      "timestamp_nzdt": "2026-12-11 06:37:13 AM NZDT",
+      "timestamp_et": "2026-12-10 12:37:13 PM ET",
+      "symbol": "ADRX",
+      "side": "BUY",
+      "shares": 0.999,
+      "price": 14.86,
+      "cost": 15.0,
+      "tiger_fee": 0.15,
+      "proceeds": 0.0,
+      "realized_pnl": 0.0,
+      "realized_pnl_pct": 0.0,
+      "status": "OPEN",
+      "exit_reason": null,
+      "notes": "Auto 15m ORB Entry at $14.86 (Midpoint Stop: $14.43, Target: $15.72)"
+    },
+    {
       "id": "TRD-1796874772",
       "timestamp_nzdt": "2026-12-10 04:52:52 PM NZDT",
       "timestamp_et": "2026-12-09 10:52:52 PM ET",
