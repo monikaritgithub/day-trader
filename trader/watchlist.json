@@ -1,77 +1,758 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-11T08:15:45Z",
-  "mode": "daily",
-  "as_of": "2026-12-10 close",
+  "created_at": "2026-12-11T18:56:58Z",
+  "mode": "orb",
+  "as_of": "2026-12-11 13:56 ET",
   "universe": 5902,
-  "scanned": 80,
+  "scanned": 56,
   "failed": 0,
+  "unconfirmed": 0,
   "source": "yahoo",
+  "or_minutes": 15,
+  "interval": "5m",
   "filters": {
     "min_price": 5.0,
-    "min_volume": 1000000
+    "min_volume": 0
   },
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
   "hits": [
     {
+      "symbol": "AAP",
+      "setups": [
+        "orb"
+      ],
+      "price": 42.69,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 42.6,
+      "or_low": 41.41,
+      "pct_over": 0.21,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "ACMR",
+      "setups": [
+        "orb"
+      ],
+      "price": 38.51,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 38.24,
+      "or_low": 37.78,
+      "pct_over": 0.72,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "ADBE",
+      "setups": [
+        "orb"
+      ],
+      "price": 204.33,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 203.21,
+      "or_low": 198.9,
+      "pct_over": 0.55,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "AER",
+      "setups": [
+        "orb"
+      ],
+      "price": 171.78,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 171.66,
+      "or_low": 169.0,
+      "pct_over": 0.07,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "AGLT",
+      "setups": [
+        "orb"
+      ],
+      "price": 9.37,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 9.29,
+      "or_low": 8.85,
+      "pct_over": 0.86,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "AMD",
+      "setups": [
+        "orb"
+      ],
+      "price": 409.98,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 409.51,
+      "or_low": 402.71,
+      "pct_over": 0.11,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "INTC",
+      "setups": [
+        "orb"
+      ],
+      "price": 53.94,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 53.84,
+      "or_low": 52.9,
+      "pct_over": 0.19,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "TSM",
+      "setups": [
+        "orb"
+      ],
+      "price": 325.04,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 324.87,
+      "or_low": 321.81,
+      "pct_over": 0.05,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "AB",
+      "setups": [
+        "orb"
+      ],
+      "price": 29.77,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 29.71,
+      "or_low": 29.3,
+      "pct_over": 0.19,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "ADP",
+      "setups": [
+        "orb"
+      ],
+      "price": 314.63,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 314.57,
+      "or_low": 310.58,
+      "pct_over": 0.02,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "ARM",
+      "setups": [
+        "orb"
+      ],
+      "price": 154.36,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 153.84,
+      "or_low": 150.48,
+      "pct_over": 0.34,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "AAL",
+      "setups": [
+        "orb"
+      ],
+      "price": 12.66,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 12.65,
+      "or_low": 12.26,
+      "pct_over": 0.12,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "ABT",
+      "setups": [
+        "orb"
+      ],
+      "price": 104.9,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 104.39,
+      "or_low": 103.46,
+      "pct_over": 0.5,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "AGCO",
+      "setups": [
+        "orb"
+      ],
+      "price": 97.83,
+      "at": "10:05 AM",
+      "bar_start": "10:00",
+      "bar_index": 6,
+      "or_high": 97.7,
+      "or_low": 96.27,
+      "pct_over": 0.13,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "RIVN",
+      "setups": [
+        "orb"
+      ],
+      "price": 11.55,
+      "at": "10:05 AM",
+      "bar_start": "10:00",
+      "bar_index": 6,
+      "or_high": 11.43,
+      "or_low": 11.03,
+      "pct_over": 1.01,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "AEO",
+      "setups": [
+        "orb"
+      ],
+      "price": 20.11,
+      "at": "10:20 AM",
+      "bar_start": "10:15",
+      "bar_index": 9,
+      "or_high": 20.0,
+      "or_low": 19.7,
+      "pct_over": 0.55,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "AAOI",
+      "setups": [
+        "orb"
+      ],
+      "price": 34.91,
+      "at": "10:25 AM",
+      "bar_start": "10:20",
+      "bar_index": 10,
+      "or_high": 34.89,
+      "or_low": 33.58,
+      "pct_over": 0.05,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "AFRM",
+      "setups": [
+        "orb"
+      ],
+      "price": 64.33,
+      "at": "10:25 AM",
+      "bar_start": "10:20",
+      "bar_index": 10,
+      "or_high": 64.01,
+      "or_low": 62.52,
+      "pct_over": 0.5,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "NFLX",
+      "setups": [
+        "orb"
+      ],
+      "price": 60.26,
+      "at": "10:25 AM",
+      "bar_start": "10:20",
+      "bar_index": 10,
+      "or_high": 60.23,
+      "or_low": 58.88,
+      "pct_over": 0.06,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "ADI",
+      "setups": [
+        "orb"
+      ],
+      "price": 334.16,
+      "at": "10:30 AM",
+      "bar_start": "10:25",
+      "bar_index": 11,
+      "or_high": 333.4,
+      "or_low": 328.7,
+      "pct_over": 0.23,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "ABNB",
+      "setups": [
+        "orb"
+      ],
+      "price": 189.95,
+      "at": "10:35 AM",
+      "bar_start": "10:30",
+      "bar_index": 12,
+      "or_high": 189.89,
+      "or_low": 187.37,
+      "pct_over": 0.03,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "AMZN",
+      "setups": [
+        "orb"
+      ],
+      "price": 254.56,
+      "at": "10:35 AM",
+      "bar_start": "10:30",
+      "bar_index": 12,
+      "or_high": 253.94,
+      "or_low": 250.77,
+      "pct_over": 0.24,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "AVGO",
+      "setups": [
+        "orb"
+      ],
+      "price": 338.13,
+      "at": "10:35 AM",
+      "bar_start": "10:30",
+      "bar_index": 12,
+      "or_high": 337.86,
+      "or_low": 329.56,
+      "pct_over": 0.08,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "HOOD",
+      "setups": [
+        "orb"
+      ],
+      "price": 68.43,
+      "at": "10:35 AM",
+      "bar_start": "10:30",
+      "bar_index": 12,
+      "or_high": 68.37,
+      "or_low": 67.22,
+      "pct_over": 0.09,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "META",
+      "setups": [
+        "orb"
+      ],
+      "price": 678.11,
+      "at": "10:35 AM",
+      "bar_start": "10:30",
+      "bar_index": 12,
+      "or_high": 677.44,
+      "or_low": 660.53,
+      "pct_over": 0.1,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "ORCL",
+      "setups": [
+        "orb"
+      ],
+      "price": 98.17,
+      "at": "10:35 AM",
+      "bar_start": "10:30",
+      "bar_index": 12,
+      "or_high": 98.16,
+      "or_low": 95.35,
+      "pct_over": 0.01,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "SOFI",
+      "setups": [
+        "orb"
+      ],
+      "price": 12.84,
+      "at": "10:35 AM",
+      "bar_start": "10:30",
+      "bar_index": 12,
+      "or_high": 12.76,
+      "or_low": 12.57,
+      "pct_over": 0.63,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
       "symbol": "CRM",
       "setups": [
-        "oversold"
+        "orb"
       ],
-      "price": 169.42,
-      "close_date": "2026-12-10",
-      "rsi": 26.0,
-      "volume": 11316538,
-      "signal": "HOLD",
-      "signal_label": "MONITOR",
-      "signal_color": "amber",
-      "approved": false,
-      "approval_note": "Awaiting confirmed 15m breakout trigger"
+      "price": 167.95,
+      "at": "10:45 AM",
+      "bar_start": "10:40",
+      "bar_index": 14,
+      "or_high": 167.65,
+      "or_low": 165.97,
+      "pct_over": 0.18,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
     },
     {
-      "symbol": "UBER",
+      "symbol": "AAON",
       "setups": [
-        "oversold"
+        "orb"
       ],
-      "price": 60.55,
-      "close_date": "2026-12-10",
-      "rsi": 28.7,
-      "volume": 21981926,
-      "signal": "HOLD",
-      "signal_label": "MONITOR",
-      "signal_color": "amber",
-      "approved": false,
-      "approval_note": "Awaiting confirmed 15m breakout trigger"
+      "price": 85.23,
+      "at": "10:50 AM",
+      "bar_start": "10:45",
+      "bar_index": 15,
+      "or_high": 85.13,
+      "or_low": 83.08,
+      "pct_over": 0.12,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
     },
     {
-      "symbol": "ADM",
+      "symbol": "ABVX",
       "setups": [
-        "oversold"
+        "orb"
       ],
-      "price": 63.06,
-      "close_date": "2026-12-10",
-      "rsi": 27.3,
-      "volume": 3517736,
-      "signal": "HOLD",
-      "signal_label": "MONITOR",
-      "signal_color": "amber",
-      "approved": false,
-      "approval_note": "Awaiting confirmed 15m breakout trigger"
+      "price": 72.34,
+      "at": "10:50 AM",
+      "bar_start": "10:45",
+      "bar_index": 15,
+      "or_high": 72.01,
+      "or_low": 71.0,
+      "pct_over": 0.46,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
     },
     {
       "symbol": "AI",
       "setups": [
-        "oversold"
+        "orb"
       ],
-      "price": 5.28,
-      "close_date": "2026-12-10",
-      "rsi": 21.1,
-      "volume": 6742579,
-      "signal": "HOLD",
-      "signal_label": "MONITOR",
-      "signal_color": "amber",
-      "approved": false,
-      "approval_note": "Awaiting confirmed 15m breakout trigger"
+      "price": 5.31,
+      "at": "10:50 AM",
+      "bar_start": "10:45",
+      "bar_index": 15,
+      "or_high": 5.3,
+      "or_low": 5.22,
+      "pct_over": 0.09,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "MSFT",
+      "setups": [
+        "orb"
+      ],
+      "price": 441.11,
+      "at": "10:50 AM",
+      "bar_start": "10:45",
+      "bar_index": 15,
+      "or_high": 440.69,
+      "or_low": 435.7,
+      "pct_over": 0.1,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "PLTR",
+      "setups": [
+        "orb"
+      ],
+      "price": 178.48,
+      "at": "10:50 AM",
+      "bar_start": "10:45",
+      "bar_index": 15,
+      "or_high": 178.29,
+      "or_low": 173.11,
+      "pct_over": 0.11,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "COIN",
+      "setups": [
+        "orb"
+      ],
+      "price": 100.22,
+      "at": "10:55 AM",
+      "bar_start": "10:50",
+      "bar_index": 16,
+      "or_high": 100.0,
+      "or_low": 97.97,
+      "pct_over": 0.22,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "BABA",
+      "setups": [
+        "orb"
+      ],
+      "price": 88.04,
+      "at": "11:00 AM",
+      "bar_start": "10:55",
+      "bar_index": 17,
+      "or_high": 87.97,
+      "or_low": 86.77,
+      "pct_over": 0.07,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "ABBV",
+      "setups": [
+        "orb"
+      ],
+      "price": 294.64,
+      "at": "11:10 AM",
+      "bar_start": "11:05",
+      "bar_index": 19,
+      "or_high": 294.49,
+      "or_low": 292.0,
+      "pct_over": 0.05,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "ADEA",
+      "setups": [
+        "orb"
+      ],
+      "price": 15.72,
+      "at": "11:20 AM",
+      "bar_start": "11:15",
+      "bar_index": 21,
+      "or_high": 15.7,
+      "or_low": 15.35,
+      "pct_over": 0.08,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "NVDA",
+      "setups": [
+        "orb"
+      ],
+      "price": 126.6,
+      "at": "11:20 AM",
+      "bar_start": "11:15",
+      "bar_index": 21,
+      "or_high": 126.48,
+      "or_low": 124.41,
+      "pct_over": 0.09,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "ADSK",
+      "setups": [
+        "orb"
+      ],
+      "price": 231.94,
+      "at": "11:25 AM",
+      "bar_start": "11:20",
+      "bar_index": 22,
+      "or_high": 231.7,
+      "or_low": 228.72,
+      "pct_over": 0.1,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "AEIS",
+      "setups": [
+        "orb"
+      ],
+      "price": 208.99,
+      "at": "11:25 AM",
+      "bar_start": "11:20",
+      "bar_index": 22,
+      "or_high": 208.21,
+      "or_low": 203.62,
+      "pct_over": 0.37,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "AGX",
+      "setups": [
+        "orb"
+      ],
+      "price": 301.12,
+      "at": "11:35 AM",
+      "bar_start": "11:30",
+      "bar_index": 24,
+      "or_high": 301.08,
+      "or_low": 292.01,
+      "pct_over": 0.01,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
     }
   ],
   "universe_cursor": 200
