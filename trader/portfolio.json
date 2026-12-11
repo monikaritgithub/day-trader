@@ -1,37 +1,4 @@
 {
-  "cash": 156.0,
-  "positions": [
-    {
-      "ticker": "ADRX",
-      "shares": 0.999,
-      "lots": [
-        {
-          "id": "ADRX-1796924233",
-          "date": "2026-12-10",
-          "shares": 0.999,
-          "cost": 15.0,
-          "entry_price": 14.86,
-          "stop_price": 14.43,
-          "target_price": 15.72,
-          "tiger_fee": 0.15
-        }
-      ]
-    },
-    {
-      "ticker": "AGIO",
-      "shares": 0.7526,
-      "lots": [
-        {
-          "id": "AGIO-1796924245",
-          "date": "2026-12-10",
-          "shares": 0.7526,
-          "cost": 25.25,
-          "entry_price": 33.22,
-          "stop_price": 32.71,
-          "target_price": 34.31,
-          "tiger_fee": 0.25
-        }
-      ]
-    }
-  ]
+  "cash": 196.15,
+  "positions": []
 }

@@ -1,6 +1,40 @@
 {
   "trades": [
     {
+      "id": "TRD-1796970017",
+      "timestamp_nzdt": "2026-12-11 07:20:17 PM NZDT",
+      "timestamp_et": "2026-12-11 01:20:17 AM ET",
+      "symbol": "AGIO",
+      "side": "SELL",
+      "shares": 0.7526,
+      "price": 33.97,
+      "cost": 25.25,
+      "tiger_fee": 0.26,
+      "proceeds": 25.31,
+      "realized_pnl": 0.06,
+      "realized_pnl_pct": 0.24,
+      "status": "CLOSED",
+      "exit_reason": "09:55 Flat-by-Close Rule",
+      "notes": "Liquidated 0.7526 shares @ $33.97 (Net: $25.31, Tiger Fee: $0.26)"
+    },
+    {
+      "id": "TRD-1796970017",
+      "timestamp_nzdt": "2026-12-11 07:20:17 PM NZDT",
+      "timestamp_et": "2026-12-11 01:20:17 AM ET",
+      "symbol": "ADRX",
+      "side": "SELL",
+      "shares": 0.999,
+      "price": 15.01,
+      "cost": 15.0,
+      "tiger_fee": 0.15,
+      "proceeds": 14.84,
+      "realized_pnl": -0.16,
+      "realized_pnl_pct": -1.07,
+      "status": "CLOSED",
+      "exit_reason": "09:55 Flat-by-Close Rule",
+      "notes": "Liquidated 0.9990 shares @ $15.01 (Net: $14.84, Tiger Fee: $0.15)"
+    },
+    {
       "id": "TRD-1796924245",
       "timestamp_nzdt": "2026-12-11 06:37:25 AM NZDT",
       "timestamp_et": "2026-12-10 12:37:25 PM ET",
