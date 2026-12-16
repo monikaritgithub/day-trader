@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T06:17:07Z",
-  "generated_nzdt": "2026-12-16 07:17:07 PM NZDT",
-  "generated_et": "2026-12-16 01:17:07 AM ET",
+  "generated_at": "2026-12-16T07:49:16Z",
+  "generated_nzdt": "2026-12-16 08:49:16 PM NZDT",
+  "generated_et": "2026-12-16 02:49:16 AM ET",
   "universe_count": 5902,
   "cycle": {
     "status": "cycle_completed",
-    "last_cycle_at": "2026-12-16T06:16:36Z",
-    "nz_time": "2026-12-16 07:16:36 PM NZDT",
-    "ny_time": "2026-12-16 01:16:36 AM ET",
+    "last_cycle_at": "2026-12-16T07:48:40Z",
+    "nz_time": "2026-12-16 08:48:40 PM NZDT",
+    "ny_time": "2026-12-16 02:48:40 AM ET",
     "is_open": false,
     "is_orb_active": false,
     "auto_trading_enabled": true,
@@ -19,7 +19,7 @@
     "cash": 195.21
   },
   "prices": {
-    "as_of": "2026-12-16T06:16:34Z",
+    "as_of": "2026-12-16T07:48:38Z",
     "source": "yahoo",
     "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
     "prices": {
@@ -55,7 +55,7 @@
       "AHR": 61.86,
       "AEG": 8.58,
       "BZ": 15.24,
-      "SNAP": 5.37,
+      "SNAP": 5.27,
       "ACM": 82.97,
       "ADPT": 31.41,
       "ACMR": 38.3,
@@ -104,7 +104,7 @@
       "AGLT": 10.54,
       "ABBV": 289.08,
       "AAON": 89.95,
-      "ACAD": 19.0,
+      "ACAD": 18.98,
       "AB": 29.62,
       "ABG": 201.21,
       "AEE": 104.43,
@@ -127,55 +127,55 @@
       "SOFI": {
         "prev_close": 12.45,
         "pct": -3.29,
-        "fetched": "2026-12-16T06:16:34Z",
+        "fetched": "2026-12-16T07:48:38Z",
         "source": "yahoo"
       },
       "NVDA": {
         "prev_close": 123.62,
         "pct": -3.56,
-        "fetched": "2026-12-16T06:16:34Z",
+        "fetched": "2026-12-16T07:48:38Z",
         "source": "yahoo"
       },
       "AAPL": {
         "prev_close": 332.67,
         "pct": -1.5,
-        "fetched": "2026-12-16T06:16:34Z",
+        "fetched": "2026-12-16T07:48:38Z",
         "source": "yahoo"
       },
       "TSLA": {
         "prev_close": 362.57,
         "pct": 1.0,
-        "fetched": "2026-12-16T06:16:34Z",
+        "fetched": "2026-12-16T07:48:38Z",
         "source": "yahoo"
       },
       "PLTR": {
         "prev_close": 175.89,
         "pct": 1.18,
-        "fetched": "2026-12-16T06:16:34Z",
+        "fetched": "2026-12-16T07:48:38Z",
         "source": "yahoo"
       },
       "INTC": {
         "prev_close": 51.86,
         "pct": -1.04,
-        "fetched": "2026-12-16T06:16:34Z",
+        "fetched": "2026-12-16T07:48:38Z",
         "source": "yahoo"
       },
       "GME": {
         "prev_close": 20.17,
         "pct": 2.33,
-        "fetched": "2026-12-16T06:16:34Z",
+        "fetched": "2026-12-16T07:48:38Z",
         "source": "yahoo"
       },
       "SMCI": {
         "prev_close": 21.2,
         "pct": -0.52,
-        "fetched": "2026-12-16T06:16:34Z",
+        "fetched": "2026-12-16T07:48:38Z",
         "source": "yahoo"
       },
       "COIN": {
         "prev_close": 94.69,
         "pct": -4.64,
-        "fetched": "2026-12-16T06:16:34Z",
+        "fetched": "2026-12-16T07:48:38Z",
         "source": "yahoo"
       },
       "RIVN": {
@@ -198,37 +198,37 @@
       "AMD": {
         "prev_close": 408.5,
         "pct": 1.78,
-        "fetched": "2026-12-16T06:16:34Z",
+        "fetched": "2026-12-16T07:48:38Z",
         "source": "yahoo"
       },
       "MSFT": {
         "prev_close": 428.19,
         "pct": -1.38,
-        "fetched": "2026-12-16T06:16:34Z",
+        "fetched": "2026-12-16T07:48:38Z",
         "source": "yahoo"
       },
       "AMZN": {
         "prev_close": 253.28,
         "pct": -0.95,
-        "fetched": "2026-12-16T06:16:34Z",
+        "fetched": "2026-12-16T07:48:38Z",
         "source": "yahoo"
       },
       "META": {
         "prev_close": 659.14,
         "pct": -0.22,
-        "fetched": "2026-12-16T06:16:34Z",
+        "fetched": "2026-12-16T07:48:38Z",
         "source": "yahoo"
       },
       "GOOGL": {
         "prev_close": 266.59,
         "pct": -1.51,
-        "fetched": "2026-12-16T06:16:34Z",
+        "fetched": "2026-12-16T07:48:38Z",
         "source": "yahoo"
       },
       "MARA": {
         "prev_close": 4.38,
         "pct": -1.6,
-        "fetched": "2026-12-16T06:16:34Z",
+        "fetched": "2026-12-16T07:48:38Z",
         "source": "yahoo"
       },
       "ANT": {
@@ -285,13 +285,13 @@
       "AHR": {
         "prev_close": 62.38,
         "pct": -0.83,
-        "fetched": "2026-12-16T06:16:34Z",
+        "fetched": "2026-12-16T07:48:38Z",
         "source": "yahoo"
       },
       "ABSI": {
         "prev_close": 10.28,
         "pct": -33.32,
-        "fetched": "2026-12-16T06:16:34Z",
+        "fetched": "2026-12-16T07:48:38Z",
         "source": "yahoo"
       },
       "AEG": {
@@ -387,8 +387,8 @@
         "source": "yahoo"
       },
       "SNAP": {
-        "prev_close": 5.41,
-        "fetched": "2026-12-15T13:05:04Z",
+        "prev_close": 5.37,
+        "fetched": "2026-12-16T06:17:00Z",
         "source": "yahoo"
       },
       "ACM": {
@@ -512,7 +512,7 @@
       },
       "ADEA": {
         "prev_close": 15.99,
-        "fetched": "2026-12-15T22:32:32Z",
+        "fetched": "2026-12-16T06:17:03Z",
         "source": "yahoo"
       },
       "ADP": {
@@ -563,7 +563,7 @@
       "CRM": {
         "prev_close": 164.5,
         "pct": -2.07,
-        "fetched": "2026-12-16T06:16:34Z",
+        "fetched": "2026-12-16T07:48:38Z",
         "source": "yahoo"
       },
       "F": {
@@ -641,8 +641,8 @@
         "source": "yahoo"
       },
       "ACAD": {
-        "prev_close": 17.92,
-        "fetched": "2026-12-15T13:05:08Z",
+        "prev_close": 19.0,
+        "fetched": "2026-12-16T06:17:02Z",
         "source": "yahoo"
       },
       "AB": {
@@ -660,7 +660,7 @@
       "AEE": {
         "prev_close": 105.78,
         "pct": -1.28,
-        "fetched": "2026-12-16T06:16:34Z",
+        "fetched": "2026-12-16T07:48:38Z",
         "source": "yahoo"
       },
       "ADRX": {
@@ -672,7 +672,7 @@
       "ADM": {
         "prev_close": 61.47,
         "pct": -0.7,
-        "fetched": "2026-12-16T06:16:34Z",
+        "fetched": "2026-12-16T07:48:38Z",
         "source": "yahoo"
       },
       "ABCL": {
@@ -700,7 +700,7 @@
       "UBER": {
         "prev_close": 60.23,
         "pct": -4.35,
-        "fetched": "2026-12-16T06:16:34Z",
+        "fetched": "2026-12-16T07:48:38Z",
         "source": "yahoo"
       },
       "AEO": {
@@ -711,7 +711,7 @@
       "AFL": {
         "prev_close": 112.19,
         "pct": -0.6,
-        "fetched": "2026-12-16T06:16:34Z",
+        "fetched": "2026-12-16T07:48:38Z",
         "source": "yahoo"
       },
       "AA": {
@@ -745,7 +745,7 @@
   },
   "watchlist": {
     "created_by": "trader-scanner",
-    "created_at": "2026-12-16T06:16:30Z",
+    "created_at": "2026-12-16T07:48:33Z",
     "mode": "daily",
     "as_of": "2026-12-14 close",
     "universe": 5902,
@@ -1729,7 +1729,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($379.02 + $369.60) / 2 = $374.31",
-        "created_at": "2026-12-16T06:16:50Z",
+        "created_at": "2026-12-16T07:48:55Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -1844,7 +1844,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-16T06:16:50.539407+00:00",
+        "timestamp": "2026-12-16T07:48:56.423186+00:00",
         "news_items": [
           {
             "title": "Tesla Stock Lost $273 Billion After SpaceX Merger Talks Collapsed. Is It a Buy Now? - Nasdaq",
@@ -2511,7 +2511,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1797401811.3112588,
+      "cached_at": 1797407336.9893906,
       "cache_age_seconds": 0.0
     },
     "NVDA": {
@@ -2561,7 +2561,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($123.57 + $122.02) / 2 = $122.795, rounded down",
-        "created_at": "2026-12-16T06:16:51Z",
+        "created_at": "2026-12-16T07:48:57Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -2661,61 +2661,22 @@
         "news_verdict": "SELL",
         "catalyst_status": "WARN",
         "danger_flag": false,
-        "confidence": 88,
+        "confidence": 78,
         "themes": [
-          "Analyst Ratings",
           "Product & Contracts"
         ],
-        "summary": "NVDA: HOLD \u2014 Report: Nvidia CEO Jensen Huang admits to sex with more foreign nationals. No trading halts, SEC warnings, or risky share dilution found.",
+        "summary": "NVDA: HOLD \u2014 Nvidia stock declines 3%, erasing 50% of its market cap value since October peak. No trading halts, SEC warnings, or risky share dilution found.",
         "plain_english": {
           "headline": "NVDA: HOLD \u2014 Cautious headlines on NVDA; stay on the sidelines.",
-          "what_happened": "NVDA is at $119.22 (down 3.56% today). Today's main news: Report: Nvidia CEO Jensen Huang admits to sex with more foreign nationals. Also: Nvidia stock declines 3%, erasing 50% of its market cap value since October peak. No trading halts, SEC warnings, or risky share dilution found.",
+          "what_happened": "NVDA is at $119.22 (down 3.56% today). Today's main news: Nvidia stock declines 3%, erasing 50% of its market cap value since October peak. Also: NVDA: Nvidia Stock Hits Fresh 52-Week Low as AI Fears Deepen. No trading halts, SEC warnings, or risky share dilution found.",
           "risk_explained": "Midpoint stop at $122.79 caps your loss inside the $1.50 limit, and positions auto-close before 09:55 AM NZDT with zero overnight risk.",
           "target_explained": "Profit target at $125.16 leaves net profit after paying Tiger NZ fees.",
           "action_plan": "Action: HOLD / Stand aside on NVDA (STAND ASIDE (Fee / Risk / News Gate))."
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-16T06:16:51.933493+00:00",
+        "timestamp": "2026-12-16T07:48:58.104224+00:00",
         "news_items": [
-          {
-            "title": "Report: Nvidia CEO Jensen Huang admits to sex with more foreign nationals",
-            "headline": "Report: Nvidia CEO Jensen Huang admits to sex with more foreign nationals",
-            "summary": "The New York Times reported that Nvidia CEO Jensen Huang admitted during a closed-door congressional hearing last week to having sexual relationships with more foreign nationals than previously acknowledged, including at least one woman in Taiwan. CNN\u2019s Will Ripley reports from Taipei on AC360.",
-            "time": "2026-12-16T04:45:32+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://www.cnn.com/2026/12/15/business/video/nvidia-huang-congress-testimony?cid=external-feeds_iluminar_yahoo&.tsrc=rss",
-            "link": "https://www.cnn.com/2026/12/15/business/video/nvidia-huang-congress-testimony?cid=external-feeds_iluminar_yahoo&.tsrc=rss",
-            "ticker": "NVDA",
-            "tickers": [
-              "NVDA"
-            ],
-            "tags": [
-              "people"
-            ]
-          },
-          {
-            "title": "NVDA Stock Drops To 20-Month Low: CEO Jensen Huang Reportedly Revealed More Affairs Than Previously Disclosed",
-            "headline": "NVDA Stock Drops To 20-Month Low: CEO Jensen Huang Reportedly Revealed More Affairs Than Previously Disclosed",
-            "summary": "The reported disclosure raises fresh national security concerns over potential exposure to foreign intelligence agencies.",
-            "time": "2026-12-16T02:15:52+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-drops-to-20-month-low-ceo-jensen-huang-reportedly-revealed-more-affairs-than-previously-disclosed/cN56tzyRaRP?.tsrc=rss",
-            "link": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-drops-to-20-month-low-ceo-jensen-huang-reportedly-revealed-more-affairs-than-previously-disclosed/cN56tzyRaRP?.tsrc=rss",
-            "ticker": "NVDA",
-            "tickers": [
-              "NVDA"
-            ],
-            "tags": [
-              "people"
-            ]
-          },
           {
             "title": "Nvidia stock declines 3%, erasing 50% of its market cap value since October peak - Yahoo Finance",
             "headline": "Nvidia stock declines 3%, erasing 50% of its market cap value since October peak - Yahoo Finance",
@@ -2733,91 +2694,108 @@
             ]
           },
           {
-            "title": "Bank of America aggressively revamps Nvidia stock target for 2027",
-            "headline": "Bank of America aggressively revamps Nvidia stock target for 2027",
-            "summary": "Dip buyers face a major test before 2027.",
-            "time": "2026-12-16T05:03:00+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://www.thestreet.com/investing/stocks/bank-of-america-aggressively-cuts-nvidia-stock-target-for-2027?.tsrc=rss",
-            "link": "https://www.thestreet.com/investing/stocks/bank-of-america-aggressively-cuts-nvidia-stock-target-for-2027?.tsrc=rss",
-            "ticker": "NVDA",
-            "tickers": [
-              "NVDA"
-            ],
-            "tags": [
-              "live-news",
-              "NVDA"
-            ]
-          },
-          {
-            "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge \u2014 SPY, NVDA, QQQ, ANT In Focus",
-            "headline": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge \u2014 SPY, NVDA, QQQ, ANT In Focus",
-            "summary": "Broader concerns around technology names persisted early this week, even as Nvidia shares plunged to a 20-month low.",
-            "time": "2026-12-16T04:50:25+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-climb-overnight-after-steep-market-loss-on-oil-plunge-spy-nvda-qqq-ant-in-focus/cN56xckRaR9?.tsrc=rss",
-            "link": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-climb-overnight-after-steep-market-loss-on-oil-plunge-spy-nvda-qqq-ant-in-focus/cN56xckRaR9?.tsrc=rss",
-            "ticker": "NVDA",
-            "tickers": [
-              "NVDA"
-            ],
-            "tags": [
-              "macro"
-            ]
-          },
-          {
-            "title": "Nvidia freeze hands China's AI chip market to Huawei, local rivals",
-            "headline": "Nvidia freeze hands China's AI chip market to Huawei, local rivals",
-            "summary": "IntelliNews summary: ByteDance, Alibaba and Tencent had ordered more than 3mn RTX Pro 5500 cards worth over $35bn at list prices. Nvidia had already stopped shipping H200s to China in November and is not seeking licences for a successor.",
-            "time": "2026-12-16T04:21:26+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "http://www.intellinews.com/nvidia-freeze-hands-chinas-ai-chip-market-to-huawei-local-rivals/?.tsrc=rss",
-            "link": "http://www.intellinews.com/nvidia-freeze-hands-chinas-ai-chip-market-to-huawei-local-rivals/?.tsrc=rss",
-            "ticker": "NVDA",
-            "tickers": [
-              "NVDA"
-            ],
-            "tags": [
-              "live-news",
-              "NVDA"
-            ]
-          },
-          {
-            "title": "\u2018Good Buy Signal\u2019: Ross Gerber Sees Potential Opportunity as Nvidia Stock Crashes to 19-Month Low",
-            "headline": "\u2018Good Buy Signal\u2019: Ross Gerber Sees Potential Opportunity as Nvidia Stock Crashes to 19-Month Low",
-            "summary": "Investor Ross Gerber said Tuesday that it is typically a good sign to buy when sentiment sours, as investors dump Nvidia Corp. (NASDAQ:NVDA) shares to their lowest level in more than a year and a half. Barron\u2019s Closes Its Nvidia Call Barron\u2019s told readers it is closing out its recommendation to buy shares in the \u201cGPU giant\u201d and will re-evaluate when the stock hits $100, according to a post on X by CNBC\u2019s Carl Quintanilla. \u201cIt\u2019s time to admit defeat\u2014and our mistakes,\u201d Barron\u2019s said, just days ear",
-            "time": "2026-12-16T02:42:11+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://finance.yahoo.com/markets/stocks/articles/good-buy-signal-ross-gerber-024211940.html?.tsrc=rss",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/good-buy-signal-ross-gerber-024211940.html?.tsrc=rss",
-            "ticker": "NVDA",
-            "tickers": [
-              "NVDA"
-            ],
-            "tags": [
-              "live-news",
-              "NVDA"
-            ]
-          },
-          {
             "title": "NVDA: Nvidia Stock Hits Fresh 52-Week Low as AI Fears Deepen - Yahoo Finance",
             "headline": "NVDA: Nvidia Stock Hits Fresh 52-Week Low as AI Fears Deepen - Yahoo Finance",
             "time": "Tue, 15 Dec 2026 17:04:40 GMT",
             "source": "Yahoo Finance",
             "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa0E2MFFjYTZjc0lwdkN6Ymg5SndZY1l2Ni1RNEU0RWFrZS16V0doMVdLa1ZFOEV2bXN4T1BJWS1NS1h3UmFrWDlSR1RWcjdNSjhjRjlxYmVIOW5YeGQyblA4ZGZ0Q1V1YlhxMzdVRFdLeXA5MTR3VHNSSWx4ZVpCbzJqOGYtclhCSUdJNUdmUkdVdHVhNmpqNQ?oc=5",
             "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa0E2MFFjYTZjc0lwdkN6Ymg5SndZY1l2Ni1RNEU0RWFrZS16V0doMVdLa1ZFOEV2bXN4T1BJWS1NS1h3UmFrWDlSR1RWcjdNSjhjRjlxYmVIOW5YeGQyblA4ZGZ0Q1V1YlhxMzdVRFdLeXA5MTR3VHNSSWx4ZVpCbzJqOGYtclhCSUdJNUdmUkdVdHVhNmpqNQ?oc=5",
+            "ticker": "NVDA",
+            "tickers": [
+              "NVDA"
+            ],
+            "tags": [
+              "live-news",
+              "NVDA"
+            ]
+          },
+          {
+            "title": "NVDA Stock Price Targets Cut By Evercore, BofA Amid Neocloud Funding Concerns, Rising Scrutiny - Yahoo Finance",
+            "headline": "NVDA Stock Price Targets Cut By Evercore, BofA Amid Neocloud Funding Concerns, Rising Scrutiny - Yahoo Finance",
+            "time": "Mon, 14 Dec 2026 13:04:09 GMT",
+            "source": "Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlIyblRfaUFwU0xxYmYzVkhIRXM1ZHFPTlpQREUwZnlpU043MHpIS1pyME5IcUt2aDV4WklISHBBOWQxUnZ6NXZ0TTJCMnp1NlJyNEVqUGlOUEtjMno3bkdVMjlhalQzWldfelBuS2g4b1k4QlhSaXkwbm9iQnlPazdOTUFkcHZ2d0NOVTFJWk9lWnI3MlR3Nw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlIyblRfaUFwU0xxYmYzVkhIRXM1ZHFPTlpQREUwZnlpU043MHpIS1pyME5IcUt2aDV4WklISHBBOWQxUnZ6NXZ0TTJCMnp1NlJyNEVqUGlOUEtjMno3bkdVMjlhalQzWldfelBuS2g4b1k4QlhSaXkwbm9iQnlPazdOTUFkcHZ2d0NOVTFJWk9lWnI3MlR3Nw?oc=5",
+            "ticker": "NVDA",
+            "tickers": [
+              "NVDA"
+            ],
+            "tags": [
+              "live-news",
+              "NVDA"
+            ]
+          },
+          {
+            "title": "Here Are My 2 Scenarios for Nvidia\u2019s Stock Price by the End of 2027. - Nasdaq",
+            "headline": "Here Are My 2 Scenarios for Nvidia\u2019s Stock Price by the End of 2027. - Nasdaq",
+            "time": "Sun, 13 Dec 2026 11:30:00 GMT",
+            "source": "Nasdaq",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWhMQWo4Tk5TZTJGSWJsZWI2dzlQVjB5ZFZUeFNTSWFEV1VBXzUzcEc3MWpuOFpvb3pPcnV1bzAtb3JzOXJnQl80eFhSa0tzOHQ4dzZQU25lVkRQY0ZzV2laVG03U0U0VXM4bm9aX0duRUpTVktLa1R2VUo2SnpqZXZxczUyalViX2xBZw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWhMQWo4Tk5TZTJGSWJsZWI2dzlQVjB5ZFZUeFNTSWFEV1VBXzUzcEc3MWpuOFpvb3pPcnV1bzAtb3JzOXJnQl80eFhSa0tzOHQ4dzZQU25lVkRQY0ZzV2laVG03U0U0VXM4bm9aX0duRUpTVktLa1R2VUo2SnpqZXZxczUyalViX2xBZw?oc=5",
+            "ticker": "NVDA",
+            "tickers": [
+              "NVDA"
+            ],
+            "tags": [
+              "live-news",
+              "NVDA"
+            ]
+          },
+          {
+            "title": "Nvidia Stock Is Down Near $130. Here's Why I'm Not Buying More Yet. - Nasdaq",
+            "headline": "Nvidia Stock Is Down Near $130. Here's Why I'm Not Buying More Yet. - Nasdaq",
+            "time": "Fri, 11 Dec 2026 15:05:00 GMT",
+            "source": "Nasdaq",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRXcyaVRFNlN2ZkNzaUJtUnE3cGd4dmxtT1d1V19ZXzVROGY4NUZPZ0dFS0M4UW5qTW81Vl9YelFwUUx1N2Qyc0dCSGJnb3JENEVpeVE2RHZVa25hU3ZnaEQwRWpjTk45aUZGNFFsWngwS0RHbU5aSmF3djBOVkxRV0o4NDRUTVA4TmowMWhmaGlSQjdvbUE?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRXcyaVRFNlN2ZkNzaUJtUnE3cGd4dmxtT1d1V19ZXzVROGY4NUZPZ0dFS0M4UW5qTW81Vl9YelFwUUx1N2Qyc0dCSGJnb3JENEVpeVE2RHZVa25hU3ZnaEQwRWpjTk45aUZGNFFsWngwS0RHbU5aSmF3djBOVkxRV0o4NDRUTVA4TmowMWhmaGlSQjdvbUE?oc=5",
+            "ticker": "NVDA",
+            "tickers": [
+              "NVDA"
+            ],
+            "tags": [
+              "live-news",
+              "NVDA"
+            ]
+          },
+          {
+            "title": "Is Nvidia Stock a Buy After Hitting Its Lowest Price Since May 2025? - Nasdaq",
+            "headline": "Is Nvidia Stock a Buy After Hitting Its Lowest Price Since May 2025? - Nasdaq",
+            "time": "Mon, 14 Dec 2026 17:43:00 GMT",
+            "source": "Nasdaq",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYWwwWFF6SVRUeWtZbDlmUm85SnJiRHJiREVhRTUtUmxLYzJxSUZIbzhFQUVFS2dDSFdNTzFsNTNhc3hEaHpFbFU0QVIxYVg0c0J0R2VWSGR3emxGcDZwTmtZS2dqS3BVN2oxQlAwd2Vma2U2cm9vN0tIdXpxTGpWNTJqamxkajVXcUtXc0ppUnhEdw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYWwwWFF6SVRUeWtZbDlmUm85SnJiRHJiREVhRTUtUmxLYzJxSUZIbzhFQUVFS2dDSFdNTzFsNTNhc3hEaHpFbFU0QVIxYVg0c0J0R2VWSGR3emxGcDZwTmtZS2dqS3BVN2oxQlAwd2Vma2U2cm9vN0tIdXpxTGpWNTJqamxkajVXcUtXc0ppUnhEdw?oc=5",
+            "ticker": "NVDA",
+            "tickers": [
+              "NVDA"
+            ],
+            "tags": [
+              "live-news",
+              "NVDA"
+            ]
+          },
+          {
+            "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2027 - Nasdaq",
+            "headline": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2027 - Nasdaq",
+            "time": "Sat, 12 Dec 2026 16:52:00 GMT",
+            "source": "Nasdaq",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSXRvSjN3OGlDazJpek8ycHpqeVJWS3RWUGtiUF9XaXhENTdkcnBpMXZRSGRnZFpiYjh4RjJ4aHVMUzNwSGJTNmdrTlV6ZEU2R1hRLTlKQm5LMUtXVG9meUhPUmpJY1k2VmhVOWZhckdKU01CanBIeU94N095TUtGOUIzSTU2SUlSSXdr?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSXRvSjN3OGlDazJpek8ycHpqeVJWS3RWUGtiUF9XaXhENTdkcnBpMXZRSGRnZFpiYjh4RjJ4aHVMUzNwSGJTNmdrTlV6ZEU2R1hRLTlKQm5LMUtXVG9meUhPUmpJY1k2VmhVOWZhckdKU01CanBIeU94N095TUtGOUIzSTU2SUlSSXdr?oc=5",
+            "ticker": "NVDA",
+            "tickers": [
+              "NVDA"
+            ],
+            "tags": [
+              "live-news",
+              "NVDA"
+            ]
+          },
+          {
+            "title": "Prediction: This Will Be Nvidia's Stock Price by the End of 2027 - Nasdaq",
+            "headline": "Prediction: This Will Be Nvidia's Stock Price by the End of 2027 - Nasdaq",
+            "time": "Wed, 09 Dec 2026 20:50:00 GMT",
+            "source": "Nasdaq",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdk1rZVNGRGpJMGNlc0ZRbTRqR04zcnJXQmxEcF9vTDI2cnV1OHhUdHVOY01xa1JjSG1rQnlXUGFiTnF6MVVkRm5kQ0RwWU5ibm41VUdhVXVncVI0V1BhQ2ZmM2JsLS1ud3F4Nm4zVmVtc0RacnN4TFJsWS1LcjVZT3ZFcXRPWFI1?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdk1rZVNGRGpJMGNlc0ZRbTRqR04zcnJXQmxEcF9vTDI2cnV1OHhUdHVOY01xa1JjSG1rQnlXUGFiTnF6MVVkRm5kQ0RwWU5ibm41VUdhVXVncVI0V1BhQ2ZmM2JsLS1ud3F4Nm4zVmVtc0RacnN4TFJsWS1LcjVZT3ZFcXRPWFI1?oc=5",
             "ticker": "NVDA",
             "tickers": [
               "NVDA"
@@ -3208,9 +3186,9 @@
           "status": "PASS",
           "badge": "CATALYST: WARN",
           "badge_color": "jade",
-          "metric": "Sentiment: Bearish (Confidence: 88%)",
+          "metric": "Sentiment: Bearish (Confidence: 78%)",
           "verdict": "GEMINI 3.5 AI RADAR: CLEARED",
-          "details": "NVDA: HOLD \u2014 Report: Nvidia CEO Jensen Huang admits to sex with more foreign nationals. No trading halts, SEC warnings, or risky share dilution found."
+          "details": "NVDA: HOLD \u2014 Nvidia stock declines 3%, erasing 50% of its market cap value since October peak. No trading halts, SEC warnings, or risky share dilution found."
         },
         {
           "id": "trader-broker",
@@ -3353,7 +3331,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1797401812.5158157,
+      "cached_at": 1797407338.652744,
       "cache_age_seconds": 0.0
     },
     "AAPL": {
@@ -3403,7 +3381,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($333.37 + $330.38) / 2 = $331.875, rounded down",
-        "created_at": "2026-12-16T06:16:52Z",
+        "created_at": "2026-12-16T07:48:59Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -3519,7 +3497,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-16T06:16:53.212704+00:00",
+        "timestamp": "2026-12-16T07:48:59.642675+00:00",
         "news_items": [
           {
             "title": "Apple CEO John Ternus meets Kevin Sinfield, the man pushing his products to their extremes",
@@ -4197,7 +4175,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1797401813.7989898,
+      "cached_at": 1797407340.258446,
       "cache_age_seconds": 0.0
     },
     "AMD": {
@@ -4247,7 +4225,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($420.47 + $409.22) / 2 = $414.845, rounded down",
-        "created_at": "2026-12-16T06:16:54Z",
+        "created_at": "2026-12-16T07:49:00Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -4364,7 +4342,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-16T06:16:54.388551+00:00",
+        "timestamp": "2026-12-16T07:49:01.310080+00:00",
         "news_items": [
           {
             "title": "AI GPU Chip Market Forecast to Grow from $288.4 Billion (2026) to $621.7 Billion by 2031, Profiling NVIDIA, AMD, Intel & 17 Other Key Players",
@@ -5053,7 +5031,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1797401814.991574,
+      "cached_at": 1797407342.0802102,
       "cache_age_seconds": 0.0
     },
     "PLTR": {
@@ -5103,7 +5081,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($180.39 + $175.50) / 2 = $177.945, rounded down",
-        "created_at": "2026-12-16T06:16:55Z",
+        "created_at": "2026-12-16T07:49:02Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -5219,7 +5197,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-16T06:16:55.668587+00:00",
+        "timestamp": "2026-12-16T07:49:03.124199+00:00",
         "news_items": [
           {
             "title": "Palantir shares climb on Zeta Global $525 million Tealium deal",
@@ -5896,7 +5874,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1797401816.2808955,
+      "cached_at": 1797407344.2941053,
       "cache_age_seconds": 0.0
     },
     "SOFI": {
@@ -5946,7 +5924,7 @@
         "reward_risk": 3.0,
         "flat_by": "15:55",
         "stop_detail": "($12.59 + $12.32) / 2 = $12.455, rounded down",
-        "created_at": "2026-12-16T06:16:56Z",
+        "created_at": "2026-12-16T07:49:04Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -6044,11 +6022,13 @@
         "sentiment": "Bearish",
         "verdict": "HOLD",
         "news_verdict": "SELL",
-        "catalyst_status": "PASS",
+        "catalyst_status": "WARN",
         "danger_flag": false,
-        "confidence": 72,
+        "confidence": 73,
         "themes": [
-          "Earnings & Guidance"
+          "Earnings & Guidance",
+          "SEC Filings",
+          "Product & Contracts"
         ],
         "summary": "SOFI: HOLD \u2014 SoFi Expects About 48% Earnings Growth in 2027. Is the Stock a Buy After Losing About Half Its Value in 2026?. No trading halts, SEC warnings, or risky share dilution found.",
         "plain_english": {
@@ -6060,22 +6040,25 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-16T06:16:56.924165+00:00",
+        "timestamp": "2026-12-16T07:49:05.345522+00:00",
         "news_items": [
           {
-            "title": "SoFi Expects About 48% Earnings Growth in 2027. Is the Stock a Buy After Losing About Half Its Value in 2026? - The Globe and Mail",
-            "headline": "SoFi Expects About 48% Earnings Growth in 2027. Is the Stock a Buy After Losing About Half Its Value in 2026? - The Globe and Mail",
-            "time": "Tue, 15 Dec 2026 11:48:02 GMT",
-            "source": "The Globe and Mail",
-            "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPdHBaTVhIZ0gxMmVLTmtjNGtnNlBrdVk4U0JBOXh1M01yTGpZci1hMlpfSzJfUEIyUDIxcTNScWJUbDFSR1dTOEZIZ3pwMkVOdFh5c09OS1gtTEVFNmp4ZGRUODI4MkZmUm8wSHRqbzhEdlpZNm1zTUpWSkRxdmtfVzVkQWFaVWtQdWo3ajFMdXNjRFFXUWVEYWEzeENLRDRnVUZOaUdDSVRJRVNUS1lpY3pkT2MwX2tVbmlDeDlRQmt3WkZQQlRHcTJWYlZYVFdPSnR0R1NtME81ZVFPaGIzZkhQbXZoNU95ZXV3V3gzQWdzT1M3NVQ5enZrMmVDTUNRQmRVN0U5Yk9qS0x1X3ExbzFaYzNZNVR4UTRXZXdB?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPdHBaTVhIZ0gxMmVLTmtjNGtnNlBrdVk4U0JBOXh1M01yTGpZci1hMlpfSzJfUEIyUDIxcTNScWJUbDFSR1dTOEZIZ3pwMkVOdFh5c09OS1gtTEVFNmp4ZGRUODI4MkZmUm8wSHRqbzhEdlpZNm1zTUpWSkRxdmtfVzVkQWFaVWtQdWo3ajFMdXNjRFFXUWVEYWEzeENLRDRnVUZOaUdDSVRJRVNUS1lpY3pkT2MwX2tVbmlDeDlRQmt3WkZQQlRHcTJWYlZYVFdPSnR0R1NtME81ZVFPaGIzZkhQbXZoNU95ZXV3V3gzQWdzT1M3NVQ5enZrMmVDTUNRQmRVN0U5Yk9qS0x1X3ExbzFaYzNZNVR4UTRXZXdB?oc=5",
+            "title": "SoFi Expects About 48% Earnings Growth in 2027. Is the Stock a Buy After Losing About Half Its Value in 2026?",
+            "headline": "SoFi Expects About 48% Earnings Growth in 2027. Is the Stock a Buy After Losing About Half Its Value in 2026?",
+            "summary": "The stock has been crushed this year, but 2027 could bring change.",
+            "time": "2026-12-15T11:42:01+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://www.fool.com/investing/2026/12/15/sofi-expects-about-48-earnings-growth-in-2027-is-the-stock-a-buy-after-losing-about-half-its-value-in-2026/?.tsrc=rss",
+            "link": "https://www.fool.com/investing/2026/12/15/sofi-expects-about-48-earnings-growth-in-2027-is-the-stock-a-buy-after-losing-about-half-its-value-in-2026/?.tsrc=rss",
             "ticker": "SOFI",
             "tickers": [
               "SOFI"
             ],
             "tags": [
-              "live-news",
-              "SOFI"
+              "earnings"
             ]
           },
           {
@@ -6095,92 +6078,16 @@
             ]
           },
           {
-            "title": "SOFI Stock Dips Overnight: Insiders Disclose Proposed Share Sales Worth About $1.55M - TradingView",
-            "headline": "SOFI Stock Dips Overnight: Insiders Disclose Proposed Share Sales Worth About $1.55M - TradingView",
-            "time": "Wed, 16 Dec 2026 01:39:00 GMT",
-            "source": "TradingView",
-            "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNajhfUG5MZFZrUEttQ0ZIY2xwdGxDZjQwWllWTzFaY25lemRnaGt3Sk4zWXVEWnh1MXVJb2M1a0JKTWRCdmd4MW5EdjFfSllhd2w5cVAwVF9BZ2lxaDNHRy1QVFdDa1BESkFBMVF1UURoQ0dkMV9maWhvZ2M5YmlwMlh3ZUppN0dCeHh6djh3N3Jnc2hoei01QnQ3Z3ZSYVBtME1IbUhfRmlTUExvVjNLNzVDckZlNjJFZDBybUNsd1dTTE5paVBldms5V2loSDUwbDJOYlJIUzlGQ0k?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNajhfUG5MZFZrUEttQ0ZIY2xwdGxDZjQwWllWTzFaY25lemRnaGt3Sk4zWXVEWnh1MXVJb2M1a0JKTWRCdmd4MW5EdjFfSllhd2w5cVAwVF9BZ2lxaDNHRy1QVFdDa1BESkFBMVF1UURoQ0dkMV9maWhvZ2M5YmlwMlh3ZUppN0dCeHh6djh3N3Jnc2hoei01QnQ3Z3ZSYVBtME1IbUhfRmlTUExvVjNLNzVDckZlNjJFZDBybUNsd1dTTE5paVBldms5V2loSDUwbDJOYlJIUzlGQ0k?oc=5",
-            "ticker": "SOFI",
-            "tickers": [
-              "SOFI"
-            ],
-            "tags": [
-              "live-news",
-              "SOFI"
-            ]
-          },
-          {
-            "title": "SoFi Technologies (SOFI) Stock Forum and Discussion - Moomoo",
-            "headline": "SoFi Technologies (SOFI) Stock Forum and Discussion - Moomoo",
-            "time": "Fri, 11 Dec 2026 16:01:00 GMT",
-            "source": "Moomoo",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzQ3FCQkducHhPUXVhSjhJaHR3QmJXWU5ZSllWYXUwekZRNDRrc1l0YXlLc0pkbHFrUkVoc1BOTnRINTJNU2FYUlo0RFpvbTMzakpxWGhjLWNZUQ?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzQ3FCQkducHhPUXVhSjhJaHR3QmJXWU5ZSllWYXUwekZRNDRrc1l0YXlLc0pkbHFrUkVoc1BOTnRINTJNU2FYUlo0RFpvbTMzakpxWGhjLWNZUQ?oc=5",
-            "ticker": "SOFI",
-            "tickers": [
-              "SOFI"
-            ],
-            "tags": [
-              "live-news",
-              "SOFI"
-            ]
-          },
-          {
-            "title": "Is SoFi Stock a Buy, Sell, or Hold at Less Than Half Its Record High? - Nasdaq",
-            "headline": "Is SoFi Stock a Buy, Sell, or Hold at Less Than Half Its Record High? - Nasdaq",
-            "time": "Mon, 14 Dec 2026 16:20:00 GMT",
-            "source": "Nasdaq",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVlF4LWZaVlk1WjZ4TF84eVUyQjhSR213S3lsRXBfYVh4QkJ3bW8yRTllN0dac2phRlNjR3NrY0NGLWExeGFiOGJKY0JKWnpnNlRjWU9POGNfdUdNR2F5T0MtNUR5T3RkRFFxNVlMTFN3MlMtdFp1eTJHQXIyWHRIc2YyZkQwODE4YlpTcUxn?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVlF4LWZaVlk1WjZ4TF84eVUyQjhSR213S3lsRXBfYVh4QkJ3bW8yRTllN0dac2phRlNjR3NrY0NGLWExeGFiOGJKY0JKWnpnNlRjWU9POGNfdUdNR2F5T0MtNUR5T3RkRFFxNVlMTFN3MlMtdFp1eTJHQXIyWHRIc2YyZkQwODE4YlpTcUxn?oc=5",
-            "ticker": "SOFI",
-            "tickers": [
-              "SOFI"
-            ],
-            "tags": [
-              "live-news",
-              "SOFI"
-            ]
-          },
-          {
-            "title": "SoFi Stock Has Lost More Than Half Its Value In 2026: What's Going On? - Benzinga",
-            "headline": "SoFi Stock Has Lost More Than Half Its Value In 2026: What's Going On? - Benzinga",
-            "time": "Tue, 15 Dec 2026 19:48:13 GMT",
-            "source": "Benzinga",
-            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaVRMUC1TVlF2cEY1RFgwS3M2dzVTU0ZsSFY0SUVnZG1iRTVVSEVYYnVSUTRDQjFjd1FlZTRWZlA5eFVObHphYjNHX3gxN2M5YllUb2tidmlfcHpRQ3lhR01yRDBZNGNjc1ZWSWhlUldId2h2QUdxRU1MTW54WWF0SlRhVjZLSG1sanpwM1V6My1oSmRVRjF5WUhsUFVBU2laLUVqdHNBaG91YjczeWgtOHB6UFJxb28tMlRhUFlIcEtoQWtDc1BZ?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaVRMUC1TVlF2cEY1RFgwS3M2dzVTU0ZsSFY0SUVnZG1iRTVVSEVYYnVSUTRDQjFjd1FlZTRWZlA5eFVObHphYjNHX3gxN2M5YllUb2tidmlfcHpRQ3lhR01yRDBZNGNjc1ZWSWhlUldId2h2QUdxRU1MTW54WWF0SlRhVjZLSG1sanpwM1V6My1oSmRVRjF5WUhsUFVBU2laLUVqdHNBaG91YjczeWgtOHB6UFJxb28tMlRhUFlIcEtoQWtDc1BZ?oc=5",
-            "ticker": "SOFI",
-            "tickers": [
-              "SOFI"
-            ],
-            "tags": [
-              "live-news",
-              "SOFI"
-            ]
-          },
-          {
-            "title": "SoFi Has Had a Bank Charter Since 2022. Here's What That Means for the Stock. - Nasdaq",
-            "headline": "SoFi Has Had a Bank Charter Since 2022. Here's What That Means for the Stock. - Nasdaq",
-            "time": "Mon, 14 Dec 2026 11:20:00 GMT",
-            "source": "Nasdaq",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZGg1dHA2NlFrWV9PSElOekl6YjRNUkhUYmpTcHpsYzNxaXl2UE9obGFlc3MxbDliZ2U4eW5DQWZlQXZKdmFyV0dmajlRa2p2Q1lweHFqLVdxMWg1YTI5R1licDBjVUVnc28taS16UXpSb3ZvYXBQSTRuNXRfV1B6Q29qMmRScS02dVpXQTdn?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZGg1dHA2NlFrWV9PSElOekl6YjRNUkhUYmpTcHpsYzNxaXl2UE9obGFlc3MxbDliZ2U4eW5DQWZlQXZKdmFyV0dmajlRa2p2Q1lweHFqLVdxMWg1YTI5R1licDBjVUVnc28taS16UXpSb3ZvYXBQSTRuNXRfV1B6Q29qMmRScS02dVpXQTdn?oc=5",
-            "ticker": "SOFI",
-            "tickers": [
-              "SOFI"
-            ],
-            "tags": [
-              "live-news",
-              "SOFI"
-            ]
-          },
-          {
-            "title": "SOFI Stock On Track To Post 2nd Week Of Decline \u2013 Here\u2019s Why This Analyst Softened Its Bearish Stance - Yahoo Finance",
-            "headline": "SOFI Stock On Track To Post 2nd Week Of Decline \u2013 Here\u2019s Why This Analyst Softened Its Bearish Stance - Yahoo Finance",
-            "time": "Fri, 11 Dec 2026 03:49:00 GMT",
+            "title": "SOFI Stock Dips Overnight: Insiders Disclose Proposed Share Sales Worth About $1.55M",
+            "headline": "SOFI Stock Dips Overnight: Insiders Disclose Proposed Share Sales Worth About $1.55M",
+            "summary": "Four executives of SoFi Technologies filed plans to sell a combined 126,687 shares in the company worth approximately $1.55 million.",
+            "time": "2026-12-16T01:39:32+00:00",
             "source": "Yahoo Finance",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR1g1c2RIYUo2dEk2cFlNNkw4WHhkSXA5S05kMHZqNFZCdk03VUk5TWhXWExJSzNjbWtLVEkwTElrMDFlblhxOW1fZFNBbG8yaTZzNUNwaVBfVHh1dklQQ0tzMkJUdEQwZ2QyY01LaGV5OVE1ak90aFUtVlVJZDEtYm9uNzRqWnFOTFpsWndHZUVQcTQ4?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR1g1c2RIYUo2dEk2cFlNNkw4WHhkSXA5S05kMHZqNFZCdk03VUk5TWhXWExJSzNjbWtLVEkwTElrMDFlblhxOW1fZFNBbG8yaTZzNUNwaVBfVHh1dklQQ0tzMkJUdEQwZ2QyY01LaGV5OVE1ak90aFUtVlVJZDEtYm9uNzRqWnFOTFpsWndHZUVQcTQ4?oc=5",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://stocktwits.com/news-articles/markets/equity/sofi-stock-dips-overnight-insiders-disclose-proposed-share-sales-worth-about-1-55-m/cN56r6RRaRT?.tsrc=rss",
+            "link": "https://stocktwits.com/news-articles/markets/equity/sofi-stock-dips-overnight-insiders-disclose-proposed-share-sales-worth-about-1-55-m/cN56r6RRaRT?.tsrc=rss",
             "ticker": "SOFI",
             "tickers": [
               "SOFI"
@@ -6188,6 +6095,104 @@
             "tags": [
               "live-news",
               "SOFI"
+            ]
+          },
+          {
+            "title": "SoFi Announces Monthly Distributions on $THTA (10.00%)",
+            "headline": "SoFi Announces Monthly Distributions on $THTA (10.00%)",
+            "summary": "NEW YORK, Dec. 15, 2026 (GLOBE NEWSWIRE) -- SoFi, a leading provider of thematic and income ETFs, today announced monthly distributions on the SoFi Enhanced Yield ETF (THTA). Distribution as of 12/15/2026 ETFTickerDistributionper ShareDistributionRate *30-DaySECYield**Ex-DateRecordDatePaymentDateTHTA$0.1310210.00%3.72%12/16/202612/16/202612/17/2026 Inception date: 11/15/2023Click here to view standardized performance for THTA. THTA, launched in partnership with Tidal Investments LLC, seeks curre",
+            "time": "2026-12-15T13:00:00+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://finance.yahoo.com/markets/options/articles/sofi-announces-monthly-distributions-thta-130000042.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/markets/options/articles/sofi-announces-monthly-distributions-thta-130000042.html?.tsrc=rss",
+            "ticker": "SOFI",
+            "tickers": [
+              "SOFI"
+            ],
+            "tags": [
+              "live-news",
+              "SOFI"
+            ]
+          },
+          {
+            "title": "Wall Street Still Prices SoFi Like a Risky Lender Missing a $3.8 Billion Fee Engine Growing 158%",
+            "headline": "Wall Street Still Prices SoFi Like a Risky Lender Missing a $3.8 Billion Fee Engine Growing 158%",
+            "summary": "SoFi's stock has dropped by half this year, yet one investor buys more after every earnings report. A hidden part of the business, plus one credit risk he refuses to ignore, explains why he won't stop.",
+            "time": "2026-12-14T15:45:17+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://247wallst.com/investing/2026/12/14/wall-street-still-prices-sofi-like-a-risky-lender-missing-a-3-8-billion-fee-engine-growing-158/?.tsrc=rss",
+            "link": "https://247wallst.com/investing/2026/12/14/wall-street-still-prices-sofi-like-a-risky-lender-missing-a-3-8-billion-fee-engine-growing-158/?.tsrc=rss",
+            "ticker": "SOFI",
+            "tickers": [
+              "SOFI"
+            ],
+            "tags": [
+              "earnings"
+            ]
+          },
+          {
+            "title": "SoFi Technologies, Inc. (SOFI) Falls More Steeply Than Broader Market: What Investors Need to Know",
+            "headline": "SoFi Technologies, Inc. (SOFI) Falls More Steeply Than Broader Market: What Investors Need to Know",
+            "summary": "In the latest trading session, SoFi Technologies, Inc. (SOFI) closed at $12.04, marking a -3.29% move from the previous day.",
+            "time": "2026-12-15T21:45:05+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://finance.yahoo.com/markets/stocks/articles/sofi-technologies-inc-sofi-falls-214505753.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/sofi-technologies-inc-sofi-falls-214505753.html?.tsrc=rss",
+            "ticker": "SOFI",
+            "tickers": [
+              "SOFI"
+            ],
+            "tags": [
+              "live-news",
+              "SOFI"
+            ]
+          },
+          {
+            "title": "SoFi Technologies (SOFI) Expands Emergency Loans And Savings Push, Is It Still Below Fair Value?",
+            "headline": "SoFi Technologies (SOFI) Expands Emergency Loans And Savings Push, Is It Still Below Fair Value?",
+            "summary": "Recent headlines around SoFi Technologies (SOFI) focus on two products that speak directly to this market moment. High-yield savings accounts tied to rising rates and new unsecured personal emergency loans for unemployed borrowers are shaping the conversation. Despite the product headlines, SoFi Technologies has been under pressure, with the 30-day share price return down 19.26% and the year-to-date share price return down 54.66%, while the 3-year total shareholder return of 28.88% points to...",
+            "time": "2026-12-15T17:10:56+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://finance.yahoo.com/markets/stocks/articles/sofi-technologies-sofi-expands-emergency-171056381.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/sofi-technologies-sofi-expands-emergency-171056381.html?.tsrc=rss",
+            "ticker": "SOFI",
+            "tickers": [
+              "SOFI"
+            ],
+            "tags": [
+              "live-news",
+              "SOFI"
+            ]
+          },
+          {
+            "title": "SoFi Could Be Approaching a Profitability Milestone That Changes Its Valuation",
+            "headline": "SoFi Could Be Approaching a Profitability Milestone That Changes Its Valuation",
+            "summary": "SoFi has beaten earnings estimates six straight times, yet its stock has lost nearly half its value this year. One overlooked shift in how predictable its profits have become may explain why our model sees the market getting it wrong.",
+            "time": "2026-12-14T15:17:58+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://247wallst.com/investing/2026/12/14/sofi-could-be-approaching-a-profitability-milestone-that-changes-its-valuation/?.tsrc=rss",
+            "link": "https://247wallst.com/investing/2026/12/14/sofi-could-be-approaching-a-profitability-milestone-that-changes-its-valuation/?.tsrc=rss",
+            "ticker": "SOFI",
+            "tickers": [
+              "SOFI"
+            ],
+            "tags": [
+              "earnings"
             ]
           }
         ],
@@ -6565,9 +6570,9 @@
           "name": "trader-news",
           "title": "SEC 8-K Filings & Catalysts",
           "status": "PASS",
-          "badge": "CATALYST: PASS",
+          "badge": "CATALYST: WARN",
           "badge_color": "jade",
-          "metric": "Sentiment: Bearish (Confidence: 72%)",
+          "metric": "Sentiment: Bearish (Confidence: 73%)",
           "verdict": "GEMINI 3.5 AI RADAR: CLEARED",
           "details": "SOFI: HOLD \u2014 SoFi Expects About 48% Earnings Growth in 2027. Is the Stock a Buy After Losing About Half Its Value in 2026?. No trading halts, SEC warnings, or risky share dilution found."
         },
@@ -6712,7 +6717,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1797401817.7533333,
+      "cached_at": 1797407345.9864652,
       "cache_age_seconds": 0.0
     },
     "GME": {
@@ -6762,7 +6767,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($20.90 + $20.10) / 2 = $20.5",
-        "created_at": "2026-12-16T06:16:58Z",
+        "created_at": "2026-12-16T07:49:06Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -6870,14 +6875,14 @@
         "summary": "GME: BUY \u2014 GameStop Corp. filed a 8-K: other events. 1 recent SEC filing(s) reviewed with no trading halts or dilution alerts.",
         "plain_english": {
           "headline": "GME: BUY \u2014 Price broke higher cleanly and SEC risk checks are clear.",
-          "what_happened": "GME is at $20.64 (up 2.33% today). Today's main news: GameStop Corp. filed a 8-K: other events. Also: GME Stock Eyes 5th Week In Green: A Streak Of Insider Buys Builds Hype For GameStop. 1 recent SEC filing(s) reviewed with no trading halts or dilution alerts.",
+          "what_happened": "GME is at $20.64 (up 2.33% today). Today's main news: GameStop Corp. filed a 8-K: other events. Also: GME Stock Quote Price and Forecast. 1 recent SEC filing(s) reviewed with no trading halts or dilution alerts.",
           "risk_explained": "Midpoint stop at $20.50 caps your loss inside the $1.50 limit, and positions auto-close before 09:55 AM NZDT with zero overnight risk.",
           "target_explained": "Profit target at $21.76 leaves net profit after paying Tiger NZ fees.",
           "action_plan": "Action: BUY GME @ $20.92 (Stop $20.50, 2R Target $21.76, Est. Net $+0.41)."
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-16T06:16:58.405158+00:00",
+        "timestamp": "2026-12-16T07:49:06.980600+00:00",
         "news_items": [
           {
             "title": "GameStop Corp. filed a 8-K: other events",
@@ -6903,12 +6908,12 @@
             ]
           },
           {
-            "title": "GME Stock Eyes 5th Week In Green: A Streak Of Insider Buys Builds Hype For GameStop - Stocktwits",
-            "headline": "GME Stock Eyes 5th Week In Green: A Streak Of Insider Buys Builds Hype For GameStop - Stocktwits",
-            "time": "Sat, 12 Dec 2026 15:41:15 GMT",
-            "source": "Stocktwits",
-            "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNLXJuSXR2Q25BbVNXdWkxUTZQMmQzMTJlTkNiWDhmWl96MVJoallVa2FjenRmUVBGc2VLY01iRndFa043S0UyUHNOdGpINGNWNW0yak1HSmJXejA1aWZGMWlYa2E4NXlLWWpDaWZmS2RVTm9DQ3dTbWNiNFFpWnhmSkNtYk9hYXZrTVhaclNabS1ldkpaV0N1YklLRWs0eGVLODBoMEpjUlhVT2t0V191ajBidGN2azMzNzBvdzRGY0E4X1UxbDQ5QzFxdlA5SDZYZDFvWlRTa0xGalZaZFNsVw?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNLXJuSXR2Q25BbVNXdWkxUTZQMmQzMTJlTkNiWDhmWl96MVJoallVa2FjenRmUVBGc2VLY01iRndFa043S0UyUHNOdGpINGNWNW0yak1HSmJXejA1aWZGMWlYa2E4NXlLWWpDaWZmS2RVTm9DQ3dTbWNiNFFpWnhmSkNtYk9hYXZrTVhaclNabS1ldkpaV0N1YklLRWs0eGVLODBoMEpjUlhVT2t0V191ajBidGN2azMzNzBvdzRGY0E4X1UxbDQ5QzFxdlA5SDZYZDFvWlRTa0xGalZaZFNsVw?oc=5",
+            "title": "GME Stock Quote Price and Forecast - CNN",
+            "headline": "GME Stock Quote Price and Forecast - CNN",
+            "time": "Tue, 15 Dec 2026 04:17:34 GMT",
+            "source": "CNN",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JWDk1Sk1jckU1R2JpbndFZjJoUlJJd0FrSHI1MzFhcE1keGowSG5PX0JCc0R6YWVINHZLRmV1ZG1GNkkwYjFIWWpqNjZmVk0?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JWDk1Sk1jckU1R2JpbndFZjJoUlJJd0FrSHI1MzFhcE1keGowSG5PX0JCc0R6YWVINHZLRmV1ZG1GNkkwYjFIWWpqNjZmVk0?oc=5",
             "ticker": "GME",
             "tickers": [
               "GME"
@@ -7556,7 +7561,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1797401819.1712177,
+      "cached_at": 1797407347.7460427,
       "cache_age_seconds": 0.0
     },
     "ADM": {
@@ -7606,7 +7611,7 @@
         "reward_risk": 3.0,
         "flat_by": "15:55",
         "stop_detail": "($62.00 + $61.35) / 2 = $61.675, rounded down",
-        "created_at": "2026-12-16T06:16:59Z",
+        "created_at": "2026-12-16T07:49:08Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -7720,7 +7725,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-16T06:16:59.797204+00:00",
+        "timestamp": "2026-12-16T07:49:08.795850+00:00",
         "news_items": [
           {
             "title": "Archer-Daniels-Midland (NYSE:ADM) Stock Forecast & Analyst Predictions - Simply Wall St",
@@ -7745,6 +7750,22 @@
             "source": "Yahoo Finance",
             "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcng3dW1QVzNvRFkycXBlVVoyb3hTS1hCbXlSQmhzWmpLTHI3UFVwa2VGM0VUZUtzNUd5QWkzcmJrRUx4MllXRmlCaEVrWHVEZE9PSFhUVVVaREhPTndNV0xhckdvRUpXSEpPbXI0b29BbWxaWFpjc2ZjU3NpZXNHLUlMQko5MVRjWElfZ3A1a2Y5TjRCN1RkTXNEVmg1QQ?oc=5",
             "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcng3dW1QVzNvRFkycXBlVVoyb3hTS1hCbXlSQmhzWmpLTHI3UFVwa2VGM0VUZUtzNUd5QWkzcmJrRUx4MllXRmlCaEVrWHVEZE9PSFhUVVVaREhPTndNV0xhckdvRUpXSEpPbXI0b29BbWxaWFpjc2ZjU3NpZXNHLUlMQko5MVRjWElfZ3A1a2Y5TjRCN1RkTXNEVmg1QQ?oc=5",
+            "ticker": "ADM",
+            "tickers": [
+              "ADM"
+            ],
+            "tags": [
+              "live-news",
+              "ADM"
+            ]
+          },
+          {
+            "title": "Archer-Daniels-Midland Company (ADM) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "headline": "Archer-Daniels-Midland Company (ADM) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "time": "Mon, 14 Dec 2026 15:35:47 GMT",
+            "source": "Yahoo! Finance Canada",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yWXVWaFdJMW5RZ2tuNk1KMWVWS1VqRXpVRVJxQUpYb2hoMGtSOEJ6aFQ1al85RFpBY2pSS2lRMjY3OU0wWHFYbk4wUTVkblU1VXhrODZzb250amlYeld6NQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yWXVWaFdJMW5RZ2tuNk1KMWVWS1VqRXpVRVJxQUpYb2hoMGtSOEJ6aFQ1al85RFpBY2pSS2lRMjY3OU0wWHFYbk4wUTVkblU1VXhrODZzb250amlYeld6NQ?oc=5",
             "ticker": "ADM",
             "tickers": [
               "ADM"
@@ -7793,22 +7814,6 @@
             "source": "StockInvest.us",
             "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE05enpkMUtLTDhFSzZVV0hiTmVZc2ltUHYzcTZtR1NLS3VNZHNPQXM3RWRPX2lPZHdidzZ1ZTNNbThhZFN5MDNR?oc=5",
             "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE05enpkMUtLTDhFSzZVV0hiTmVZc2ltUHYzcTZtR1NLS3VNZHNPQXM3RWRPX2lPZHdidzZ1ZTNNbThhZFN5MDNR?oc=5",
-            "ticker": "ADM",
-            "tickers": [
-              "ADM"
-            ],
-            "tags": [
-              "live-news",
-              "ADM"
-            ]
-          },
-          {
-            "title": "Is Archer-Daniels-Midland (ADM) Undervalued After The Broadwing Energy Approval? - Yahoo Finance",
-            "headline": "Is Archer-Daniels-Midland (ADM) Undervalued After The Broadwing Energy Approval? - Yahoo Finance",
-            "time": "Thu, 10 Dec 2026 13:11:28 GMT",
-            "source": "Yahoo Finance",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVjFRQm5adUVvcGJfaVh4Z0I0V2FqSzZ0WTdQeUNHa29FS3pnNnNtWDJ2MWx5ODFkWjMzUFI5eEVEUGx1bFhjVHNXWmgxVGl6M19FWDBWTzlGUGo2dFB4TXhpN2pucGhoSlpHQ0RZQXY2czAxSl93cld0OGZLb1RqY3lVVmpPV0s4R2tIVFhlTjAxcElDSU1BWmNwbmI4Mmk1S2Q2eWZ3?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVjFRQm5adUVvcGJfaVh4Z0I0V2FqSzZ0WTdQeUNHa29FS3pnNnNtWDJ2MWx5ODFkWjMzUFI5eEVEUGx1bFhjVHNXWmgxVGl6M19FWDBWTzlGUGo2dFB4TXhpN2pucGhoSlpHQ0RZQXY2czAxSl93cld0OGZLb1RqY3lVVmpPV0s4R2tIVFhlTjAxcElDSU1BWmNwbmI4Mmk1S2Q2eWZ3?oc=5",
             "ticker": "ADM",
             "tickers": [
               "ADM"
@@ -8379,7 +8384,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1797401820.789932,
+      "cached_at": 1797407349.5565023,
       "cache_age_seconds": 0.0
     },
     "SNAP": {
@@ -8429,7 +8434,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($5.32 + $5.18) / 2 = $5.25",
-        "created_at": "2026-12-16T06:17:01Z",
+        "created_at": "2026-12-16T07:49:10Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -8545,7 +8550,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-16T06:17:01.468934+00:00",
+        "timestamp": "2026-12-16T07:49:10.732438+00:00",
         "news_items": [
           {
             "title": "Snap Just Won Upgrades From All 3 Credit Raters. Its Stock Is Still Down 35% in 2026 - TIKR.com",
@@ -9202,7 +9207,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1797401822.2455978,
+      "cached_at": 1797407351.3404262,
       "cache_age_seconds": 0.0
     },
     "ACAD": {
@@ -9252,7 +9257,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($19.33 + $18.75) / 2 = $19.04",
-        "created_at": "2026-12-16T06:17:02Z",
+        "created_at": "2026-12-16T07:49:12Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -9364,7 +9369,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-16T06:17:03.153085+00:00",
+        "timestamp": "2026-12-16T07:49:12.511882+00:00",
         "news_items": [
           {
             "title": "ACADIA Pharmaceuticals Inc. (ACAD) Stock Forecasts - Yahoo Finance",
@@ -9373,6 +9378,22 @@
             "source": "Yahoo Finance",
             "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeU1YTjBPX1NRQTY1SHEyN1ZBdHBsSU54T3dtbFFNQ0cwZXVlSF9KX2k3Y0lad1E2UkZ4TmJYVm0wdXk3dUx1SmtMS3AtRUtaRWVJeHJkQkVzNkIzQUFWcDA4MFNpQjFWV0FZT2pnbUNyZHhscks3UE04Y3pDSHhQZkM3Uk0zT2pDRDA5UHVITQ?oc=5",
             "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeU1YTjBPX1NRQTY1SHEyN1ZBdHBsSU54T3dtbFFNQ0cwZXVlSF9KX2k3Y0lad1E2UkZ4TmJYVm0wdXk3dUx1SmtMS3AtRUtaRWVJeHJkQkVzNkIzQUFWcDA4MFNpQjFWV0FZT2pnbUNyZHhscks3UE04Y3pDSHhQZkM3Uk0zT2pDRDA5UHVITQ?oc=5",
+            "ticker": "ACAD",
+            "tickers": [
+              "ACAD"
+            ],
+            "tags": [
+              "live-news",
+              "ACAD"
+            ]
+          },
+          {
+            "title": "Arrowhead Pharmaceuticals, Inc. (ARWR) Stock Forecasts - Yahoo! Finance Canada",
+            "headline": "Arrowhead Pharmaceuticals, Inc. (ARWR) Stock Forecasts - Yahoo! Finance Canada",
+            "time": "Wed, 16 Dec 2026 04:58:01 GMT",
+            "source": "Yahoo! Finance Canada",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWXVLQzlaSWtBcGFkTkd1MFJjZFlvTEwtT1Bad1BDcGRXSFF5MVBYV0txeVlSMHlCSDh0NGozM3cxdVNidFdKUng2c2RnWktuVmFSeEItSVNCOG1MMXF2SFhKbm9pRU5OUThnSUVITkViaWk1X0RERllFV2dNOFY3MVFjMDlZNERnWGxFamJ4alJ0cWM?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWXVLQzlaSWtBcGFkTkd1MFJjZFlvTEwtT1Bad1BDcGRXSFF5MVBYV0txeVlSMHlCSDh0NGozM3cxdVNidFdKUng2c2RnWktuVmFSeEItSVNCOG1MMXF2SFhKbm9pRU5OUThnSUVITkViaWk1X0RERllFV2dNOFY3MVFjMDlZNERnWGxFamJ4alJ0cWM?oc=5",
             "ticker": "ACAD",
             "tickers": [
               "ACAD"
@@ -9957,7 +9978,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1797401823.7360163,
+      "cached_at": 1797407353.1643195,
       "cache_age_seconds": 0.0
     },
     "ADEA": {
@@ -10007,7 +10028,7 @@
         "reward_risk": 3.0,
         "flat_by": "15:55",
         "stop_detail": "($16.29 + $16.00) / 2 = $16.145, rounded down",
-        "created_at": "2026-12-16T06:17:04Z",
+        "created_at": "2026-12-16T07:49:13Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -10121,7 +10142,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-16T06:17:04.442927+00:00",
+        "timestamp": "2026-12-16T07:49:14.368312+00:00",
         "news_items": [
           {
             "title": "New Analyst Forecast: $ADEA Given $33 Price Target - Quiver Quantitative",
@@ -10722,7 +10743,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1797401825.4839604,
+      "cached_at": 1797407355.079421,
       "cache_age_seconds": 0.0
     },
     "MSFT": {
@@ -10772,7 +10793,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($436.30 + $431.84) / 2 = $434.07",
-        "created_at": "2026-12-16T06:17:05Z",
+        "created_at": "2026-12-16T07:49:15Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -10867,28 +10888,45 @@
         ]
       },
       "gemini_news": {
-        "sentiment": "Bearish",
+        "sentiment": "Neutral",
         "verdict": "HOLD",
-        "news_verdict": "SELL",
-        "catalyst_status": "WARN",
+        "news_verdict": "HOLD",
+        "catalyst_status": "PASS",
         "danger_flag": false,
-        "confidence": 79,
+        "confidence": 62,
         "themes": [
+          "Analyst Ratings",
           "Product & Contracts",
-          "Legal & Regulatory"
+          "Earnings & Guidance"
         ],
-        "summary": "MSFT: HOLD \u2014 Microsoft Stock Just Fell 20% From Its Record High for the 15th Time Since 1986. History Says What Came Next. No trading halts, SEC warnings, or risky share dilution found.",
+        "summary": "MSFT: HOLD \u2014 MSFT Stock: JPMorgan Adds Microsoft to Analyst Focus List With $625 Price Target. No trading halts, SEC warnings, or risky share dilution found.",
         "plain_english": {
-          "headline": "MSFT: HOLD \u2014 Cautious headlines on MSFT; stay on the sidelines.",
-          "what_happened": "MSFT is at $422.28 (down 1.38% today). Today's main news: Microsoft Stock Just Fell 20% From Its Record High for the 15th Time Since 1986. History Says What Came Next. Also: Microsoft Could Be 42% Undervalued As OpenAI Miss Fuels AI Doubts. No trading halts, SEC warnings, or risky share dilution found.",
+          "headline": "MSFT: HOLD \u2014 Mixed company updates; wait for a cleaner breakout setup.",
+          "what_happened": "MSFT is at $422.28 (down 1.38% today). Today's main news: MSFT Stock: JPMorgan Adds Microsoft to Analyst Focus List With $625 Price Target. Also: Microsoft Stock Just Fell 20% From Its Record High for the 15th Time Since 1986. History Says What Came Next. No trading halts, SEC warnings, or risky share dilution found.",
           "risk_explained": "Midpoint stop at $434.07 caps your loss inside the $1.50 limit, and positions auto-close before 09:55 AM NZDT with zero overnight risk.",
           "target_explained": "Profit target at $440.79 leaves net profit after paying Tiger NZ fees.",
           "action_plan": "Action: HOLD / Stand aside on MSFT (STAND ASIDE (Fee / Risk / News Gate))."
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-16T06:17:06.247379+00:00",
+        "timestamp": "2026-12-16T07:49:16.130034+00:00",
         "news_items": [
+          {
+            "title": "MSFT Stock: JPMorgan Adds Microsoft to Analyst Focus List With $625 Price Target - Coinpedia",
+            "headline": "MSFT Stock: JPMorgan Adds Microsoft to Analyst Focus List With $625 Price Target - Coinpedia",
+            "time": "Wed, 16 Dec 2026 06:00:02 GMT",
+            "source": "Coinpedia",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdXhYXzZnOFhyWlRPY0Q2NExNN00xZ2dPUGJMdm82UVlUY2tTc3ZnSWo2blczRWNwYkh2MGlMSzNuZGw1eDVSbVdzVC13aHFrTUVxZXNoVTdYcW8xcnVZYjBOWTlZZDR4N3p1SHV3OXJQX3NKMFc4T0NucUxzdjhPazEyMEtHaWQzaVV2UXVHZVM1QmRvczhodzJGYUVPUzlMUGROaFJERFMwZmZpMjM0MWZXVjUzenhrc0HSAb8BQVVfeXFMT1dtUk54enVfTThWX2FKemxOS3NqN2g5TmdHc19vdlc1QzY5MjM2M2JTSkVEbGFFYVcyY2ljQUxGOUtqSjRzdE5UWU1yMkEzS1FTR2Nfc05va0RPVXU0WVNySEhPRkthZmJMY0lsUDhzdlVHWXQ3cEphSFBUMzJnN3BnQnA4MUtBUlM3MXZuTWRZWjB5N09wOW11OXI0djctQUdOT3YxS3RtQlBGODRQYUNtWVlUNkdfYUdmQ0tYZ2s?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdXhYXzZnOFhyWlRPY0Q2NExNN00xZ2dPUGJMdm82UVlUY2tTc3ZnSWo2blczRWNwYkh2MGlMSzNuZGw1eDVSbVdzVC13aHFrTUVxZXNoVTdYcW8xcnVZYjBOWTlZZDR4N3p1SHV3OXJQX3NKMFc4T0NucUxzdjhPazEyMEtHaWQzaVV2UXVHZVM1QmRvczhodzJGYUVPUzlMUGROaFJERFMwZmZpMjM0MWZXVjUzenhrc0HSAb8BQVVfeXFMT1dtUk54enVfTThWX2FKemxOS3NqN2g5TmdHc19vdlc1QzY5MjM2M2JTSkVEbGFFYVcyY2ljQUxGOUtqSjRzdE5UWU1yMkEzS1FTR2Nfc05va0RPVXU0WVNySEhPRkthZmJMY0lsUDhzdlVHWXQ3cEphSFBUMzJnN3BnQnA4MUtBUlM3MXZuTWRZWjB5N09wOW11OXI0djctQUdOT3YxS3RtQlBGODRQYUNtWVlUNkdfYUdmQ0tYZ2s?oc=5",
+            "ticker": "MSFT",
+            "tickers": [
+              "MSFT"
+            ],
+            "tags": [
+              "live-news",
+              "MSFT"
+            ]
+          },
           {
             "title": "Microsoft Stock Just Fell 20% From Its Record High for the 15th Time Since 1986. History Says What Came Next. - The Motley Fool",
             "headline": "Microsoft Stock Just Fell 20% From Its Record High for the 15th Time Since 1986. History Says What Came Next. - The Motley Fool",
@@ -10962,22 +11000,22 @@
             ]
           },
           {
-            "title": "Franklin Templeton Grew Its 13F Portfolio 2.5% to $474 Billion, With Microsoft, Apple and Nvidia on Top",
-            "headline": "Franklin Templeton Grew Its 13F Portfolio 2.5% to $474 Billion, With Microsoft, Apple and Nvidia on Top",
-            "summary": "One of the world's biggest fund managers just revealed what it holds, and the top spots belong to three tech giants with very different stories. One is down a third this year, while another faces a leadership shake-up and a board investigation.",
-            "time": "2026-12-15T20:53:50+00:00",
+            "title": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
+            "headline": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
+            "summary": "Morningstar cites wide competitive advantages, attractive valuations and earnings potential.",
+            "time": "2026-12-16T06:03:27+00:00",
             "source": "Yahoo Finance",
             "kind": "headline",
             "items": [],
             "important": false,
-            "url": "https://247wallst.com/investing/2026/12/15/franklin-templeton-grew-its-13f-portfolio-2-5-to-474-billion-with-microsoft-apple-and-nvidia-on-top/?.tsrc=rss",
-            "link": "https://247wallst.com/investing/2026/12/15/franklin-templeton-grew-its-13f-portfolio-2-5-to-474-billion-with-microsoft-apple-and-nvidia-on-top/?.tsrc=rss",
+            "url": "https://stocktwits.com/news-articles/markets/equity/msft-googl-cat-mdlz-bac-schw-6-discounted-blue-chip-giants-for-2027/cN56CTQRaRi?.tsrc=rss",
+            "link": "https://stocktwits.com/news-articles/markets/equity/msft-googl-cat-mdlz-bac-schw-6-discounted-blue-chip-giants-for-2027/cN56CTQRaRi?.tsrc=rss",
             "ticker": "MSFT",
             "tickers": [
               "MSFT"
             ],
             "tags": [
-              "legal"
+              "earnings"
             ]
           },
           {
@@ -11011,26 +11049,6 @@
             "important": false,
             "url": "https://www.ibtimes.com/microsoft-emergency-iis-update-ai-assisted-hacks-3810931?.tsrc=rss",
             "link": "https://www.ibtimes.com/microsoft-emergency-iis-update-ai-assisted-hacks-3810931?.tsrc=rss",
-            "ticker": "MSFT",
-            "tickers": [
-              "MSFT"
-            ],
-            "tags": [
-              "live-news",
-              "MSFT"
-            ]
-          },
-          {
-            "title": "Microsoft Stock Called Oversold After Service Outages",
-            "headline": "Microsoft Stock Called Oversold After Service Outages",
-            "summary": "JPMorgan believes the pullback in Microsoft stock after its recent service outages offers an attractive entry point to the software giant.",
-            "time": "2026-12-15T21:18:56+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://finance.yahoo.com/m/57501c44-f7b4-3111-b457-0a739dc95267/microsoft-stock-called.html?.tsrc=rss",
-            "link": "https://finance.yahoo.com/m/57501c44-f7b4-3111-b457-0a739dc95267/microsoft-stock-called.html?.tsrc=rss",
             "ticker": "MSFT",
             "tickers": [
               "MSFT"
@@ -11310,7 +11328,7 @@
             "gate": "3. Gemini AI Radar",
             "status": "PASS",
             "passed": true,
-            "detail": "Sentiment Bearish (No adverse 8-K filings)"
+            "detail": "Sentiment Neutral (No adverse 8-K filings)"
           },
           {
             "gate": "4. Time Machine Odds",
@@ -11420,11 +11438,11 @@
           "name": "trader-news",
           "title": "SEC 8-K Filings & Catalysts",
           "status": "PASS",
-          "badge": "CATALYST: WARN",
+          "badge": "CATALYST: PASS",
           "badge_color": "jade",
-          "metric": "Sentiment: Bearish (Confidence: 79%)",
+          "metric": "Sentiment: Neutral (Confidence: 62%)",
           "verdict": "GEMINI 3.5 AI RADAR: CLEARED",
-          "details": "MSFT: HOLD \u2014 Microsoft Stock Just Fell 20% From Its Record High for the 15th Time Since 1986. History Says What Came Next. No trading halts, SEC warnings, or risky share dilution found."
+          "details": "MSFT: HOLD \u2014 MSFT Stock: JPMorgan Adds Microsoft to Analyst Focus List With $625 Price Target. No trading halts, SEC warnings, or risky share dilution found."
         },
         {
           "id": "trader-broker",
@@ -11567,7 +11585,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1797401827.0791688,
+      "cached_at": 1797407356.9794233,
       "cache_age_seconds": 0.0
     }
   },
@@ -50272,44 +50290,6 @@
     ],
     "NVDA": [
       {
-        "title": "Report: Nvidia CEO Jensen Huang admits to sex with more foreign nationals",
-        "headline": "Report: Nvidia CEO Jensen Huang admits to sex with more foreign nationals",
-        "summary": "The New York Times reported that Nvidia CEO Jensen Huang admitted during a closed-door congressional hearing last week to having sexual relationships with more foreign nationals than previously acknowledged, including at least one woman in Taiwan. CNN\u2019s Will Ripley reports from Taipei on AC360.",
-        "time": "2026-12-16T04:45:32+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://www.cnn.com/2026/12/15/business/video/nvidia-huang-congress-testimony?cid=external-feeds_iluminar_yahoo&.tsrc=rss",
-        "link": "https://www.cnn.com/2026/12/15/business/video/nvidia-huang-congress-testimony?cid=external-feeds_iluminar_yahoo&.tsrc=rss",
-        "ticker": "NVDA",
-        "tickers": [
-          "NVDA"
-        ],
-        "tags": [
-          "people"
-        ]
-      },
-      {
-        "title": "NVDA Stock Drops To 20-Month Low: CEO Jensen Huang Reportedly Revealed More Affairs Than Previously Disclosed",
-        "headline": "NVDA Stock Drops To 20-Month Low: CEO Jensen Huang Reportedly Revealed More Affairs Than Previously Disclosed",
-        "summary": "The reported disclosure raises fresh national security concerns over potential exposure to foreign intelligence agencies.",
-        "time": "2026-12-16T02:15:52+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-drops-to-20-month-low-ceo-jensen-huang-reportedly-revealed-more-affairs-than-previously-disclosed/cN56tzyRaRP?.tsrc=rss",
-        "link": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-drops-to-20-month-low-ceo-jensen-huang-reportedly-revealed-more-affairs-than-previously-disclosed/cN56tzyRaRP?.tsrc=rss",
-        "ticker": "NVDA",
-        "tickers": [
-          "NVDA"
-        ],
-        "tags": [
-          "people"
-        ]
-      },
-      {
         "title": "Nvidia stock declines 3%, erasing 50% of its market cap value since October peak - Yahoo Finance",
         "headline": "Nvidia stock declines 3%, erasing 50% of its market cap value since October peak - Yahoo Finance",
         "time": "Tue, 15 Dec 2026 21:11:30 GMT",
@@ -50326,91 +50306,108 @@
         ]
       },
       {
-        "title": "Bank of America aggressively revamps Nvidia stock target for 2027",
-        "headline": "Bank of America aggressively revamps Nvidia stock target for 2027",
-        "summary": "Dip buyers face a major test before 2027.",
-        "time": "2026-12-16T05:03:00+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://www.thestreet.com/investing/stocks/bank-of-america-aggressively-cuts-nvidia-stock-target-for-2027?.tsrc=rss",
-        "link": "https://www.thestreet.com/investing/stocks/bank-of-america-aggressively-cuts-nvidia-stock-target-for-2027?.tsrc=rss",
-        "ticker": "NVDA",
-        "tickers": [
-          "NVDA"
-        ],
-        "tags": [
-          "live-news",
-          "NVDA"
-        ]
-      },
-      {
-        "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge \u2014 SPY, NVDA, QQQ, ANT In Focus",
-        "headline": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge \u2014 SPY, NVDA, QQQ, ANT In Focus",
-        "summary": "Broader concerns around technology names persisted early this week, even as Nvidia shares plunged to a 20-month low.",
-        "time": "2026-12-16T04:50:25+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-climb-overnight-after-steep-market-loss-on-oil-plunge-spy-nvda-qqq-ant-in-focus/cN56xckRaR9?.tsrc=rss",
-        "link": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-climb-overnight-after-steep-market-loss-on-oil-plunge-spy-nvda-qqq-ant-in-focus/cN56xckRaR9?.tsrc=rss",
-        "ticker": "NVDA",
-        "tickers": [
-          "NVDA"
-        ],
-        "tags": [
-          "macro"
-        ]
-      },
-      {
-        "title": "Nvidia freeze hands China's AI chip market to Huawei, local rivals",
-        "headline": "Nvidia freeze hands China's AI chip market to Huawei, local rivals",
-        "summary": "IntelliNews summary: ByteDance, Alibaba and Tencent had ordered more than 3mn RTX Pro 5500 cards worth over $35bn at list prices. Nvidia had already stopped shipping H200s to China in November and is not seeking licences for a successor.",
-        "time": "2026-12-16T04:21:26+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "http://www.intellinews.com/nvidia-freeze-hands-chinas-ai-chip-market-to-huawei-local-rivals/?.tsrc=rss",
-        "link": "http://www.intellinews.com/nvidia-freeze-hands-chinas-ai-chip-market-to-huawei-local-rivals/?.tsrc=rss",
-        "ticker": "NVDA",
-        "tickers": [
-          "NVDA"
-        ],
-        "tags": [
-          "live-news",
-          "NVDA"
-        ]
-      },
-      {
-        "title": "\u2018Good Buy Signal\u2019: Ross Gerber Sees Potential Opportunity as Nvidia Stock Crashes to 19-Month Low",
-        "headline": "\u2018Good Buy Signal\u2019: Ross Gerber Sees Potential Opportunity as Nvidia Stock Crashes to 19-Month Low",
-        "summary": "Investor Ross Gerber said Tuesday that it is typically a good sign to buy when sentiment sours, as investors dump Nvidia Corp. (NASDAQ:NVDA) shares to their lowest level in more than a year and a half. Barron\u2019s Closes Its Nvidia Call Barron\u2019s told readers it is closing out its recommendation to buy shares in the \u201cGPU giant\u201d and will re-evaluate when the stock hits $100, according to a post on X by CNBC\u2019s Carl Quintanilla. \u201cIt\u2019s time to admit defeat\u2014and our mistakes,\u201d Barron\u2019s said, just days ear",
-        "time": "2026-12-16T02:42:11+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://finance.yahoo.com/markets/stocks/articles/good-buy-signal-ross-gerber-024211940.html?.tsrc=rss",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/good-buy-signal-ross-gerber-024211940.html?.tsrc=rss",
-        "ticker": "NVDA",
-        "tickers": [
-          "NVDA"
-        ],
-        "tags": [
-          "live-news",
-          "NVDA"
-        ]
-      },
-      {
         "title": "NVDA: Nvidia Stock Hits Fresh 52-Week Low as AI Fears Deepen - Yahoo Finance",
         "headline": "NVDA: Nvidia Stock Hits Fresh 52-Week Low as AI Fears Deepen - Yahoo Finance",
         "time": "Tue, 15 Dec 2026 17:04:40 GMT",
         "source": "Yahoo Finance",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa0E2MFFjYTZjc0lwdkN6Ymg5SndZY1l2Ni1RNEU0RWFrZS16V0doMVdLa1ZFOEV2bXN4T1BJWS1NS1h3UmFrWDlSR1RWcjdNSjhjRjlxYmVIOW5YeGQyblA4ZGZ0Q1V1YlhxMzdVRFdLeXA5MTR3VHNSSWx4ZVpCbzJqOGYtclhCSUdJNUdmUkdVdHVhNmpqNQ?oc=5",
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa0E2MFFjYTZjc0lwdkN6Ymg5SndZY1l2Ni1RNEU0RWFrZS16V0doMVdLa1ZFOEV2bXN4T1BJWS1NS1h3UmFrWDlSR1RWcjdNSjhjRjlxYmVIOW5YeGQyblA4ZGZ0Q1V1YlhxMzdVRFdLeXA5MTR3VHNSSWx4ZVpCbzJqOGYtclhCSUdJNUdmUkdVdHVhNmpqNQ?oc=5",
+        "ticker": "NVDA",
+        "tickers": [
+          "NVDA"
+        ],
+        "tags": [
+          "live-news",
+          "NVDA"
+        ]
+      },
+      {
+        "title": "NVDA Stock Price Targets Cut By Evercore, BofA Amid Neocloud Funding Concerns, Rising Scrutiny - Yahoo Finance",
+        "headline": "NVDA Stock Price Targets Cut By Evercore, BofA Amid Neocloud Funding Concerns, Rising Scrutiny - Yahoo Finance",
+        "time": "Mon, 14 Dec 2026 13:04:09 GMT",
+        "source": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlIyblRfaUFwU0xxYmYzVkhIRXM1ZHFPTlpQREUwZnlpU043MHpIS1pyME5IcUt2aDV4WklISHBBOWQxUnZ6NXZ0TTJCMnp1NlJyNEVqUGlOUEtjMno3bkdVMjlhalQzWldfelBuS2g4b1k4QlhSaXkwbm9iQnlPazdOTUFkcHZ2d0NOVTFJWk9lWnI3MlR3Nw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlIyblRfaUFwU0xxYmYzVkhIRXM1ZHFPTlpQREUwZnlpU043MHpIS1pyME5IcUt2aDV4WklISHBBOWQxUnZ6NXZ0TTJCMnp1NlJyNEVqUGlOUEtjMno3bkdVMjlhalQzWldfelBuS2g4b1k4QlhSaXkwbm9iQnlPazdOTUFkcHZ2d0NOVTFJWk9lWnI3MlR3Nw?oc=5",
+        "ticker": "NVDA",
+        "tickers": [
+          "NVDA"
+        ],
+        "tags": [
+          "live-news",
+          "NVDA"
+        ]
+      },
+      {
+        "title": "Here Are My 2 Scenarios for Nvidia\u2019s Stock Price by the End of 2027. - Nasdaq",
+        "headline": "Here Are My 2 Scenarios for Nvidia\u2019s Stock Price by the End of 2027. - Nasdaq",
+        "time": "Sun, 13 Dec 2026 11:30:00 GMT",
+        "source": "Nasdaq",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWhMQWo4Tk5TZTJGSWJsZWI2dzlQVjB5ZFZUeFNTSWFEV1VBXzUzcEc3MWpuOFpvb3pPcnV1bzAtb3JzOXJnQl80eFhSa0tzOHQ4dzZQU25lVkRQY0ZzV2laVG03U0U0VXM4bm9aX0duRUpTVktLa1R2VUo2SnpqZXZxczUyalViX2xBZw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWhMQWo4Tk5TZTJGSWJsZWI2dzlQVjB5ZFZUeFNTSWFEV1VBXzUzcEc3MWpuOFpvb3pPcnV1bzAtb3JzOXJnQl80eFhSa0tzOHQ4dzZQU25lVkRQY0ZzV2laVG03U0U0VXM4bm9aX0duRUpTVktLa1R2VUo2SnpqZXZxczUyalViX2xBZw?oc=5",
+        "ticker": "NVDA",
+        "tickers": [
+          "NVDA"
+        ],
+        "tags": [
+          "live-news",
+          "NVDA"
+        ]
+      },
+      {
+        "title": "Nvidia Stock Is Down Near $130. Here's Why I'm Not Buying More Yet. - Nasdaq",
+        "headline": "Nvidia Stock Is Down Near $130. Here's Why I'm Not Buying More Yet. - Nasdaq",
+        "time": "Fri, 11 Dec 2026 15:05:00 GMT",
+        "source": "Nasdaq",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRXcyaVRFNlN2ZkNzaUJtUnE3cGd4dmxtT1d1V19ZXzVROGY4NUZPZ0dFS0M4UW5qTW81Vl9YelFwUUx1N2Qyc0dCSGJnb3JENEVpeVE2RHZVa25hU3ZnaEQwRWpjTk45aUZGNFFsWngwS0RHbU5aSmF3djBOVkxRV0o4NDRUTVA4TmowMWhmaGlSQjdvbUE?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRXcyaVRFNlN2ZkNzaUJtUnE3cGd4dmxtT1d1V19ZXzVROGY4NUZPZ0dFS0M4UW5qTW81Vl9YelFwUUx1N2Qyc0dCSGJnb3JENEVpeVE2RHZVa25hU3ZnaEQwRWpjTk45aUZGNFFsWngwS0RHbU5aSmF3djBOVkxRV0o4NDRUTVA4TmowMWhmaGlSQjdvbUE?oc=5",
+        "ticker": "NVDA",
+        "tickers": [
+          "NVDA"
+        ],
+        "tags": [
+          "live-news",
+          "NVDA"
+        ]
+      },
+      {
+        "title": "Is Nvidia Stock a Buy After Hitting Its Lowest Price Since May 2025? - Nasdaq",
+        "headline": "Is Nvidia Stock a Buy After Hitting Its Lowest Price Since May 2025? - Nasdaq",
+        "time": "Mon, 14 Dec 2026 17:43:00 GMT",
+        "source": "Nasdaq",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYWwwWFF6SVRUeWtZbDlmUm85SnJiRHJiREVhRTUtUmxLYzJxSUZIbzhFQUVFS2dDSFdNTzFsNTNhc3hEaHpFbFU0QVIxYVg0c0J0R2VWSGR3emxGcDZwTmtZS2dqS3BVN2oxQlAwd2Vma2U2cm9vN0tIdXpxTGpWNTJqamxkajVXcUtXc0ppUnhEdw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYWwwWFF6SVRUeWtZbDlmUm85SnJiRHJiREVhRTUtUmxLYzJxSUZIbzhFQUVFS2dDSFdNTzFsNTNhc3hEaHpFbFU0QVIxYVg0c0J0R2VWSGR3emxGcDZwTmtZS2dqS3BVN2oxQlAwd2Vma2U2cm9vN0tIdXpxTGpWNTJqamxkajVXcUtXc0ppUnhEdw?oc=5",
+        "ticker": "NVDA",
+        "tickers": [
+          "NVDA"
+        ],
+        "tags": [
+          "live-news",
+          "NVDA"
+        ]
+      },
+      {
+        "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2027 - Nasdaq",
+        "headline": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2027 - Nasdaq",
+        "time": "Sat, 12 Dec 2026 16:52:00 GMT",
+        "source": "Nasdaq",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSXRvSjN3OGlDazJpek8ycHpqeVJWS3RWUGtiUF9XaXhENTdkcnBpMXZRSGRnZFpiYjh4RjJ4aHVMUzNwSGJTNmdrTlV6ZEU2R1hRLTlKQm5LMUtXVG9meUhPUmpJY1k2VmhVOWZhckdKU01CanBIeU94N095TUtGOUIzSTU2SUlSSXdr?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSXRvSjN3OGlDazJpek8ycHpqeVJWS3RWUGtiUF9XaXhENTdkcnBpMXZRSGRnZFpiYjh4RjJ4aHVMUzNwSGJTNmdrTlV6ZEU2R1hRLTlKQm5LMUtXVG9meUhPUmpJY1k2VmhVOWZhckdKU01CanBIeU94N095TUtGOUIzSTU2SUlSSXdr?oc=5",
+        "ticker": "NVDA",
+        "tickers": [
+          "NVDA"
+        ],
+        "tags": [
+          "live-news",
+          "NVDA"
+        ]
+      },
+      {
+        "title": "Prediction: This Will Be Nvidia's Stock Price by the End of 2027 - Nasdaq",
+        "headline": "Prediction: This Will Be Nvidia's Stock Price by the End of 2027 - Nasdaq",
+        "time": "Wed, 09 Dec 2026 20:50:00 GMT",
+        "source": "Nasdaq",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdk1rZVNGRGpJMGNlc0ZRbTRqR04zcnJXQmxEcF9vTDI2cnV1OHhUdHVOY01xa1JjSG1rQnlXUGFiTnF6MVVkRm5kQ0RwWU5ibm41VUdhVXVncVI0V1BhQ2ZmM2JsLS1ud3F4Nm4zVmVtc0RacnN4TFJsWS1LcjVZT3ZFcXRPWFI1?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdk1rZVNGRGpJMGNlc0ZRbTRqR04zcnJXQmxEcF9vTDI2cnV1OHhUdHVOY01xa1JjSG1rQnlXUGFiTnF6MVVkRm5kQ0RwWU5ibm41VUdhVXVncVI0V1BhQ2ZmM2JsLS1ud3F4Nm4zVmVtc0RacnN4TFJsWS1LcjVZT3ZFcXRPWFI1?oc=5",
         "ticker": "NVDA",
         "tickers": [
           "NVDA"
@@ -50887,19 +50884,22 @@
     ],
     "SOFI": [
       {
-        "title": "SoFi Expects About 48% Earnings Growth in 2027. Is the Stock a Buy After Losing About Half Its Value in 2026? - The Globe and Mail",
-        "headline": "SoFi Expects About 48% Earnings Growth in 2027. Is the Stock a Buy After Losing About Half Its Value in 2026? - The Globe and Mail",
-        "time": "Tue, 15 Dec 2026 11:48:02 GMT",
-        "source": "The Globe and Mail",
-        "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPdHBaTVhIZ0gxMmVLTmtjNGtnNlBrdVk4U0JBOXh1M01yTGpZci1hMlpfSzJfUEIyUDIxcTNScWJUbDFSR1dTOEZIZ3pwMkVOdFh5c09OS1gtTEVFNmp4ZGRUODI4MkZmUm8wSHRqbzhEdlpZNm1zTUpWSkRxdmtfVzVkQWFaVWtQdWo3ajFMdXNjRFFXUWVEYWEzeENLRDRnVUZOaUdDSVRJRVNUS1lpY3pkT2MwX2tVbmlDeDlRQmt3WkZQQlRHcTJWYlZYVFdPSnR0R1NtME81ZVFPaGIzZkhQbXZoNU95ZXV3V3gzQWdzT1M3NVQ5enZrMmVDTUNRQmRVN0U5Yk9qS0x1X3ExbzFaYzNZNVR4UTRXZXdB?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPdHBaTVhIZ0gxMmVLTmtjNGtnNlBrdVk4U0JBOXh1M01yTGpZci1hMlpfSzJfUEIyUDIxcTNScWJUbDFSR1dTOEZIZ3pwMkVOdFh5c09OS1gtTEVFNmp4ZGRUODI4MkZmUm8wSHRqbzhEdlpZNm1zTUpWSkRxdmtfVzVkQWFaVWtQdWo3ajFMdXNjRFFXUWVEYWEzeENLRDRnVUZOaUdDSVRJRVNUS1lpY3pkT2MwX2tVbmlDeDlRQmt3WkZQQlRHcTJWYlZYVFdPSnR0R1NtME81ZVFPaGIzZkhQbXZoNU95ZXV3V3gzQWdzT1M3NVQ5enZrMmVDTUNRQmRVN0U5Yk9qS0x1X3ExbzFaYzNZNVR4UTRXZXdB?oc=5",
+        "title": "SoFi Expects About 48% Earnings Growth in 2027. Is the Stock a Buy After Losing About Half Its Value in 2026?",
+        "headline": "SoFi Expects About 48% Earnings Growth in 2027. Is the Stock a Buy After Losing About Half Its Value in 2026?",
+        "summary": "The stock has been crushed this year, but 2027 could bring change.",
+        "time": "2026-12-15T11:42:01+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://www.fool.com/investing/2026/12/15/sofi-expects-about-48-earnings-growth-in-2027-is-the-stock-a-buy-after-losing-about-half-its-value-in-2026/?.tsrc=rss",
+        "link": "https://www.fool.com/investing/2026/12/15/sofi-expects-about-48-earnings-growth-in-2027-is-the-stock-a-buy-after-losing-about-half-its-value-in-2026/?.tsrc=rss",
         "ticker": "SOFI",
         "tickers": [
           "SOFI"
         ],
         "tags": [
-          "live-news",
-          "SOFI"
+          "earnings"
         ]
       },
       {
@@ -50919,92 +50919,16 @@
         ]
       },
       {
-        "title": "SOFI Stock Dips Overnight: Insiders Disclose Proposed Share Sales Worth About $1.55M - TradingView",
-        "headline": "SOFI Stock Dips Overnight: Insiders Disclose Proposed Share Sales Worth About $1.55M - TradingView",
-        "time": "Wed, 16 Dec 2026 01:39:00 GMT",
-        "source": "TradingView",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNajhfUG5MZFZrUEttQ0ZIY2xwdGxDZjQwWllWTzFaY25lemRnaGt3Sk4zWXVEWnh1MXVJb2M1a0JKTWRCdmd4MW5EdjFfSllhd2w5cVAwVF9BZ2lxaDNHRy1QVFdDa1BESkFBMVF1UURoQ0dkMV9maWhvZ2M5YmlwMlh3ZUppN0dCeHh6djh3N3Jnc2hoei01QnQ3Z3ZSYVBtME1IbUhfRmlTUExvVjNLNzVDckZlNjJFZDBybUNsd1dTTE5paVBldms5V2loSDUwbDJOYlJIUzlGQ0k?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNajhfUG5MZFZrUEttQ0ZIY2xwdGxDZjQwWllWTzFaY25lemRnaGt3Sk4zWXVEWnh1MXVJb2M1a0JKTWRCdmd4MW5EdjFfSllhd2w5cVAwVF9BZ2lxaDNHRy1QVFdDa1BESkFBMVF1UURoQ0dkMV9maWhvZ2M5YmlwMlh3ZUppN0dCeHh6djh3N3Jnc2hoei01QnQ3Z3ZSYVBtME1IbUhfRmlTUExvVjNLNzVDckZlNjJFZDBybUNsd1dTTE5paVBldms5V2loSDUwbDJOYlJIUzlGQ0k?oc=5",
-        "ticker": "SOFI",
-        "tickers": [
-          "SOFI"
-        ],
-        "tags": [
-          "live-news",
-          "SOFI"
-        ]
-      },
-      {
-        "title": "SoFi Technologies (SOFI) Stock Forum and Discussion - Moomoo",
-        "headline": "SoFi Technologies (SOFI) Stock Forum and Discussion - Moomoo",
-        "time": "Fri, 11 Dec 2026 16:01:00 GMT",
-        "source": "Moomoo",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzQ3FCQkducHhPUXVhSjhJaHR3QmJXWU5ZSllWYXUwekZRNDRrc1l0YXlLc0pkbHFrUkVoc1BOTnRINTJNU2FYUlo0RFpvbTMzakpxWGhjLWNZUQ?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzQ3FCQkducHhPUXVhSjhJaHR3QmJXWU5ZSllWYXUwekZRNDRrc1l0YXlLc0pkbHFrUkVoc1BOTnRINTJNU2FYUlo0RFpvbTMzakpxWGhjLWNZUQ?oc=5",
-        "ticker": "SOFI",
-        "tickers": [
-          "SOFI"
-        ],
-        "tags": [
-          "live-news",
-          "SOFI"
-        ]
-      },
-      {
-        "title": "Is SoFi Stock a Buy, Sell, or Hold at Less Than Half Its Record High? - Nasdaq",
-        "headline": "Is SoFi Stock a Buy, Sell, or Hold at Less Than Half Its Record High? - Nasdaq",
-        "time": "Mon, 14 Dec 2026 16:20:00 GMT",
-        "source": "Nasdaq",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVlF4LWZaVlk1WjZ4TF84eVUyQjhSR213S3lsRXBfYVh4QkJ3bW8yRTllN0dac2phRlNjR3NrY0NGLWExeGFiOGJKY0JKWnpnNlRjWU9POGNfdUdNR2F5T0MtNUR5T3RkRFFxNVlMTFN3MlMtdFp1eTJHQXIyWHRIc2YyZkQwODE4YlpTcUxn?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVlF4LWZaVlk1WjZ4TF84eVUyQjhSR213S3lsRXBfYVh4QkJ3bW8yRTllN0dac2phRlNjR3NrY0NGLWExeGFiOGJKY0JKWnpnNlRjWU9POGNfdUdNR2F5T0MtNUR5T3RkRFFxNVlMTFN3MlMtdFp1eTJHQXIyWHRIc2YyZkQwODE4YlpTcUxn?oc=5",
-        "ticker": "SOFI",
-        "tickers": [
-          "SOFI"
-        ],
-        "tags": [
-          "live-news",
-          "SOFI"
-        ]
-      },
-      {
-        "title": "SoFi Stock Has Lost More Than Half Its Value In 2026: What's Going On? - Benzinga",
-        "headline": "SoFi Stock Has Lost More Than Half Its Value In 2026: What's Going On? - Benzinga",
-        "time": "Tue, 15 Dec 2026 19:48:13 GMT",
-        "source": "Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaVRMUC1TVlF2cEY1RFgwS3M2dzVTU0ZsSFY0SUVnZG1iRTVVSEVYYnVSUTRDQjFjd1FlZTRWZlA5eFVObHphYjNHX3gxN2M5YllUb2tidmlfcHpRQ3lhR01yRDBZNGNjc1ZWSWhlUldId2h2QUdxRU1MTW54WWF0SlRhVjZLSG1sanpwM1V6My1oSmRVRjF5WUhsUFVBU2laLUVqdHNBaG91YjczeWgtOHB6UFJxb28tMlRhUFlIcEtoQWtDc1BZ?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaVRMUC1TVlF2cEY1RFgwS3M2dzVTU0ZsSFY0SUVnZG1iRTVVSEVYYnVSUTRDQjFjd1FlZTRWZlA5eFVObHphYjNHX3gxN2M5YllUb2tidmlfcHpRQ3lhR01yRDBZNGNjc1ZWSWhlUldId2h2QUdxRU1MTW54WWF0SlRhVjZLSG1sanpwM1V6My1oSmRVRjF5WUhsUFVBU2laLUVqdHNBaG91YjczeWgtOHB6UFJxb28tMlRhUFlIcEtoQWtDc1BZ?oc=5",
-        "ticker": "SOFI",
-        "tickers": [
-          "SOFI"
-        ],
-        "tags": [
-          "live-news",
-          "SOFI"
-        ]
-      },
-      {
-        "title": "SoFi Has Had a Bank Charter Since 2022. Here's What That Means for the Stock. - Nasdaq",
-        "headline": "SoFi Has Had a Bank Charter Since 2022. Here's What That Means for the Stock. - Nasdaq",
-        "time": "Mon, 14 Dec 2026 11:20:00 GMT",
-        "source": "Nasdaq",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZGg1dHA2NlFrWV9PSElOekl6YjRNUkhUYmpTcHpsYzNxaXl2UE9obGFlc3MxbDliZ2U4eW5DQWZlQXZKdmFyV0dmajlRa2p2Q1lweHFqLVdxMWg1YTI5R1licDBjVUVnc28taS16UXpSb3ZvYXBQSTRuNXRfV1B6Q29qMmRScS02dVpXQTdn?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZGg1dHA2NlFrWV9PSElOekl6YjRNUkhUYmpTcHpsYzNxaXl2UE9obGFlc3MxbDliZ2U4eW5DQWZlQXZKdmFyV0dmajlRa2p2Q1lweHFqLVdxMWg1YTI5R1licDBjVUVnc28taS16UXpSb3ZvYXBQSTRuNXRfV1B6Q29qMmRScS02dVpXQTdn?oc=5",
-        "ticker": "SOFI",
-        "tickers": [
-          "SOFI"
-        ],
-        "tags": [
-          "live-news",
-          "SOFI"
-        ]
-      },
-      {
-        "title": "SOFI Stock On Track To Post 2nd Week Of Decline \u2013 Here\u2019s Why This Analyst Softened Its Bearish Stance - Yahoo Finance",
-        "headline": "SOFI Stock On Track To Post 2nd Week Of Decline \u2013 Here\u2019s Why This Analyst Softened Its Bearish Stance - Yahoo Finance",
-        "time": "Fri, 11 Dec 2026 03:49:00 GMT",
+        "title": "SOFI Stock Dips Overnight: Insiders Disclose Proposed Share Sales Worth About $1.55M",
+        "headline": "SOFI Stock Dips Overnight: Insiders Disclose Proposed Share Sales Worth About $1.55M",
+        "summary": "Four executives of SoFi Technologies filed plans to sell a combined 126,687 shares in the company worth approximately $1.55 million.",
+        "time": "2026-12-16T01:39:32+00:00",
         "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR1g1c2RIYUo2dEk2cFlNNkw4WHhkSXA5S05kMHZqNFZCdk03VUk5TWhXWExJSzNjbWtLVEkwTElrMDFlblhxOW1fZFNBbG8yaTZzNUNwaVBfVHh1dklQQ0tzMkJUdEQwZ2QyY01LaGV5OVE1ak90aFUtVlVJZDEtYm9uNzRqWnFOTFpsWndHZUVQcTQ4?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR1g1c2RIYUo2dEk2cFlNNkw4WHhkSXA5S05kMHZqNFZCdk03VUk5TWhXWExJSzNjbWtLVEkwTElrMDFlblhxOW1fZFNBbG8yaTZzNUNwaVBfVHh1dklQQ0tzMkJUdEQwZ2QyY01LaGV5OVE1ak90aFUtVlVJZDEtYm9uNzRqWnFOTFpsWndHZUVQcTQ4?oc=5",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://stocktwits.com/news-articles/markets/equity/sofi-stock-dips-overnight-insiders-disclose-proposed-share-sales-worth-about-1-55-m/cN56r6RRaRT?.tsrc=rss",
+        "link": "https://stocktwits.com/news-articles/markets/equity/sofi-stock-dips-overnight-insiders-disclose-proposed-share-sales-worth-about-1-55-m/cN56r6RRaRT?.tsrc=rss",
         "ticker": "SOFI",
         "tickers": [
           "SOFI"
@@ -51012,6 +50936,104 @@
         "tags": [
           "live-news",
           "SOFI"
+        ]
+      },
+      {
+        "title": "SoFi Announces Monthly Distributions on $THTA (10.00%)",
+        "headline": "SoFi Announces Monthly Distributions on $THTA (10.00%)",
+        "summary": "NEW YORK, Dec. 15, 2026 (GLOBE NEWSWIRE) -- SoFi, a leading provider of thematic and income ETFs, today announced monthly distributions on the SoFi Enhanced Yield ETF (THTA). Distribution as of 12/15/2026 ETFTickerDistributionper ShareDistributionRate *30-DaySECYield**Ex-DateRecordDatePaymentDateTHTA$0.1310210.00%3.72%12/16/202612/16/202612/17/2026 Inception date: 11/15/2023Click here to view standardized performance for THTA. THTA, launched in partnership with Tidal Investments LLC, seeks curre",
+        "time": "2026-12-15T13:00:00+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://finance.yahoo.com/markets/options/articles/sofi-announces-monthly-distributions-thta-130000042.html?.tsrc=rss",
+        "link": "https://finance.yahoo.com/markets/options/articles/sofi-announces-monthly-distributions-thta-130000042.html?.tsrc=rss",
+        "ticker": "SOFI",
+        "tickers": [
+          "SOFI"
+        ],
+        "tags": [
+          "live-news",
+          "SOFI"
+        ]
+      },
+      {
+        "title": "Wall Street Still Prices SoFi Like a Risky Lender Missing a $3.8 Billion Fee Engine Growing 158%",
+        "headline": "Wall Street Still Prices SoFi Like a Risky Lender Missing a $3.8 Billion Fee Engine Growing 158%",
+        "summary": "SoFi's stock has dropped by half this year, yet one investor buys more after every earnings report. A hidden part of the business, plus one credit risk he refuses to ignore, explains why he won't stop.",
+        "time": "2026-12-14T15:45:17+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://247wallst.com/investing/2026/12/14/wall-street-still-prices-sofi-like-a-risky-lender-missing-a-3-8-billion-fee-engine-growing-158/?.tsrc=rss",
+        "link": "https://247wallst.com/investing/2026/12/14/wall-street-still-prices-sofi-like-a-risky-lender-missing-a-3-8-billion-fee-engine-growing-158/?.tsrc=rss",
+        "ticker": "SOFI",
+        "tickers": [
+          "SOFI"
+        ],
+        "tags": [
+          "earnings"
+        ]
+      },
+      {
+        "title": "SoFi Technologies, Inc. (SOFI) Falls More Steeply Than Broader Market: What Investors Need to Know",
+        "headline": "SoFi Technologies, Inc. (SOFI) Falls More Steeply Than Broader Market: What Investors Need to Know",
+        "summary": "In the latest trading session, SoFi Technologies, Inc. (SOFI) closed at $12.04, marking a -3.29% move from the previous day.",
+        "time": "2026-12-15T21:45:05+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sofi-technologies-inc-sofi-falls-214505753.html?.tsrc=rss",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/sofi-technologies-inc-sofi-falls-214505753.html?.tsrc=rss",
+        "ticker": "SOFI",
+        "tickers": [
+          "SOFI"
+        ],
+        "tags": [
+          "live-news",
+          "SOFI"
+        ]
+      },
+      {
+        "title": "SoFi Technologies (SOFI) Expands Emergency Loans And Savings Push, Is It Still Below Fair Value?",
+        "headline": "SoFi Technologies (SOFI) Expands Emergency Loans And Savings Push, Is It Still Below Fair Value?",
+        "summary": "Recent headlines around SoFi Technologies (SOFI) focus on two products that speak directly to this market moment. High-yield savings accounts tied to rising rates and new unsecured personal emergency loans for unemployed borrowers are shaping the conversation. Despite the product headlines, SoFi Technologies has been under pressure, with the 30-day share price return down 19.26% and the year-to-date share price return down 54.66%, while the 3-year total shareholder return of 28.88% points to...",
+        "time": "2026-12-15T17:10:56+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sofi-technologies-sofi-expands-emergency-171056381.html?.tsrc=rss",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/sofi-technologies-sofi-expands-emergency-171056381.html?.tsrc=rss",
+        "ticker": "SOFI",
+        "tickers": [
+          "SOFI"
+        ],
+        "tags": [
+          "live-news",
+          "SOFI"
+        ]
+      },
+      {
+        "title": "SoFi Could Be Approaching a Profitability Milestone That Changes Its Valuation",
+        "headline": "SoFi Could Be Approaching a Profitability Milestone That Changes Its Valuation",
+        "summary": "SoFi has beaten earnings estimates six straight times, yet its stock has lost nearly half its value this year. One overlooked shift in how predictable its profits have become may explain why our model sees the market getting it wrong.",
+        "time": "2026-12-14T15:17:58+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://247wallst.com/investing/2026/12/14/sofi-could-be-approaching-a-profitability-milestone-that-changes-its-valuation/?.tsrc=rss",
+        "link": "https://247wallst.com/investing/2026/12/14/sofi-could-be-approaching-a-profitability-milestone-that-changes-its-valuation/?.tsrc=rss",
+        "ticker": "SOFI",
+        "tickers": [
+          "SOFI"
+        ],
+        "tags": [
+          "earnings"
         ]
       }
     ],
@@ -51040,12 +51062,12 @@
         ]
       },
       {
-        "title": "GME Stock Eyes 5th Week In Green: A Streak Of Insider Buys Builds Hype For GameStop - Stocktwits",
-        "headline": "GME Stock Eyes 5th Week In Green: A Streak Of Insider Buys Builds Hype For GameStop - Stocktwits",
-        "time": "Sat, 12 Dec 2026 15:41:15 GMT",
-        "source": "Stocktwits",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNLXJuSXR2Q25BbVNXdWkxUTZQMmQzMTJlTkNiWDhmWl96MVJoallVa2FjenRmUVBGc2VLY01iRndFa043S0UyUHNOdGpINGNWNW0yak1HSmJXejA1aWZGMWlYa2E4NXlLWWpDaWZmS2RVTm9DQ3dTbWNiNFFpWnhmSkNtYk9hYXZrTVhaclNabS1ldkpaV0N1YklLRWs0eGVLODBoMEpjUlhVT2t0V191ajBidGN2azMzNzBvdzRGY0E4X1UxbDQ5QzFxdlA5SDZYZDFvWlRTa0xGalZaZFNsVw?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNLXJuSXR2Q25BbVNXdWkxUTZQMmQzMTJlTkNiWDhmWl96MVJoallVa2FjenRmUVBGc2VLY01iRndFa043S0UyUHNOdGpINGNWNW0yak1HSmJXejA1aWZGMWlYa2E4NXlLWWpDaWZmS2RVTm9DQ3dTbWNiNFFpWnhmSkNtYk9hYXZrTVhaclNabS1ldkpaV0N1YklLRWs0eGVLODBoMEpjUlhVT2t0V191ajBidGN2azMzNzBvdzRGY0E4X1UxbDQ5QzFxdlA5SDZYZDFvWlRTa0xGalZaZFNsVw?oc=5",
+        "title": "GME Stock Quote Price and Forecast - CNN",
+        "headline": "GME Stock Quote Price and Forecast - CNN",
+        "time": "Tue, 15 Dec 2026 04:17:34 GMT",
+        "source": "CNN",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JWDk1Sk1jckU1R2JpbndFZjJoUlJJd0FrSHI1MzFhcE1keGowSG5PX0JCc0R6YWVINHZLRmV1ZG1GNkkwYjFIWWpqNjZmVk0?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JWDk1Sk1jckU1R2JpbndFZjJoUlJJd0FrSHI1MzFhcE1keGowSG5PX0JCc0R6YWVINHZLRmV1ZG1GNkkwYjFIWWpqNjZmVk0?oc=5",
         "ticker": "GME",
         "tickers": [
           "GME"
@@ -51201,6 +51223,22 @@
         ]
       },
       {
+        "title": "Archer-Daniels-Midland Company (ADM) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "headline": "Archer-Daniels-Midland Company (ADM) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "time": "Mon, 14 Dec 2026 15:35:47 GMT",
+        "source": "Yahoo! Finance Canada",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yWXVWaFdJMW5RZ2tuNk1KMWVWS1VqRXpVRVJxQUpYb2hoMGtSOEJ6aFQ1al85RFpBY2pSS2lRMjY3OU0wWHFYbk4wUTVkblU1VXhrODZzb250amlYeld6NQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yWXVWaFdJMW5RZ2tuNk1KMWVWS1VqRXpVRVJxQUpYb2hoMGtSOEJ6aFQ1al85RFpBY2pSS2lRMjY3OU0wWHFYbk4wUTVkblU1VXhrODZzb250amlYeld6NQ?oc=5",
+        "ticker": "ADM",
+        "tickers": [
+          "ADM"
+        ],
+        "tags": [
+          "live-news",
+          "ADM"
+        ]
+      },
+      {
         "title": "Archer-Daniels-Midland Company (ADM) Stock Forecasts - Yahoo Finance",
         "headline": "Archer-Daniels-Midland Company (ADM) Stock Forecasts - Yahoo Finance",
         "time": "Fri, 11 Dec 2026 17:47:43 GMT",
@@ -51239,22 +51277,6 @@
         "source": "StockInvest.us",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE05enpkMUtLTDhFSzZVV0hiTmVZc2ltUHYzcTZtR1NLS3VNZHNPQXM3RWRPX2lPZHdidzZ1ZTNNbThhZFN5MDNR?oc=5",
         "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE05enpkMUtLTDhFSzZVV0hiTmVZc2ltUHYzcTZtR1NLS3VNZHNPQXM3RWRPX2lPZHdidzZ1ZTNNbThhZFN5MDNR?oc=5",
-        "ticker": "ADM",
-        "tickers": [
-          "ADM"
-        ],
-        "tags": [
-          "live-news",
-          "ADM"
-        ]
-      },
-      {
-        "title": "Is Archer-Daniels-Midland (ADM) Undervalued After The Broadwing Energy Approval? - Yahoo Finance",
-        "headline": "Is Archer-Daniels-Midland (ADM) Undervalued After The Broadwing Energy Approval? - Yahoo Finance",
-        "time": "Thu, 10 Dec 2026 13:11:28 GMT",
-        "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVjFRQm5adUVvcGJfaVh4Z0I0V2FqSzZ0WTdQeUNHa29FS3pnNnNtWDJ2MWx5ODFkWjMzUFI5eEVEUGx1bFhjVHNXWmgxVGl6M19FWDBWTzlGUGo2dFB4TXhpN2pucGhoSlpHQ0RZQXY2czAxSl93cld0OGZLb1RqY3lVVmpPV0s4R2tIVFhlTjAxcElDSU1BWmNwbmI4Mmk1S2Q2eWZ3?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVjFRQm5adUVvcGJfaVh4Z0I0V2FqSzZ0WTdQeUNHa29FS3pnNnNtWDJ2MWx5ODFkWjMzUFI5eEVEUGx1bFhjVHNXWmgxVGl6M19FWDBWTzlGUGo2dFB4TXhpN2pucGhoSlpHQ0RZQXY2czAxSl93cld0OGZLb1RqY3lVVmpPV0s4R2tIVFhlTjAxcElDSU1BWmNwbmI4Mmk1S2Q2eWZ3?oc=5",
         "ticker": "ADM",
         "tickers": [
           "ADM"
@@ -51456,6 +51478,22 @@
         ]
       },
       {
+        "title": "Arrowhead Pharmaceuticals, Inc. (ARWR) Stock Forecasts - Yahoo! Finance Canada",
+        "headline": "Arrowhead Pharmaceuticals, Inc. (ARWR) Stock Forecasts - Yahoo! Finance Canada",
+        "time": "Wed, 16 Dec 2026 04:58:01 GMT",
+        "source": "Yahoo! Finance Canada",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWXVLQzlaSWtBcGFkTkd1MFJjZFlvTEwtT1Bad1BDcGRXSFF5MVBYV0txeVlSMHlCSDh0NGozM3cxdVNidFdKUng2c2RnWktuVmFSeEItSVNCOG1MMXF2SFhKbm9pRU5OUThnSUVITkViaWk1X0RERllFV2dNOFY3MVFjMDlZNERnWGxFamJ4alJ0cWM?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWXVLQzlaSWtBcGFkTkd1MFJjZFlvTEwtT1Bad1BDcGRXSFF5MVBYV0txeVlSMHlCSDh0NGozM3cxdVNidFdKUng2c2RnWktuVmFSeEItSVNCOG1MMXF2SFhKbm9pRU5OUThnSUVITkViaWk1X0RERllFV2dNOFY3MVFjMDlZNERnWGxFamJ4alJ0cWM?oc=5",
+        "ticker": "ACAD",
+        "tickers": [
+          "ACAD"
+        ],
+        "tags": [
+          "live-news",
+          "ACAD"
+        ]
+      },
+      {
         "title": "Neuren Pharmaceuticals (ASX:NEU) Shares May Be Overvalued As DAYBUE Europe Sales Begin - Yahoo Finance",
         "headline": "Neuren Pharmaceuticals (ASX:NEU) Shares May Be Overvalued As DAYBUE Europe Sales Begin - Yahoo Finance",
         "time": "Wed, 16 Dec 2026 01:13:00 GMT",
@@ -51588,6 +51626,22 @@
     ],
     "MSFT": [
       {
+        "title": "MSFT Stock: JPMorgan Adds Microsoft to Analyst Focus List With $625 Price Target - Coinpedia",
+        "headline": "MSFT Stock: JPMorgan Adds Microsoft to Analyst Focus List With $625 Price Target - Coinpedia",
+        "time": "Wed, 16 Dec 2026 06:00:02 GMT",
+        "source": "Coinpedia",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdXhYXzZnOFhyWlRPY0Q2NExNN00xZ2dPUGJMdm82UVlUY2tTc3ZnSWo2blczRWNwYkh2MGlMSzNuZGw1eDVSbVdzVC13aHFrTUVxZXNoVTdYcW8xcnVZYjBOWTlZZDR4N3p1SHV3OXJQX3NKMFc4T0NucUxzdjhPazEyMEtHaWQzaVV2UXVHZVM1QmRvczhodzJGYUVPUzlMUGROaFJERFMwZmZpMjM0MWZXVjUzenhrc0HSAb8BQVVfeXFMT1dtUk54enVfTThWX2FKemxOS3NqN2g5TmdHc19vdlc1QzY5MjM2M2JTSkVEbGFFYVcyY2ljQUxGOUtqSjRzdE5UWU1yMkEzS1FTR2Nfc05va0RPVXU0WVNySEhPRkthZmJMY0lsUDhzdlVHWXQ3cEphSFBUMzJnN3BnQnA4MUtBUlM3MXZuTWRZWjB5N09wOW11OXI0djctQUdOT3YxS3RtQlBGODRQYUNtWVlUNkdfYUdmQ0tYZ2s?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdXhYXzZnOFhyWlRPY0Q2NExNN00xZ2dPUGJMdm82UVlUY2tTc3ZnSWo2blczRWNwYkh2MGlMSzNuZGw1eDVSbVdzVC13aHFrTUVxZXNoVTdYcW8xcnVZYjBOWTlZZDR4N3p1SHV3OXJQX3NKMFc4T0NucUxzdjhPazEyMEtHaWQzaVV2UXVHZVM1QmRvczhodzJGYUVPUzlMUGROaFJERFMwZmZpMjM0MWZXVjUzenhrc0HSAb8BQVVfeXFMT1dtUk54enVfTThWX2FKemxOS3NqN2g5TmdHc19vdlc1QzY5MjM2M2JTSkVEbGFFYVcyY2ljQUxGOUtqSjRzdE5UWU1yMkEzS1FTR2Nfc05va0RPVXU0WVNySEhPRkthZmJMY0lsUDhzdlVHWXQ3cEphSFBUMzJnN3BnQnA4MUtBUlM3MXZuTWRZWjB5N09wOW11OXI0djctQUdOT3YxS3RtQlBGODRQYUNtWVlUNkdfYUdmQ0tYZ2s?oc=5",
+        "ticker": "MSFT",
+        "tickers": [
+          "MSFT"
+        ],
+        "tags": [
+          "live-news",
+          "MSFT"
+        ]
+      },
+      {
         "title": "Microsoft Stock Just Fell 20% From Its Record High for the 15th Time Since 1986. History Says What Came Next. - The Motley Fool",
         "headline": "Microsoft Stock Just Fell 20% From Its Record High for the 15th Time Since 1986. History Says What Came Next. - The Motley Fool",
         "time": "Tue, 15 Dec 2026 04:47:00 GMT",
@@ -51660,22 +51714,22 @@
         ]
       },
       {
-        "title": "Franklin Templeton Grew Its 13F Portfolio 2.5% to $474 Billion, With Microsoft, Apple and Nvidia on Top",
-        "headline": "Franklin Templeton Grew Its 13F Portfolio 2.5% to $474 Billion, With Microsoft, Apple and Nvidia on Top",
-        "summary": "One of the world's biggest fund managers just revealed what it holds, and the top spots belong to three tech giants with very different stories. One is down a third this year, while another faces a leadership shake-up and a board investigation.",
-        "time": "2026-12-15T20:53:50+00:00",
+        "title": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
+        "headline": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
+        "summary": "Morningstar cites wide competitive advantages, attractive valuations and earnings potential.",
+        "time": "2026-12-16T06:03:27+00:00",
         "source": "Yahoo Finance",
         "kind": "headline",
         "items": [],
         "important": false,
-        "url": "https://247wallst.com/investing/2026/12/15/franklin-templeton-grew-its-13f-portfolio-2-5-to-474-billion-with-microsoft-apple-and-nvidia-on-top/?.tsrc=rss",
-        "link": "https://247wallst.com/investing/2026/12/15/franklin-templeton-grew-its-13f-portfolio-2-5-to-474-billion-with-microsoft-apple-and-nvidia-on-top/?.tsrc=rss",
+        "url": "https://stocktwits.com/news-articles/markets/equity/msft-googl-cat-mdlz-bac-schw-6-discounted-blue-chip-giants-for-2027/cN56CTQRaRi?.tsrc=rss",
+        "link": "https://stocktwits.com/news-articles/markets/equity/msft-googl-cat-mdlz-bac-schw-6-discounted-blue-chip-giants-for-2027/cN56CTQRaRi?.tsrc=rss",
         "ticker": "MSFT",
         "tickers": [
           "MSFT"
         ],
         "tags": [
-          "legal"
+          "earnings"
         ]
       },
       {
@@ -51709,26 +51763,6 @@
         "important": false,
         "url": "https://www.ibtimes.com/microsoft-emergency-iis-update-ai-assisted-hacks-3810931?.tsrc=rss",
         "link": "https://www.ibtimes.com/microsoft-emergency-iis-update-ai-assisted-hacks-3810931?.tsrc=rss",
-        "ticker": "MSFT",
-        "tickers": [
-          "MSFT"
-        ],
-        "tags": [
-          "live-news",
-          "MSFT"
-        ]
-      },
-      {
-        "title": "Microsoft Stock Called Oversold After Service Outages",
-        "headline": "Microsoft Stock Called Oversold After Service Outages",
-        "summary": "JPMorgan believes the pullback in Microsoft stock after its recent service outages offers an attractive entry point to the software giant.",
-        "time": "2026-12-15T21:18:56+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://finance.yahoo.com/m/57501c44-f7b4-3111-b457-0a739dc95267/microsoft-stock-called.html?.tsrc=rss",
-        "link": "https://finance.yahoo.com/m/57501c44-f7b4-3111-b457-0a739dc95267/microsoft-stock-called.html?.tsrc=rss",
         "ticker": "MSFT",
         "tickers": [
           "MSFT"
