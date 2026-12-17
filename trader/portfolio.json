@@ -1,5 +1,5 @@
 {
-  "cash": 124.08,
+  "cash": 148.6,
   "positions": [
     {
       "ticker": "ACCV",
@@ -30,22 +30,6 @@
           "stop_price": 6.41,
           "target_price": 6.92,
           "tiger_fee": 0.07
-        }
-      ]
-    },
-    {
-      "ticker": "AER",
-      "shares": 0.1467,
-      "lots": [
-        {
-          "id": "AER-1797531107",
-          "date": "2026-12-17",
-          "shares": 0.1467,
-          "cost": 25.24,
-          "entry_price": 170.36,
-          "stop_price": 169.03,
-          "target_price": 174.35,
-          "tiger_fee": 0.25
         }
       ]
     },

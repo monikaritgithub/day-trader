@@ -1,6 +1,23 @@
 {
   "trades": [
     {
+      "id": "TRD-1797540672",
+      "timestamp_nzdt": "2026-12-18 09:51:12 AM NZDT",
+      "timestamp_et": "2026-12-17 03:51:12 PM ET",
+      "symbol": "AER",
+      "side": "SELL",
+      "shares": 0.1467,
+      "price": 168.87,
+      "cost": 25.24,
+      "tiger_fee": 0.25,
+      "proceeds": 24.52,
+      "realized_pnl": -0.72,
+      "realized_pnl_pct": -2.85,
+      "status": "CLOSED",
+      "exit_reason": "Midpoint Stop Cut Loss",
+      "notes": "Liquidated 0.1467 shares @ $168.87 (Net: $24.52, Tiger Fee: $0.25)"
+    },
+    {
       "id": "TRD-1797531111",
       "timestamp_nzdt": "2026-12-18 07:11:51 AM NZDT",
       "timestamp_et": "2026-12-17 01:11:51 PM ET",
