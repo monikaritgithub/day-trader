@@ -1,6 +1,6 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-17T22:01:45Z",
+  "created_at": "2026-12-17T23:57:53Z",
   "mode": "daily",
   "as_of": "2026-12-17 close",
   "universe": 5902,
@@ -157,11 +157,11 @@
       "close_date": "2026-12-17",
       "rsi": 56.9,
       "volume": 12668428,
-      "signal": "HOLD",
-      "signal_label": "HOLD (HELD)",
-      "signal_color": "amber",
+      "signal": "BUY",
+      "signal_label": "BUY (BREAKOUT 20D)",
+      "signal_color": "jade",
       "approved": true,
-      "approval_note": "Position Active in Portfolio"
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
     },
     {
       "symbol": "ADI",
@@ -522,11 +522,11 @@
       "close_date": "2026-12-17",
       "rsi": 65.8,
       "volume": 3897663,
-      "signal": "HOLD",
-      "signal_label": "HOLD (HELD)",
-      "signal_color": "amber",
+      "signal": "BUY",
+      "signal_label": "BUY (BREAKOUT 20D)",
+      "signal_color": "jade",
       "approved": true,
-      "approval_note": "Position Active in Portfolio"
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
     },
     {
       "symbol": "ACCV",
@@ -537,11 +537,11 @@
       "close_date": "2026-12-17",
       "rsi": 59.5,
       "volume": 1594206,
-      "signal": "HOLD",
-      "signal_label": "HOLD (HELD)",
-      "signal_color": "amber",
+      "signal": "BUY",
+      "signal_label": "BUY (BREAKOUT 20D)",
+      "signal_color": "jade",
       "approved": true,
-      "approval_note": "Position Active in Portfolio"
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
     },
     {
       "symbol": "AEVA",
