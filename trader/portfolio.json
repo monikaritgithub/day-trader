@@ -1,4 +1,69 @@
 {
-  "cash": 193.71,
-  "positions": []
+  "cash": 123.66,
+  "positions": [
+    {
+      "ticker": "AAL",
+      "shares": 0.999,
+      "lots": [
+        {
+          "id": "AAL-1797616678",
+          "date": "2026-12-18",
+          "shares": 0.999,
+          "cost": 12.49,
+          "entry_price": 12.38,
+          "stop_price": 12.06,
+          "target_price": 12.86,
+          "tiger_fee": 0.12
+        }
+      ]
+    },
+    {
+      "ticker": "ABNB",
+      "shares": 0.1357,
+      "lots": [
+        {
+          "id": "ABNB-1797616685",
+          "date": "2026-12-18",
+          "shares": 0.1357,
+          "cost": 25.25,
+          "entry_price": 184.23,
+          "stop_price": 182.34,
+          "target_price": 189.9,
+          "tiger_fee": 0.25
+        }
+      ]
+    },
+    {
+      "ticker": "ACCV",
+      "shares": 0.999,
+      "lots": [
+        {
+          "id": "ACCV-1797616686",
+          "date": "2026-12-18",
+          "shares": 0.999,
+          "cost": 14.44,
+          "entry_price": 14.31,
+          "stop_price": 13.7,
+          "target_price": 15.14,
+          "tiger_fee": 0.14
+        }
+      ]
+    },
+    {
+      "ticker": "ADEA",
+      "shares": 0.999,
+      "lots": [
+        {
+          "id": "ADEA-1797616699",
+          "date": "2026-12-18",
+          "shares": 0.999,
+          "cost": 17.87,
+          "entry_price": 17.71,
+          "stop_price": 17.15,
+          "target_price": 18.19,
+          "tiger_fee": 0.18
+        }
+      ]
+    }
+  ]
 }
