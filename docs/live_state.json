@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T21:25:45Z",
-  "generated_nzdt": "2026-12-22 10:25:45 AM NZDT",
-  "generated_et": "2026-12-21 04:25:45 PM ET",
+  "generated_at": "2026-12-21T23:18:18Z",
+  "generated_nzdt": "2026-12-22 12:18:18 PM NZDT",
+  "generated_et": "2026-12-21 06:18:18 PM ET",
   "universe_count": 5902,
   "cycle": {
     "status": "cycle_completed",
-    "last_cycle_at": "2026-12-21T21:25:02Z",
-    "nz_time": "2026-12-22 10:25:02 AM NZDT",
-    "ny_time": "2026-12-21 04:25:02 PM ET",
+    "last_cycle_at": "2026-12-21T23:17:36Z",
+    "nz_time": "2026-12-22 12:17:36 PM NZDT",
+    "ny_time": "2026-12-21 06:17:36 PM ET",
     "is_open": false,
     "is_orb_active": false,
     "auto_trading_enabled": true,
@@ -19,7 +19,7 @@
     "cash": 192.46
   },
   "prices": {
-    "as_of": "2026-12-21T21:25:00Z",
+    "as_of": "2026-12-21T23:17:34Z",
     "source": "yahoo",
     "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
     "prices": {
@@ -71,7 +71,7 @@
       "TSM": 355.43,
       "AES": 15.04,
       "AEP": 122.94,
-      "RIVN": 12.57,
+      "RIVN": 13.86,
       "ACIW": 48.19,
       "ABTC": 5.83,
       "ACHC": 35.45,
@@ -90,7 +90,7 @@
       "AGI": 29.21,
       "AI": 5.28,
       "CRM": 155.35,
-      "F": 11.98,
+      "F": 12.5,
       "PFE": 28.86,
       "ABSI": 6.86,
       "AHCO": 7.89,
@@ -131,60 +131,60 @@
       "SOFI": {
         "prev_close": 13.13,
         "pct": -0.53,
-        "fetched": "2026-12-21T21:25:00Z",
+        "fetched": "2026-12-21T23:17:34Z",
         "source": "yahoo"
       },
       "NVDA": {
         "prev_close": 141.22,
         "pct": 0.16,
-        "fetched": "2026-12-21T21:25:00Z",
+        "fetched": "2026-12-21T23:17:34Z",
         "source": "yahoo"
       },
       "AAPL": {
         "prev_close": 337.76,
         "pct": 1.26,
-        "fetched": "2026-12-21T21:25:00Z",
+        "fetched": "2026-12-21T23:17:34Z",
         "source": "yahoo"
       },
       "TSLA": {
         "prev_close": 393.33,
         "pct": -0.46,
-        "fetched": "2026-12-21T21:25:00Z",
+        "fetched": "2026-12-21T23:17:34Z",
         "source": "yahoo"
       },
       "PLTR": {
         "prev_close": 204.26,
         "pct": 1.36,
-        "fetched": "2026-12-21T21:25:00Z",
+        "fetched": "2026-12-21T23:17:34Z",
         "source": "yahoo"
       },
       "INTC": {
         "prev_close": 58.8,
         "pct": 0.68,
-        "fetched": "2026-12-21T21:25:00Z",
+        "fetched": "2026-12-21T23:17:34Z",
         "source": "yahoo"
       },
       "GME": {
         "prev_close": 21.43,
         "pct": -5.18,
-        "fetched": "2026-12-21T21:25:00Z",
+        "fetched": "2026-12-21T23:17:34Z",
         "source": "yahoo"
       },
       "SMCI": {
         "prev_close": 26.06,
         "pct": 1.5,
-        "fetched": "2026-12-21T21:25:00Z",
+        "fetched": "2026-12-21T23:17:34Z",
         "source": "yahoo"
       },
       "COIN": {
         "prev_close": 93.67,
         "pct": 3.37,
-        "fetched": "2026-12-21T21:25:00Z",
+        "fetched": "2026-12-21T23:17:34Z",
         "source": "yahoo"
       },
       "RIVN": {
-        "prev_close": 11.82,
-        "fetched": "2026-12-21T09:59:46Z",
+        "prev_close": 12.57,
+        "fetched": "2026-12-21T21:25:43Z",
         "source": "yahoo"
       },
       "TSM": {
@@ -201,37 +201,37 @@
       "AMD": {
         "prev_close": 512.84,
         "pct": -1.54,
-        "fetched": "2026-12-21T21:25:00Z",
+        "fetched": "2026-12-21T23:17:34Z",
         "source": "yahoo"
       },
       "MSFT": {
         "prev_close": 452.15,
         "pct": 1.46,
-        "fetched": "2026-12-21T21:25:00Z",
+        "fetched": "2026-12-21T23:17:34Z",
         "source": "yahoo"
       },
       "AMZN": {
         "prev_close": 264.38,
         "pct": 1.98,
-        "fetched": "2026-12-21T21:25:00Z",
+        "fetched": "2026-12-21T23:17:34Z",
         "source": "yahoo"
       },
       "META": {
         "prev_close": 712.46,
         "pct": 1.41,
-        "fetched": "2026-12-21T21:25:00Z",
+        "fetched": "2026-12-21T23:17:34Z",
         "source": "yahoo"
       },
       "GOOGL": {
         "prev_close": 282.49,
         "pct": 2.72,
-        "fetched": "2026-12-21T21:25:00Z",
+        "fetched": "2026-12-21T23:17:34Z",
         "source": "yahoo"
       },
       "MARA": {
         "prev_close": 5.04,
         "pct": -9.33,
-        "fetched": "2026-12-21T21:25:00Z",
+        "fetched": "2026-12-21T23:17:34Z",
         "source": "yahoo"
       },
       "ANT": {
@@ -243,7 +243,7 @@
       "AVGO": {
         "prev_close": 390.33,
         "pct": 2.42,
-        "fetched": "2026-12-21T21:25:00Z",
+        "fetched": "2026-12-21T23:17:34Z",
         "source": "yahoo"
       },
       "ABNB": {
@@ -447,7 +447,7 @@
       "NFLX": {
         "prev_close": 61.53,
         "pct": 2.5,
-        "fetched": "2026-12-21T21:25:00Z",
+        "fetched": "2026-12-21T23:17:34Z",
         "source": "yahoo"
       },
       "ADSK": {
@@ -551,7 +551,7 @@
       "ARM": {
         "prev_close": 195.25,
         "pct": 1.0,
-        "fetched": "2026-12-21T21:25:00Z",
+        "fetched": "2026-12-21T23:17:34Z",
         "source": "yahoo"
       },
       "AGI": {
@@ -568,13 +568,12 @@
       "CRM": {
         "prev_close": 157.66,
         "pct": -1.47,
-        "fetched": "2026-12-21T21:25:00Z",
+        "fetched": "2026-12-21T23:17:34Z",
         "source": "yahoo"
       },
       "F": {
-        "prev_close": 11.32,
-        "pct": 5.83,
-        "fetched": "2026-12-07T12:33:21Z",
+        "prev_close": 11.86,
+        "fetched": "2026-12-21T21:25:39Z",
         "source": "yahoo"
       },
       "PFE": {
@@ -743,7 +742,7 @@
       "ORCL": {
         "prev_close": 120.46,
         "pct": 0.43,
-        "fetched": "2026-12-21T21:25:00Z",
+        "fetched": "2026-12-21T23:17:34Z",
         "source": "yahoo"
       },
       "ABCB": {
@@ -771,7 +770,7 @@
   },
   "watchlist": {
     "created_by": "trader-scanner",
-    "created_at": "2026-12-21T21:24:56Z",
+    "created_at": "2026-12-21T23:17:29Z",
     "mode": "daily",
     "as_of": "2026-12-21 close",
     "universe": 5902,
@@ -785,21 +784,6 @@
     "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
     "hits": [
       {
-        "symbol": "AVGO",
-        "setups": [
-          "breakout_20d"
-        ],
-        "price": 399.79,
-        "close_date": "2026-12-21",
-        "rsi": 69.3,
-        "volume": 27544598,
-        "signal": "BUY",
-        "signal_label": "BUY (BREAKOUT 20D)",
-        "signal_color": "jade",
-        "approved": true,
-        "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
-      },
-      {
         "symbol": "AMZN",
         "setups": [
           "breakout_20d"
@@ -807,7 +791,22 @@
         "price": 269.62,
         "close_date": "2026-12-21",
         "rsi": 60.7,
-        "volume": 39482080,
+        "volume": 41374700,
+        "signal": "BUY",
+        "signal_label": "BUY (BREAKOUT 20D)",
+        "signal_color": "jade",
+        "approved": true,
+        "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+      },
+      {
+        "symbol": "AVGO",
+        "setups": [
+          "breakout_20d"
+        ],
+        "price": 399.79,
+        "close_date": "2026-12-21",
+        "rsi": 69.3,
+        "volume": 27677956,
         "signal": "BUY",
         "signal_label": "BUY (BREAKOUT 20D)",
         "signal_color": "jade",
@@ -822,7 +821,7 @@
         "price": 722.49,
         "close_date": "2026-12-21",
         "rsi": 66.3,
-        "volume": 13984784,
+        "volume": 14037096,
         "signal": "BUY",
         "signal_label": "BUY (BREAKOUT 20D)",
         "signal_color": "jade",
@@ -837,7 +836,7 @@
         "price": 207.04,
         "close_date": "2026-12-21",
         "rsi": 68.9,
-        "volume": 21065265,
+        "volume": 21091318,
         "signal": "BUY",
         "signal_label": "BUY (BREAKOUT 20D)",
         "signal_color": "jade",
@@ -852,7 +851,7 @@
         "price": 120.98,
         "close_date": "2026-12-21",
         "rsi": 59.6,
-        "volume": 26351358,
+        "volume": 26990783,
         "signal": "BUY",
         "signal_label": "BUY (BREAKOUT 20D)",
         "signal_color": "jade",
@@ -867,7 +866,7 @@
         "price": 63.07,
         "close_date": "2026-12-21",
         "rsi": 56.7,
-        "volume": 39270510,
+        "volume": 42987563,
         "signal": "BUY",
         "signal_label": "BUY (BREAKOUT 20D)",
         "signal_color": "jade",
@@ -882,7 +881,7 @@
         "price": 155.35,
         "close_date": "2026-12-21",
         "rsi": 22.6,
-        "volume": 9139026,
+        "volume": 9151588,
         "signal": "HOLD",
         "signal_label": "MONITOR",
         "signal_color": "amber",
@@ -897,7 +896,7 @@
         "price": 197.2,
         "close_date": "2026-12-21",
         "rsi": 57.9,
-        "volume": 4407722,
+        "volume": 4415335,
         "signal": "BUY",
         "signal_label": "BUY (BREAKOUT 20D)",
         "signal_color": "jade",
@@ -912,7 +911,7 @@
         "price": 12.5,
         "close_date": "2026-12-21",
         "rsi": 60.4,
-        "volume": 66421562,
+        "volume": 67556981,
         "signal": "BUY",
         "signal_label": "BUY (BREAKOUT 20D)",
         "signal_color": "jade",
@@ -927,7 +926,7 @@
         "price": 26.45,
         "close_date": "2026-12-21",
         "rsi": 54.3,
-        "volume": 24427938,
+        "volume": 24457940,
         "signal": "BUY",
         "signal_label": "BUY (BREAKOUT 20D)",
         "signal_color": "jade",
@@ -942,7 +941,7 @@
         "price": 13.86,
         "close_date": "2026-12-21",
         "rsi": 65.1,
-        "volume": 45319616,
+        "volume": 45438364,
         "signal": "BUY",
         "signal_label": "BUY (BREAKOUT 20D)",
         "signal_color": "jade",
@@ -957,7 +956,7 @@
         "price": 61.19,
         "close_date": "2026-12-21",
         "rsi": 27.4,
-        "volume": 4397181,
+        "volume": 4397186,
         "signal": "HOLD",
         "signal_label": "MONITOR",
         "signal_color": "amber",
@@ -972,7 +971,7 @@
         "price": 186.86,
         "close_date": "2026-12-21",
         "rsi": 60.4,
-        "volume": 1394651,
+        "volume": 1395063,
         "signal": "BUY",
         "signal_label": "BUY (BREAKOUT 20D)",
         "signal_color": "jade",
@@ -987,7 +986,7 @@
         "price": 63.55,
         "close_date": "2026-12-21",
         "rsi": 69.0,
-        "volume": 2755914,
+        "volume": 2755934,
         "signal": "BUY",
         "signal_label": "BUY (BREAKOUT 20D)",
         "signal_color": "jade",
@@ -1002,7 +1001,7 @@
         "price": 20.32,
         "close_date": "2026-12-21",
         "rsi": 28.5,
-        "volume": 7518912,
+        "volume": 7535489,
         "signal": "HOLD",
         "signal_label": "MONITOR",
         "signal_color": "amber",
@@ -1017,7 +1016,7 @@
         "price": 16.17,
         "close_date": "2026-12-21",
         "rsi": 79.4,
-        "volume": 8827686,
+        "volume": 8888105,
         "signal": "BUY",
         "signal_label": "BUY (BREAKOUT 20D)",
         "signal_color": "jade",
@@ -1032,7 +1031,7 @@
         "price": 57.82,
         "close_date": "2026-12-21",
         "rsi": 56.8,
-        "volume": 1190913,
+        "volume": 1193043,
         "signal": "BUY",
         "signal_label": "BUY (BREAKOUT 20D)",
         "signal_color": "jade",
@@ -1048,7 +1047,7 @@
         "price": 35.65,
         "close_date": "2026-12-21",
         "rsi": 29.1,
-        "volume": 1618587,
+        "volume": 1671925,
         "signal": "HOLD",
         "signal_label": "MONITOR",
         "signal_color": "amber",
@@ -1063,7 +1062,7 @@
         "price": 32.87,
         "close_date": "2026-12-21",
         "rsi": 63.6,
-        "volume": 1470683,
+        "volume": 1470813,
         "signal": "BUY",
         "signal_label": "BUY (BREAKOUT 20D)",
         "signal_color": "jade",
@@ -1078,7 +1077,7 @@
         "price": 7.25,
         "close_date": "2026-12-21",
         "rsi": 71.0,
-        "volume": 4718777,
+        "volume": 4724107,
         "signal": "BUY",
         "signal_label": "BUY (BREAKOUT 20D)",
         "signal_color": "jade",
@@ -1093,7 +1092,7 @@
         "price": 14.6,
         "close_date": "2026-12-21",
         "rsi": 48.8,
-        "volume": 1700482,
+        "volume": 1701864,
         "signal": "BUY",
         "signal_label": "BUY (RECLAIM MA20)",
         "signal_color": "jade",
@@ -1108,7 +1107,7 @@
         "price": 18.11,
         "close_date": "2026-12-21",
         "rsi": 60.8,
-        "volume": 1235843,
+        "volume": 1235844,
         "signal": "BUY",
         "signal_label": "BUY (BREAKOUT 20D)",
         "signal_color": "jade",
@@ -1123,7 +1122,7 @@
         "price": 8.85,
         "close_date": "2026-12-21",
         "rsi": 53.8,
-        "volume": 1261923,
+        "volume": 1261991,
         "signal": "BUY",
         "signal_label": "BUY (BREAKOUT 20D)",
         "signal_color": "jade",
@@ -2178,7 +2177,7 @@
         "reward_risk": 3.0,
         "flat_by": "15:55",
         "stop_detail": "($406.20 + $398.60) / 2 = $402.4",
-        "created_at": "2026-12-21T21:25:21Z",
+        "created_at": "2026-12-21T23:17:52Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -2294,7 +2293,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-21T21:25:22.179953+00:00",
+        "timestamp": "2026-12-21T23:17:53.726655+00:00",
         "news_items": [
           {
             "title": "UBER Stock Faces Concerns Over \u2018Terminal Value\u2019 As Waymo, Tesla Roll Out Robotaxis Faster; Analyst Slashes Price Target",
@@ -3018,7 +3017,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1797888323.0921724,
+      "cached_at": 1797895074.691148,
       "cache_age_seconds": 0.0
     },
     "NVDA": {
@@ -3068,7 +3067,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($145.93 + $141.14) / 2 = $143.535, rounded down",
-        "created_at": "2026-12-21T21:25:23Z",
+        "created_at": "2026-12-21T23:17:54Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -3170,82 +3169,20 @@
         "danger_flag": false,
         "confidence": 73,
         "themes": [
-          "Product & Contracts",
-          "Deals & Insider Moves",
-          "Earnings & Guidance"
+          "Product & Contracts"
         ],
-        "summary": "NVDA: HOLD \u2014 AI in Healthcare Market Forecast to Grow from $53.7 Billion (2026) to $510.3 Billion by 2033, Profiling Microsoft, NVIDIA, Siemens Healthineers & 7.... No trading halts, SEC warnings, or risky share dilution found.",
+        "summary": "NVDA: HOLD \u2014 NVDA Stock Drops To 20-Month Low: CEO Jensen Huang Reportedly Revealed More Affairs Than Previously Disclosed. No trading halts, SEC warnings, or risky share dilution found.",
         "plain_english": {
           "headline": "NVDA: HOLD \u2014 Cautious headlines on NVDA; stay on the sidelines.",
-          "what_happened": "NVDA is at $141.44 (nearly flat today (+0.16%)). Today's main news: AI in Healthcare Market Forecast to Grow from $53.7 Billion (2026) to $510.3 Billion by 2033, Profiling Microsoft, NVIDIA, Siemens Healthineers & 7.... Also: Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees. No trading halts, SEC warnings, or risky share dilution found.",
+          "what_happened": "NVDA is at $141.44 (nearly flat today (+0.16%)). Today's main news: NVDA Stock Drops To 20-Month Low: CEO Jensen Huang Reportedly Revealed More Affairs Than Previously Disclosed. Also: Nvidia stock just added $700 billion in six days, and the bulls have a new argument. No trading halts, SEC warnings, or risky share dilution found.",
           "risk_explained": "Midpoint stop at $143.53 caps your loss inside the $1.50 limit, and positions auto-close before 09:55 AM NZDT with zero overnight risk.",
           "target_explained": "Profit target at $150.76 leaves net profit after paying Tiger NZ fees.",
           "action_plan": "Action: HOLD / Stand aside on NVDA (WAIT FOR TRIGGER (EXPIRED))."
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-21T21:25:24.369405+00:00",
+        "timestamp": "2026-12-21T23:17:55.858798+00:00",
         "news_items": [
-          {
-            "title": "AI in Healthcare Market Forecast to Grow from $53.7 Billion (2026) to $510.3 Billion by 2033, Profiling Microsoft, NVIDIA, Siemens Healthineers & 7 Other Key Players",
-            "headline": "AI in Healthcare Market Forecast to Grow from $53.7 Billion (2026) to $510.3 Billion by 2033, Profiling Microsoft, NVIDIA, Siemens Healthineers & 7 Other Key Players",
-            "summary": "Medical imaging, drug discovery, remote patient monitoring and clinical workflow automation lead adoption as providers respond to rising data volumes, chronic disease and workforce shortages.Dublin, Dec. 21, 2026 (GLOBE NEWSWIRE) -- \"Ai In Healthcare Market Insights, Competitive Landscape, and Market Forecast - 2033\" has been added to ResearchAndMarkets.com's offering. The global AI in Healthcare Market is expanding rapidly as healthcare providers, pharmaceutical companies, diagnostic centers, a",
-            "time": "2026-12-21T20:36:00+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://finance.yahoo.com/healthcare/articles/ai-healthcare-market-forecast-grow-203600458.html?.tsrc=rss",
-            "link": "https://finance.yahoo.com/healthcare/articles/ai-healthcare-market-forecast-grow-203600458.html?.tsrc=rss",
-            "ticker": "NVDA",
-            "tickers": [
-              "NVDA"
-            ],
-            "tags": [
-              "earnings",
-              "capital",
-              "regulatory"
-            ]
-          },
-          {
-            "title": "Edge AI Medical Software Market Forecast to Grow from $1.3 Billion (2026) to $6.34 Billion by 2033, Profiling NVIDIA, GE HealthCare, Siemens Healthineers & 7 Other Key Players",
-            "headline": "Edge AI Medical Software Market Forecast to Grow from $1.3 Billion (2026) to $6.34 Billion by 2033, Profiling NVIDIA, GE HealthCare, Siemens Healthineers & 7 Other Key Players",
-            "summary": "Medical imaging diagnostics and remote patient monitoring lead demand for localized AI processing across hospitals, diagnostic centers and embedded and point-of-care devices, with North America the leading market.Dublin, Dec. 21, 2026 (GLOBE NEWSWIRE) -- \"Edge AI Medical Software Market Outlook, Growth Drivers and Opportunities, 2026-2033\" has been added to ResearchAndMarkets.com's offering. The global edge AI medical software market is projected at $1.3 billion in 2026 and is expected to reach",
-            "time": "2026-12-21T20:29:00+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://finance.yahoo.com/healthcare/articles/edge-ai-medical-software-market-202900057.html?.tsrc=rss",
-            "link": "https://finance.yahoo.com/healthcare/articles/edge-ai-medical-software-market-202900057.html?.tsrc=rss",
-            "ticker": "NVDA",
-            "tickers": [
-              "NVDA"
-            ],
-            "tags": [
-              "earnings",
-              "capital"
-            ]
-          },
-          {
-            "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees",
-            "headline": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees",
-            "summary": "Nvidia CEO Jensen Huang sent a letter to employees ahead of the holidays, acknowledging his mistakes and saying he's 'all in' on the company.",
-            "time": "2026-12-21T20:06:18+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-apologizes-again-says-hes-all-in-with-year-end-message-to-employees-200618536.html?.tsrc=rss",
-            "link": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-apologizes-again-says-hes-all-in-with-year-end-message-to-employees-200618536.html?.tsrc=rss",
-            "ticker": "NVDA",
-            "tickers": [
-              "NVDA"
-            ],
-            "tags": [
-              "people"
-            ]
-          },
           {
             "title": "NVDA Stock Drops To 20-Month Low: CEO Jensen Huang Reportedly Revealed More Affairs Than Previously Disclosed - Yahoo Finance",
             "headline": "NVDA Stock Drops To 20-Month Low: CEO Jensen Huang Reportedly Revealed More Affairs Than Previously Disclosed - Yahoo Finance",
@@ -3253,46 +3190,6 @@
             "source": "Yahoo Finance",
             "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMk9CSmJzVWM2X0ZSRHR0b3dPYVUzNV96VXJxWnpFUTNqVnZZdEhWWU93ZXpScko4am8xNlBYOWJ1aDk1T1QwQjN5UVEzVUQ0dnF1aFpIbFcteTltVFRicXFPVlJVaC04QkxQVktTZHdVMHNKVndNY3ZYNVVxOFFrWmtMMlFFZVQzdndleVZaY0xHWXMz?oc=5",
             "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMk9CSmJzVWM2X0ZSRHR0b3dPYVUzNV96VXJxWnpFUTNqVnZZdEhWWU93ZXpScko4am8xNlBYOWJ1aDk1T1QwQjN5UVEzVUQ0dnF1aFpIbFcteTltVFRicXFPVlJVaC04QkxQVktTZHdVMHNKVndNY3ZYNVVxOFFrWmtMMlFFZVQzdndleVZaY0xHWXMz?oc=5",
-            "ticker": "NVDA",
-            "tickers": [
-              "NVDA"
-            ],
-            "tags": [
-              "live-news",
-              "NVDA"
-            ]
-          },
-          {
-            "title": "OpenAI Grew 1% in November, Bloomberg\u2019s Singh Says: \u201cPressure Even on the Frontier Labs.\u201d Micron and Nvidia Should Worry",
-            "headline": "OpenAI Grew 1% in November, Bloomberg\u2019s Singh Says: \u201cPressure Even on the Frontier Labs.\u201d Micron and Nvidia Should Worry",
-            "summary": "Key TakeawaysBloomberg Intelligence\u2019s Mandeep Singh said OpenAI grew just 1% in November from October, which he reads as pressure on what AI labs can charge. Cheaper tokens leave the labs less revenue to pay for compute, and Micron\u2019s and Nvidia\u2019s estimates assume that spending keeps climbing.",
-            "time": "2026-12-21T20:50:23+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://www.tikr.com/blog/openai-grew-1-in-november-bloombergs-singh-says-pressure-even-on-the-frontier-labs-micron-and-nvidia-should-worry?ref=yahoofinance&tlnk=yf-261221-2mrp3686&.tsrc=rss",
-            "link": "https://www.tikr.com/blog/openai-grew-1-in-november-bloombergs-singh-says-pressure-even-on-the-frontier-labs-micron-and-nvidia-should-worry?ref=yahoofinance&tlnk=yf-261221-2mrp3686&.tsrc=rss",
-            "ticker": "NVDA",
-            "tickers": [
-              "NVDA"
-            ],
-            "tags": [
-              "live-news",
-              "NVDA"
-            ]
-          },
-          {
-            "title": "VOO Lost 93% Measured In Nvidia Over Ten Years",
-            "headline": "VOO Lost 93% Measured In Nvidia Over Ten Years",
-            "summary": "Over ten years, $10,000 in VOO became $38,000 with dividends, while the same money in Nvidia became $574,000, so measured in Nvidia the fund lost 93%. But the fund owned Nvidia before it became a star: at the end of 2019 it was 0.54% of VOO, and today it is 5.82%, or $58,200 of every $1 million in the fund. Apple, Nvidia and Microsoft together are 19.7% of VOO.",
-            "time": "2026-12-21T20:00:06+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://www.trefis.com/stock/voo/articles/636988/voo-lost-93-measured-in-nvidia-in-2019-nvidia-was-its-38th-stock/2026-12-21?.tsrc=rss",
-            "link": "https://www.trefis.com/stock/voo/articles/636988/voo-lost-93-measured-in-nvidia-in-2019-nvidia-was-its-38th-stock/2026-12-21?.tsrc=rss",
             "ticker": "NVDA",
             "tickers": [
               "NVDA"
@@ -3325,6 +3222,94 @@
             "source": "24/7 Wall St.",
             "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVVpVT2RmVTRfLWdaOTlmVkJ2eWloUUZoZ0c5ZGtTeFFMVWdxOEVCMmNFeVE2ZF9NNjhoVHpKWHpqNmhXNzBSN3Y3b09UX0lKMGlZOHlkV1N3Y3hJWm9yUV8zdlBQSDJRTEZpajZOX3RZUjl4LVhxRVhOVTVuYm1HVDZYVXJIX2g4TWVFTWNWZlc4emhCNmIwRzBOYmhHNF9vQ3JhUWhkWUpYQnJnQU1xdzRqbmxVTS0zSHc?oc=5",
             "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVVpVT2RmVTRfLWdaOTlmVkJ2eWloUUZoZ0c5ZGtTeFFMVWdxOEVCMmNFeVE2ZF9NNjhoVHpKWHpqNmhXNzBSN3Y3b09UX0lKMGlZOHlkV1N3Y3hJWm9yUV8zdlBQSDJRTEZpajZOX3RZUjl4LVhxRVhOVTVuYm1HVDZYVXJIX2g4TWVFTWNWZlc4emhCNmIwRzBOYmhHNF9vQ3JhUWhkWUpYQnJnQU1xdzRqbmxVTS0zSHc?oc=5",
+            "ticker": "NVDA",
+            "tickers": [
+              "NVDA"
+            ],
+            "tags": [
+              "live-news",
+              "NVDA"
+            ]
+          },
+          {
+            "title": "Nvidia\u2019s AI chips could soon face new requirement",
+            "headline": "Nvidia\u2019s AI chips could soon face new requirement",
+            "summary": "Washington\u2019s latest push to tighten semiconductor exports could change how Nvidia and AMD do business with overseas customers.",
+            "time": "2026-12-21T21:33:00+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://www.thestreet.com/investing/nvidia-ai-chips-could-soon-face-new-requirement?.tsrc=rss",
+            "link": "https://www.thestreet.com/investing/nvidia-ai-chips-could-soon-face-new-requirement?.tsrc=rss",
+            "ticker": "NVDA",
+            "tickers": [
+              "NVDA"
+            ],
+            "tags": [
+              "live-news",
+              "NVDA"
+            ]
+          },
+          {
+            "title": "Jensen Huang Tells Nvidia \u2018I Let You Down,\u2019 But is Also \u201cAll In\u201d",
+            "headline": "Jensen Huang Tells Nvidia \u2018I Let You Down,\u2019 But is Also \u201cAll In\u201d",
+            "summary": "His apology to staff runs 7 sentences before the memo moves on to Vera Rubin",
+            "time": "2026-12-21T21:05:05+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://app.moby.co/home/news/news-jensen-huang-tells-nvidia-i-let-you-down-but-is-also-all-in?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+            "link": "https://app.moby.co/home/news/news-jensen-huang-tells-nvidia-i-let-you-down-but-is-also-all-in?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+            "ticker": "NVDA",
+            "tickers": [
+              "NVDA"
+            ],
+            "tags": [
+              "live-news",
+              "NVDA"
+            ]
+          },
+          {
+            "title": "Nvidia Stock Faces Another Test as Senate Passes Chip Export Curbs - Barron's",
+            "headline": "Nvidia Stock Faces Another Test as Senate Passes Chip Export Curbs - Barron's",
+            "time": "Mon, 21 Dec 2026 18:19:00 GMT",
+            "source": "Barron's",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNE1oNnhDdTdNSHltcVZJTzVZNFYyNkhwc2t4NkNWRUxkeTFvVk0ycW5HR0Q4QUVkdFpic2pKTnUxWUpfTWJrbF9Rb2FjS2s2TERKbk9DX29WLXh5MWRuMFZFaDdMS3BuQk5iRmhoemppM1VWeEhNOS1VOGJoekhUYzBzSFYwZ0sycEE?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNE1oNnhDdTdNSHltcVZJTzVZNFYyNkhwc2t4NkNWRUxkeTFvVk0ycW5HR0Q4QUVkdFpic2pKTnUxWUpfTWJrbF9Rb2FjS2s2TERKbk9DX29WLXh5MWRuMFZFaDdMS3BuQk5iRmhoemppM1VWeEhNOS1VOGJoekhUYzBzSFYwZ0sycEE?oc=5",
+            "ticker": "NVDA",
+            "tickers": [
+              "NVDA"
+            ],
+            "tags": [
+              "live-news",
+              "NVDA"
+            ]
+          },
+          {
+            "title": "See How Much Nvidia Stock Is Held by Members of Congress - WSJ",
+            "headline": "See How Much Nvidia Stock Is Held by Members of Congress - WSJ",
+            "time": "Fri, 18 Dec 2026 19:00:00 GMT",
+            "source": "WSJ",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSEFtcDRjclVUY3g0SmowNTJVN2hfSzZzREVRdTBaVk5WU3ZaVE5idUhuMl9LeGN3QlJ4SVRkckpUb0FYTFdPZDB4UVdkeVZ1MzE3N0tKamIxRng2WDg5OXVvMFl6NFlLbHgyMFdnb0FyaXExLTZuTFdHYkJNSHNaR1pJR2V1b0Ezb3JYWWVscm9pcG5vMk5NUnM1dnBQQVltdHJZ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSEFtcDRjclVUY3g0SmowNTJVN2hfSzZzREVRdTBaVk5WU3ZaVE5idUhuMl9LeGN3QlJ4SVRkckpUb0FYTFdPZDB4UVdkeVZ1MzE3N0tKamIxRng2WDg5OXVvMFl6NFlLbHgyMFdnb0FyaXExLTZuTFdHYkJNSHNaR1pJR2V1b0Ezb3JYWWVscm9pcG5vMk5NUnM1dnBQQVltdHJZ?oc=5",
+            "ticker": "NVDA",
+            "tickers": [
+              "NVDA"
+            ],
+            "tags": [
+              "live-news",
+              "NVDA"
+            ]
+          },
+          {
+            "title": "Why Nvidia Stock Just Popped - The Motley Fool",
+            "headline": "Why Nvidia Stock Just Popped - The Motley Fool",
+            "time": "Thu, 17 Dec 2026 15:36:59 GMT",
+            "source": "The Motley Fool",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0yWjYxa2NUOHNYMDk0dTFuMURWbGRKR3hJYlp2NHVMZU9vYWNIa21SaXhlNUQyM3ZFeUc2VlNtWWJnUURMN2J1Y1VSb09kRkltM1lUbUk2eXZPRWx6MTNpRGZOQXdSblN4REJ1Y1VKdW5zMUZFYlVObmdIYw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0yWjYxa2NUOHNYMDk0dTFuMURWbGRKR3hJYlp2NHVMZU9vYWNIa21SaXhlNUQyM3ZFeUc2VlNtWWJnUURMN2J1Y1VSb09kRkltM1lUbUk2eXZPRWx6MTNpRGZOQXdSblN4REJ1Y1VKdW5zMUZFYlVObmdIYw?oc=5",
             "ticker": "NVDA",
             "tickers": [
               "NVDA"
@@ -3717,7 +3702,7 @@
           "badge_color": "jade",
           "metric": "Sentiment: Bearish (Confidence: 73%)",
           "verdict": "GEMINI 3.5 AI RADAR: CLEARED",
-          "details": "NVDA: HOLD \u2014 AI in Healthcare Market Forecast to Grow from $53.7 Billion (2026) to $510.3 Billion by 2033, Profiling Microsoft, NVIDIA, Siemens Healthineers & 7.... No trading halts, SEC warnings, or risky share dilution found."
+          "details": "NVDA: HOLD \u2014 NVDA Stock Drops To 20-Month Low: CEO Jensen Huang Reportedly Revealed More Affairs Than Previously Disclosed. No trading halts, SEC warnings, or risky share dilution found."
         },
         {
           "id": "trader-broker",
@@ -3906,7 +3891,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1797888324.9282637,
+      "cached_at": 1797895076.5733216,
       "cache_age_seconds": 0.0
     },
     "AAPL": {
@@ -3956,7 +3941,7 @@
         "reward_risk": 3.0,
         "flat_by": "15:55",
         "stop_detail": "($341.44 + $336.11) / 2 = $338.775, rounded down",
-        "created_at": "2026-12-21T21:25:25Z",
+        "created_at": "2026-12-21T23:17:56Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -4059,8 +4044,7 @@
         "confidence": 85,
         "themes": [
           "Product & Contracts",
-          "Deals & Insider Moves",
-          "Earnings & Guidance"
+          "Deals & Insider Moves"
         ],
         "summary": "AAPL: BUY \u2014 Apple CEO John Ternus Just Made an $8.5 Billion Deal With Micron. Is Apple Stock a Buy in December?. No trading halts, SEC warnings, or risky share dilution found.",
         "plain_english": {
@@ -4072,7 +4056,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-21T21:25:26.769647+00:00",
+        "timestamp": "2026-12-21T23:17:57.751220+00:00",
         "news_items": [
           {
             "title": "Apple CEO John Ternus Just Made an $8.5 Billion Deal With Micron. Is Apple Stock a Buy in December?",
@@ -4115,6 +4099,22 @@
             ]
           },
           {
+            "title": "3 reasons Apple's $8.5 billion Micron deal is great news for Apple stock - Yahoo Finance",
+            "headline": "3 reasons Apple's $8.5 billion Micron deal is great news for Apple stock - Yahoo Finance",
+            "time": "Wed, 16 Dec 2026 17:26:36 GMT",
+            "source": "Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb2E5UkhxTDRIOWVyemJmamh2cldyakRVZGpJOFBSSmVCdEJwR1RrNTd5SVExaENTc19velEzeVhXdklyc1ltUExlUnQtTWVDS0dyT2RmcDA4M1RNY3dyYS1BWlhvMHdER2RDdkgwcEtadUVVSGd2WEhmTWlXYTVvdks0TFZfemNmSlVXWUlYUU4tU0dNS2xvMG1NWFdsZDhXb3BpWWdyOXZ3Y0I2Y3BJX19yTEZ4SWxydVlyREd6WUo3SG9C?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb2E5UkhxTDRIOWVyemJmamh2cldyakRVZGpJOFBSSmVCdEJwR1RrNTd5SVExaENTc19velEzeVhXdklyc1ltUExlUnQtTWVDS0dyT2RmcDA4M1RNY3dyYS1BWlhvMHdER2RDdkgwcEtadUVVSGd2WEhmTWlXYTVvdks0TFZfemNmSlVXWUlYUU4tU0dNS2xvMG1NWFdsZDhXb3BpWWdyOXZ3Y0I2Y3BJX19yTEZ4SWxydVlyREd6WUo3SG9C?oc=5",
+            "ticker": "AAPL",
+            "tickers": [
+              "AAPL"
+            ],
+            "tags": [
+              "live-news",
+              "AAPL"
+            ]
+          },
+          {
             "title": "Missed Apple's Run? What Holders Had To Believe",
             "headline": "Missed Apple's Run? What Holders Had To Believe",
             "summary": "If one moment captures how different Apple looks today, it is the iPhone Duo landing at US$1,999 with preorders stretching well into 2027 as early buyers test a pricey foldable and its fragile new screen. Investors who held Apple over the past year are up 25.1%, including dividends. If you were deciding back on 18 December 2025, what would you have needed to believe about premium hardware, AI and margins to justify paying up? The useful thing about a Narrative is that the reasoning is...",
@@ -4132,6 +4132,25 @@
             "tags": [
               "live-news",
               "AAPL"
+            ]
+          },
+          {
+            "title": "From $1,000 to More Than $12,000 in a Decade: Apple\u2019s Run Continues, With Shares Up More Than 20% in 2026",
+            "headline": "From $1,000 to More Than $12,000 in a Decade: Apple\u2019s Run Continues, With Shares Up More Than 20% in 2026",
+            "summary": "Apple rewarded patient shareholders handsomely, but the same stock now trades at a premium with memory costs squeezing margins and a new CEO betting on foldables and Siri AI. Can the next decade possibly keep pace?",
+            "time": "2026-12-21T21:51:48+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://247wallst.com/investing/2026/12/21/from-1000-to-more-than-12000-in-a-decade-apples-run-continues-with-shares-up-more-than-20-in-2026/?.tsrc=rss",
+            "link": "https://247wallst.com/investing/2026/12/21/from-1000-to-more-than-12000-in-a-decade-apples-run-continues-with-shares-up-more-than-20-in-2026/?.tsrc=rss",
+            "ticker": "AAPL",
+            "tickers": [
+              "AAPL"
+            ],
+            "tags": [
+              "people"
             ]
           },
           {
@@ -4171,48 +4190,12 @@
             ]
           },
           {
-            "title": "Dan Ives Says Market Is Mispricing These 5 AI Tech Winners For 2027 \u2014 Names MSFT, PLTR, AAPL, CRWD, AMZN",
-            "headline": "Dan Ives Says Market Is Mispricing These 5 AI Tech Winners For 2027 \u2014 Names MSFT, PLTR, AAPL, CRWD, AMZN",
-            "summary": "Apple\u2019s AI vision and monetization could add $75 per share to its valuation, while AI-influenced revenue could comprise an additional 15%+ of Services revenue over the next few years, according to Ives.",
-            "time": "2026-12-21T14:18:25+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-says-market-is-mispricing-these-5-ai-tech-winners-for-2027-names-msft-pltr-aapl-crwd-amzn/cNdQ9C6Ra36?.tsrc=rss",
-            "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-says-market-is-mispricing-these-5-ai-tech-winners-for-2027-names-msft-pltr-aapl-crwd-amzn/cNdQ9C6Ra36?.tsrc=rss",
-            "ticker": "AAPL",
-            "tickers": [
-              "AAPL"
-            ],
-            "tags": [
-              "live-news",
-              "AAPL"
-            ]
-          },
-          {
-            "title": "Apple Stock in 10 Years: Here's the Price I Think It Reaches - The Motley Fool",
-            "headline": "Apple Stock in 10 Years: Here's the Price I Think It Reaches - The Motley Fool",
-            "time": "Mon, 21 Dec 2026 08:41:01 GMT",
-            "source": "The Motley Fool",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPd0J1V0NRTzRpUjhSY0wxZ3phekQtSU1nQXZqaW44TUttOWI1RlBlSEVsbXd6WlBRNTBLVG9sWi1sZm1Ua3VNem5ObG9wY3JWRnBWZTY1dlA2MFdZNHB0eWhzbGJwUldPdy1SS1c5NDF2cmFtdnlCcHo2bHpleVpVOEUxUFhTYzdmMkZhT0liMkNlcEE5OWNlYUkzczB1QnI0a2QzVw?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPd0J1V0NRTzRpUjhSY0wxZ3phekQtSU1nQXZqaW44TUttOWI1RlBlSEVsbXd6WlBRNTBLVG9sWi1sZm1Ua3VNem5ObG9wY3JWRnBWZTY1dlA2MFdZNHB0eWhzbGJwUldPdy1SS1c5NDF2cmFtdnlCcHo2bHpleVpVOEUxUFhTYzdmMkZhT0liMkNlcEE5OWNlYUkzczB1QnI0a2QzVw?oc=5",
-            "ticker": "AAPL",
-            "tickers": [
-              "AAPL"
-            ],
-            "tags": [
-              "live-news",
-              "AAPL"
-            ]
-          },
-          {
-            "title": "Apple (AAPL) Stock Price, Quote, News & History - Benzinga",
-            "headline": "Apple (AAPL) Stock Price, Quote, News & History - Benzinga",
-            "time": "Sat, 19 Dec 2026 00:59:00 GMT",
-            "source": "Benzinga",
-            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LRkJLa3dSOVhLRkpkaGFNSERXMHBacFFwZHZiUm01Sk1ReUFIMEJ1QVJmTzNlT2pZdGN4MWtZSnhadnIteURWSWpBUQ?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LRkJLa3dSOVhLRkpkaGFNSERXMHBacFFwZHZiUm01Sk1ReUFIMEJ1QVJmTzNlT2pZdGN4MWtZSnhadnIteURWSWpBUQ?oc=5",
+            "title": "AAPL Stock Drops 6% After Apple Passes AI-Driven Chip Costs to Consumers - BeInCrypto",
+            "headline": "AAPL Stock Drops 6% After Apple Passes AI-Driven Chip Costs to Consumers - BeInCrypto",
+            "time": "Fri, 18 Dec 2026 03:02:00 GMT",
+            "source": "BeInCrypto",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NWEN4RG5nOWsteDVGcGZ4ZldKRHZvZnhtaWFfNjkwWXdCU1d3RTNjRzEzLVlOVU8zX0tqUFE4c1UzZW94X2h5V1VmTFhPeE01MmI5M3pNQk9IRWhMTERoVTNIZHlDRnVYSjE4?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NWEN4RG5nOWsteDVGcGZ4ZldKRHZvZnhtaWFfNjkwWXdCU1d3RTNjRzEzLVlOVU8zX0tqUFE4c1UzZW94X2h5V1VmTFhPeE01MmI5M3pNQk9IRWhMTERoVTNIZHlDRnVYSjE4?oc=5",
             "ticker": "AAPL",
             "tickers": [
               "AAPL"
@@ -4794,7 +4777,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1797888327.4266152,
+      "cached_at": 1797895078.6466472,
       "cache_age_seconds": 0.0
     },
     "AMD": {
@@ -4844,7 +4827,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($514.30 + $502.00) / 2 = $508.15",
-        "created_at": "2026-12-21T21:25:27Z",
+        "created_at": "2026-12-21T23:17:58Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -4959,7 +4942,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-21T21:25:28.726354+00:00",
+        "timestamp": "2026-12-21T23:18:00.064951+00:00",
         "news_items": [
           {
             "title": "AMD Stock Falls 2.4% on China Chip Curbs Despite 'Not Material' China GPU Sales",
@@ -5671,7 +5654,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1797888329.6210458,
+      "cached_at": 1797895081.0495868,
       "cache_age_seconds": 0.0
     },
     "PLTR": {
@@ -5721,7 +5704,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($210.97 + $205.55) / 2 = $208.26",
-        "created_at": "2026-12-21T21:25:29Z",
+        "created_at": "2026-12-21T23:18:01Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -5837,7 +5820,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-21T21:25:31.180332+00:00",
+        "timestamp": "2026-12-21T23:18:02.329850+00:00",
         "news_items": [
           {
             "title": "Battlefield Artificial Intelligence (AI) Market Forecast to Grow from $44.07 Billion (2026) to $59.22 Billion by 2030, Profiling Lockheed Martin, RTX, Palantir & 23 Other Key Players",
@@ -5979,23 +5962,22 @@
             ]
           },
           {
-            "title": "Was There Any Sign Palantir Stock Would Run?",
-            "headline": "Was There Any Sign Palantir Stock Would Run?",
-            "summary": "Palantir Technologies stock rose about 59% between June 18 and December 18, 2026, while the S&P 500 slipped 2.3%. The run came as Palantir's sales kept growing faster each quarter, led by U.S. companies buying its AI software. That speedup was readable in the company's filings months before June, though the stock fell first. The same growth figures are still the ones to follow now.",
-            "time": "2026-12-21T18:40:04+00:00",
+            "title": "Cathie Wood Is Selling Palantir. Is the AI Stock Still a Buy for 2027?",
+            "headline": "Cathie Wood Is Selling Palantir. Is the AI Stock Still a Buy for 2027?",
+            "summary": "Palantir has been posting stellar sales and earnings growth, but Cathie Wood's Ark Invest has been selling the stock recently.",
+            "time": "2026-12-21T21:50:01+00:00",
             "source": "Yahoo Finance",
             "kind": "headline",
             "items": [],
             "important": false,
-            "url": "https://www.trefis.com/stock/pltr/articles/636895/was-there-any-sign-palantir-stock-would-run-2/2026-12-21?.tsrc=rss",
-            "link": "https://www.trefis.com/stock/pltr/articles/636895/was-there-any-sign-palantir-stock-would-run-2/2026-12-21?.tsrc=rss",
+            "url": "https://www.fool.com/investing/2026/12/21/cathie-wood-selling-palantir-is-ai-stock-still-buy-2027/?.tsrc=rss",
+            "link": "https://www.fool.com/investing/2026/12/21/cathie-wood-selling-palantir-is-ai-stock-still-buy-2027/?.tsrc=rss",
             "ticker": "PLTR",
             "tickers": [
               "PLTR"
             ],
             "tags": [
-              "live-news",
-              "PLTR"
+              "earnings"
             ]
           }
         ],
@@ -6570,7 +6552,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1797888331.783885,
+      "cached_at": 1797895082.9768333,
       "cache_age_seconds": 0.0
     },
     "SOFI": {
@@ -6620,7 +6602,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($13.39 + $13.21) / 2 = $13.3",
-        "created_at": "2026-12-21T21:25:31Z",
+        "created_at": "2026-12-21T23:18:03Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -6734,7 +6716,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-21T21:25:33.026530+00:00",
+        "timestamp": "2026-12-21T23:18:04.312788+00:00",
         "news_items": [
           {
             "title": "SoFi Expects About 48% Earnings Growth in 2027. Is the Stock a Buy After Losing About Half Its Value in 2026? - Webull",
@@ -6787,7 +6769,7 @@
           {
             "title": "SoFi Technologies (SOFI) Stock Forum and Discussion - Moomoo",
             "headline": "SoFi Technologies (SOFI) Stock Forum and Discussion - Moomoo",
-            "time": "Fri, 18 Dec 2026 22:20:40 GMT",
+            "time": "Fri, 18 Dec 2026 21:00:00 GMT",
             "source": "Moomoo",
             "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzQ3FCQkducHhPUXVhSjhJaHR3QmJXWU5ZSllWYXUwekZRNDRrc1l0YXlLc0pkbHFrUkVoc1BOTnRINTJNU2FYUlo0RFpvbTMzakpxWGhjLWNZUQ?oc=5",
             "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzQ3FCQkducHhPUXVhSjhJaHR3QmJXWU5ZSllWYXUwekZRNDRrc1l0YXlLc0pkbHFrUkVoc1BOTnRINTJNU2FYUlo0RFpvbTMzakpxWGhjLWNZUQ?oc=5",
@@ -6814,6 +6796,25 @@
             "tags": [
               "live-news",
               "SOFI"
+            ]
+          },
+          {
+            "title": "SoFi Technologies (SOFI) Had a Brutal 2026. Here\u2019s Why 2027 Could Be Different",
+            "headline": "SoFi Technologies (SOFI) Had a Brutal 2026. Here\u2019s Why 2027 Could Be Different",
+            "summary": "SoFi Technologies (SOFI) had a brutal 2026, but I believe 2027 could look very different. After gaining 70% in 2025, the San Francisco, California-based fintech stock has fallen roughly 52% year-to-date through its December 18, 2026, close of $13.13, giving back all of those gains and then some, according to TipRanks market data. Yet here\u2019s the surprising part. SoFi is delivering considerably better operating results, according to the company\u2019s quarterly earnings reports. The market is simply pa",
+            "time": "2026-12-21T21:53:00+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://finance.yahoo.com/markets/stocks/articles/sofi-technologies-sofi-had-brutal-215300497.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/sofi-technologies-sofi-had-brutal-215300497.html?.tsrc=rss",
+            "ticker": "SOFI",
+            "tickers": [
+              "SOFI"
+            ],
+            "tags": [
+              "earnings"
             ]
           },
           {
@@ -6850,25 +6851,6 @@
             "tags": [
               "live-news",
               "SOFI"
-            ]
-          },
-          {
-            "title": "Prediction: Here's Where SoFi Stock Will Be in 2031 if It Hits Management's Targets",
-            "headline": "Prediction: Here's Where SoFi Stock Will Be in 2031 if It Hits Management's Targets",
-            "summary": "This fintech enterprise's raised guidance suggests the business is holding up in the current rate environment.",
-            "time": "2026-12-20T07:50:01+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://www.fool.com/investing/2026/12/20/prediction-here-s-where-sofi-stock-will-be-in-2031-if-it-hits-management-s-targets/?.tsrc=rss",
-            "link": "https://www.fool.com/investing/2026/12/20/prediction-here-s-where-sofi-stock-will-be-in-2031-if-it-hits-management-s-targets/?.tsrc=rss",
-            "ticker": "SOFI",
-            "tickers": [
-              "SOFI"
-            ],
-            "tags": [
-              "earnings"
             ]
           }
         ],
@@ -7439,7 +7421,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1797888333.680367,
+      "cached_at": 1797895085.053772,
       "cache_age_seconds": 0.0
     },
     "GME": {
@@ -7489,7 +7471,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($21.55 + $21.26) / 2 = $21.405, rounded down",
-        "created_at": "2026-12-21T21:25:33Z",
+        "created_at": "2026-12-21T23:18:05Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -7604,7 +7586,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-21T21:25:34.920851+00:00",
+        "timestamp": "2026-12-21T23:18:06.317286+00:00",
         "news_items": [
           {
             "title": "GameStop vs. MercadoLibre: Which Company Has the Superior Revenue Trend?",
@@ -7663,12 +7645,12 @@
             ]
           },
           {
-            "title": "GME Dec 2026 33.000 call (GME261224C00033000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "headline": "GME Dec 2026 33.000 call (GME261224C00033000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "time": "Sun, 20 Dec 2026 14:05:32 GMT",
+            "title": "GME Dec 2026 9.000 call (GME261224C00009000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "headline": "GME Dec 2026 9.000 call (GME261224C00009000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "time": "Mon, 21 Dec 2026 06:03:26 GMT",
             "source": "Yahoo! Finance Canada",
-            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYb09mWGoxOFA4QmFZMXlORWlGdlBpOWtTek15UE9xb1N2NllTdFlrck9VeEpncDVqTDJvTkRDUkd4ZmczT0xUX2FOWGxTQnYwV3NBczVUWUp3UFdLMnNWc0oxVUk?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYb09mWGoxOFA4QmFZMXlORWlGdlBpOWtTek15UE9xb1N2NllTdFlrck9VeEpncDVqTDJvTkRDUkd4ZmczT0xUX2FOWGxTQnYwV3NBczVUWUp3UFdLMnNWc0oxVUk?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwa2JtTFpWTG8yUGNPOFI4UzZyUU5NX01HZEtxaFpHSDMtbVphRFMydm9RNVMyZEZhUll3VXQxTTNxcjdtWDJSakhrUl9JLVV2SVpfenZfTE5PSWpvU3NVSDU1TVA?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwa2JtTFpWTG8yUGNPOFI4UzZyUU5NX01HZEtxaFpHSDMtbVphRFMydm9RNVMyZEZhUll3VXQxTTNxcjdtWDJSakhrUl9JLVV2SVpfenZfTE5PSWpvU3NVSDU1TVA?oc=5",
             "ticker": "GME",
             "tickers": [
               "GME"
@@ -7695,12 +7677,12 @@
             ]
           },
           {
-            "title": "GME Jul 2027 15.000 call (GME270716C00015000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "headline": "GME Jul 2027 15.000 call (GME270716C00015000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "time": "Fri, 18 Dec 2026 15:30:36 GMT",
-            "source": "Yahoo! Finance Canada",
-            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HZWVSbWd1MnZvV0hwdjYzSkc5MlE4ZlYzQXV4cjdxeFlqWVhseVVXSkpoU3BzR1cyemU4b25nNXpQZHozMnBtbzNGYnpwY2pXekZaUHBIQ2RIWFFDWGdLMzdtZUw?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HZWVSbWd1MnZvV0hwdjYzSkc5MlE4ZlYzQXV4cjdxeFlqWVhseVVXSkpoU3BzR1cyemU4b25nNXpQZHozMnBtbzNGYnpwY2pXekZaUHBIQ2RIWFFDWGdLMzdtZUw?oc=5",
+            "title": "GameStop Corporation (GME) Stock forecasts - Yahoo Finance UK",
+            "headline": "GameStop Corporation (GME) Stock forecasts - Yahoo Finance UK",
+            "time": "Sat, 19 Dec 2026 07:56:21 GMT",
+            "source": "Yahoo Finance UK",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVmIxcWpDb2t5cDlHT2RQXzhGMXVaVGJ3QjV3S1RtMmgyeWtDeXhWZ3E1V0R2OG9vbmJCdEdzV1Q5Wkp4bjNNMm5aNEN2OXhRQjRnNFg1RmRYb2VEWmNIZ1kyYzVwVlA4S2M1WXZMNHFQOTVXekJoRjM4c1dEVnExWFJCQWJCUzFmRFNFWmZsdDMwVlk?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVmIxcWpDb2t5cDlHT2RQXzhGMXVaVGJ3QjV3S1RtMmgyeWtDeXhWZ3E1V0R2OG9vbmJCdEdzV1Q5Wkp4bjNNMm5aNEN2OXhRQjRnNFg1RmRYb2VEWmNIZ1kyYzVwVlA4S2M1WXZMNHFQOTVXekJoRjM4c1dEVnExWFJCQWJCUzFmRFNFWmZsdDMwVlk?oc=5",
             "ticker": "GME",
             "tickers": [
               "GME"
@@ -8315,7 +8297,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1797888335.5564792,
+      "cached_at": 1797895087.02387,
       "cache_age_seconds": 0.0
     },
     "META": {
@@ -8365,7 +8347,7 @@
         "reward_risk": 3.0,
         "flat_by": "15:55",
         "stop_detail": "($733.57 + $722.67) / 2 = $728.12",
-        "created_at": "2026-12-21T21:25:35Z",
+        "created_at": "2026-12-21T23:18:07Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -8477,7 +8459,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-21T21:25:36.881998+00:00",
+        "timestamp": "2026-12-21T23:18:08.362028+00:00",
         "news_items": [
           {
             "title": "Meta (META) Approved a Stock With No Votes. Who Signed Off?",
@@ -9180,7 +9162,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1797888337.4229832,
+      "cached_at": 1797895089.062524,
       "cache_age_seconds": 0.0
     },
     "NFLX": {
@@ -9230,7 +9212,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($62.63 + $61.28) / 2 = $61.955, rounded down",
-        "created_at": "2026-12-21T21:25:37Z",
+        "created_at": "2026-12-21T23:18:09Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -9345,7 +9327,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-21T21:25:38.703842+00:00",
+        "timestamp": "2026-12-21T23:18:10.353681+00:00",
         "news_items": [
           {
             "title": "Netflix\u2019s World Cup deal could shrink viewership, ad revenue: Forrester",
@@ -9396,6 +9378,22 @@
             "important": false,
             "url": "https://investorshub.advfn.com/market-news/article/42265/netflix-shares-edge-higher-as-barrons-highlights-valuation-and-evercore-assesses-fifa-world-cup-rights-agreement?.tsrc=rss",
             "link": "https://investorshub.advfn.com/market-news/article/42265/netflix-shares-edge-higher-as-barrons-highlights-valuation-and-evercore-assesses-fifa-world-cup-rights-agreement?.tsrc=rss",
+            "ticker": "NFLX",
+            "tickers": [
+              "NFLX"
+            ],
+            "tags": [
+              "live-news",
+              "NFLX"
+            ]
+          },
+          {
+            "title": "Netflix: Down 46% And I'm Buying (NASDAQ:NFLX) - Seeking Alpha",
+            "headline": "Netflix: Down 46% And I'm Buying (NASDAQ:NFLX) - Seeking Alpha",
+            "time": "Thu, 17 Dec 2026 13:14:43 GMT",
+            "source": "Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWXJYdnp0eEtmdEFPMGVVWnBTRE0yWnpfM0gwbGtMbGRteVNkVUQzd0xueHdCSmtrdnYyTlA0NDJhQ3p0bXhBUWlwODZpOERnWGN6cU5sV0NFeVVtdGhqeFE4TkU4QkZJdks2anF3WEsxeUV3TmFlcjFrVlZXS250Qk1iX3E?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWXJYdnp0eEtmdEFPMGVVWnBTRE0yWnpfM0gwbGtMbGRteVNkVUQzd0xueHdCSmtrdnYyTlA0NDJhQ3p0bXhBUWlwODZpOERnWGN6cU5sV0NFeVVtdGhqeFE4TkU4QkZJdks2anF3WEsxeUV3TmFlcjFrVlZXS250Qk1iX3E?oc=5",
             "ticker": "NFLX",
             "tickers": [
               "NFLX"
@@ -9464,26 +9462,6 @@
             "source": "The Motley Fool",
             "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DQnVtbzVZQ0dKMFRlREJIcG9oVVE4SWFQVkdUZEdiYXRnVkpfRDkzd1REU1VRcWhGNnlZV1lrNXNnX3YxdERNejVXTjZhcGJaS3QyUnBiTDdDS2F6NzJQd3ZNQVo1aU9GRTRHU0F3NUNRalBKbjZ1MQ?oc=5",
             "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DQnVtbzVZQ0dKMFRlREJIcG9oVVE4SWFQVkdUZEdiYXRnVkpfRDkzd1REU1VRcWhGNnlZV1lrNXNnX3YxdERNejVXTjZhcGJaS3QyUnBiTDdDS2F6NzJQd3ZNQVo1aU9GRTRHU0F3NUNRalBKbjZ1MQ?oc=5",
-            "ticker": "NFLX",
-            "tickers": [
-              "NFLX"
-            ],
-            "tags": [
-              "live-news",
-              "NFLX"
-            ]
-          },
-          {
-            "title": "Netflix Said It Didn't Need Big Sports Rights. Then It Won the World Cup.",
-            "headline": "Netflix Said It Didn't Need Big Sports Rights. Then It Won the World Cup.",
-            "summary": "The streaming giant's costly sports bet might look different once investors see how much cash the business throws off.",
-            "time": "2026-12-20T18:05:01+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://www.fool.com/investing/2026/12/20/netflix-said-it-didn-t-need-big-sports-rights-then-it-won-the-world-cup/?.tsrc=rss",
-            "link": "https://www.fool.com/investing/2026/12/20/netflix-said-it-didn-t-need-big-sports-rights-then-it-won-the-world-cup/?.tsrc=rss",
             "ticker": "NFLX",
             "tickers": [
               "NFLX"
@@ -10063,7 +10041,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1797888339.2654445,
+      "cached_at": 1797895091.245196,
       "cache_age_seconds": 0.0
     },
     "F": {
@@ -10075,7 +10053,7 @@
       "verdict": "BUY",
       "verdict_color": "jade",
       "verdict_action": "ACTIONABLE BUY",
-      "confidence": 66,
+      "confidence": 64,
       "is_approved": true,
       "approved_reason": "Approved by Day Trader Skills: Confirmed ORB trigger, 0.9990 sh (fractional), net profit $+0.06 after $0.24 Tiger NZ fees.",
       "is_held": false,
@@ -10113,7 +10091,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($12.15 + $11.94) / 2 = $12.045, rounded down",
-        "created_at": "2026-12-21T21:25:39Z",
+        "created_at": "2026-12-21T23:18:11Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -10213,59 +10191,20 @@
         "news_verdict": "BUY",
         "catalyst_status": "PASS",
         "danger_flag": false,
-        "confidence": 80,
+        "confidence": 76,
         "themes": [],
-        "summary": "F: BUY \u2014 General Motors Soars 6% as Goldman Sachs Favors GM, Sees 20% Auto Profit Jump in 2027. No trading halts, SEC warnings, or risky share dilution found.",
+        "summary": "F: BUY \u2014 Ford Motor Company (F.NE) Stock Price, News, Quote & History. No trading halts, SEC warnings, or risky share dilution found.",
         "plain_english": {
           "headline": "F: BUY \u2014 Positive company news backs up today's upward breakout.",
-          "what_happened": "F is at $12.50 (up 5.40% today). Today's main news: General Motors Soars 6% as Goldman Sachs Favors GM, Sees 20% Auto Profit Jump in 2027. Also: Ford recalls over 340,000 US Mustangs over faulty passenger airbags. No trading halts, SEC warnings, or risky share dilution found.",
+          "what_happened": "F is at $12.50 (up 5.40% today). Today's main news: Ford Motor Company (F.NE) Stock Price, News, Quote & History. No trading halts, SEC warnings, or risky share dilution found.",
           "risk_explained": "Midpoint stop at $12.04 caps your loss inside the $1.50 limit, and positions auto-close before 09:55 AM NZDT with zero overnight risk.",
           "target_explained": "Profit target at $12.49 leaves net profit after paying Tiger NZ fees.",
           "action_plan": "Action: BUY F @ $12.19 (Stop $12.04, 2R Target $12.49, Est. Net $+0.06)."
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-21T21:25:40.622696+00:00",
+        "timestamp": "2026-12-21T23:18:12.776998+00:00",
         "news_items": [
-          {
-            "title": "General Motors Soars 6% as Goldman Sachs Favors GM, Sees 20% Auto Profit Jump in 2027",
-            "headline": "General Motors Soars 6% as Goldman Sachs Favors GM, Sees 20% Auto Profit Jump in 2027",
-            "summary": "Key TakeawaysGeneral Motors shares rose 6%, with Toyota, Stellantis and Ford also higher, after Goldman Sachs named GM a favored auto stock and forecast a 20% rise in industry profits in 2027. Goldman sees lower costs driving that rebound while demand barely grows.",
-            "time": "2026-12-21T20:07:20+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://www.tikr.com/blog/general-motors-soars-6-as-goldman-sachs-favors-gm-sees-20-auto-profit-jump-in-2027?ref=yahoofinance&tlnk=yf-261221-v9p8vw77&.tsrc=rss",
-            "link": "https://www.tikr.com/blog/general-motors-soars-6-as-goldman-sachs-favors-gm-sees-20-auto-profit-jump-in-2027?ref=yahoofinance&tlnk=yf-261221-v9p8vw77&.tsrc=rss",
-            "ticker": "F",
-            "tickers": [
-              "F"
-            ],
-            "tags": [
-              "earnings"
-            ]
-          },
-          {
-            "title": "Ford recalls over 340,000 US Mustangs over faulty passenger airbags",
-            "headline": "Ford recalls over 340,000 US Mustangs over faulty passenger airbags",
-            "summary": "Ford explained that the instrument panel airbag door might not separate along its intended tear seam when the passenger airbag is triggered.",
-            "time": "2026-12-21T10:43:56+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://www.just-auto.com/news/ford-recalls-over-340000-us-mustangs/?.tsrc=rss",
-            "link": "https://www.just-auto.com/news/ford-recalls-over-340000-us-mustangs/?.tsrc=rss",
-            "ticker": "F",
-            "tickers": [
-              "F"
-            ],
-            "tags": [
-              "live-news",
-              "F"
-            ]
-          },
           {
             "title": "Ford Motor Company (F.NE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
             "headline": "Ford Motor Company (F.NE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -10273,42 +10212,6 @@
             "source": "Yahoo! Finance Canada",
             "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SaW5ScDB1dUMxNUxJWDVrd1ZSWTRLLWc3VnFwWUd1X1JFdk5ZMkIzMXpmZnRkTDZXRFhVNWJOQjA2QUczLXp1UFY4SG5LSklNVEE?oc=5",
             "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SaW5ScDB1dUMxNUxJWDVrd1ZSWTRLLWc3VnFwWUd1X1JFdk5ZMkIzMXpmZnRkTDZXRFhVNWJOQjA2QUczLXp1UFY4SG5LSklNVEE?oc=5",
-            "ticker": "F",
-            "tickers": [
-              "F"
-            ],
-            "tags": [
-              "live-news",
-              "F"
-            ]
-          },
-          {
-            "title": "Ford vs. GM: Only One Automaker Is Shrinking Its Share Count Fast",
-            "headline": "Ford vs. GM: Only One Automaker Is Shrinking Its Share Count Fast",
-            "summary": "How a legacy car company returns cash could matter just as much as how many vehicles it sells.",
-            "time": "2026-12-21T01:50:01+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://www.fool.com/investing/2026/12/20/ford-vs-gm-only-one-automaker-is-shrinking-its-share-count-fast/?.tsrc=rss",
-            "link": "https://www.fool.com/investing/2026/12/20/ford-vs-gm-only-one-automaker-is-shrinking-its-share-count-fast/?.tsrc=rss",
-            "ticker": "F",
-            "tickers": [
-              "F"
-            ],
-            "tags": [
-              "live-news",
-              "F"
-            ]
-          },
-          {
-            "title": "Micron Technology, Inc. (MTE.F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "headline": "Micron Technology, Inc. (MTE.F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "time": "Sun, 20 Dec 2026 07:13:19 GMT",
-            "source": "Yahoo! Finance Canada",
-            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zVlR3dTNHeU5hNDZ6Z28xQjh6MzhMcDFteFJFeTZfWHVzSm80YkRiRG5xZnRzZUZ5TFUzY2JQRVZqam1tNWo1RmMyT3dpSFJaenhJ?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zVlR3dTNHeU5hNDZ6Z28xQjh6MzhMcDFteFJFeTZfWHVzSm80YkRiRG5xZnRzZUZ5TFUzY2JQRVZqam1tNWo1RmMyT3dpSFJaenhJ?oc=5",
             "ticker": "F",
             "tickers": [
               "F"
@@ -10335,16 +10238,12 @@
             ]
           },
           {
-            "title": "Ford, General Motors stocks rise for week ending Dec. 18",
-            "headline": "Ford, General Motors stocks rise for week ending Dec. 18",
-            "summary": "Ford Motor Co. and General Motors stock prices rise, while Jeep-parent Stellantis sees its stock price slide for the week ending Dec. 18.",
-            "time": "2026-12-19T00:19:47+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://finance.yahoo.com/video/ford-general-motors-stocks-rise-001947629.html?.tsrc=rss",
-            "link": "https://finance.yahoo.com/video/ford-general-motors-stocks-rise-001947629.html?.tsrc=rss",
+            "title": "Ford Motor Company (F) stock price, news, quote and history - Yahoo Finance Australia",
+            "headline": "Ford Motor Company (F) stock price, news, quote and history - Yahoo Finance Australia",
+            "time": "Fri, 18 Dec 2026 21:03:45 GMT",
+            "source": "Yahoo Finance Australia",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1aUElqMXQxeDlCYTZEQXhsdmo5YVdKbXlRSG5JeXFCTHFGNUhONm04Zk9KMncxaEZOREw4ZFpsdHdGMlZKREpTbWlJVjZ1UQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1aUElqMXQxeDlCYTZEQXhsdmo5YVdKbXlRSG5JeXFCTHFGNUhONm04Zk9KMncxaEZOREw4ZFpsdHdGMlZKREpTbWlJVjZ1UQ?oc=5",
             "ticker": "F",
             "tickers": [
               "F"
@@ -10355,12 +10254,76 @@
             ]
           },
           {
-            "title": "Ford Motor Company (F) stock price, news, quote and history - Yahoo Finance Australia",
-            "headline": "Ford Motor Company (F) stock price, news, quote and history - Yahoo Finance Australia",
-            "time": "Fri, 18 Dec 2026 21:03:45 GMT",
-            "source": "Yahoo Finance Australia",
-            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1aUElqMXQxeDlCYTZEQXhsdmo5YVdKbXlRSG5JeXFCTHFGNUhONm04Zk9KMncxaEZOREw4ZFpsdHdGMlZKREpTbWlJVjZ1UQ?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1aUElqMXQxeDlCYTZEQXhsdmo5YVdKbXlRSG5JeXFCTHFGNUhONm04Zk9KMncxaEZOREw4ZFpsdHdGMlZKREpTbWlJVjZ1UQ?oc=5",
+            "title": "SK hynix Inc. (HY9H.F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "headline": "SK hynix Inc. (HY9H.F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "time": "Fri, 18 Dec 2026 20:58:11 GMT",
+            "source": "Yahoo! Finance Canada",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5nY0F5dFN6Tm9VQXFJOWxBTEE5YmpVQm9rcVg2QUpMbEJZQjhiSFVUNkdtc1hZMU9hUThfTmJNT19DSm1TMjlSYTM1VjJ0U0gySjAwWA?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5nY0F5dFN6Tm9VQXFJOWxBTEE5YmpVQm9rcVg2QUpMbEJZQjhiSFVUNkdtc1hZMU9hUThfTmJNT19DSm1TMjlSYTM1VjJ0U0gySjAwWA?oc=5",
+            "ticker": "F",
+            "tickers": [
+              "F"
+            ],
+            "tags": [
+              "live-news",
+              "F"
+            ]
+          },
+          {
+            "title": "Palantir Technologies Inc. (PTX.F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "headline": "Palantir Technologies Inc. (PTX.F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "time": "Fri, 18 Dec 2026 20:55:34 GMT",
+            "source": "Yahoo! Finance Canada",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zcWdpcTNRSTlySG9jbng4aFpaUGJHa3JybXdjNjM3Si1NaGFidnpJZVNMUjFkN0RTMEtoU0FWc0tVSXJnSU00a2ZtWnFZZlFSa3hj?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zcWdpcTNRSTlySG9jbng4aFpaUGJHa3JybXdjNjM3Si1NaGFidnpJZVNMUjFkN0RTMEtoU0FWc0tVSXJnSU00a2ZtWnFZZlFSa3hj?oc=5",
+            "ticker": "F",
+            "tickers": [
+              "F"
+            ],
+            "tags": [
+              "live-news",
+              "F"
+            ]
+          },
+          {
+            "title": "First Phosphate Corp. (KD0.F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "headline": "First Phosphate Corp. (KD0.F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "time": "Fri, 18 Dec 2026 20:52:14 GMT",
+            "source": "Yahoo! Finance Canada",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFUzVWMVdfVW5oUzJtWUNMUFJwQnhINVlYcTNrTm1URE5FTEp2LUtyV2htUjBhdW4tNXVLallYTUsybmRvLWFaaVp2RlJnVUFlLWp3?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFUzVWMVdfVW5oUzJtWUNMUFJwQnhINVlYcTNrTm1URE5FTEp2LUtyV2htUjBhdW4tNXVLallYTUsybmRvLWFaaVp2RlJnVUFlLWp3?oc=5",
+            "ticker": "F",
+            "tickers": [
+              "F"
+            ],
+            "tags": [
+              "live-news",
+              "F"
+            ]
+          },
+          {
+            "title": "Volatus Aerospace Inc. (ABB.F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "headline": "Volatus Aerospace Inc. (ABB.F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "time": "Fri, 18 Dec 2026 19:15:50 GMT",
+            "source": "Yahoo! Finance Canada",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VUTFoWlNJOWlKZG9LeGdIYllkeTZsa2NOcTJSeU1hSldlcG5rMXB6WlFKS3ZjemlsUGR5b0h4b3F2VXExOEtFQkFlLWIwTk55Y0NJ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VUTFoWlNJOWlKZG9LeGdIYllkeTZsa2NOcTJSeU1hSldlcG5rMXB6WlFKS3ZjemlsUGR5b0h4b3F2VXExOEtFQkFlLWIwTk55Y0NJ?oc=5",
+            "ticker": "F",
+            "tickers": [
+              "F"
+            ],
+            "tags": [
+              "live-news",
+              "F"
+            ]
+          },
+          {
+            "title": "Ondas Inc. (1B8.F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "headline": "Ondas Inc. (1B8.F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "time": "Fri, 18 Dec 2026 19:04:35 GMT",
+            "source": "Yahoo! Finance Canada",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZTXRXdUZSWk4tNUR2YjNCbjVEcFlabmVqaHM1X2lELXNvZ0hLajdMbU1ZOHdjTm1zWmRZUkhsWlNIenhKa2w5b0dmTzF5VjhqaDlB?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZTXRXdUZSWk4tNUR2YjNCbjVEcFlabmVqaHM1X2lELXNvZ0hLajdMbU1ZOHdjTm1zWmRZUkhsWlNIenhKa2w5b0dmTzF5VjhqaDlB?oc=5",
             "ticker": "F",
             "tickers": [
               "F"
@@ -10750,9 +10713,9 @@
           "status": "PASS",
           "badge": "CATALYST: PASS",
           "badge_color": "jade",
-          "metric": "Sentiment: Bullish (Confidence: 80%)",
+          "metric": "Sentiment: Bullish (Confidence: 76%)",
           "verdict": "GEMINI 3.5 AI RADAR: CLEARED",
-          "details": "F: BUY \u2014 General Motors Soars 6% as Goldman Sachs Favors GM, Sees 20% Auto Profit Jump in 2027. No trading halts, SEC warnings, or risky share dilution found."
+          "details": "F: BUY \u2014 Ford Motor Company (F.NE) Stock Price, News, Quote & History. No trading halts, SEC warnings, or risky share dilution found."
         },
         {
           "id": "trader-broker",
@@ -10941,7 +10904,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1797888341.193551,
+      "cached_at": 1797895093.7498376,
       "cache_age_seconds": 0.0
     },
     "SMCI": {
@@ -10991,7 +10954,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($26.68 + $25.97) / 2 = $26.325, rounded down",
-        "created_at": "2026-12-21T21:25:41Z",
+        "created_at": "2026-12-21T23:18:13Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -11106,7 +11069,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-21T21:25:42.530380+00:00",
+        "timestamp": "2026-12-21T23:18:15.108593+00:00",
         "news_items": [
           {
             "title": "What Supermicro's Petascale Storage Launch Means For Shareholders",
@@ -11820,7 +11783,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1797888343.1249514,
+      "cached_at": 1797895095.983489,
       "cache_age_seconds": 0.0
     },
     "RIVN": {
@@ -11870,7 +11833,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($13.30 + $12.70) / 2 = $13",
-        "created_at": "2026-12-21T21:25:43Z",
+        "created_at": "2026-12-21T23:18:16Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -11986,7 +11949,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-21T21:25:44.499800+00:00",
+        "timestamp": "2026-12-21T23:18:17.423095+00:00",
         "news_items": [
           {
             "title": "Rivian Stock Surges After Strong Profit Forecast - Benzinga",
@@ -12079,6 +12042,22 @@
             ]
           },
           {
+            "title": "Rivian Automotive, Inc. (RIVN) stock price, news, quote and history - Yahoo Finance Australia",
+            "headline": "Rivian Automotive, Inc. (RIVN) stock price, news, quote and history - Yahoo Finance Australia",
+            "time": "Sun, 20 Dec 2026 19:50:08 GMT",
+            "source": "Yahoo Finance Australia",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jQXhrZkpGSHBneGlKOERVNmhENkJZdXptXzJEc2FNZTZHdWFqT3d1RmF0VjVkM0lJb04yVGgwOVlMLW5LelNJTWVGaEtDUnFMZ2c?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jQXhrZkpGSHBneGlKOERVNmhENkJZdXptXzJEc2FNZTZHdWFqT3d1RmF0VjVkM0lJb04yVGgwOVlMLW5LelNJTWVGaEtDUnFMZ2c?oc=5",
+            "ticker": "RIVN",
+            "tickers": [
+              "RIVN"
+            ],
+            "tags": [
+              "live-news",
+              "RIVN"
+            ]
+          },
+          {
             "title": "Forget Robotaxis: Rivian's AI Ambitions Are Much Bigger Than You Think",
             "headline": "Forget Robotaxis: Rivian's AI Ambitions Are Much Bigger Than You Think",
             "summary": "Rivian's technology investments could improve its underlying business by accelerating development, reducing service costs, and more.",
@@ -12109,26 +12088,6 @@
             "important": false,
             "url": "https://www.fool.com/investing/2026/12/20/rivian-s-new-robotaxi-has-2-advantages-investors-shouldn-t-overlook/?.tsrc=rss",
             "link": "https://www.fool.com/investing/2026/12/20/rivian-s-new-robotaxi-has-2-advantages-investors-shouldn-t-overlook/?.tsrc=rss",
-            "ticker": "RIVN",
-            "tickers": [
-              "RIVN"
-            ],
-            "tags": [
-              "live-news",
-              "RIVN"
-            ]
-          },
-          {
-            "title": "Rivian Is Catching Up to Tesla Faster Than You Might Think",
-            "headline": "Rivian Is Catching Up to Tesla Faster Than You Might Think",
-            "summary": "Collecting data and developing autonomous technology will play a huge role for companies like Rivian, and it could catch up to Tesla faster than you might think.",
-            "time": "2026-12-19T13:50:01+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://www.fool.com/investing/2026/12/19/rivian-catching-up-to-tesla-faster-than-you-might-think/?.tsrc=rss",
-            "link": "https://www.fool.com/investing/2026/12/19/rivian-catching-up-to-tesla-faster-than-you-might-think/?.tsrc=rss",
             "ticker": "RIVN",
             "tickers": [
               "RIVN"
@@ -12708,7 +12667,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1797888345.036382,
+      "cached_at": 1797895098.0823863,
       "cache_age_seconds": 0.0
     }
   },
@@ -14833,7 +14792,7 @@
           "high": 406.2,
           "low": 391.31,
           "close": 391.54,
-          "volume": 26261861
+          "volume": 26761708
         }
       ]
     },
@@ -15427,7 +15386,7 @@
           "high": 406.2,
           "low": 391.31,
           "close": 391.54,
-          "volume": 26261861
+          "volume": 26761708
         }
       ]
     },
@@ -15922,7 +15881,7 @@
           "high": 406.2,
           "low": 391.31,
           "close": 391.54,
-          "volume": 26261861
+          "volume": 26761708
         }
       ]
     },
@@ -18046,7 +18005,7 @@
           "high": 145.93,
           "low": 140.19,
           "close": 141.44,
-          "volume": 233774066
+          "volume": 234550756
         }
       ]
     },
@@ -18640,7 +18599,7 @@
           "high": 145.93,
           "low": 140.19,
           "close": 141.44,
-          "volume": 233774066
+          "volume": 234550756
         }
       ]
     },
@@ -19135,7 +19094,7 @@
           "high": 145.93,
           "low": 140.19,
           "close": 141.44,
-          "volume": 233774066
+          "volume": 234550756
         }
       ]
     },
@@ -21259,7 +21218,7 @@
           "high": 342.59,
           "low": 336.11,
           "close": 342.01,
-          "volume": 37694477
+          "volume": 37752338
         }
       ]
     },
@@ -21853,7 +21812,7 @@
           "high": 342.59,
           "low": 336.11,
           "close": 342.01,
-          "volume": 37694477
+          "volume": 37752338
         }
       ]
     },
@@ -22348,7 +22307,7 @@
           "high": 342.59,
           "low": 336.11,
           "close": 342.01,
-          "volume": 37694477
+          "volume": 37752338
         }
       ]
     },
@@ -24472,7 +24431,7 @@
           "high": 514.3,
           "low": 494.18,
           "close": 504.94,
-          "volume": 19710849
+          "volume": 19817846
         }
       ]
     },
@@ -25066,7 +25025,7 @@
           "high": 514.3,
           "low": 494.18,
           "close": 504.94,
-          "volume": 19710849
+          "volume": 19817846
         }
       ]
     },
@@ -25561,7 +25520,7 @@
           "high": 514.3,
           "low": 494.18,
           "close": 504.94,
-          "volume": 19710849
+          "volume": 19817846
         }
       ]
     },
@@ -27685,7 +27644,7 @@
           "high": 210.97,
           "low": 204.71,
           "close": 207.04,
-          "volume": 21065265
+          "volume": 21091318
         }
       ]
     },
@@ -28279,7 +28238,7 @@
           "high": 210.97,
           "low": 204.71,
           "close": 207.04,
-          "volume": 21065265
+          "volume": 21091318
         }
       ]
     },
@@ -28774,7 +28733,7 @@
           "high": 210.97,
           "low": 204.71,
           "close": 207.04,
-          "volume": 21065265
+          "volume": 21091318
         }
       ]
     },
@@ -30898,7 +30857,7 @@
           "high": 13.39,
           "low": 12.99,
           "close": 13.06,
-          "volume": 49368267
+          "volume": 49510605
         }
       ]
     },
@@ -31492,7 +31451,7 @@
           "high": 13.39,
           "low": 12.99,
           "close": 13.06,
-          "volume": 49368267
+          "volume": 49510605
         }
       ]
     },
@@ -31987,7 +31946,7 @@
           "high": 13.39,
           "low": 12.99,
           "close": 13.06,
-          "volume": 49368267
+          "volume": 49510605
         }
       ]
     },
@@ -34111,7 +34070,7 @@
           "high": 21.54,
           "low": 20.26,
           "close": 20.32,
-          "volume": 7518912
+          "volume": 7535489
         }
       ]
     },
@@ -34705,7 +34664,7 @@
           "high": 21.54,
           "low": 20.26,
           "close": 20.32,
-          "volume": 7518912
+          "volume": 7535489
         }
       ]
     },
@@ -35200,7 +35159,7 @@
           "high": 21.54,
           "low": 20.26,
           "close": 20.32,
-          "volume": 7518912
+          "volume": 7535489
         }
       ]
     },
@@ -37324,7 +37283,7 @@
           "high": 735.88,
           "low": 721.45,
           "close": 722.49,
-          "volume": 13984784
+          "volume": 14037096
         }
       ]
     },
@@ -37918,7 +37877,7 @@
           "high": 735.88,
           "low": 721.45,
           "close": 722.49,
-          "volume": 13984784
+          "volume": 14037096
         }
       ]
     },
@@ -38413,7 +38372,7 @@
           "high": 735.88,
           "low": 721.45,
           "close": 722.49,
-          "volume": 13984784
+          "volume": 14037096
         }
       ]
     },
@@ -40537,7 +40496,7 @@
           "high": 63.28,
           "low": 61.28,
           "close": 63.07,
-          "volume": 39270510
+          "volume": 42987563
         }
       ]
     },
@@ -41131,7 +41090,7 @@
           "high": 63.28,
           "low": 61.28,
           "close": 63.07,
-          "volume": 39270510
+          "volume": 42987563
         }
       ]
     },
@@ -41626,7 +41585,7 @@
           "high": 63.28,
           "low": 61.28,
           "close": 63.07,
-          "volume": 39270510
+          "volume": 42987563
         }
       ]
     },
@@ -43750,7 +43709,7 @@
           "high": 12.56,
           "low": 11.94,
           "close": 12.5,
-          "volume": 66421562
+          "volume": 67556981
         }
       ]
     },
@@ -44344,7 +44303,7 @@
           "high": 12.56,
           "low": 11.94,
           "close": 12.5,
-          "volume": 66421562
+          "volume": 67556981
         }
       ]
     },
@@ -44839,7 +44798,7 @@
           "high": 12.56,
           "low": 11.94,
           "close": 12.5,
-          "volume": 66421562
+          "volume": 67556981
         }
       ]
     },
@@ -46963,7 +46922,7 @@
           "high": 26.77,
           "low": 25.75,
           "close": 26.45,
-          "volume": 24427938
+          "volume": 24457940
         }
       ]
     },
@@ -47557,7 +47516,7 @@
           "high": 26.77,
           "low": 25.75,
           "close": 26.45,
-          "volume": 24427938
+          "volume": 24457940
         }
       ]
     },
@@ -48052,7 +48011,7 @@
           "high": 26.77,
           "low": 25.75,
           "close": 26.45,
-          "volume": 24427938
+          "volume": 24457940
         }
       ]
     },
@@ -50176,7 +50135,7 @@
           "high": 13.95,
           "low": 12.7,
           "close": 13.86,
-          "volume": 45319616
+          "volume": 45438364
         }
       ]
     },
@@ -50770,7 +50729,7 @@
           "high": 13.95,
           "low": 12.7,
           "close": 13.86,
-          "volume": 45319616
+          "volume": 45438364
         }
       ]
     },
@@ -51265,7 +51224,7 @@
           "high": 13.95,
           "low": 12.7,
           "close": 13.86,
-          "volume": 45319616
+          "volume": 45438364
         }
       ]
     }
@@ -51424,112 +51383,12 @@
     ],
     "NVDA": [
       {
-        "title": "AI in Healthcare Market Forecast to Grow from $53.7 Billion (2026) to $510.3 Billion by 2033, Profiling Microsoft, NVIDIA, Siemens Healthineers & 7 Other Key Players",
-        "headline": "AI in Healthcare Market Forecast to Grow from $53.7 Billion (2026) to $510.3 Billion by 2033, Profiling Microsoft, NVIDIA, Siemens Healthineers & 7 Other Key Players",
-        "summary": "Medical imaging, drug discovery, remote patient monitoring and clinical workflow automation lead adoption as providers respond to rising data volumes, chronic disease and workforce shortages.Dublin, Dec. 21, 2026 (GLOBE NEWSWIRE) -- \"Ai In Healthcare Market Insights, Competitive Landscape, and Market Forecast - 2033\" has been added to ResearchAndMarkets.com's offering. The global AI in Healthcare Market is expanding rapidly as healthcare providers, pharmaceutical companies, diagnostic centers, a",
-        "time": "2026-12-21T20:36:00+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://finance.yahoo.com/healthcare/articles/ai-healthcare-market-forecast-grow-203600458.html?.tsrc=rss",
-        "link": "https://finance.yahoo.com/healthcare/articles/ai-healthcare-market-forecast-grow-203600458.html?.tsrc=rss",
-        "ticker": "NVDA",
-        "tickers": [
-          "NVDA"
-        ],
-        "tags": [
-          "earnings",
-          "capital",
-          "regulatory"
-        ]
-      },
-      {
-        "title": "Edge AI Medical Software Market Forecast to Grow from $1.3 Billion (2026) to $6.34 Billion by 2033, Profiling NVIDIA, GE HealthCare, Siemens Healthineers & 7 Other Key Players",
-        "headline": "Edge AI Medical Software Market Forecast to Grow from $1.3 Billion (2026) to $6.34 Billion by 2033, Profiling NVIDIA, GE HealthCare, Siemens Healthineers & 7 Other Key Players",
-        "summary": "Medical imaging diagnostics and remote patient monitoring lead demand for localized AI processing across hospitals, diagnostic centers and embedded and point-of-care devices, with North America the leading market.Dublin, Dec. 21, 2026 (GLOBE NEWSWIRE) -- \"Edge AI Medical Software Market Outlook, Growth Drivers and Opportunities, 2026-2033\" has been added to ResearchAndMarkets.com's offering. The global edge AI medical software market is projected at $1.3 billion in 2026 and is expected to reach",
-        "time": "2026-12-21T20:29:00+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://finance.yahoo.com/healthcare/articles/edge-ai-medical-software-market-202900057.html?.tsrc=rss",
-        "link": "https://finance.yahoo.com/healthcare/articles/edge-ai-medical-software-market-202900057.html?.tsrc=rss",
-        "ticker": "NVDA",
-        "tickers": [
-          "NVDA"
-        ],
-        "tags": [
-          "earnings",
-          "capital"
-        ]
-      },
-      {
-        "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees",
-        "headline": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees",
-        "summary": "Nvidia CEO Jensen Huang sent a letter to employees ahead of the holidays, acknowledging his mistakes and saying he's 'all in' on the company.",
-        "time": "2026-12-21T20:06:18+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-apologizes-again-says-hes-all-in-with-year-end-message-to-employees-200618536.html?.tsrc=rss",
-        "link": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-apologizes-again-says-hes-all-in-with-year-end-message-to-employees-200618536.html?.tsrc=rss",
-        "ticker": "NVDA",
-        "tickers": [
-          "NVDA"
-        ],
-        "tags": [
-          "people"
-        ]
-      },
-      {
         "title": "NVDA Stock Drops To 20-Month Low: CEO Jensen Huang Reportedly Revealed More Affairs Than Previously Disclosed - Yahoo Finance",
         "headline": "NVDA Stock Drops To 20-Month Low: CEO Jensen Huang Reportedly Revealed More Affairs Than Previously Disclosed - Yahoo Finance",
         "time": "Wed, 16 Dec 2026 02:15:00 GMT",
         "source": "Yahoo Finance",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMk9CSmJzVWM2X0ZSRHR0b3dPYVUzNV96VXJxWnpFUTNqVnZZdEhWWU93ZXpScko4am8xNlBYOWJ1aDk1T1QwQjN5UVEzVUQ0dnF1aFpIbFcteTltVFRicXFPVlJVaC04QkxQVktTZHdVMHNKVndNY3ZYNVVxOFFrWmtMMlFFZVQzdndleVZaY0xHWXMz?oc=5",
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMk9CSmJzVWM2X0ZSRHR0b3dPYVUzNV96VXJxWnpFUTNqVnZZdEhWWU93ZXpScko4am8xNlBYOWJ1aDk1T1QwQjN5UVEzVUQ0dnF1aFpIbFcteTltVFRicXFPVlJVaC04QkxQVktTZHdVMHNKVndNY3ZYNVVxOFFrWmtMMlFFZVQzdndleVZaY0xHWXMz?oc=5",
-        "ticker": "NVDA",
-        "tickers": [
-          "NVDA"
-        ],
-        "tags": [
-          "live-news",
-          "NVDA"
-        ]
-      },
-      {
-        "title": "OpenAI Grew 1% in November, Bloomberg\u2019s Singh Says: \u201cPressure Even on the Frontier Labs.\u201d Micron and Nvidia Should Worry",
-        "headline": "OpenAI Grew 1% in November, Bloomberg\u2019s Singh Says: \u201cPressure Even on the Frontier Labs.\u201d Micron and Nvidia Should Worry",
-        "summary": "Key TakeawaysBloomberg Intelligence\u2019s Mandeep Singh said OpenAI grew just 1% in November from October, which he reads as pressure on what AI labs can charge. Cheaper tokens leave the labs less revenue to pay for compute, and Micron\u2019s and Nvidia\u2019s estimates assume that spending keeps climbing.",
-        "time": "2026-12-21T20:50:23+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://www.tikr.com/blog/openai-grew-1-in-november-bloombergs-singh-says-pressure-even-on-the-frontier-labs-micron-and-nvidia-should-worry?ref=yahoofinance&tlnk=yf-261221-2mrp3686&.tsrc=rss",
-        "link": "https://www.tikr.com/blog/openai-grew-1-in-november-bloombergs-singh-says-pressure-even-on-the-frontier-labs-micron-and-nvidia-should-worry?ref=yahoofinance&tlnk=yf-261221-2mrp3686&.tsrc=rss",
-        "ticker": "NVDA",
-        "tickers": [
-          "NVDA"
-        ],
-        "tags": [
-          "live-news",
-          "NVDA"
-        ]
-      },
-      {
-        "title": "VOO Lost 93% Measured In Nvidia Over Ten Years",
-        "headline": "VOO Lost 93% Measured In Nvidia Over Ten Years",
-        "summary": "Over ten years, $10,000 in VOO became $38,000 with dividends, while the same money in Nvidia became $574,000, so measured in Nvidia the fund lost 93%. But the fund owned Nvidia before it became a star: at the end of 2019 it was 0.54% of VOO, and today it is 5.82%, or $58,200 of every $1 million in the fund. Apple, Nvidia and Microsoft together are 19.7% of VOO.",
-        "time": "2026-12-21T20:00:06+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://www.trefis.com/stock/voo/articles/636988/voo-lost-93-measured-in-nvidia-in-2019-nvidia-was-its-38th-stock/2026-12-21?.tsrc=rss",
-        "link": "https://www.trefis.com/stock/voo/articles/636988/voo-lost-93-measured-in-nvidia-in-2019-nvidia-was-its-38th-stock/2026-12-21?.tsrc=rss",
         "ticker": "NVDA",
         "tickers": [
           "NVDA"
@@ -51562,6 +51421,94 @@
         "source": "24/7 Wall St.",
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVVpVT2RmVTRfLWdaOTlmVkJ2eWloUUZoZ0c5ZGtTeFFMVWdxOEVCMmNFeVE2ZF9NNjhoVHpKWHpqNmhXNzBSN3Y3b09UX0lKMGlZOHlkV1N3Y3hJWm9yUV8zdlBQSDJRTEZpajZOX3RZUjl4LVhxRVhOVTVuYm1HVDZYVXJIX2g4TWVFTWNWZlc4emhCNmIwRzBOYmhHNF9vQ3JhUWhkWUpYQnJnQU1xdzRqbmxVTS0zSHc?oc=5",
         "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVVpVT2RmVTRfLWdaOTlmVkJ2eWloUUZoZ0c5ZGtTeFFMVWdxOEVCMmNFeVE2ZF9NNjhoVHpKWHpqNmhXNzBSN3Y3b09UX0lKMGlZOHlkV1N3Y3hJWm9yUV8zdlBQSDJRTEZpajZOX3RZUjl4LVhxRVhOVTVuYm1HVDZYVXJIX2g4TWVFTWNWZlc4emhCNmIwRzBOYmhHNF9vQ3JhUWhkWUpYQnJnQU1xdzRqbmxVTS0zSHc?oc=5",
+        "ticker": "NVDA",
+        "tickers": [
+          "NVDA"
+        ],
+        "tags": [
+          "live-news",
+          "NVDA"
+        ]
+      },
+      {
+        "title": "Nvidia\u2019s AI chips could soon face new requirement",
+        "headline": "Nvidia\u2019s AI chips could soon face new requirement",
+        "summary": "Washington\u2019s latest push to tighten semiconductor exports could change how Nvidia and AMD do business with overseas customers.",
+        "time": "2026-12-21T21:33:00+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://www.thestreet.com/investing/nvidia-ai-chips-could-soon-face-new-requirement?.tsrc=rss",
+        "link": "https://www.thestreet.com/investing/nvidia-ai-chips-could-soon-face-new-requirement?.tsrc=rss",
+        "ticker": "NVDA",
+        "tickers": [
+          "NVDA"
+        ],
+        "tags": [
+          "live-news",
+          "NVDA"
+        ]
+      },
+      {
+        "title": "Jensen Huang Tells Nvidia \u2018I Let You Down,\u2019 But is Also \u201cAll In\u201d",
+        "headline": "Jensen Huang Tells Nvidia \u2018I Let You Down,\u2019 But is Also \u201cAll In\u201d",
+        "summary": "His apology to staff runs 7 sentences before the memo moves on to Vera Rubin",
+        "time": "2026-12-21T21:05:05+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://app.moby.co/home/news/news-jensen-huang-tells-nvidia-i-let-you-down-but-is-also-all-in?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+        "link": "https://app.moby.co/home/news/news-jensen-huang-tells-nvidia-i-let-you-down-but-is-also-all-in?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+        "ticker": "NVDA",
+        "tickers": [
+          "NVDA"
+        ],
+        "tags": [
+          "live-news",
+          "NVDA"
+        ]
+      },
+      {
+        "title": "Nvidia Stock Faces Another Test as Senate Passes Chip Export Curbs - Barron's",
+        "headline": "Nvidia Stock Faces Another Test as Senate Passes Chip Export Curbs - Barron's",
+        "time": "Mon, 21 Dec 2026 18:19:00 GMT",
+        "source": "Barron's",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNE1oNnhDdTdNSHltcVZJTzVZNFYyNkhwc2t4NkNWRUxkeTFvVk0ycW5HR0Q4QUVkdFpic2pKTnUxWUpfTWJrbF9Rb2FjS2s2TERKbk9DX29WLXh5MWRuMFZFaDdMS3BuQk5iRmhoemppM1VWeEhNOS1VOGJoekhUYzBzSFYwZ0sycEE?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNE1oNnhDdTdNSHltcVZJTzVZNFYyNkhwc2t4NkNWRUxkeTFvVk0ycW5HR0Q4QUVkdFpic2pKTnUxWUpfTWJrbF9Rb2FjS2s2TERKbk9DX29WLXh5MWRuMFZFaDdMS3BuQk5iRmhoemppM1VWeEhNOS1VOGJoekhUYzBzSFYwZ0sycEE?oc=5",
+        "ticker": "NVDA",
+        "tickers": [
+          "NVDA"
+        ],
+        "tags": [
+          "live-news",
+          "NVDA"
+        ]
+      },
+      {
+        "title": "See How Much Nvidia Stock Is Held by Members of Congress - WSJ",
+        "headline": "See How Much Nvidia Stock Is Held by Members of Congress - WSJ",
+        "time": "Fri, 18 Dec 2026 19:00:00 GMT",
+        "source": "WSJ",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSEFtcDRjclVUY3g0SmowNTJVN2hfSzZzREVRdTBaVk5WU3ZaVE5idUhuMl9LeGN3QlJ4SVRkckpUb0FYTFdPZDB4UVdkeVZ1MzE3N0tKamIxRng2WDg5OXVvMFl6NFlLbHgyMFdnb0FyaXExLTZuTFdHYkJNSHNaR1pJR2V1b0Ezb3JYWWVscm9pcG5vMk5NUnM1dnBQQVltdHJZ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSEFtcDRjclVUY3g0SmowNTJVN2hfSzZzREVRdTBaVk5WU3ZaVE5idUhuMl9LeGN3QlJ4SVRkckpUb0FYTFdPZDB4UVdkeVZ1MzE3N0tKamIxRng2WDg5OXVvMFl6NFlLbHgyMFdnb0FyaXExLTZuTFdHYkJNSHNaR1pJR2V1b0Ezb3JYWWVscm9pcG5vMk5NUnM1dnBQQVltdHJZ?oc=5",
+        "ticker": "NVDA",
+        "tickers": [
+          "NVDA"
+        ],
+        "tags": [
+          "live-news",
+          "NVDA"
+        ]
+      },
+      {
+        "title": "Why Nvidia Stock Just Popped - The Motley Fool",
+        "headline": "Why Nvidia Stock Just Popped - The Motley Fool",
+        "time": "Thu, 17 Dec 2026 15:36:59 GMT",
+        "source": "The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0yWjYxa2NUOHNYMDk0dTFuMURWbGRKR3hJYlp2NHVMZU9vYWNIa21SaXhlNUQyM3ZFeUc2VlNtWWJnUURMN2J1Y1VSb09kRkltM1lUbUk2eXZPRWx6MTNpRGZOQXdSblN4REJ1Y1VKdW5zMUZFYlVObmdIYw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0yWjYxa2NUOHNYMDk0dTFuMURWbGRKR3hJYlp2NHVMZU9vYWNIa21SaXhlNUQyM3ZFeUc2VlNtWWJnUURMN2J1Y1VSb09kRkltM1lUbUk2eXZPRWx6MTNpRGZOQXdSblN4REJ1Y1VKdW5zMUZFYlVObmdIYw?oc=5",
         "ticker": "NVDA",
         "tickers": [
           "NVDA"
@@ -51614,6 +51561,22 @@
         ]
       },
       {
+        "title": "3 reasons Apple's $8.5 billion Micron deal is great news for Apple stock - Yahoo Finance",
+        "headline": "3 reasons Apple's $8.5 billion Micron deal is great news for Apple stock - Yahoo Finance",
+        "time": "Wed, 16 Dec 2026 17:26:36 GMT",
+        "source": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb2E5UkhxTDRIOWVyemJmamh2cldyakRVZGpJOFBSSmVCdEJwR1RrNTd5SVExaENTc19velEzeVhXdklyc1ltUExlUnQtTWVDS0dyT2RmcDA4M1RNY3dyYS1BWlhvMHdER2RDdkgwcEtadUVVSGd2WEhmTWlXYTVvdks0TFZfemNmSlVXWUlYUU4tU0dNS2xvMG1NWFdsZDhXb3BpWWdyOXZ3Y0I2Y3BJX19yTEZ4SWxydVlyREd6WUo3SG9C?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb2E5UkhxTDRIOWVyemJmamh2cldyakRVZGpJOFBSSmVCdEJwR1RrNTd5SVExaENTc19velEzeVhXdklyc1ltUExlUnQtTWVDS0dyT2RmcDA4M1RNY3dyYS1BWlhvMHdER2RDdkgwcEtadUVVSGd2WEhmTWlXYTVvdks0TFZfemNmSlVXWUlYUU4tU0dNS2xvMG1NWFdsZDhXb3BpWWdyOXZ3Y0I2Y3BJX19yTEZ4SWxydVlyREd6WUo3SG9C?oc=5",
+        "ticker": "AAPL",
+        "tickers": [
+          "AAPL"
+        ],
+        "tags": [
+          "live-news",
+          "AAPL"
+        ]
+      },
+      {
         "title": "Missed Apple's Run? What Holders Had To Believe",
         "headline": "Missed Apple's Run? What Holders Had To Believe",
         "summary": "If one moment captures how different Apple looks today, it is the iPhone Duo landing at US$1,999 with preorders stretching well into 2027 as early buyers test a pricey foldable and its fragile new screen. Investors who held Apple over the past year are up 25.1%, including dividends. If you were deciding back on 18 December 2025, what would you have needed to believe about premium hardware, AI and margins to justify paying up? The useful thing about a Narrative is that the reasoning is...",
@@ -51631,6 +51594,25 @@
         "tags": [
           "live-news",
           "AAPL"
+        ]
+      },
+      {
+        "title": "From $1,000 to More Than $12,000 in a Decade: Apple\u2019s Run Continues, With Shares Up More Than 20% in 2026",
+        "headline": "From $1,000 to More Than $12,000 in a Decade: Apple\u2019s Run Continues, With Shares Up More Than 20% in 2026",
+        "summary": "Apple rewarded patient shareholders handsomely, but the same stock now trades at a premium with memory costs squeezing margins and a new CEO betting on foldables and Siri AI. Can the next decade possibly keep pace?",
+        "time": "2026-12-21T21:51:48+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://247wallst.com/investing/2026/12/21/from-1000-to-more-than-12000-in-a-decade-apples-run-continues-with-shares-up-more-than-20-in-2026/?.tsrc=rss",
+        "link": "https://247wallst.com/investing/2026/12/21/from-1000-to-more-than-12000-in-a-decade-apples-run-continues-with-shares-up-more-than-20-in-2026/?.tsrc=rss",
+        "ticker": "AAPL",
+        "tickers": [
+          "AAPL"
+        ],
+        "tags": [
+          "people"
         ]
       },
       {
@@ -51670,48 +51652,12 @@
         ]
       },
       {
-        "title": "Dan Ives Says Market Is Mispricing These 5 AI Tech Winners For 2027 \u2014 Names MSFT, PLTR, AAPL, CRWD, AMZN",
-        "headline": "Dan Ives Says Market Is Mispricing These 5 AI Tech Winners For 2027 \u2014 Names MSFT, PLTR, AAPL, CRWD, AMZN",
-        "summary": "Apple\u2019s AI vision and monetization could add $75 per share to its valuation, while AI-influenced revenue could comprise an additional 15%+ of Services revenue over the next few years, according to Ives.",
-        "time": "2026-12-21T14:18:25+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-says-market-is-mispricing-these-5-ai-tech-winners-for-2027-names-msft-pltr-aapl-crwd-amzn/cNdQ9C6Ra36?.tsrc=rss",
-        "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-says-market-is-mispricing-these-5-ai-tech-winners-for-2027-names-msft-pltr-aapl-crwd-amzn/cNdQ9C6Ra36?.tsrc=rss",
-        "ticker": "AAPL",
-        "tickers": [
-          "AAPL"
-        ],
-        "tags": [
-          "live-news",
-          "AAPL"
-        ]
-      },
-      {
-        "title": "Apple Stock in 10 Years: Here's the Price I Think It Reaches - The Motley Fool",
-        "headline": "Apple Stock in 10 Years: Here's the Price I Think It Reaches - The Motley Fool",
-        "time": "Mon, 21 Dec 2026 08:41:01 GMT",
-        "source": "The Motley Fool",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPd0J1V0NRTzRpUjhSY0wxZ3phekQtSU1nQXZqaW44TUttOWI1RlBlSEVsbXd6WlBRNTBLVG9sWi1sZm1Ua3VNem5ObG9wY3JWRnBWZTY1dlA2MFdZNHB0eWhzbGJwUldPdy1SS1c5NDF2cmFtdnlCcHo2bHpleVpVOEUxUFhTYzdmMkZhT0liMkNlcEE5OWNlYUkzczB1QnI0a2QzVw?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPd0J1V0NRTzRpUjhSY0wxZ3phekQtSU1nQXZqaW44TUttOWI1RlBlSEVsbXd6WlBRNTBLVG9sWi1sZm1Ua3VNem5ObG9wY3JWRnBWZTY1dlA2MFdZNHB0eWhzbGJwUldPdy1SS1c5NDF2cmFtdnlCcHo2bHpleVpVOEUxUFhTYzdmMkZhT0liMkNlcEE5OWNlYUkzczB1QnI0a2QzVw?oc=5",
-        "ticker": "AAPL",
-        "tickers": [
-          "AAPL"
-        ],
-        "tags": [
-          "live-news",
-          "AAPL"
-        ]
-      },
-      {
-        "title": "Apple (AAPL) Stock Price, Quote, News & History - Benzinga",
-        "headline": "Apple (AAPL) Stock Price, Quote, News & History - Benzinga",
-        "time": "Sat, 19 Dec 2026 00:59:00 GMT",
-        "source": "Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LRkJLa3dSOVhLRkpkaGFNSERXMHBacFFwZHZiUm01Sk1ReUFIMEJ1QVJmTzNlT2pZdGN4MWtZSnhadnIteURWSWpBUQ?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LRkJLa3dSOVhLRkpkaGFNSERXMHBacFFwZHZiUm01Sk1ReUFIMEJ1QVJmTzNlT2pZdGN4MWtZSnhadnIteURWSWpBUQ?oc=5",
+        "title": "AAPL Stock Drops 6% After Apple Passes AI-Driven Chip Costs to Consumers - BeInCrypto",
+        "headline": "AAPL Stock Drops 6% After Apple Passes AI-Driven Chip Costs to Consumers - BeInCrypto",
+        "time": "Fri, 18 Dec 2026 03:02:00 GMT",
+        "source": "BeInCrypto",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NWEN4RG5nOWsteDVGcGZ4ZldKRHZvZnhtaWFfNjkwWXdCU1d3RTNjRzEzLVlOVU8zX0tqUFE4c1UzZW94X2h5V1VmTFhPeE01MmI5M3pNQk9IRWhMTERoVTNIZHlDRnVYSjE4?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NWEN4RG5nOWsteDVGcGZ4ZldKRHZvZnhtaWFfNjkwWXdCU1d3RTNjRzEzLVlOVU8zX0tqUFE4c1UzZW94X2h5V1VmTFhPeE01MmI5M3pNQk9IRWhMTERoVTNIZHlDRnVYSjE4?oc=5",
         "ticker": "AAPL",
         "tickers": [
           "AAPL"
@@ -52001,23 +51947,22 @@
         ]
       },
       {
-        "title": "Was There Any Sign Palantir Stock Would Run?",
-        "headline": "Was There Any Sign Palantir Stock Would Run?",
-        "summary": "Palantir Technologies stock rose about 59% between June 18 and December 18, 2026, while the S&P 500 slipped 2.3%. The run came as Palantir's sales kept growing faster each quarter, led by U.S. companies buying its AI software. That speedup was readable in the company's filings months before June, though the stock fell first. The same growth figures are still the ones to follow now.",
-        "time": "2026-12-21T18:40:04+00:00",
+        "title": "Cathie Wood Is Selling Palantir. Is the AI Stock Still a Buy for 2027?",
+        "headline": "Cathie Wood Is Selling Palantir. Is the AI Stock Still a Buy for 2027?",
+        "summary": "Palantir has been posting stellar sales and earnings growth, but Cathie Wood's Ark Invest has been selling the stock recently.",
+        "time": "2026-12-21T21:50:01+00:00",
         "source": "Yahoo Finance",
         "kind": "headline",
         "items": [],
         "important": false,
-        "url": "https://www.trefis.com/stock/pltr/articles/636895/was-there-any-sign-palantir-stock-would-run-2/2026-12-21?.tsrc=rss",
-        "link": "https://www.trefis.com/stock/pltr/articles/636895/was-there-any-sign-palantir-stock-would-run-2/2026-12-21?.tsrc=rss",
+        "url": "https://www.fool.com/investing/2026/12/21/cathie-wood-selling-palantir-is-ai-stock-still-buy-2027/?.tsrc=rss",
+        "link": "https://www.fool.com/investing/2026/12/21/cathie-wood-selling-palantir-is-ai-stock-still-buy-2027/?.tsrc=rss",
         "ticker": "PLTR",
         "tickers": [
           "PLTR"
         ],
         "tags": [
-          "live-news",
-          "PLTR"
+          "earnings"
         ]
       }
     ],
@@ -52073,7 +52018,7 @@
       {
         "title": "SoFi Technologies (SOFI) Stock Forum and Discussion - Moomoo",
         "headline": "SoFi Technologies (SOFI) Stock Forum and Discussion - Moomoo",
-        "time": "Fri, 18 Dec 2026 22:20:40 GMT",
+        "time": "Fri, 18 Dec 2026 21:00:00 GMT",
         "source": "Moomoo",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzQ3FCQkducHhPUXVhSjhJaHR3QmJXWU5ZSllWYXUwekZRNDRrc1l0YXlLc0pkbHFrUkVoc1BOTnRINTJNU2FYUlo0RFpvbTMzakpxWGhjLWNZUQ?oc=5",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzQ3FCQkducHhPUXVhSjhJaHR3QmJXWU5ZSllWYXUwekZRNDRrc1l0YXlLc0pkbHFrUkVoc1BOTnRINTJNU2FYUlo0RFpvbTMzakpxWGhjLWNZUQ?oc=5",
@@ -52100,6 +52045,25 @@
         "tags": [
           "live-news",
           "SOFI"
+        ]
+      },
+      {
+        "title": "SoFi Technologies (SOFI) Had a Brutal 2026. Here\u2019s Why 2027 Could Be Different",
+        "headline": "SoFi Technologies (SOFI) Had a Brutal 2026. Here\u2019s Why 2027 Could Be Different",
+        "summary": "SoFi Technologies (SOFI) had a brutal 2026, but I believe 2027 could look very different. After gaining 70% in 2025, the San Francisco, California-based fintech stock has fallen roughly 52% year-to-date through its December 18, 2026, close of $13.13, giving back all of those gains and then some, according to TipRanks market data. Yet here\u2019s the surprising part. SoFi is delivering considerably better operating results, according to the company\u2019s quarterly earnings reports. The market is simply pa",
+        "time": "2026-12-21T21:53:00+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sofi-technologies-sofi-had-brutal-215300497.html?.tsrc=rss",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/sofi-technologies-sofi-had-brutal-215300497.html?.tsrc=rss",
+        "ticker": "SOFI",
+        "tickers": [
+          "SOFI"
+        ],
+        "tags": [
+          "earnings"
         ]
       },
       {
@@ -52136,25 +52100,6 @@
         "tags": [
           "live-news",
           "SOFI"
-        ]
-      },
-      {
-        "title": "Prediction: Here's Where SoFi Stock Will Be in 2031 if It Hits Management's Targets",
-        "headline": "Prediction: Here's Where SoFi Stock Will Be in 2031 if It Hits Management's Targets",
-        "summary": "This fintech enterprise's raised guidance suggests the business is holding up in the current rate environment.",
-        "time": "2026-12-20T07:50:01+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://www.fool.com/investing/2026/12/20/prediction-here-s-where-sofi-stock-will-be-in-2031-if-it-hits-management-s-targets/?.tsrc=rss",
-        "link": "https://www.fool.com/investing/2026/12/20/prediction-here-s-where-sofi-stock-will-be-in-2031-if-it-hits-management-s-targets/?.tsrc=rss",
-        "ticker": "SOFI",
-        "tickers": [
-          "SOFI"
-        ],
-        "tags": [
-          "earnings"
         ]
       }
     ],
@@ -52216,12 +52161,12 @@
         ]
       },
       {
-        "title": "GME Dec 2026 33.000 call (GME261224C00033000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "headline": "GME Dec 2026 33.000 call (GME261224C00033000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "time": "Sun, 20 Dec 2026 14:05:32 GMT",
+        "title": "GME Dec 2026 9.000 call (GME261224C00009000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "headline": "GME Dec 2026 9.000 call (GME261224C00009000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "time": "Mon, 21 Dec 2026 06:03:26 GMT",
         "source": "Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYb09mWGoxOFA4QmFZMXlORWlGdlBpOWtTek15UE9xb1N2NllTdFlrck9VeEpncDVqTDJvTkRDUkd4ZmczT0xUX2FOWGxTQnYwV3NBczVUWUp3UFdLMnNWc0oxVUk?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYb09mWGoxOFA4QmFZMXlORWlGdlBpOWtTek15UE9xb1N2NllTdFlrck9VeEpncDVqTDJvTkRDUkd4ZmczT0xUX2FOWGxTQnYwV3NBczVUWUp3UFdLMnNWc0oxVUk?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwa2JtTFpWTG8yUGNPOFI4UzZyUU5NX01HZEtxaFpHSDMtbVphRFMydm9RNVMyZEZhUll3VXQxTTNxcjdtWDJSakhrUl9JLVV2SVpfenZfTE5PSWpvU3NVSDU1TVA?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwa2JtTFpWTG8yUGNPOFI4UzZyUU5NX01HZEtxaFpHSDMtbVphRFMydm9RNVMyZEZhUll3VXQxTTNxcjdtWDJSakhrUl9JLVV2SVpfenZfTE5PSWpvU3NVSDU1TVA?oc=5",
         "ticker": "GME",
         "tickers": [
           "GME"
@@ -52248,12 +52193,12 @@
         ]
       },
       {
-        "title": "GME Jul 2027 15.000 call (GME270716C00015000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "headline": "GME Jul 2027 15.000 call (GME270716C00015000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "time": "Fri, 18 Dec 2026 15:30:36 GMT",
-        "source": "Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HZWVSbWd1MnZvV0hwdjYzSkc5MlE4ZlYzQXV4cjdxeFlqWVhseVVXSkpoU3BzR1cyemU4b25nNXpQZHozMnBtbzNGYnpwY2pXekZaUHBIQ2RIWFFDWGdLMzdtZUw?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HZWVSbWd1MnZvV0hwdjYzSkc5MlE4ZlYzQXV4cjdxeFlqWVhseVVXSkpoU3BzR1cyemU4b25nNXpQZHozMnBtbzNGYnpwY2pXekZaUHBIQ2RIWFFDWGdLMzdtZUw?oc=5",
+        "title": "GameStop Corporation (GME) Stock forecasts - Yahoo Finance UK",
+        "headline": "GameStop Corporation (GME) Stock forecasts - Yahoo Finance UK",
+        "time": "Sat, 19 Dec 2026 07:56:21 GMT",
+        "source": "Yahoo Finance UK",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVmIxcWpDb2t5cDlHT2RQXzhGMXVaVGJ3QjV3S1RtMmgyeWtDeXhWZ3E1V0R2OG9vbmJCdEdzV1Q5Wkp4bjNNMm5aNEN2OXhRQjRnNFg1RmRYb2VEWmNIZ1kyYzVwVlA4S2M1WXZMNHFQOTVXekJoRjM4c1dEVnExWFJCQWJCUzFmRFNFWmZsdDMwVlk?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVmIxcWpDb2t5cDlHT2RQXzhGMXVaVGJ3QjV3S1RtMmgyeWtDeXhWZ3E1V0R2OG9vbmJCdEdzV1Q5Wkp4bjNNMm5aNEN2OXhRQjRnNFg1RmRYb2VEWmNIZ1kyYzVwVlA4S2M1WXZMNHFQOTVXekJoRjM4c1dEVnExWFJCQWJCUzFmRFNFWmZsdDMwVlk?oc=5",
         "ticker": "GME",
         "tickers": [
           "GME"
@@ -52490,6 +52435,22 @@
         ]
       },
       {
+        "title": "Netflix: Down 46% And I'm Buying (NASDAQ:NFLX) - Seeking Alpha",
+        "headline": "Netflix: Down 46% And I'm Buying (NASDAQ:NFLX) - Seeking Alpha",
+        "time": "Thu, 17 Dec 2026 13:14:43 GMT",
+        "source": "Seeking Alpha",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWXJYdnp0eEtmdEFPMGVVWnBTRE0yWnpfM0gwbGtMbGRteVNkVUQzd0xueHdCSmtrdnYyTlA0NDJhQ3p0bXhBUWlwODZpOERnWGN6cU5sV0NFeVVtdGhqeFE4TkU4QkZJdks2anF3WEsxeUV3TmFlcjFrVlZXS250Qk1iX3E?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWXJYdnp0eEtmdEFPMGVVWnBTRE0yWnpfM0gwbGtMbGRteVNkVUQzd0xueHdCSmtrdnYyTlA0NDJhQ3p0bXhBUWlwODZpOERnWGN6cU5sV0NFeVVtdGhqeFE4TkU4QkZJdks2anF3WEsxeUV3TmFlcjFrVlZXS250Qk1iX3E?oc=5",
+        "ticker": "NFLX",
+        "tickers": [
+          "NFLX"
+        ],
+        "tags": [
+          "live-news",
+          "NFLX"
+        ]
+      },
+      {
         "title": "Buy Netflix Stock. Its Too Cheap\u2014and Can Gain 80% Over the Next Year. - Barron's",
         "headline": "Buy Netflix Stock. Its Too Cheap\u2014and Can Gain 80% Over the Next Year. - Barron's",
         "time": "Thu, 17 Dec 2026 13:01:00 GMT",
@@ -52556,68 +52517,9 @@
           "live-news",
           "NFLX"
         ]
-      },
-      {
-        "title": "Netflix Said It Didn't Need Big Sports Rights. Then It Won the World Cup.",
-        "headline": "Netflix Said It Didn't Need Big Sports Rights. Then It Won the World Cup.",
-        "summary": "The streaming giant's costly sports bet might look different once investors see how much cash the business throws off.",
-        "time": "2026-12-20T18:05:01+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://www.fool.com/investing/2026/12/20/netflix-said-it-didn-t-need-big-sports-rights-then-it-won-the-world-cup/?.tsrc=rss",
-        "link": "https://www.fool.com/investing/2026/12/20/netflix-said-it-didn-t-need-big-sports-rights-then-it-won-the-world-cup/?.tsrc=rss",
-        "ticker": "NFLX",
-        "tickers": [
-          "NFLX"
-        ],
-        "tags": [
-          "live-news",
-          "NFLX"
-        ]
       }
     ],
     "F": [
-      {
-        "title": "General Motors Soars 6% as Goldman Sachs Favors GM, Sees 20% Auto Profit Jump in 2027",
-        "headline": "General Motors Soars 6% as Goldman Sachs Favors GM, Sees 20% Auto Profit Jump in 2027",
-        "summary": "Key TakeawaysGeneral Motors shares rose 6%, with Toyota, Stellantis and Ford also higher, after Goldman Sachs named GM a favored auto stock and forecast a 20% rise in industry profits in 2027. Goldman sees lower costs driving that rebound while demand barely grows.",
-        "time": "2026-12-21T20:07:20+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://www.tikr.com/blog/general-motors-soars-6-as-goldman-sachs-favors-gm-sees-20-auto-profit-jump-in-2027?ref=yahoofinance&tlnk=yf-261221-v9p8vw77&.tsrc=rss",
-        "link": "https://www.tikr.com/blog/general-motors-soars-6-as-goldman-sachs-favors-gm-sees-20-auto-profit-jump-in-2027?ref=yahoofinance&tlnk=yf-261221-v9p8vw77&.tsrc=rss",
-        "ticker": "F",
-        "tickers": [
-          "F"
-        ],
-        "tags": [
-          "earnings"
-        ]
-      },
-      {
-        "title": "Ford recalls over 340,000 US Mustangs over faulty passenger airbags",
-        "headline": "Ford recalls over 340,000 US Mustangs over faulty passenger airbags",
-        "summary": "Ford explained that the instrument panel airbag door might not separate along its intended tear seam when the passenger airbag is triggered.",
-        "time": "2026-12-21T10:43:56+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://www.just-auto.com/news/ford-recalls-over-340000-us-mustangs/?.tsrc=rss",
-        "link": "https://www.just-auto.com/news/ford-recalls-over-340000-us-mustangs/?.tsrc=rss",
-        "ticker": "F",
-        "tickers": [
-          "F"
-        ],
-        "tags": [
-          "live-news",
-          "F"
-        ]
-      },
       {
         "title": "Ford Motor Company (F.NE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
         "headline": "Ford Motor Company (F.NE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -52625,42 +52527,6 @@
         "source": "Yahoo! Finance Canada",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SaW5ScDB1dUMxNUxJWDVrd1ZSWTRLLWc3VnFwWUd1X1JFdk5ZMkIzMXpmZnRkTDZXRFhVNWJOQjA2QUczLXp1UFY4SG5LSklNVEE?oc=5",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SaW5ScDB1dUMxNUxJWDVrd1ZSWTRLLWc3VnFwWUd1X1JFdk5ZMkIzMXpmZnRkTDZXRFhVNWJOQjA2QUczLXp1UFY4SG5LSklNVEE?oc=5",
-        "ticker": "F",
-        "tickers": [
-          "F"
-        ],
-        "tags": [
-          "live-news",
-          "F"
-        ]
-      },
-      {
-        "title": "Ford vs. GM: Only One Automaker Is Shrinking Its Share Count Fast",
-        "headline": "Ford vs. GM: Only One Automaker Is Shrinking Its Share Count Fast",
-        "summary": "How a legacy car company returns cash could matter just as much as how many vehicles it sells.",
-        "time": "2026-12-21T01:50:01+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://www.fool.com/investing/2026/12/20/ford-vs-gm-only-one-automaker-is-shrinking-its-share-count-fast/?.tsrc=rss",
-        "link": "https://www.fool.com/investing/2026/12/20/ford-vs-gm-only-one-automaker-is-shrinking-its-share-count-fast/?.tsrc=rss",
-        "ticker": "F",
-        "tickers": [
-          "F"
-        ],
-        "tags": [
-          "live-news",
-          "F"
-        ]
-      },
-      {
-        "title": "Micron Technology, Inc. (MTE.F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "headline": "Micron Technology, Inc. (MTE.F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "time": "Sun, 20 Dec 2026 07:13:19 GMT",
-        "source": "Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zVlR3dTNHeU5hNDZ6Z28xQjh6MzhMcDFteFJFeTZfWHVzSm80YkRiRG5xZnRzZUZ5TFUzY2JQRVZqam1tNWo1RmMyT3dpSFJaenhJ?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zVlR3dTNHeU5hNDZ6Z28xQjh6MzhMcDFteFJFeTZfWHVzSm80YkRiRG5xZnRzZUZ5TFUzY2JQRVZqam1tNWo1RmMyT3dpSFJaenhJ?oc=5",
         "ticker": "F",
         "tickers": [
           "F"
@@ -52687,16 +52553,12 @@
         ]
       },
       {
-        "title": "Ford, General Motors stocks rise for week ending Dec. 18",
-        "headline": "Ford, General Motors stocks rise for week ending Dec. 18",
-        "summary": "Ford Motor Co. and General Motors stock prices rise, while Jeep-parent Stellantis sees its stock price slide for the week ending Dec. 18.",
-        "time": "2026-12-19T00:19:47+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://finance.yahoo.com/video/ford-general-motors-stocks-rise-001947629.html?.tsrc=rss",
-        "link": "https://finance.yahoo.com/video/ford-general-motors-stocks-rise-001947629.html?.tsrc=rss",
+        "title": "Ford Motor Company (F) stock price, news, quote and history - Yahoo Finance Australia",
+        "headline": "Ford Motor Company (F) stock price, news, quote and history - Yahoo Finance Australia",
+        "time": "Fri, 18 Dec 2026 21:03:45 GMT",
+        "source": "Yahoo Finance Australia",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1aUElqMXQxeDlCYTZEQXhsdmo5YVdKbXlRSG5JeXFCTHFGNUhONm04Zk9KMncxaEZOREw4ZFpsdHdGMlZKREpTbWlJVjZ1UQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1aUElqMXQxeDlCYTZEQXhsdmo5YVdKbXlRSG5JeXFCTHFGNUhONm04Zk9KMncxaEZOREw4ZFpsdHdGMlZKREpTbWlJVjZ1UQ?oc=5",
         "ticker": "F",
         "tickers": [
           "F"
@@ -52707,12 +52569,76 @@
         ]
       },
       {
-        "title": "Ford Motor Company (F) stock price, news, quote and history - Yahoo Finance Australia",
-        "headline": "Ford Motor Company (F) stock price, news, quote and history - Yahoo Finance Australia",
-        "time": "Fri, 18 Dec 2026 21:03:45 GMT",
-        "source": "Yahoo Finance Australia",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1aUElqMXQxeDlCYTZEQXhsdmo5YVdKbXlRSG5JeXFCTHFGNUhONm04Zk9KMncxaEZOREw4ZFpsdHdGMlZKREpTbWlJVjZ1UQ?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1aUElqMXQxeDlCYTZEQXhsdmo5YVdKbXlRSG5JeXFCTHFGNUhONm04Zk9KMncxaEZOREw4ZFpsdHdGMlZKREpTbWlJVjZ1UQ?oc=5",
+        "title": "SK hynix Inc. (HY9H.F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "headline": "SK hynix Inc. (HY9H.F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "time": "Fri, 18 Dec 2026 20:58:11 GMT",
+        "source": "Yahoo! Finance Canada",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5nY0F5dFN6Tm9VQXFJOWxBTEE5YmpVQm9rcVg2QUpMbEJZQjhiSFVUNkdtc1hZMU9hUThfTmJNT19DSm1TMjlSYTM1VjJ0U0gySjAwWA?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5nY0F5dFN6Tm9VQXFJOWxBTEE5YmpVQm9rcVg2QUpMbEJZQjhiSFVUNkdtc1hZMU9hUThfTmJNT19DSm1TMjlSYTM1VjJ0U0gySjAwWA?oc=5",
+        "ticker": "F",
+        "tickers": [
+          "F"
+        ],
+        "tags": [
+          "live-news",
+          "F"
+        ]
+      },
+      {
+        "title": "Palantir Technologies Inc. (PTX.F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "headline": "Palantir Technologies Inc. (PTX.F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "time": "Fri, 18 Dec 2026 20:55:34 GMT",
+        "source": "Yahoo! Finance Canada",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zcWdpcTNRSTlySG9jbng4aFpaUGJHa3JybXdjNjM3Si1NaGFidnpJZVNMUjFkN0RTMEtoU0FWc0tVSXJnSU00a2ZtWnFZZlFSa3hj?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zcWdpcTNRSTlySG9jbng4aFpaUGJHa3JybXdjNjM3Si1NaGFidnpJZVNMUjFkN0RTMEtoU0FWc0tVSXJnSU00a2ZtWnFZZlFSa3hj?oc=5",
+        "ticker": "F",
+        "tickers": [
+          "F"
+        ],
+        "tags": [
+          "live-news",
+          "F"
+        ]
+      },
+      {
+        "title": "First Phosphate Corp. (KD0.F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "headline": "First Phosphate Corp. (KD0.F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "time": "Fri, 18 Dec 2026 20:52:14 GMT",
+        "source": "Yahoo! Finance Canada",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFUzVWMVdfVW5oUzJtWUNMUFJwQnhINVlYcTNrTm1URE5FTEp2LUtyV2htUjBhdW4tNXVLallYTUsybmRvLWFaaVp2RlJnVUFlLWp3?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFUzVWMVdfVW5oUzJtWUNMUFJwQnhINVlYcTNrTm1URE5FTEp2LUtyV2htUjBhdW4tNXVLallYTUsybmRvLWFaaVp2RlJnVUFlLWp3?oc=5",
+        "ticker": "F",
+        "tickers": [
+          "F"
+        ],
+        "tags": [
+          "live-news",
+          "F"
+        ]
+      },
+      {
+        "title": "Volatus Aerospace Inc. (ABB.F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "headline": "Volatus Aerospace Inc. (ABB.F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "time": "Fri, 18 Dec 2026 19:15:50 GMT",
+        "source": "Yahoo! Finance Canada",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VUTFoWlNJOWlKZG9LeGdIYllkeTZsa2NOcTJSeU1hSldlcG5rMXB6WlFKS3ZjemlsUGR5b0h4b3F2VXExOEtFQkFlLWIwTk55Y0NJ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VUTFoWlNJOWlKZG9LeGdIYllkeTZsa2NOcTJSeU1hSldlcG5rMXB6WlFKS3ZjemlsUGR5b0h4b3F2VXExOEtFQkFlLWIwTk55Y0NJ?oc=5",
+        "ticker": "F",
+        "tickers": [
+          "F"
+        ],
+        "tags": [
+          "live-news",
+          "F"
+        ]
+      },
+      {
+        "title": "Ondas Inc. (1B8.F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "headline": "Ondas Inc. (1B8.F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "time": "Fri, 18 Dec 2026 19:04:35 GMT",
+        "source": "Yahoo! Finance Canada",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZTXRXdUZSWk4tNUR2YjNCbjVEcFlabmVqaHM1X2lELXNvZ0hLajdMbU1ZOHdjTm1zWmRZUkhsWlNIenhKa2w5b0dmTzF5VjhqaDlB?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZTXRXdUZSWk4tNUR2YjNCbjVEcFlabmVqaHM1X2lELXNvZ0hLajdMbU1ZOHdjTm1zWmRZUkhsWlNIenhKa2w5b0dmTzF5VjhqaDlB?oc=5",
         "ticker": "F",
         "tickers": [
           "F"
@@ -52957,6 +52883,22 @@
         ]
       },
       {
+        "title": "Rivian Automotive, Inc. (RIVN) stock price, news, quote and history - Yahoo Finance Australia",
+        "headline": "Rivian Automotive, Inc. (RIVN) stock price, news, quote and history - Yahoo Finance Australia",
+        "time": "Sun, 20 Dec 2026 19:50:08 GMT",
+        "source": "Yahoo Finance Australia",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jQXhrZkpGSHBneGlKOERVNmhENkJZdXptXzJEc2FNZTZHdWFqT3d1RmF0VjVkM0lJb04yVGgwOVlMLW5LelNJTWVGaEtDUnFMZ2c?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jQXhrZkpGSHBneGlKOERVNmhENkJZdXptXzJEc2FNZTZHdWFqT3d1RmF0VjVkM0lJb04yVGgwOVlMLW5LelNJTWVGaEtDUnFMZ2c?oc=5",
+        "ticker": "RIVN",
+        "tickers": [
+          "RIVN"
+        ],
+        "tags": [
+          "live-news",
+          "RIVN"
+        ]
+      },
+      {
         "title": "Forget Robotaxis: Rivian's AI Ambitions Are Much Bigger Than You Think",
         "headline": "Forget Robotaxis: Rivian's AI Ambitions Are Much Bigger Than You Think",
         "summary": "Rivian's technology investments could improve its underlying business by accelerating development, reducing service costs, and more.",
@@ -52987,26 +52929,6 @@
         "important": false,
         "url": "https://www.fool.com/investing/2026/12/20/rivian-s-new-robotaxi-has-2-advantages-investors-shouldn-t-overlook/?.tsrc=rss",
         "link": "https://www.fool.com/investing/2026/12/20/rivian-s-new-robotaxi-has-2-advantages-investors-shouldn-t-overlook/?.tsrc=rss",
-        "ticker": "RIVN",
-        "tickers": [
-          "RIVN"
-        ],
-        "tags": [
-          "live-news",
-          "RIVN"
-        ]
-      },
-      {
-        "title": "Rivian Is Catching Up to Tesla Faster Than You Might Think",
-        "headline": "Rivian Is Catching Up to Tesla Faster Than You Might Think",
-        "summary": "Collecting data and developing autonomous technology will play a huge role for companies like Rivian, and it could catch up to Tesla faster than you might think.",
-        "time": "2026-12-19T13:50:01+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://www.fool.com/investing/2026/12/19/rivian-catching-up-to-tesla-faster-than-you-might-think/?.tsrc=rss",
-        "link": "https://www.fool.com/investing/2026/12/19/rivian-catching-up-to-tesla-faster-than-you-might-think/?.tsrc=rss",
         "ticker": "RIVN",
         "tickers": [
           "RIVN"
