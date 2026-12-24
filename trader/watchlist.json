@@ -1,10 +1,10 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-24T09:45:21Z",
+  "created_at": "2026-12-24T19:20:48Z",
   "mode": "daily",
-  "as_of": "2026-12-23 close",
+  "as_of": "2026-12-24 close",
   "universe": 5902,
-  "scanned": 70,
+  "scanned": 51,
   "failed": 0,
   "source": "yahoo",
   "filters": {
@@ -14,14 +14,14 @@
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
   "hits": [
     {
-      "symbol": "NVDA",
+      "symbol": "AAPL",
       "setups": [
         "reclaim_ma20"
       ],
-      "price": 140.81,
-      "close_date": "2026-12-23",
-      "rsi": 46.7,
-      "volume": 196558036,
+      "price": 345.67,
+      "close_date": "2026-12-24",
+      "rsi": 52.9,
+      "volume": 12884293,
       "signal": "BUY",
       "signal_label": "BUY (RECLAIM MA20)",
       "signal_color": "jade",
@@ -29,14 +29,15 @@
       "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
     },
     {
-      "symbol": "AMZN",
+      "symbol": "META",
       "setups": [
-        "breakout_20d"
+        "breakout_20d",
+        "bull_flag"
       ],
-      "price": 273.24,
-      "close_date": "2026-12-23",
-      "rsi": 63.2,
-      "volume": 22760861,
+      "price": 736.89,
+      "close_date": "2026-12-24",
+      "rsi": 68.3,
+      "volume": 5360391,
       "signal": "BUY",
       "signal_label": "BUY (BREAKOUT 20D)",
       "signal_color": "jade",
@@ -44,16 +45,31 @@
       "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
     },
     {
-      "symbol": "MSFT",
+      "symbol": "AVGO",
       "setups": [
-        "reclaim_ma20"
+        "bull_flag"
       ],
-      "price": 460.21,
-      "close_date": "2026-12-23",
-      "rsi": 46.9,
-      "volume": 12419035,
+      "price": 398.38,
+      "close_date": "2026-12-24",
+      "rsi": 66.4,
+      "volume": 9699134,
+      "signal": "HOLD",
+      "signal_label": "MONITOR",
+      "signal_color": "amber",
+      "approved": false,
+      "approval_note": "Awaiting confirmed 15m breakout trigger"
+    },
+    {
+      "symbol": "AMZN",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 274.21,
+      "close_date": "2026-12-24",
+      "rsi": 63.8,
+      "volume": 13888584,
       "signal": "BUY",
-      "signal_label": "BUY (RECLAIM MA20)",
+      "signal_label": "BUY (BREAKOUT 20D)",
       "signal_color": "jade",
       "approved": true,
       "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
@@ -63,27 +79,12 @@
       "setups": [
         "breakout_20d"
       ],
-      "price": 207.83,
-      "close_date": "2026-12-23",
-      "rsi": 68.6,
-      "volume": 17579355,
+      "price": 208.16,
+      "close_date": "2026-12-24",
+      "rsi": 68.8,
+      "volume": 7306148,
       "signal": "BUY",
       "signal_label": "BUY (BREAKOUT 20D)",
-      "signal_color": "jade",
-      "approved": true,
-      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
-    },
-    {
-      "symbol": "TSM",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 349.85,
-      "close_date": "2026-12-23",
-      "rsi": 47.8,
-      "volume": 8077896,
-      "signal": "BUY",
-      "signal_label": "BUY (RECLAIM MA20)",
       "signal_color": "jade",
       "approved": true,
       "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
@@ -93,10 +94,10 @@
       "setups": [
         "breakout_20d"
       ],
-      "price": 64.75,
-      "close_date": "2026-12-23",
-      "rsi": 61.5,
-      "volume": 34421082,
+      "price": 65.59,
+      "close_date": "2026-12-24",
+      "rsi": 63.7,
+      "volume": 18329773,
       "signal": "BUY",
       "signal_label": "BUY (BREAKOUT 20D)",
       "signal_color": "jade",
@@ -104,14 +105,44 @@
       "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
     },
     {
-      "symbol": "ABBV",
+      "symbol": "HOOD",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 76.64,
+      "close_date": "2026-12-24",
+      "rsi": 54.8,
+      "volume": 15410545,
+      "signal": "BUY",
+      "signal_label": "BUY (BREAKOUT 20D)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "ORCL",
+      "setups": [
+        "bull_flag"
+      ],
+      "price": 120.04,
+      "close_date": "2026-12-24",
+      "rsi": 58.3,
+      "volume": 8721062,
+      "signal": "HOLD",
+      "signal_label": "MONITOR",
+      "signal_color": "amber",
+      "approved": false,
+      "approval_note": "Awaiting confirmed 15m breakout trigger"
+    },
+    {
+      "symbol": "COIN",
       "setups": [
         "reclaim_ma20"
       ],
-      "price": 290.74,
-      "close_date": "2026-12-23",
-      "rsi": 54.4,
-      "volume": 3644968,
+      "price": 101.72,
+      "close_date": "2026-12-24",
+      "rsi": 46.0,
+      "volume": 5819683,
       "signal": "BUY",
       "signal_label": "BUY (RECLAIM MA20)",
       "signal_color": "jade",
@@ -121,12 +152,13 @@
     {
       "symbol": "CRM",
       "setups": [
-        "oversold"
+        "oversold",
+        "oversold_bounce"
       ],
-      "price": 153.8,
-      "close_date": "2026-12-23",
-      "rsi": 21.8,
-      "volume": 6655023,
+      "price": 156.67,
+      "close_date": "2026-12-24",
+      "rsi": 26.8,
+      "volume": 3707368,
       "signal": "HOLD",
       "signal_label": "MONITOR",
       "signal_color": "amber",
@@ -134,29 +166,14 @@
       "approval_note": "Awaiting confirmed 15m breakout trigger"
     },
     {
-      "symbol": "HOOD",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 75.76,
-      "close_date": "2026-12-23",
-      "rsi": 53.5,
-      "volume": 11477898,
-      "signal": "BUY",
-      "signal_label": "BUY (BREAKOUT 20D)",
-      "signal_color": "jade",
-      "approved": true,
-      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
-    },
-    {
       "symbol": "SMCI",
       "setups": [
         "breakout_20d"
       ],
-      "price": 27.4,
-      "close_date": "2026-12-23",
-      "rsi": 57.0,
-      "volume": 22919900,
+      "price": 27.68,
+      "close_date": "2026-12-24",
+      "rsi": 57.6,
+      "volume": 14530583,
       "signal": "BUY",
       "signal_label": "BUY (BREAKOUT 20D)",
       "signal_color": "jade",
@@ -168,10 +185,10 @@
       "setups": [
         "breakout_20d"
       ],
-      "price": 12.59,
-      "close_date": "2026-12-23",
-      "rsi": 61.7,
-      "volume": 33811336,
+      "price": 12.75,
+      "close_date": "2026-12-24",
+      "rsi": 63.7,
+      "volume": 19234190,
       "signal": "BUY",
       "signal_label": "BUY (BREAKOUT 20D)",
       "signal_color": "jade",
@@ -179,16 +196,46 @@
       "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
     },
     {
-      "symbol": "AFRM",
+      "symbol": "AGLT",
       "setups": [
         "breakout_20d"
       ],
-      "price": 68.99,
-      "close_date": "2026-12-23",
-      "rsi": 58.4,
-      "volume": 4388356,
+      "price": 17.86,
+      "close_date": "2026-12-24",
+      "rsi": 75.8,
+      "volume": 12906560,
       "signal": "BUY",
       "signal_label": "BUY (BREAKOUT 20D)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "AAL",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 12.32,
+      "close_date": "2026-12-24",
+      "rsi": 48.5,
+      "volume": 18467266,
+      "signal": "BUY",
+      "signal_label": "BUY (RECLAIM MA20)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "PYPL",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 57.17,
+      "close_date": "2026-12-24",
+      "rsi": 54.2,
+      "volume": 3413878,
+      "signal": "BUY",
+      "signal_label": "BUY (RECLAIM MA20)",
       "signal_color": "jade",
       "approved": true,
       "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
@@ -196,29 +243,14 @@
     {
       "symbol": "ADM",
       "setups": [
-        "oversold"
+        "oversold_bounce"
       ],
-      "price": 61.35,
-      "close_date": "2026-12-23",
-      "rsi": 29.7,
-      "volume": 2775606,
-      "signal": "HOLD",
-      "signal_label": "MONITOR",
-      "signal_color": "amber",
-      "approved": false,
-      "approval_note": "Awaiting confirmed 15m breakout trigger"
-    },
-    {
-      "symbol": "ABVX",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 81.85,
-      "close_date": "2026-12-23",
-      "rsi": 54.2,
-      "volume": 1534946,
+      "price": 61.89,
+      "close_date": "2026-12-24",
+      "rsi": 33.8,
+      "volume": 1456971,
       "signal": "BUY",
-      "signal_label": "BUY (RECLAIM MA20)",
+      "signal_label": "BUY (OVERSOLD BOUNCE)",
       "signal_color": "jade",
       "approved": true,
       "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
@@ -228,27 +260,12 @@
       "setups": [
         "breakout_20d"
       ],
-      "price": 65.04,
-      "close_date": "2026-12-23",
-      "rsi": 73.8,
-      "volume": 1748952,
+      "price": 66.31,
+      "close_date": "2026-12-24",
+      "rsi": 77.3,
+      "volume": 1045579,
       "signal": "BUY",
       "signal_label": "BUY (BREAKOUT 20D)",
-      "signal_color": "jade",
-      "approved": true,
-      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
-    },
-    {
-      "symbol": "ACAD",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 19.05,
-      "close_date": "2026-12-23",
-      "rsi": 53.8,
-      "volume": 1839501,
-      "signal": "BUY",
-      "signal_label": "BUY (RECLAIM MA20)",
       "signal_color": "jade",
       "approved": true,
       "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
@@ -258,132 +275,12 @@
       "setups": [
         "breakout_20d"
       ],
-      "price": 9.98,
-      "close_date": "2026-12-23",
-      "rsi": 79.3,
-      "volume": 3430265,
+      "price": 10.0,
+      "close_date": "2026-12-24",
+      "rsi": 79.9,
+      "volume": 1941987,
       "signal": "BUY",
       "signal_label": "BUY (BREAKOUT 20D)",
-      "signal_color": "jade",
-      "approved": true,
-      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
-    },
-    {
-      "symbol": "AB",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 31.6,
-      "close_date": "2026-12-23",
-      "rsi": 54.1,
-      "volume": 1043089,
-      "signal": "BUY",
-      "signal_label": "BUY (RECLAIM MA20)",
-      "signal_color": "jade",
-      "approved": true,
-      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
-    },
-    {
-      "symbol": "ADMA",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 13.59,
-      "close_date": "2026-12-23",
-      "rsi": 61.3,
-      "volume": 1953281,
-      "signal": "BUY",
-      "signal_label": "BUY (RECLAIM MA20)",
-      "signal_color": "jade",
-      "approved": true,
-      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
-    },
-    {
-      "symbol": "META",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 730.22,
-      "close_date": "2026-12-23",
-      "rsi": 67.3,
-      "volume": 8088818,
-      "signal": "BUY",
-      "signal_label": "BUY (BREAKOUT 20D)",
-      "signal_color": "jade",
-      "approved": true,
-      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
-    },
-    {
-      "symbol": "AER",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 174.98,
-      "close_date": "2026-12-23",
-      "rsi": 58.4,
-      "volume": 1073162,
-      "signal": "BUY",
-      "signal_label": "BUY (RECLAIM MA20)",
-      "signal_color": "jade",
-      "approved": true,
-      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
-    },
-    {
-      "symbol": "GME",
-      "setups": [
-        "oversold_bounce"
-      ],
-      "price": 21.4,
-      "close_date": "2026-12-23",
-      "rsi": 37.1,
-      "volume": 6829179,
-      "signal": "BUY",
-      "signal_label": "BUY (OVERSOLD BOUNCE)",
-      "signal_color": "jade",
-      "approved": true,
-      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
-    },
-    {
-      "symbol": "ADC",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 73.1,
-      "close_date": "2026-12-23",
-      "rsi": 59.5,
-      "volume": 1698716,
-      "signal": "BUY",
-      "signal_label": "BUY (RECLAIM MA20)",
-      "signal_color": "jade",
-      "approved": true,
-      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
-    },
-    {
-      "symbol": "AAP",
-      "setups": [
-        "oversold_bounce"
-      ],
-      "price": 36.05,
-      "close_date": "2026-12-23",
-      "rsi": 31.3,
-      "volume": 1271388,
-      "signal": "BUY",
-      "signal_label": "BUY (OVERSOLD BOUNCE)",
-      "signal_color": "jade",
-      "approved": true,
-      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
-    },
-    {
-      "symbol": "AEG",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 8.59,
-      "close_date": "2026-12-23",
-      "rsi": 57.0,
-      "volume": 4557866,
-      "signal": "BUY",
-      "signal_label": "BUY (RECLAIM MA20)",
       "signal_color": "jade",
       "approved": true,
       "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
