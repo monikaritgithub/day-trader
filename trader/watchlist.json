@@ -1,6 +1,6 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-24T19:20:48Z",
+  "created_at": "2026-12-24T21:41:03Z",
   "mode": "daily",
   "as_of": "2026-12-24 close",
   "universe": 5902,
@@ -127,7 +127,7 @@
       "price": 120.04,
       "close_date": "2026-12-24",
       "rsi": 58.3,
-      "volume": 8721062,
+      "volume": 9146054,
       "signal": "HOLD",
       "signal_label": "MONITOR",
       "signal_color": "amber",
@@ -158,7 +158,7 @@
       "price": 156.67,
       "close_date": "2026-12-24",
       "rsi": 26.8,
-      "volume": 3707368,
+      "volume": 3761085,
       "signal": "HOLD",
       "signal_label": "MONITOR",
       "signal_color": "amber",
@@ -188,7 +188,7 @@
       "price": 12.75,
       "close_date": "2026-12-24",
       "rsi": 63.7,
-      "volume": 19234190,
+      "volume": 19394415,
       "signal": "BUY",
       "signal_label": "BUY (BREAKOUT 20D)",
       "signal_color": "jade",
@@ -241,21 +241,6 @@
       "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
     },
     {
-      "symbol": "ADM",
-      "setups": [
-        "oversold_bounce"
-      ],
-      "price": 61.89,
-      "close_date": "2026-12-24",
-      "rsi": 33.8,
-      "volume": 1456971,
-      "signal": "BUY",
-      "signal_label": "BUY (OVERSOLD BOUNCE)",
-      "signal_color": "jade",
-      "approved": true,
-      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
-    },
-    {
       "symbol": "AHR",
       "setups": [
         "breakout_20d"
@@ -263,9 +248,24 @@
       "price": 66.31,
       "close_date": "2026-12-24",
       "rsi": 77.3,
-      "volume": 1045579,
+      "volume": 1423154,
       "signal": "BUY",
       "signal_label": "BUY (BREAKOUT 20D)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "ADM",
+      "setups": [
+        "oversold_bounce"
+      ],
+      "price": 61.89,
+      "close_date": "2026-12-24",
+      "rsi": 33.8,
+      "volume": 1463543,
+      "signal": "BUY",
+      "signal_label": "BUY (OVERSOLD BOUNCE)",
       "signal_color": "jade",
       "approved": true,
       "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
@@ -278,7 +278,7 @@
       "price": 10.0,
       "close_date": "2026-12-24",
       "rsi": 79.9,
-      "volume": 1941987,
+      "volume": 1943692,
       "signal": "BUY",
       "signal_label": "BUY (BREAKOUT 20D)",
       "signal_color": "jade",
