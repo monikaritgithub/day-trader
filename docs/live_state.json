@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-25T23:26:31Z",
-  "generated_nzdt": "2026-12-26 12:26:31 PM NZDT",
-  "generated_et": "2026-12-25 06:26:31 PM ET",
+  "generated_at": "2026-12-26T09:20:36Z",
+  "generated_nzdt": "2026-12-26 10:20:36 PM NZDT",
+  "generated_et": "2026-12-26 04:20:36 AM ET",
   "universe_count": 5902,
   "cycle": {
     "status": "cycle_completed",
-    "last_cycle_at": "2026-12-25T23:26:10Z",
-    "nz_time": "2026-12-26 12:26:10 PM NZDT",
-    "ny_time": "2026-12-25 06:26:10 PM ET",
+    "last_cycle_at": "2026-12-26T09:20:10Z",
+    "nz_time": "2026-12-26 10:20:10 PM NZDT",
+    "ny_time": "2026-12-26 04:20:10 AM ET",
     "is_open": false,
     "is_orb_active": false,
     "auto_trading_enabled": true,
@@ -19,7 +19,7 @@
     "cash": 189.65
   },
   "prices": {
-    "as_of": "2026-12-25T23:26:09Z",
+    "as_of": "2026-12-26T09:20:08Z",
     "source": "yahoo",
     "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
     "prices": {
@@ -133,55 +133,55 @@
       "SOFI": {
         "prev_close": 13.3,
         "pct": 0.41,
-        "fetched": "2026-12-25T23:26:09Z",
+        "fetched": "2026-12-26T09:20:08Z",
         "source": "yahoo"
       },
       "NVDA": {
         "prev_close": 140.81,
         "pct": 0.72,
-        "fetched": "2026-12-25T23:26:09Z",
+        "fetched": "2026-12-26T09:20:08Z",
         "source": "yahoo"
       },
       "AAPL": {
         "prev_close": 342.43,
         "pct": 0.95,
-        "fetched": "2026-12-25T23:26:09Z",
+        "fetched": "2026-12-26T09:20:08Z",
         "source": "yahoo"
       },
       "TSLA": {
         "prev_close": 394.02,
         "pct": -0.13,
-        "fetched": "2026-12-25T23:26:09Z",
+        "fetched": "2026-12-26T09:20:08Z",
         "source": "yahoo"
       },
       "PLTR": {
         "prev_close": 207.83,
         "pct": 0.16,
-        "fetched": "2026-12-25T23:26:09Z",
+        "fetched": "2026-12-26T09:20:08Z",
         "source": "yahoo"
       },
       "INTC": {
         "prev_close": 58.0,
         "pct": -1.6,
-        "fetched": "2026-12-25T23:26:09Z",
+        "fetched": "2026-12-26T09:20:08Z",
         "source": "yahoo"
       },
       "GME": {
         "prev_close": 21.4,
         "pct": 3.83,
-        "fetched": "2026-12-25T23:26:09Z",
+        "fetched": "2026-12-26T09:20:08Z",
         "source": "yahoo"
       },
       "SMCI": {
         "prev_close": 27.4,
         "pct": 1.02,
-        "fetched": "2026-12-25T23:26:09Z",
+        "fetched": "2026-12-26T09:20:08Z",
         "source": "yahoo"
       },
       "COIN": {
         "prev_close": 98.23,
         "pct": 3.55,
-        "fetched": "2026-12-25T23:26:09Z",
+        "fetched": "2026-12-26T09:20:08Z",
         "source": "yahoo"
       },
       "RIVN": {
@@ -203,37 +203,37 @@
       "AMD": {
         "prev_close": 487.62,
         "pct": -1.34,
-        "fetched": "2026-12-25T23:26:09Z",
+        "fetched": "2026-12-26T09:20:08Z",
         "source": "yahoo"
       },
       "MSFT": {
         "prev_close": 460.21,
         "pct": 1.4,
-        "fetched": "2026-12-25T23:26:09Z",
+        "fetched": "2026-12-26T09:20:08Z",
         "source": "yahoo"
       },
       "AMZN": {
         "prev_close": 273.24,
         "pct": 0.35,
-        "fetched": "2026-12-25T23:26:09Z",
+        "fetched": "2026-12-26T09:20:08Z",
         "source": "yahoo"
       },
       "META": {
         "prev_close": 730.22,
         "pct": 0.91,
-        "fetched": "2026-12-25T23:26:09Z",
+        "fetched": "2026-12-26T09:20:08Z",
         "source": "yahoo"
       },
       "GOOGL": {
         "prev_close": 289.42,
         "pct": 1.21,
-        "fetched": "2026-12-25T23:26:09Z",
+        "fetched": "2026-12-26T09:20:08Z",
         "source": "yahoo"
       },
       "MARA": {
         "prev_close": 4.77,
         "pct": 2.73,
-        "fetched": "2026-12-25T23:26:09Z",
+        "fetched": "2026-12-26T09:20:08Z",
         "source": "yahoo"
       },
       "ANT": {
@@ -245,7 +245,7 @@
       "AVGO": {
         "prev_close": 399.65,
         "pct": -0.32,
-        "fetched": "2026-12-25T23:26:09Z",
+        "fetched": "2026-12-26T09:20:08Z",
         "source": "yahoo"
       },
       "ABNB": {
@@ -445,13 +445,13 @@
       "HOOD": {
         "prev_close": 75.76,
         "pct": 1.16,
-        "fetched": "2026-12-25T23:26:09Z",
+        "fetched": "2026-12-26T09:20:08Z",
         "source": "yahoo"
       },
       "NFLX": {
         "prev_close": 64.75,
         "pct": 1.3,
-        "fetched": "2026-12-25T23:26:09Z",
+        "fetched": "2026-12-26T09:20:08Z",
         "source": "yahoo"
       },
       "ADSK": {
@@ -537,7 +537,7 @@
       },
       "AAL": {
         "prev_close": 12.28,
-        "fetched": "2026-12-25T21:41:45Z",
+        "fetched": "2026-12-25T23:26:30Z",
         "source": "yahoo"
       },
       "ADI": {
@@ -633,7 +633,7 @@
       },
       "AGLT": {
         "prev_close": 14.54,
-        "fetched": "2026-12-25T21:41:43Z",
+        "fetched": "2026-12-25T23:26:29Z",
         "source": "yahoo"
       },
       "ABBV": {
@@ -746,7 +746,7 @@
       "ORCL": {
         "prev_close": 117.82,
         "pct": 1.88,
-        "fetched": "2026-12-25T23:26:09Z",
+        "fetched": "2026-12-26T09:20:08Z",
         "source": "yahoo"
       },
       "ABCB": {
@@ -780,7 +780,7 @@
   },
   "watchlist": {
     "created_by": "trader-scanner",
-    "created_at": "2026-12-25T23:26:05Z",
+    "created_at": "2026-12-26T09:20:04Z",
     "mode": "daily",
     "as_of": "2026-12-24 close",
     "universe": 5902,
@@ -2284,7 +2284,7 @@
         "created_by": "trader-exit",
         "symbol": "TSLA",
         "side": "buy",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "setup": "orb",
         "entry": 399.42,
         "entry_time": "10:00 AM",
@@ -2305,7 +2305,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($399.41 + $394.26) / 2 = $396.835, rounded down",
-        "created_at": "2026-12-25T23:26:17Z",
+        "created_at": "2026-12-26T09:20:21Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -2410,18 +2410,37 @@
           "Deals & Insider Moves",
           "Legal & Regulatory"
         ],
-        "summary": "TSLA: HOLD \u2014 'We Could See Deal Talks Resume After the New Year,' Says The Future Fund's Gary Black of a SpaceX Merger. Tesla Is Up 9% in a Week. No trading halts, SEC warnings, or risky share dilution found.",
+        "summary": "TSLA: HOLD \u2014 Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger. No trading halts, SEC warnings, or risky share dilution found.",
         "plain_english": {
           "headline": "TSLA: HOLD \u2014 Positive company news, waiting for a confirmed price breakout.",
-          "what_happened": "TSLA is at $393.52 (nearly flat today (-0.13%)). Today's main news: 'We Could See Deal Talks Resume After the New Year,' Says The Future Fund's Gary Black of a SpaceX Merger. Tesla Is Up 9% in a Week. Also: GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Since Its 2010 IPO. No trading halts, SEC warnings, or risky share dilution found.",
+          "what_happened": "TSLA is at $393.52 (nearly flat today (-0.13%)). Today's main news: Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger. Also: 'We Could See Deal Talks Resume After the New Year,' Says The Future Fund's Gary Black of a SpaceX Merger. Tesla Is Up 9% in a Week. No trading halts, SEC warnings, or risky share dilution found.",
           "risk_explained": "Midpoint stop at $396.83 caps your loss inside the $1.50 limit, and positions auto-close before 09:55 AM NZDT with zero overnight risk.",
           "target_explained": "Profit target at $404.60 leaves net profit after paying Tiger NZ fees.",
           "action_plan": "Action: HOLD / Stand aside on TSLA (STAND ASIDE (Fee / Risk / News Gate))."
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-25T23:26:17.944972+00:00",
+        "timestamp": "2026-12-26T09:20:22.282909+00:00",
         "news_items": [
+          {
+            "title": "Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger",
+            "headline": "Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger",
+            "summary": "Quick Read Elon Musk\u2019s net worth is approaching $1 trillion again as investors look past uncertainty surrounding a potential Tesla-SpaceX merger and refocus on the value of his business empire. The rebound highlights how closely Musk\u2019s fortune is tied to...",
+            "time": "2026-12-26T02:30:07+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-net-worth-nears-023007112.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-net-worth-nears-023007112.html?.tsrc=rss",
+            "ticker": "TSLA",
+            "tickers": [
+              "TSLA"
+            ],
+            "tags": [
+              "deal"
+            ]
+          },
           {
             "title": "\u2018We Could See Deal Talks Resume After the New Year,\u2019 Says The Future Fund\u2019s Gary Black of a SpaceX Merger. Tesla Is Up 9% in a Week",
             "headline": "\u2018We Could See Deal Talks Resume After the New Year,\u2019 Says The Future Fund\u2019s Gary Black of a SpaceX Merger. Tesla Is Up 9% in a Week",
@@ -2458,22 +2477,6 @@
             ],
             "tags": [
               "capital"
-            ]
-          },
-          {
-            "title": "TSLA Stock Quote Price and Forecast - CNN",
-            "headline": "TSLA Stock Quote Price and Forecast - CNN",
-            "time": "Thu, 24 Dec 2026 20:07:28 GMT",
-            "source": "CNN",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qejEtbzhHOHJnMXJRWUVEbUxyUFF0RnJuNEtEN0U4Mk4wTlIycHNTejNyYTJYQlRDMFRCMllMcGJtNV81S0RNME9IZFBSZkRJ?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qejEtbzhHOHJnMXJRWUVEbUxyUFF0RnJuNEtEN0U4Mk4wTlIycHNTejNyYTJYQlRDMFRCMllMcGJtNV81S0RNME9IZFBSZkRJ?oc=5",
-            "ticker": "TSLA",
-            "tickers": [
-              "TSLA"
-            ],
-            "tags": [
-              "live-news",
-              "TSLA"
             ]
           },
           {
@@ -2517,6 +2520,22 @@
             ]
           },
           {
+            "title": "TSLA Stock On Track For Worst Week In 4 Months: Wells Fargo Says Tesla Will Make $9 Per Robotaxi Trip In Future - Stocktwits",
+            "headline": "TSLA Stock On Track For Worst Week In 4 Months: Wells Fargo Says Tesla Will Make $9 Per Robotaxi Trip In Future - Stocktwits",
+            "time": "Fri, 25 Dec 2026 16:38:35 GMT",
+            "source": "Stocktwits",
+            "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNY2hwY1BZV0NUNmRad1dqSmVKZWNITmZ5MWdneXpLdnJMaENkTXFyUy1NQ05oUk81d2xCTC1aYzZtM3pLZ3dQMkdOQW1FSUo3ODdETDRFUC05bU9QMW05Y0xPQ1dfZmZVdG10ZHJOcENMMlNYaGNWVXFTRFFvVDkzbW5pSTNBQndNdHNTSWgwY2gzZl9xV3NhNTUxUER3S0VDMzBpQmJuVFVTLUdBNTFhV2RCMDVadXl5eHJTM0lXRFQyWEJITzAyQmdyWElPSllzTkxESU5fT3RLMWI0MUczSi1LVzBkVnk2TUVpSVVwLWwxSkNfMm1uSHhlaEVrZVU5ZGJ3?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNY2hwY1BZV0NUNmRad1dqSmVKZWNITmZ5MWdneXpLdnJMaENkTXFyUy1NQ05oUk81d2xCTC1aYzZtM3pLZ3dQMkdOQW1FSUo3ODdETDRFUC05bU9QMW05Y0xPQ1dfZmZVdG10ZHJOcENMMlNYaGNWVXFTRFFvVDkzbW5pSTNBQndNdHNTSWgwY2gzZl9xV3NhNTUxUER3S0VDMzBpQmJuVFVTLUdBNTFhV2RCMDVadXl5eHJTM0lXRFQyWEJITzAyQmdyWElPSllzTkxESU5fT3RLMWI0MUczSi1LVzBkVnk2TUVpSVVwLWwxSkNfMm1uSHhlaEVrZVU5ZGJ3?oc=5",
+            "ticker": "TSLA",
+            "tickers": [
+              "TSLA"
+            ],
+            "tags": [
+              "live-news",
+              "TSLA"
+            ]
+          },
+          {
             "title": "Tesla Delivers First $29,990 Cybercab to Private Customer",
             "headline": "Tesla Delivers First $29,990 Cybercab to Private Customer",
             "summary": "Elon Musk's robotaxi ambitions move forward despite an ongoing federal safety investigation.",
@@ -2533,26 +2552,6 @@
             ],
             "tags": [
               "legal"
-            ]
-          },
-          {
-            "title": "Tesla Sells First Cybercab to a Private Buyer at $29,990 Plus Monthly Fee",
-            "headline": "Tesla Sells First Cybercab to a Private Buyer at $29,990 Plus Monthly Fee",
-            "summary": "Tesla rose 0.35% Thursday as a federal safety review of the two-seat vehicle continued.",
-            "time": "2026-12-24T17:27:55+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-sells-first-cybercab-private-172755759.html?.tsrc=rss",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-sells-first-cybercab-private-172755759.html?.tsrc=rss",
-            "ticker": "TSLA",
-            "tickers": [
-              "TSLA"
-            ],
-            "tags": [
-              "live-news",
-              "TSLA"
             ]
           },
           {
@@ -2955,7 +2954,7 @@
           "badge_color": "jade",
           "metric": "Sentiment: Bullish (Confidence: 92%)",
           "verdict": "GEMINI 3.5 AI RADAR: CLEARED",
-          "details": "TSLA: HOLD \u2014 'We Could See Deal Talks Resume After the New Year,' Says The Future Fund's Gary Black of a SpaceX Merger. Tesla Is Up 9% in a Week. No trading halts, SEC warnings, or risky share dilution found."
+          "details": "TSLA: HOLD \u2014 Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger. No trading halts, SEC warnings, or risky share dilution found."
         },
         {
           "id": "trader-broker",
@@ -3098,7 +3097,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1798241178.541743,
+      "cached_at": 1798276822.8515403,
       "cache_age_seconds": 0.0
     },
     "NVDA": {
@@ -3127,7 +3126,7 @@
         "created_by": "trader-exit",
         "symbol": "NVDA",
         "side": "buy",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "setup": "orb",
         "entry": 143.21,
         "entry_time": "10:00 AM",
@@ -3148,7 +3147,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($142.36 + $139.88) / 2 = $141.12",
-        "created_at": "2026-12-25T23:26:18Z",
+        "created_at": "2026-12-26T09:20:23Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -3250,39 +3249,35 @@
         "danger_flag": false,
         "confidence": 62,
         "themes": [
-          "Product & Contracts",
           "Analyst Ratings",
-          "Legal & Regulatory"
+          "Product & Contracts"
         ],
-        "summary": "NVDA: BUY \u2014 Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia. No trading halts, SEC warnings, or risky share dilution found.",
+        "summary": "NVDA: BUY \u2014 Donald Trump's Investment Team Bought Nvidia Stock at Least 29 Times This Year Ahead of the President's Intervention to Get Jensen Huang Reinstated as CEO. No trading halts, SEC warnings, or risky share dilution found.",
         "plain_english": {
           "headline": "NVDA: BUY \u2014 Price broke higher cleanly and SEC risk checks are clear.",
-          "what_happened": "NVDA is at $141.83 (up 0.72% today). Today's main news: Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia. Also: Nvidia stock extends losses as S&P cuts chip giant's credit rating. No trading halts, SEC warnings, or risky share dilution found.",
+          "what_happened": "NVDA is at $141.83 (up 0.72% today). Today's main news: Donald Trump's Investment Team Bought Nvidia Stock at Least 29 Times This Year Ahead of the President's Intervention to Get Jensen Huang Reinstated as CEO. Also: Nvidia stock extends losses as S&P cuts chip giant's credit rating. No trading halts, SEC warnings, or risky share dilution found.",
           "risk_explained": "Midpoint stop at $141.12 caps your loss inside the $1.50 limit, and positions auto-close before 09:55 AM NZDT with zero overnight risk.",
           "target_explained": "Profit target at $147.39 leaves net profit after paying Tiger NZ fees.",
           "action_plan": "Action: BUY NVDA @ $143.21 (Stop $141.12, 2R Target $147.39, Est. Net $+0.22)."
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-25T23:26:19.159975+00:00",
+        "timestamp": "2026-12-26T09:20:23.450082+00:00",
         "news_items": [
           {
-            "title": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia",
-            "headline": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia",
-            "summary": "Nvidia built the chips that launched the AI boom, yet three companies that assemble and connect them left it far behind this year. One of them still looks cheap, and its CFO just warned about a margin squeeze.",
-            "time": "2026-12-25T18:17:22+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://247wallst.com/investing/2026/12/25/selling-ai-servers-beat-owning-nvidia-in-2026-hpe-dell-and-cisco-crushed-nvidia/?.tsrc=rss",
-            "link": "https://247wallst.com/investing/2026/12/25/selling-ai-servers-beat-owning-nvidia-in-2026-hpe-dell-and-cisco-crushed-nvidia/?.tsrc=rss",
+            "title": "Donald Trump's Investment Team Bought Nvidia Stock at Least 29 Times This Year Ahead of the President's Intervention to Get Jensen Huang Reinstated as CEO - Nasdaq",
+            "headline": "Donald Trump's Investment Team Bought Nvidia Stock at Least 29 Times This Year Ahead of the President's Intervention to Get Jensen Huang Reinstated as CEO - Nasdaq",
+            "time": "Wed, 23 Dec 2026 09:26:00 GMT",
+            "source": "Nasdaq",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcktSUlhfTnNSWlRwMzVPTlJYQUZjYnpZSjVMYkkxOVhBbEt2V1I2MlpqUUQ2ZXJkWVl6U2MxLVFYMnlaRGlLbUtOU3F4ak5yNkZJQmJkNWtLcEYxWE5nY2g5T183c0tNcmdFUUh1MEkzLWZrNDhUaDJwVU9LdW1VWGxzMjUxXzZBdjZyd2NmQkNKT2FJOEVkZDJYVjNmV1pVYmd6UHhuWWZqYm8tNFE3UHUwMHZsVEdTOWc?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcktSUlhfTnNSWlRwMzVPTlJYQUZjYnpZSjVMYkkxOVhBbEt2V1I2MlpqUUQ2ZXJkWVl6U2MxLVFYMnlaRGlLbUtOU3F4ak5yNkZJQmJkNWtLcEYxWE5nY2g5T183c0tNcmdFUUh1MEkzLWZrNDhUaDJwVU9LdW1VWGxzMjUxXzZBdjZyd2NmQkNKT2FJOEVkZDJYVjNmV1pVYmd6UHhuWWZqYm8tNFE3UHUwMHZsVEdTOWc?oc=5",
             "ticker": "NVDA",
             "tickers": [
               "NVDA"
             ],
             "tags": [
-              "people"
+              "live-news",
+              "NVDA"
             ]
           },
           {
@@ -3302,35 +3297,31 @@
             ]
           },
           {
-            "title": "Singapore Will Charge Megaspeed, Which Bought $4.8 Billion of Nvidia Chips. A Senator Wants Nvidia\u2019s Tax Answers by Jan",
-            "headline": "Singapore Will Charge Megaspeed, Which Bought $4.8 Billion of Nvidia Chips. A Senator Wants Nvidia\u2019s Tax Answers by Jan",
-            "summary": "Key TakeawaysMegaspeed is a Singapore cloud firm that bought $4. 8 billion of Nvidia chips from June 2024 to June 2025, according to a New York Times investigation.",
-            "time": "2026-12-25T18:36:31+00:00",
+            "title": "If Wall Street\u2019s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027",
+            "headline": "If Wall Street\u2019s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027",
+            "summary": "Raymond James\u2019 Simon Leopold has the Street\u2019s highest price target on Nvidia. His record on the stock tells a more complicated story.",
+            "time": "2026-12-26T01:20:02+00:00",
             "source": "Yahoo Finance",
             "kind": "headline",
             "items": [],
             "important": false,
-            "url": "https://www.tikr.com/blog/singapore-will-charge-megaspeed-which-bought-4-8-billion-of-nvidia-chips-a-senator-wants-nvidias-tax-answers-by-jan?ref=yahoofinance&tlnk=yf-261225-hjmxx3vh&.tsrc=rss",
-            "link": "https://www.tikr.com/blog/singapore-will-charge-megaspeed-which-bought-4-8-billion-of-nvidia-chips-a-senator-wants-nvidias-tax-answers-by-jan?ref=yahoofinance&tlnk=yf-261225-hjmxx3vh&.tsrc=rss",
+            "url": "https://www.fool.com/investing/2026/12/25/if-wall-streets-most-bullish-analyst-is-right-nvidia-will-be-an-8-4-trillion-company-by-the-end-of-2027/?.tsrc=rss",
+            "link": "https://www.fool.com/investing/2026/12/25/if-wall-streets-most-bullish-analyst-is-right-nvidia-will-be-an-8-4-trillion-company-by-the-end-of-2027/?.tsrc=rss",
             "ticker": "NVDA",
             "tickers": [
               "NVDA"
             ],
             "tags": [
-              "legal"
+              "analyst"
             ]
           },
           {
-            "title": "Dell Is the Real Winner in SpaceX\u2019s Reported $250 Billion Nvidia Order",
-            "headline": "Dell Is the Real Winner in SpaceX\u2019s Reported $250 Billion Nvidia Order",
-            "summary": "Key TakeawaysSpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027. Dell, which built servers for SpaceX\u2019s Colossus 1 alongside Super Micro, needs a big US buyer more than Nvidia does.",
-            "time": "2026-12-25T18:20:32+00:00",
+            "title": "Nvidia stock just added $700 billion in six days, and the bulls have a new argument - Yahoo Finance",
+            "headline": "Nvidia stock just added $700 billion in six days, and the bulls have a new argument - Yahoo Finance",
+            "time": "Mon, 21 Dec 2026 10:45:54 GMT",
             "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://www.tikr.com/blog/dell-is-the-real-winner-in-spacexs-reported-250-billion-nvidia-order?ref=yahoofinance&tlnk=yf-261225-wh23xgr5&.tsrc=rss",
-            "link": "https://www.tikr.com/blog/dell-is-the-real-winner-in-spacexs-reported-250-billion-nvidia-order?ref=yahoofinance&tlnk=yf-261225-wh23xgr5&.tsrc=rss",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTXdZdVVRWmRSd19pTFZacnlHOUJOa0lsM25WZGJFTjAzcHA0UlQxSk93U2daLUd4WlhndWl6YVc3MHVxQk0zMVRpZ3pwNHQ2WGJHbmlOd0NWWXBLVk9GOUp6eDlKT0FqLU1CNHZVdEpWWkpsM1lua19mSGhuTC00R0xoR0x3dUxDejJXbkp0MWNuc05QM25WYkFRRERQSXZUZm1ZY3ZQb3VXVG95ZFBybk8yU3UydEJ2a3JMT1NXU1lZQjB4V3FPcW9PRk1MWnhqTHVUTQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTXdZdVVRWmRSd19pTFZacnlHOUJOa0lsM25WZGJFTjAzcHA0UlQxSk93U2daLUd4WlhndWl6YVc3MHVxQk0zMVRpZ3pwNHQ2WGJHbmlOd0NWWXBLVk9GOUp6eDlKT0FqLU1CNHZVdEpWWkpsM1lua19mSGhuTC00R0xoR0x3dUxDejJXbkp0MWNuc05QM25WYkFRRERQSXZUZm1ZY3ZQb3VXVG95ZFBybk8yU3UydEJ2a3JMT1NXU1lZQjB4V3FPcW9PRk1MWnhqTHVUTQ?oc=5",
             "ticker": "NVDA",
             "tickers": [
               "NVDA"
@@ -3341,12 +3332,16 @@
             ]
           },
           {
-            "title": "Nvidia stock just added $700 billion in six days, and the bulls have a new argument - Yahoo Finance",
-            "headline": "Nvidia stock just added $700 billion in six days, and the bulls have a new argument - Yahoo Finance",
-            "time": "Mon, 21 Dec 2026 10:45:54 GMT",
+            "title": "Opinion: Chip Stocks Are \u201cWay Oversold\u201d Against the AI Build-Out, per Dan Ives. Time to Buy Nvidia?",
+            "headline": "Opinion: Chip Stocks Are \u201cWay Oversold\u201d Against the AI Build-Out, per Dan Ives. Time to Buy Nvidia?",
+            "summary": "Key TakeawaysOn Christmas Eve, Dan Ives called chip stocks \u201cway oversold. \u201d Days earlier, Dan Niles warned that estimates were likely too high, after selling all his Nvidia stock.",
+            "time": "2026-12-26T06:00:00+00:00",
             "source": "Yahoo Finance",
-            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTXdZdVVRWmRSd19pTFZacnlHOUJOa0lsM25WZGJFTjAzcHA0UlQxSk93U2daLUd4WlhndWl6YVc3MHVxQk0zMVRpZ3pwNHQ2WGJHbmlOd0NWWXBLVk9GOUp6eDlKT0FqLU1CNHZVdEpWWkpsM1lua19mSGhuTC00R0xoR0x3dUxDejJXbkp0MWNuc05QM25WYkFRRERQSXZUZm1ZY3ZQb3VXVG95ZFBybk8yU3UydEJ2a3JMT1NXU1lZQjB4V3FPcW9PRk1MWnhqTHVUTQ?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTXdZdVVRWmRSd19pTFZacnlHOUJOa0lsM25WZGJFTjAzcHA0UlQxSk93U2daLUd4WlhndWl6YVc3MHVxQk0zMVRpZ3pwNHQ2WGJHbmlOd0NWWXBLVk9GOUp6eDlKT0FqLU1CNHZVdEpWWkpsM1lua19mSGhuTC00R0xoR0x3dUxDejJXbkp0MWNuc05QM25WYkFRRERQSXZUZm1ZY3ZQb3VXVG95ZFBybk8yU3UydEJ2a3JMT1NXU1lZQjB4V3FPcW9PRk1MWnhqTHVUTQ?oc=5",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://www.tikr.com/blog/opinion-chip-stocks-are-way-oversold-against-the-ai-build-out-per-dan-niles-time-to-buy-nvidia?ref=yahoofinance&tlnk=yf-261226-3h9pv462&.tsrc=rss",
+            "link": "https://www.tikr.com/blog/opinion-chip-stocks-are-way-oversold-against-the-ai-build-out-per-dan-niles-time-to-buy-nvidia?ref=yahoofinance&tlnk=yf-261226-3h9pv462&.tsrc=rss",
             "ticker": "NVDA",
             "tickers": [
               "NVDA"
@@ -3787,7 +3782,7 @@
           "badge_color": "jade",
           "metric": "Sentiment: Neutral (Confidence: 62%)",
           "verdict": "GEMINI 3.5 AI RADAR: CLEARED",
-          "details": "NVDA: BUY \u2014 Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia. No trading halts, SEC warnings, or risky share dilution found."
+          "details": "NVDA: BUY \u2014 Donald Trump's Investment Team Bought Nvidia Stock at Least 29 Times This Year Ahead of the President's Intervention to Get Jensen Huang Reinstated as CEO. No trading halts, SEC warnings, or risky share dilution found."
         },
         {
           "id": "trader-broker",
@@ -3930,7 +3925,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1798241179.7595894,
+      "cached_at": 1798276824.0014067,
       "cache_age_seconds": 0.0
     },
     "AAPL": {
@@ -3959,7 +3954,7 @@
         "created_by": "trader-exit",
         "symbol": "AAPL",
         "side": "buy",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "setup": "orb",
         "entry": 343.89,
         "entry_time": "10:00 AM",
@@ -3980,7 +3975,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($343.83 + $342.60) / 2 = $343.215, rounded down",
-        "created_at": "2026-12-25T23:26:20Z",
+        "created_at": "2026-12-26T09:20:24Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -4095,7 +4090,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-25T23:26:20.358667+00:00",
+        "timestamp": "2026-12-26T09:20:24.656742+00:00",
         "news_items": [
           {
             "title": "Apple Stock Forecast: Top Analyst Calls AAPL the \u2018Toll Collector on the AI Highway,\u2019 Sees 17% Upside Ahead",
@@ -4156,22 +4151,6 @@
             ]
           },
           {
-            "title": "AAPL Stock Quote Price and Forecast - CNN",
-            "headline": "AAPL Stock Quote Price and Forecast - CNN",
-            "time": "Thu, 24 Dec 2026 15:42:16 GMT",
-            "source": "CNN",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00U3JoRzhkckt5aVFxb1NVNnBndWhrcDM5N0NqUzZGUk8xQk04OF9jVWRULXh2RmlJaGpTS1FJWEREaUlNUnhfSHk2cm53NllX?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00U3JoRzhkckt5aVFxb1NVNnBndWhrcDM5N0NqUzZGUk8xQk04OF9jVWRULXh2RmlJaGpTS1FJWEREaUlNUnhfSHk2cm53NllX?oc=5",
-            "ticker": "AAPL",
-            "tickers": [
-              "AAPL"
-            ],
-            "tags": [
-              "live-news",
-              "AAPL"
-            ]
-          },
-          {
             "title": "Tech Tops 40% of the Market, Craig Johnson Says. That\u2019s \u201cOnly Happened One Other Time.\u201d Nvidia and Apple Should Worry",
             "headline": "Tech Tops 40% of the Market, Craig Johnson Says. That\u2019s \u201cOnly Happened One Other Time.\u201d Nvidia and Apple Should Worry",
             "summary": "Key TakeawaysPiper Sandler\u2019s Craig Johnson said tech has grown to more than 40% of the investable US market, a level he says it has reached only once before, in 2000. That concentration is a real risk for index holders, and the risk is biggest for Apple.",
@@ -4218,6 +4197,26 @@
             "source": "BeInCrypto",
             "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NWEN4RG5nOWsteDVGcGZ4ZldKRHZvZnhtaWFfNjkwWXdCU1d3RTNjRzEzLVlOVU8zX0tqUFE4c1UzZW94X2h5V1VmTFhPeE01MmI5M3pNQk9IRWhMTERoVTNIZHlDRnVYSjE4?oc=5",
             "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NWEN4RG5nOWsteDVGcGZ4ZldKRHZvZnhtaWFfNjkwWXdCU1d3RTNjRzEzLVlOVU8zX0tqUFE4c1UzZW94X2h5V1VmTFhPeE01MmI5M3pNQk9IRWhMTERoVTNIZHlDRnVYSjE4?oc=5",
+            "ticker": "AAPL",
+            "tickers": [
+              "AAPL"
+            ],
+            "tags": [
+              "live-news",
+              "AAPL"
+            ]
+          },
+          {
+            "title": "Apple shoppers face a surprising deadline after Christmas",
+            "headline": "Apple shoppers face a surprising deadline after Christmas",
+            "summary": "Americans who received an iPhone, iPad or AirPods for Christmas could have considerably less time to return their gifts than they realize.",
+            "time": "2026-12-26T02:37:00+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://www.thestreet.com/technology/apple-shoppers-face-a-surprising-deadline-after-christmas?.tsrc=rss",
+            "link": "https://www.thestreet.com/technology/apple-shoppers-face-a-surprising-deadline-after-christmas?.tsrc=rss",
             "ticker": "AAPL",
             "tickers": [
               "AAPL"
@@ -4769,7 +4768,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1798241180.9060867,
+      "cached_at": 1798276825.1928964,
       "cache_age_seconds": 0.0
     },
     "AMD": {
@@ -4781,7 +4780,7 @@
       "verdict": "BUY",
       "verdict_color": "jade",
       "verdict_action": "ACTIONABLE BUY",
-      "confidence": 60,
+      "confidence": 65,
       "is_approved": true,
       "approved_reason": "Approved by Day Trader Skills: Confirmed ORB trigger, 0.0511 sh (fractional), net profit $+0.06 after $0.51 Tiger NZ fees.",
       "is_held": false,
@@ -4798,7 +4797,7 @@
         "created_by": "trader-exit",
         "symbol": "AMD",
         "side": "buy",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "setup": "orb",
         "entry": 489.07,
         "entry_time": "10:00 AM",
@@ -4819,7 +4818,7 @@
         "reward_risk": 3.0,
         "flat_by": "15:55",
         "stop_detail": "($489.00 + $481.76) / 2 = $485.38",
-        "created_at": "2026-12-25T23:26:21Z",
+        "created_at": "2026-12-26T09:20:25Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -4914,44 +4913,28 @@
         ]
       },
       "gemini_news": {
-        "sentiment": "Neutral",
+        "sentiment": "Bearish",
         "verdict": "BUY",
-        "news_verdict": "HOLD",
-        "catalyst_status": "PASS",
+        "news_verdict": "SELL",
+        "catalyst_status": "WARN",
         "danger_flag": false,
-        "confidence": 62,
+        "confidence": 78,
         "themes": [
           "Product & Contracts",
           "Earnings & Guidance"
         ],
-        "summary": "AMD: BUY \u2014 AMD CEO Lisa Su Sold $16 Million of Stock Last Week. Shares Have Climbed 14% in a Week and Are Up 121% This Year. No trading halts, SEC warnings, or risky share dilution found.",
+        "summary": "AMD: BUY \u2014 Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning. No trading halts, SEC warnings, or risky share dilution found.",
         "plain_english": {
           "headline": "AMD: BUY \u2014 Price broke higher cleanly and SEC risk checks are clear.",
-          "what_happened": "AMD is at $481.10 (down 1.34% today). Today's main news: AMD CEO Lisa Su Sold $16 Million of Stock Last Week. Shares Have Climbed 14% in a Week and Are Up 121% This Year. Also: Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning. No trading halts, SEC warnings, or risky share dilution found.",
+          "what_happened": "AMD is at $481.10 (down 1.34% today). Today's main news: Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning. Also: $10,000 in AMD Became $22,460 in 2026. The Same in Nvidia Is $7,600. No trading halts, SEC warnings, or risky share dilution found.",
           "risk_explained": "Midpoint stop at $485.38 caps your loss inside the $1.50 limit, and positions auto-close before 09:55 AM NZDT with zero overnight risk.",
           "target_explained": "Profit target at $500.14 leaves net profit after paying Tiger NZ fees.",
           "action_plan": "Action: BUY AMD @ $489.07 (Stop $485.38, 3R Target $500.14, Est. Net $+0.06)."
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-25T23:26:21.505020+00:00",
+        "timestamp": "2026-12-26T09:20:25.785960+00:00",
         "news_items": [
-          {
-            "title": "AMD CEO Lisa Su Sold $16 Million of Stock Last Week. Shares Have Climbed 14% in a Week and Are Up 121% This Year - 24/7 Wall St.",
-            "headline": "AMD CEO Lisa Su Sold $16 Million of Stock Last Week. Shares Have Climbed 14% in a Week and Are Up 121% This Year - 24/7 Wall St.",
-            "time": "Wed, 23 Dec 2026 17:50:00 GMT",
-            "source": "24/7 Wall St.",
-            "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNY0xodWFjSFdIY0g4cFQwZ21scmlqS0t1endCSm1nNE4yRUh1UXUwS3F2X2k0ZzVRU3gtVDFWZ3RkYW52Sm5mSkNQZ2h3WjVDd2UycDVzdTZXQ2hvTmlUcGNsWEk3ZzJSQ1p1WlFLRVppWEVQVDNmbmJ3TDhYTDFpWHFTeGFqM2VidjFWbWFTMDh2WFY2eWdPdkNPblNaX05CaEV6RjZjbU1ZQTdRLVNiejhKal9EMGhibnlXanh5Z09FUXdpMVdkTDJLZk9JRkRkTF9RUno5cUpzMG1XcFhfRUZ4THFHNEk?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNY0xodWFjSFdIY0g4cFQwZ21scmlqS0t1endCSm1nNE4yRUh1UXUwS3F2X2k0ZzVRU3gtVDFWZ3RkYW52Sm5mSkNQZ2h3WjVDd2UycDVzdTZXQ2hvTmlUcGNsWEk3ZzJSQ1p1WlFLRVppWEVQVDNmbmJ3TDhYTDFpWHFTeGFqM2VidjFWbWFTMDh2WFY2eWdPdkNPblNaX05CaEV6RjZjbU1ZQTdRLVNiejhKal9EMGhibnlXanh5Z09FUXdpMVdkTDJLZk9JRkRkTF9RUno5cUpzMG1XcFhfRUZ4THFHNEk?oc=5",
-            "ticker": "AMD",
-            "tickers": [
-              "AMD"
-            ],
-            "tags": [
-              "live-news",
-              "AMD"
-            ]
-          },
           {
             "title": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning",
             "headline": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning",
@@ -4969,22 +4952,6 @@
             ],
             "tags": [
               "people"
-            ]
-          },
-          {
-            "title": "AMD Stock $481: Chip-Bill Week Erases a Third of the Rally - FinanceFeeds",
-            "headline": "AMD Stock $481: Chip-Bill Week Erases a Third of the Rally - FinanceFeeds",
-            "time": "Fri, 25 Dec 2026 19:28:24 GMT",
-            "source": "FinanceFeeds",
-            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPXzBvclVJMVV1bngyZEk0VHJVaFZfX3A4Y1hwNUZRMVhkYkw0VmxzNzktSnR2QjhHYm5qMV8xRGRuSHdCaDgzLW4yVGxObUhFbU1Xd05wZ3FjUE9uUHFZQVVLR2RCZmlQNmEwQjktMkNGNmdOVEtidmhwLXg3emhMWWkxTFlHd3puenlfa3NleEpHUUIxeFpHV2ZQZHhEMlBWSE1B?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPXzBvclVJMVV1bngyZEk0VHJVaFZfX3A4Y1hwNUZRMVhkYkw0VmxzNzktSnR2QjhHYm5qMV8xRGRuSHdCaDgzLW4yVGxObUhFbU1Xd05wZ3FjUE9uUHFZQVVLR2RCZmlQNmEwQjktMkNGNmdOVEtidmhwLXg3emhMWWkxTFlHd3puenlfa3NleEpHUUIxeFpHV2ZQZHhEMlBWSE1B?oc=5",
-            "ticker": "AMD",
-            "tickers": [
-              "AMD"
-            ],
-            "tags": [
-              "live-news",
-              "AMD"
             ]
           },
           {
@@ -5070,6 +5037,38 @@
             "important": false,
             "url": "https://finance.yahoo.com/technology/articles/advanced-micro-devices-amd-positioned-140825182.html?.tsrc=rss",
             "link": "https://finance.yahoo.com/technology/articles/advanced-micro-devices-amd-positioned-140825182.html?.tsrc=rss",
+            "ticker": "AMD",
+            "tickers": [
+              "AMD"
+            ],
+            "tags": [
+              "live-news",
+              "AMD"
+            ]
+          },
+          {
+            "title": "Investing in AMD Stock: You Might Face These Obstacles - Thomasville Times-Enterprise",
+            "headline": "Investing in AMD Stock: You Might Face These Obstacles - Thomasville Times-Enterprise",
+            "time": "Tue, 22 Dec 2026 19:30:10 GMT",
+            "source": "Thomasville Times-Enterprise",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWFBReFpFME5ObXVtcl9LRERjVThrUjNReW5MVm5WVlpqb2hXX1NXc2FkdHBQejVtYTFSbzc0TXV3TUpKSkJBT3JUcmFuMVE2M1lTM1kyaWJjeVRhODdXcERTZ01pRy1nZWVkakVITlY3bHlEbEpPVlF6NWptUjczS1NhR2xEaEcwVVpSdG1pUk9ZUnR0OUtLOVJROW5WMk1G?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWFBReFpFME5ObXVtcl9LRERjVThrUjNReW5MVm5WVlpqb2hXX1NXc2FkdHBQejVtYTFSbzc0TXV3TUpKSkJBT3JUcmFuMVE2M1lTM1kyaWJjeVRhODdXcERTZ01pRy1nZWVkakVITlY3bHlEbEpPVlF6NWptUjczS1NhR2xEaEcwVVpSdG1pUk9ZUnR0OUtLOVJROW5WMk1G?oc=5",
+            "ticker": "AMD",
+            "tickers": [
+              "AMD"
+            ],
+            "tags": [
+              "live-news",
+              "AMD"
+            ]
+          },
+          {
+            "title": "Micron Just Delivered Incredible News for AMD and Intel Stock Investors for 2027 - The Motley Fool",
+            "headline": "Micron Just Delivered Incredible News for AMD and Intel Stock Investors for 2027 - The Motley Fool",
+            "time": "Tue, 22 Dec 2026 09:06:01 GMT",
+            "source": "The Motley Fool",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeW11NFhoWkFNbE5kVk9iMmFDOEwxdlVLZWhMdGFfZHJER2IwSDJkUEc5SVl1a0dTZXd3b3YwTjBVRkdkaEZBVUdVQlVidWFmdXp0R293ZXZiSl8ySENxZlB4OXZfSWwwaDR5aktWTFVQTC1BX0dWVEZGX3JvYWNMOXNkZHk2a2FGbU9jMllmeHc3WUtTOUFfRy04dDJMUTRRay1Mbk5QMUt1Z0RSZUdZRU5KQlF5RHJpTHc4bzZEREQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeW11NFhoWkFNbE5kVk9iMmFDOEwxdlVLZWhMdGFfZHJER2IwSDJkUEc5SVl1a0dTZXd3b3YwTjBVRkdkaEZBVUdVQlVidWFmdXp0R293ZXZiSl8ySENxZlB4OXZfSWwwaDR5aktWTFVQTC1BX0dWVEZGX3JvYWNMOXNkZHk2a2FGbU9jMllmeHc3WUtTOUFfRy04dDJMUTRRay1Mbk5QMUt1Z0RSZUdZRU5KQlF5RHJpTHc4bzZEREQ?oc=5",
             "ticker": "AMD",
             "tickers": [
               "AMD"
@@ -5350,7 +5349,7 @@
             "gate": "3. Gemini AI Radar",
             "status": "PASS",
             "passed": true,
-            "detail": "Sentiment Neutral (No adverse 8-K filings)"
+            "detail": "Sentiment Bearish (No adverse 8-K filings)"
           },
           {
             "gate": "4. Time Machine Odds",
@@ -5460,11 +5459,11 @@
           "name": "trader-news",
           "title": "SEC 8-K Filings & Catalysts",
           "status": "PASS",
-          "badge": "CATALYST: PASS",
+          "badge": "CATALYST: WARN",
           "badge_color": "jade",
-          "metric": "Sentiment: Neutral (Confidence: 62%)",
+          "metric": "Sentiment: Bearish (Confidence: 78%)",
           "verdict": "GEMINI 3.5 AI RADAR: CLEARED",
-          "details": "AMD: BUY \u2014 AMD CEO Lisa Su Sold $16 Million of Stock Last Week. Shares Have Climbed 14% in a Week and Are Up 121% This Year. No trading halts, SEC warnings, or risky share dilution found."
+          "details": "AMD: BUY \u2014 Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning. No trading halts, SEC warnings, or risky share dilution found."
         },
         {
           "id": "trader-broker",
@@ -5607,7 +5606,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1798241182.1204164,
+      "cached_at": 1798276826.310465,
       "cache_age_seconds": 0.0
     },
     "PLTR": {
@@ -5636,7 +5635,7 @@
         "created_by": "trader-exit",
         "symbol": "PLTR",
         "side": "buy",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "setup": "orb",
         "entry": 209.36,
         "entry_time": "10:00 AM",
@@ -5657,7 +5656,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($209.35 + $206.94) / 2 = $208.145, rounded down",
-        "created_at": "2026-12-25T23:26:22Z",
+        "created_at": "2026-12-26T09:20:26Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -5765,14 +5764,14 @@
         "summary": "PLTR: HOLD \u2014 Insider Selling on Palantir Spooks the Crowd; It Hasn't Slowed My Buying. No trading halts, SEC warnings, or risky share dilution found.",
         "plain_english": {
           "headline": "PLTR: HOLD \u2014 Cautious headlines on PLTR; stay on the sidelines.",
-          "what_happened": "PLTR is at $208.16 (nearly flat today (+0.16%)). Today's main news: Insider Selling on Palantir Spooks the Crowd; It Hasn't Slowed My Buying. Also: Palantir Stock Flashing Can't-Miss Signal To Start 2027. No trading halts, SEC warnings, or risky share dilution found.",
+          "what_happened": "PLTR is at $208.16 (nearly flat today (+0.16%)). Today's main news: Insider Selling on Palantir Spooks the Crowd; It Hasn't Slowed My Buying. Also: PLTR Stock Quote Price and Forecast. No trading halts, SEC warnings, or risky share dilution found.",
           "risk_explained": "Midpoint stop at $208.14 caps your loss inside the $1.50 limit, and positions auto-close before 09:55 AM NZDT with zero overnight risk.",
           "target_explained": "Profit target at $211.80 leaves net profit after paying Tiger NZ fees.",
           "action_plan": "Action: HOLD / Stand aside on PLTR (STAND ASIDE (Fee / Risk / News Gate))."
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-25T23:26:22.778527+00:00",
+        "timestamp": "2026-12-26T09:20:26.964766+00:00",
         "news_items": [
           {
             "title": "Insider Selling on Palantir Spooks the Crowd; It Hasn\u2019t Slowed My Buying",
@@ -5794,16 +5793,12 @@
             ]
           },
           {
-            "title": "Palantir Stock Flashing Can't-Miss Signal To Start 2027",
-            "headline": "Palantir Stock Flashing Can't-Miss Signal To Start 2027",
-            "summary": "Palantir stock has a fan in J.P. Morgan, and could test all-time highs soon",
-            "time": "2026-12-23T20:48:42+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-flashing-cant-miss-204842390.html?.tsrc=rss",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-flashing-cant-miss-204842390.html?.tsrc=rss",
+            "title": "PLTR Stock Quote Price and Forecast - CNN",
+            "headline": "PLTR Stock Quote Price and Forecast - CNN",
+            "time": "Wed, 23 Dec 2026 21:19:11 GMT",
+            "source": "CNN",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OczhoclROTzRScHYxdzFkV05RZk5ValVkQmo2TEx5NUxIaGN3X1dXZ2d5SlJ5V3BTS3JsdEF1N0czV256MVhWUU9rUjlXRWJO?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OczhoclROTzRScHYxdzFkV05RZk5ValVkQmo2TEx5NUxIaGN3X1dXZ2d5SlJ5V3BTS3JsdEF1N0czV256MVhWUU9rUjlXRWJO?oc=5",
             "ticker": "PLTR",
             "tickers": [
               "PLTR"
@@ -5820,6 +5815,22 @@
             "source": "TradingView",
             "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONmVtYVVjSUFHZjlnSkd5UGNfWFBHdTJxRWRNSFdsQmtqZ0hpeVhEVE0wemZUWjU0ZDQtQlg5QjhNUWlrU1BUUVBFbkQxSEUwUE8yemdXWjh3VEk0eWpQTTFXZHU5VE1EWVZ3c2dtcXBDZUZaQjZSQ0VBOS1oX3MxLVozRVdBT1djNmFhbE1HdFNfZkpMVWM4bnA3b3hkWEtoaWhtblQ3cHdiZDF5YUN4eHkzTURWVnZrR2stbTdCSkVXMkV6ZDQwY08xaFNHLVRWNFhLTHBGTm5KRkdlWEtxaFc4Z2pIZw?oc=5",
             "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONmVtYVVjSUFHZjlnSkd5UGNfWFBHdTJxRWRNSFdsQmtqZ0hpeVhEVE0wemZUWjU0ZDQtQlg5QjhNUWlrU1BUUVBFbkQxSEUwUE8yemdXWjh3VEk0eWpQTTFXZHU5VE1EWVZ3c2dtcXBDZUZaQjZSQ0VBOS1oX3MxLVozRVdBT1djNmFhbE1HdFNfZkpMVWM4bnA3b3hkWEtoaWhtblQ3cHdiZDF5YUN4eHkzTURWVnZrR2stbTdCSkVXMkV6ZDQwY08xaFNHLVRWNFhLTHBGTm5KRkdlWEtxaFc4Z2pIZw?oc=5",
+            "ticker": "PLTR",
+            "tickers": [
+              "PLTR"
+            ],
+            "tags": [
+              "live-news",
+              "PLTR"
+            ]
+          },
+          {
+            "title": "Palantir Stock Flashing Can't-Miss Signal To Start 2027 - Schaeffer's Investment Research",
+            "headline": "Palantir Stock Flashing Can't-Miss Signal To Start 2027 - Schaeffer's Investment Research",
+            "time": "Wed, 23 Dec 2026 08:48:42 GMT",
+            "source": "Schaeffer's Investment Research",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVnE5aVNKUVkwRHhydWFUTkJLd19qTklIT2U3WWFhTkFseW14QmhJM0R6WkpGSE54MEVGamRZTVFBTjlvaVF6VVRMT29LSHhaQ1FqWm5QOVpHZXhsNnRvRHBVRWZQQWJMcEk1cFJycFI1VDNxcjBVOElULUlPckJmRTJOeEFTcXo3YzNGZzFfcHFmV3BQMlZST0ZzVVhmMVpBN3pnWEdRVF9jU0dpSHduY0UxbWl6a2FL?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVnE5aVNKUVkwRHhydWFUTkJLd19qTklIT2U3WWFhTkFseW14QmhJM0R6WkpGSE54MEVGamRZTVFBTjlvaVF6VVRMT29LSHhaQ1FqWm5QOVpHZXhsNnRvRHBVRWZQQWJMcEk1cFJycFI1VDNxcjBVOElULUlPckJmRTJOeEFTcXo3YzNGZzFfcHFmV3BQMlZST0ZzVVhmMVpBN3pnWEdRVF9jU0dpSHduY0UxbWl6a2FL?oc=5",
             "ticker": "PLTR",
             "tickers": [
               "PLTR"
@@ -5896,26 +5907,6 @@
             "important": false,
             "url": "https://www.fool.com/coverage/better-buy/2026/12/25/servicenow-vs-palantir-which-ai-software-stock-is-a-better-investment-for-2027/?.tsrc=rss",
             "link": "https://www.fool.com/coverage/better-buy/2026/12/25/servicenow-vs-palantir-which-ai-software-stock-is-a-better-investment-for-2027/?.tsrc=rss",
-            "ticker": "PLTR",
-            "tickers": [
-              "PLTR"
-            ],
-            "tags": [
-              "live-news",
-              "PLTR"
-            ]
-          },
-          {
-            "title": "PD or PLTR: Which Is the Better Value Stock Right Now?",
-            "headline": "PD or PLTR: Which Is the Better Value Stock Right Now?",
-            "summary": "PD vs. PLTR: Which Stock Is the Better Value Option?",
-            "time": "2026-12-25T15:40:03+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://finance.yahoo.com/markets/stocks/articles/pd-pltr-better-value-stock-154003746.html?.tsrc=rss",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/pd-pltr-better-value-stock-154003746.html?.tsrc=rss",
             "ticker": "PLTR",
             "tickers": [
               "PLTR"
@@ -6451,7 +6442,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1798241183.3461146,
+      "cached_at": 1798276827.494742,
       "cache_age_seconds": 0.0
     },
     "SOFI": {
@@ -6480,7 +6471,7 @@
         "created_by": "trader-exit",
         "symbol": "SOFI",
         "side": "buy",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "setup": "orb",
         "entry": 13.5,
         "entry_time": "10:00 AM",
@@ -6501,7 +6492,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($13.49 + $13.31) / 2 = $13.4",
-        "created_at": "2026-12-25T23:26:23Z",
+        "created_at": "2026-12-26T09:20:27Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -6616,7 +6607,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-25T23:26:23.934957+00:00",
+        "timestamp": "2026-12-26T09:20:28.149068+00:00",
         "news_items": [
           {
             "title": "SoFi vs. Lemonade: AI Claims Bots vs. 56% Lending Contribution Margins\u2014Pick Your Chaos",
@@ -6734,16 +6725,12 @@
             ]
           },
           {
-            "title": "Here is What to Know Beyond Why SoFi Technologies, Inc. (SOFI) is a Trending Stock",
-            "headline": "Here is What to Know Beyond Why SoFi Technologies, Inc. (SOFI) is a Trending Stock",
-            "summary": "Recently, Zacks.com users have been paying close attention to SoFi Technologies (SOFI). This makes it worthwhile to examine what the stock has in store.",
-            "time": "2026-12-25T13:00:05+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-sofi-technologies-130005186.html?.tsrc=rss",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-sofi-technologies-130005186.html?.tsrc=rss",
+            "title": "Prediction: A $10,000 Investment in SoFi Stock Will Be Worth This Much in 2031 - The Globe and Mail",
+            "headline": "Prediction: A $10,000 Investment in SoFi Stock Will Be Worth This Much in 2031 - The Globe and Mail",
+            "time": "Mon, 21 Dec 2026 08:00:00 GMT",
+            "source": "The Globe and Mail",
+            "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaUdDZm9PUklXNXYzNDc5SUp6a0NnNDgtZjhzV2prX0EycXhaNXZZbUNlM3pSZjFrTFRibk93SUFyN1hqWktBSEhXNG5mVnVhWEx6OW5qV0J1QUtoMlJ0T1VaMHVRNUpMVV9XTkRKWmhDUE10MTcyZnRyQ3loeTd6MTRZb3R6THdWNUJuQ3FOR01xTnRTeTU0ZHNaVXNUbXo4WnBwRk91azVMME5sWFJVSUdDVXdEd1c2WlVpRW5oRXBDTUpOQ19Ha3daREVPRnR2S3hOd3ZzdTd2bk1IVFc4cVRvdXdaT2RYdEtweXJIeVFsdw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaUdDZm9PUklXNXYzNDc5SUp6a0NnNDgtZjhzV2prX0EycXhaNXZZbUNlM3pSZjFrTFRibk93SUFyN1hqWktBSEhXNG5mVnVhWEx6OW5qV0J1QUtoMlJ0T1VaMHVRNUpMVV9XTkRKWmhDUE10MTcyZnRyQ3loeTd6MTRZb3R6THdWNUJuQ3FOR01xTnRTeTU0ZHNaVXNUbXo4WnBwRk91azVMME5sWFJVSUdDVXdEd1c2WlVpRW5oRXBDTUpOQ19Ha3daREVPRnR2S3hOd3ZzdTd2bk1IVFc4cVRvdXdaT2RYdEtweXJIeVFsdw?oc=5",
             "ticker": "SOFI",
             "tickers": [
               "SOFI"
@@ -6754,12 +6741,16 @@
             ]
           },
           {
-            "title": "SoFi Was in the Penalty Box This Year. Here\u2019s What SOFI Stock Investors Can Expect in 2027. - Barchart.com",
-            "headline": "SoFi Was in the Penalty Box This Year. Here\u2019s What SOFI Stock Investors Can Expect in 2027. - Barchart.com",
-            "time": "Tue, 22 Dec 2026 15:36:46 GMT",
-            "source": "Barchart.com",
-            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQm1DSGdoczNlZ2ZZMnpzT05xeHpGOHlqalUycEZwYmluQnZValJ6YVJzM0xUNkNsMEVreTVlNm9vQU8zMUVXb0xFRlBycDR5UHQ0VURWb3owZFU3UFAwNjFPc1dqaWRRSzY0U0ttUk5yZHlpWExJWTBqekd3M3dBSG9EOG02WEVuWVhxZGJpbjF6VGpxVk9Ic0VHZWJlOVdXdGM5TXJNV0JBVXN4cThFVkg5c3JrdHI4WUFOVWhyR3plSERJVG5aVGZ0VU0?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQm1DSGdoczNlZ2ZZMnpzT05xeHpGOHlqalUycEZwYmluQnZValJ6YVJzM0xUNkNsMEVreTVlNm9vQU8zMUVXb0xFRlBycDR5UHQ0VURWb3owZFU3UFAwNjFPc1dqaWRRSzY0U0ttUk5yZHlpWExJWTBqekd3M3dBSG9EOG02WEVuWVhxZGJpbjF6VGpxVk9Ic0VHZWJlOVdXdGM5TXJNV0JBVXN4cThFVkg5c3JrdHI4WUFOVWhyR3plSERJVG5aVGZ0VU0?oc=5",
+            "title": "Here is What to Know Beyond Why SoFi Technologies, Inc. (SOFI) is a Trending Stock",
+            "headline": "Here is What to Know Beyond Why SoFi Technologies, Inc. (SOFI) is a Trending Stock",
+            "summary": "Recently, Zacks.com users have been paying close attention to SoFi Technologies (SOFI). This makes it worthwhile to examine what the stock has in store.",
+            "time": "2026-12-25T13:00:05+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-sofi-technologies-130005186.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-sofi-technologies-130005186.html?.tsrc=rss",
             "ticker": "SOFI",
             "tickers": [
               "SOFI"
@@ -7291,7 +7282,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1798241184.5025206,
+      "cached_at": 1798276828.7457135,
       "cache_age_seconds": 0.0
     },
     "GME": {
@@ -7320,7 +7311,7 @@
         "created_by": "trader-exit",
         "symbol": "GME",
         "side": "buy",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "setup": "orb",
         "entry": 21.78,
         "entry_time": "10:00 AM",
@@ -7341,7 +7332,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($21.72 + $21.30) / 2 = $21.51",
-        "created_at": "2026-12-25T23:26:24Z",
+        "created_at": "2026-12-26T09:20:29Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -7456,7 +7447,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-25T23:26:25.109225+00:00",
+        "timestamp": "2026-12-26T09:20:29.372290+00:00",
         "news_items": [
           {
             "title": "Erste Downgrades eBay Stock as GameStop's 9.9% Stake Adds Risk",
@@ -7504,6 +7495,22 @@
             "important": false,
             "url": "https://247wallst.com/investing/2026/12/24/gamestops-4-4-billion-ebay-bet-is-underwater-as-ebay-stock-hits-an-8-month-low/?.tsrc=rss",
             "link": "https://247wallst.com/investing/2026/12/24/gamestops-4-4-billion-ebay-bet-is-underwater-as-ebay-stock-hits-an-8-month-low/?.tsrc=rss",
+            "ticker": "GME",
+            "tickers": [
+              "GME"
+            ],
+            "tags": [
+              "live-news",
+              "GME"
+            ]
+          },
+          {
+            "title": "GameStop Corp. Class A (GME) Stock Price and Data - Business Insider",
+            "headline": "GameStop Corp. Class A (GME) Stock Price and Data - Business Insider",
+            "time": "Thu, 24 Dec 2026 22:14:50 GMT",
+            "source": "Business Insider",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEaGtSUnBrT2k2NE5kRC1JX1dPWUg3Q3FWMF9wdUdGbTMxaE1OMk9fRDZoanJOTVJlUTlRVGd3QnphT0JzREd6VWg3aG83OXZYaDlVR2FmY2VIQ0t5MGNUTHpfRTVzM28?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEaGtSUnBrT2k2NE5kRC1JX1dPWUg3Q3FWMF9wdUdGbTMxaE1OMk9fRDZoanJOTVJlUTlRVGd3QnphT0JzREd6VWg3aG83OXZYaDlVR2FmY2VIQ0t5MGNUTHpfRTVzM28?oc=5",
             "ticker": "GME",
             "tickers": [
               "GME"
@@ -7562,28 +7569,12 @@
             ]
           },
           {
-            "title": "GME Mar 2027 41.000 call (GME270319C00041000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "headline": "GME Mar 2027 41.000 call (GME270319C00041000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "time": "Wed, 23 Dec 2026 13:23:01 GMT",
+            "title": "GME Feb 2027 20.000 put (GME270219P00020000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "headline": "GME Feb 2027 20.000 put (GME270219P00020000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "time": "Wed, 23 Dec 2026 13:16:31 GMT",
             "source": "Yahoo! Finance Canada",
-            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuQV9ROGFwcEl1Zzc1aVRIWlNzNnAzV3R0NEY2UjB1NlQ3MXV2WkpJRXN3bm5KSzBJTW5zeFZ0RG9sMjVYYmFNd19kUDk0enIyRWEzVnBlcFpuTTdNbERBRHF4MTU?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuQV9ROGFwcEl1Zzc1aVRIWlNzNnAzV3R0NEY2UjB1NlQ3MXV2WkpJRXN3bm5KSzBJTW5zeFZ0RG9sMjVYYmFNd19kUDk0enIyRWEzVnBlcFpuTTdNbERBRHF4MTU?oc=5",
-            "ticker": "GME",
-            "tickers": [
-              "GME"
-            ],
-            "tags": [
-              "live-news",
-              "GME"
-            ]
-          },
-          {
-            "title": "GME Jun 2027 26.000 put (GME270617P00026000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "headline": "GME Jun 2027 26.000 put (GME270617P00026000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "time": "Tue, 22 Dec 2026 19:41:24 GMT",
-            "source": "Yahoo! Finance Canada",
-            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9faW1nSlFmdEU2ajBnOU1rTjh2RXR2Z1hvVGplallnMXJTS1VZbUMzSlcyTklEWUpoUnZFUkp0SVZFMzhSR3o5V1VodndteC03N2xqZ0ZNMFhNTE1OUjljR3VIcVY?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9faW1nSlFmdEU2ajBnOU1rTjh2RXR2Z1hvVGplallnMXJTS1VZbUMzSlcyTklEWUpoUnZFUkp0SVZFMzhSR3o5V1VodndteC03N2xqZ0ZNMFhNTE1OUjljR3VIcVY?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE81VVRvcVpNQWtKMEdjcUpXdmpNdGJHVHA5WUNZYmtnem1WbDFwSm4ycG05QkhHNkhyTTdMQVU2VkljRjk0dl8tcVNsV3cyZF9xVXZWRm1oS3pzZVRxWGQ4cE1XaVg?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE81VVRvcVpNQWtKMEdjcUpXdmpNdGJHVHA5WUNZYmtnem1WbDFwSm4ycG05QkhHNkhyTTdMQVU2VkljRjk0dl8tcVNsV3cyZF9xVXZWRm1oS3pzZVRxWGQ4cE1XaVg?oc=5",
             "ticker": "GME",
             "tickers": [
               "GME"
@@ -8120,7 +8111,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1798241185.6780913,
+      "cached_at": 1798276829.8908148,
       "cache_age_seconds": 0.0
     },
     "ORCL": {
@@ -8149,7 +8140,7 @@
         "created_by": "trader-exit",
         "symbol": "ORCL",
         "side": "buy",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "setup": "orb",
         "entry": 120.67,
         "entry_time": "10:00 AM",
@@ -8170,7 +8161,7 @@
         "reward_risk": 3.0,
         "flat_by": "15:55",
         "stop_detail": "($120.57 + $118.90) / 2 = $119.735, rounded down",
-        "created_at": "2026-12-25T23:26:26Z",
+        "created_at": "2026-12-26T09:20:30Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -8287,7 +8278,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-25T23:26:26.330831+00:00",
+        "timestamp": "2026-12-26T09:20:30.543192+00:00",
         "news_items": [
           {
             "title": "Oracle employees who earned $1M+ in 2025 are leaving as OpenAI deal risks mount",
@@ -8364,12 +8355,12 @@
             ]
           },
           {
-            "title": "100-hour workweeks and a $263 billion gamble. Inside Oracle's AI blitz - Business Insider",
-            "headline": "100-hour workweeks and a $263 billion gamble. Inside Oracle's AI blitz - Business Insider",
-            "time": "Mon, 21 Dec 2026 10:36:00 GMT",
-            "source": "Business Insider",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPczN4SDJjM2RiSTBROUJEX0U0UklDNGt5aUwxVmhtV3VxcVlSbWNzMFRUNVU5bGVTVlc1SWI0aUNTLTFVVERaSHFlaENBeE9OcC1oOHVNd1N5aWRFSWFCczVmRzRVRHNuMTRsR2xuLVhSMElEMjhmUWRWY2RweVYxU2kxZzctN1czQVdhbnVnSlFSc2wy?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPczN4SDJjM2RiSTBROUJEX0U0UklDNGt5aUwxVmhtV3VxcVlSbWNzMFRUNVU5bGVTVlc1SWI0aUNTLTFVVERaSHFlaENBeE9OcC1oOHVNd1N5aWRFSWFCczVmRzRVRHNuMTRsR2xuLVhSMElEMjhmUWRWY2RweVYxU2kxZzctN1czQVdhbnVnSlFSc2wy?oc=5",
+            "title": "Oracle Stock Rides A 7-Day Winning Streak To A 25% Gain - Trefis",
+            "headline": "Oracle Stock Rides A 7-Day Winning Streak To A 25% Gain - Trefis",
+            "time": "Tue, 22 Dec 2026 09:00:38 GMT",
+            "source": "Trefis",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFh0QkowNXdGVHlaLXlYQVI5cElpdVgyOE14bnVrOTdEcjA5TUxhbUJ4MlhpOGRSSFE3ZXRPWUZUQ2pyNEZDZGM2NGRpTEpLUXUzNkVoT3ZmdHl6YmJ3aEVvTHJLTE95TnlLLWV3c1JFZ1ZWMnExTFROVmo2cXVRaHRNc2w0SlFmQzY3eXh6TzJRcDQ4X082UkNzNS0yWlhqSTNZTEthNUpSUTFGMF83bV9XWHBVdw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFh0QkowNXdGVHlaLXlYQVI5cElpdVgyOE14bnVrOTdEcjA5TUxhbUJ4MlhpOGRSSFE3ZXRPWUZUQ2pyNEZDZGM2NGRpTEpLUXUzNkVoT3ZmdHl6YmJ3aEVvTHJLTE95TnlLLWV3c1JFZ1ZWMnExTFROVmo2cXVRaHRNc2w0SlFmQzY3eXh6TzJRcDQ4X082UkNzNS0yWlhqSTNZTEthNUpSUTFGMF83bV9XWHBVdw?oc=5",
             "ticker": "ORCL",
             "tickers": [
               "ORCL"
@@ -8380,12 +8371,12 @@
             ]
           },
           {
-            "title": "6 Green Days In A Row: Oracle Stock Is Up 25% - Trefis",
-            "headline": "6 Green Days In A Row: Oracle Stock Is Up 25% - Trefis",
-            "time": "Sat, 19 Dec 2026 08:35:14 GMT",
-            "source": "Trefis",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOEF5a09YSUdiY0ZpYWRJUF9NaUJRLUFEN1M5Q1k3WktEX0I2eGlINUVUakQ0X25tSjJqaDNVekhlOE9uUEZVMjRmUFFRVF9uNkViNy1DRmNxbmMxNnB5cW5tSjZjbmN3MFlyQ0g4ZDdkcVNKd2J5RVFVZ0FNUjBIS3lnTnJzdkx1eE9GdkFfSUxpVGhxN1Fjc0lHSDhVN3dLMW5HZkUySQ?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOEF5a09YSUdiY0ZpYWRJUF9NaUJRLUFEN1M5Q1k3WktEX0I2eGlINUVUakQ0X25tSjJqaDNVekhlOE9uUEZVMjRmUFFRVF9uNkViNy1DRmNxbmMxNnB5cW5tSjZjbmN3MFlyQ0g4ZDdkcVNKd2J5RVFVZ0FNUjBIS3lnTnJzdkx1eE9GdkFfSUxpVGhxN1Fjc0lHSDhVN3dLMW5HZkUySQ?oc=5",
+            "title": "100-hour workweeks and a $263 billion gamble. Inside Oracle's AI blitz - Business Insider",
+            "headline": "100-hour workweeks and a $263 billion gamble. Inside Oracle's AI blitz - Business Insider",
+            "time": "Mon, 21 Dec 2026 10:36:00 GMT",
+            "source": "Business Insider",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPczN4SDJjM2RiSTBROUJEX0U0UklDNGt5aUwxVmhtV3VxcVlSbWNzMFRUNVU5bGVTVlc1SWI0aUNTLTFVVERaSHFlaENBeE9OcC1oOHVNd1N5aWRFSWFCczVmRzRVRHNuMTRsR2xuLVhSMElEMjhmUWRWY2RweVYxU2kxZzctN1czQVdhbnVnSlFSc2wy?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPczN4SDJjM2RiSTBROUJEX0U0UklDNGt5aUwxVmhtV3VxcVlSbWNzMFRUNVU5bGVTVlc1SWI0aUNTLTFVVERaSHFlaENBeE9OcC1oOHVNd1N5aWRFSWFCczVmRzRVRHNuMTRsR2xuLVhSMElEMjhmUWRWY2RweVYxU2kxZzctN1czQVdhbnVnSlFSc2wy?oc=5",
             "ticker": "ORCL",
             "tickers": [
               "ORCL"
@@ -8961,7 +8952,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1798241186.895396,
+      "cached_at": 1798276831.067117,
       "cache_age_seconds": 0.0
     },
     "COIN": {
@@ -8973,7 +8964,7 @@
       "verdict": "BUY",
       "verdict_color": "jade",
       "verdict_action": "ACTIONABLE BUY",
-      "confidence": 68,
+      "confidence": 60,
       "is_approved": true,
       "approved_reason": "Approved by Day Trader Skills: Confirmed ORB trigger, 0.2458 sh (fractional), net profit $+0.24 after $0.51 Tiger NZ fees.",
       "is_held": false,
@@ -8990,7 +8981,7 @@
         "created_by": "trader-exit",
         "symbol": "COIN",
         "side": "buy",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "setup": "orb",
         "entry": 101.72,
         "entry_time": "10:00 AM",
@@ -9011,7 +9002,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($101.32 + $99.06) / 2 = $100.19",
-        "created_at": "2026-12-25T23:26:27Z",
+        "created_at": "2026-12-26T09:20:31Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -9106,17 +9097,17 @@
         ]
       },
       "gemini_news": {
-        "sentiment": "Bearish",
+        "sentiment": "Neutral",
         "verdict": "BUY",
-        "news_verdict": "SELL",
-        "catalyst_status": "WARN",
+        "news_verdict": "HOLD",
+        "catalyst_status": "PASS",
         "danger_flag": false,
-        "confidence": 85,
+        "confidence": 62,
         "themes": [
           "Earnings & Guidance",
+          "Analyst Ratings",
           "SEC Filings",
-          "Product & Contracts",
-          "Analyst Ratings"
+          "Product & Contracts"
         ],
         "summary": "COIN: BUY \u2014 Coinbase Stock Climbs Past $100, but Nearly Half Its Revenue Isn't Trading. No trading halts, SEC warnings, or risky share dilution found.",
         "plain_english": {
@@ -9128,7 +9119,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-25T23:26:27.522939+00:00",
+        "timestamp": "2026-12-26T09:20:31.708241+00:00",
         "news_items": [
           {
             "title": "Coinbase Stock Climbs Past $100, but Nearly Half Its Revenue Isn't Trading",
@@ -9167,6 +9158,26 @@
             ],
             "tags": [
               "people"
+            ]
+          },
+          {
+            "title": "Coinbase says platform bug let attackers take corporate cash as analysts trace $80M",
+            "headline": "Coinbase says platform bug let attackers take corporate cash as analysts trace $80M",
+            "summary": "Coinbase said on Friday a patched platform bug let attackers take a small amount of its corporate cash, on the day analysts flagged roughly $80 million in withdrawals from the exchange.\u201cThere was no access to Coinbase systems or accounts. A small amount of Coinbase corporate cash was taken through a ...",
+            "time": "2026-12-26T08:16:00+00:00",
+            "source": "Yahoo Finance",
+            "kind": "headline",
+            "items": [],
+            "important": false,
+            "url": "https://cryptonews.com/news/coinbase-corporate-cash-stolen-platform-bug/?.tsrc=rss",
+            "link": "https://cryptonews.com/news/coinbase-corporate-cash-stolen-platform-bug/?.tsrc=rss",
+            "ticker": "COIN",
+            "tickers": [
+              "COIN"
+            ],
+            "tags": [
+              "live-news",
+              "COIN"
             ]
           },
           {
@@ -9261,26 +9272,6 @@
             ],
             "tags": [
               "analyst"
-            ]
-          },
-          {
-            "title": "Has Coinbase Global (COIN) Fallen Far Enough To Justify Its Sales Value?",
-            "headline": "Has Coinbase Global (COIN) Fallen Far Enough To Justify Its Sales Value?",
-            "summary": "Coinbase Global has seen its share price fall 60.4% over the past five years, even as the business keeps pushing into areas like staking, tokenized stocks and stablecoins. With the stock last closing at US$101.72, the question for investors is whether that price lines up with the sales the company is generating today and what those sales could reasonably support. A 60.4% share price decline over five years puts the spotlight squarely on whether Coinbase\u2019s current revenue base and trajectory...",
-            "time": "2026-12-24T22:10:28+00:00",
-            "source": "Yahoo Finance",
-            "kind": "headline",
-            "items": [],
-            "important": false,
-            "url": "https://finance.yahoo.com/markets/stocks/articles/coinbase-global-coin-fallen-far-221028285.html?.tsrc=rss",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/coinbase-global-coin-fallen-far-221028285.html?.tsrc=rss",
-            "ticker": "COIN",
-            "tickers": [
-              "COIN"
-            ],
-            "tags": [
-              "live-news",
-              "COIN"
             ]
           }
         ],
@@ -9546,7 +9537,7 @@
             "gate": "3. Gemini AI Radar",
             "status": "PASS",
             "passed": true,
-            "detail": "Sentiment Bearish (No adverse 8-K filings)"
+            "detail": "Sentiment Neutral (No adverse 8-K filings)"
           },
           {
             "gate": "4. Time Machine Odds",
@@ -9656,9 +9647,9 @@
           "name": "trader-news",
           "title": "SEC 8-K Filings & Catalysts",
           "status": "PASS",
-          "badge": "CATALYST: WARN",
+          "badge": "CATALYST: PASS",
           "badge_color": "jade",
-          "metric": "Sentiment: Bearish (Confidence: 85%)",
+          "metric": "Sentiment: Neutral (Confidence: 62%)",
           "verdict": "GEMINI 3.5 AI RADAR: CLEARED",
           "details": "COIN: BUY \u2014 Coinbase Stock Climbs Past $100, but Nearly Half Its Revenue Isn't Trading. No trading halts, SEC warnings, or risky share dilution found."
         },
@@ -9803,7 +9794,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1798241188.0752943,
+      "cached_at": 1798276832.2378752,
       "cache_age_seconds": 0.0
     },
     "SMCI": {
@@ -9832,7 +9823,7 @@
         "created_by": "trader-exit",
         "symbol": "SMCI",
         "side": "buy",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "setup": "orb",
         "entry": 27.96,
         "entry_time": "10:00 AM",
@@ -9853,7 +9844,7 @@
         "reward_risk": 2.0,
         "flat_by": "15:55",
         "stop_detail": "($27.74 + $27.26) / 2 = $27.5",
-        "created_at": "2026-12-25T23:26:28Z",
+        "created_at": "2026-12-26T09:20:32Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -9969,7 +9960,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-25T23:26:28.655066+00:00",
+        "timestamp": "2026-12-26T09:20:32.792081+00:00",
         "news_items": [
           {
             "title": "Dell Is Up 25% in a Month and Super Micro Is Up 22%: Take Profits, or Hold On?",
@@ -10655,7 +10646,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1798241189.2741292,
+      "cached_at": 1798276833.3191302,
       "cache_age_seconds": 0.0
     },
     "AAL": {
@@ -10684,7 +10675,7 @@
         "created_by": "trader-exit",
         "symbol": "AAL",
         "side": "buy",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "setup": "orb",
         "entry": 12.42,
         "entry_time": "10:00 AM",
@@ -10705,7 +10696,7 @@
         "reward_risk": 3.0,
         "flat_by": "15:55",
         "stop_detail": "($12.41 + $12.22) / 2 = $12.315, rounded down",
-        "created_at": "2026-12-25T23:26:30Z",
+        "created_at": "2026-12-26T09:20:35Z",
         "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
       },
       "timemachine": {
@@ -10817,7 +10808,7 @@
         },
         "model_used": "Catalyst NLP + SEC 8-K Engine",
         "source": "Combined Feed",
-        "timestamp": "2026-12-25T23:26:31.043316+00:00",
+        "timestamp": "2026-12-26T09:20:35.782184+00:00",
         "news_items": [
           {
             "title": "AAL Celebrates New AAdvantage Silverbird Status With Surprise Flight",
@@ -10947,12 +10938,12 @@
             ]
           },
           {
-            "title": "Airline Stocks To Watch And Industry News - Investor's Business Daily",
-            "headline": "Airline Stocks To Watch And Industry News - Investor's Business Daily",
-            "time": "Thu, 24 Dec 2026 17:32:00 GMT",
-            "source": "Investor's Business Daily",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ2ppTDltS1hYd2d6YnpwU0kwRkhQQzhYa2dQTHJMMWg4ZkYzM1J4VVBBcms2NThlWkptTV9lRlhpM29MVFR1bGZGa0hrZFhyaWZfSlp3OXVSaVIwZy0tQU13ZDc1OS05aFNsM3ZjelFSdlNGekF1LVM5TEc0RUNoRXhEbnY2XzdGbUEyWXZUZjhROWhpY0JHYWdqR25QeUYyaXVMMlN0bDI?oc=5",
-            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ2ppTDltS1hYd2d6YnpwU0kwRkhQQzhYa2dQTHJMMWg4ZkYzM1J4VVBBcms2NThlWkptTV9lRlhpM29MVFR1bGZGa0hrZFhyaWZfSlp3OXVSaVIwZy0tQU13ZDc1OS05aFNsM3ZjelFSdlNGekF1LVM5TEc0RUNoRXhEbnY2XzdGbUEyWXZUZjhROWhpY0JHYWdqR25QeUYyaXVMMlN0bDI?oc=5",
+            "title": "Allstate (ALL) Laps the Stock Market: Here's Why - Yahoo Finance",
+            "headline": "Allstate (ALL) Laps the Stock Market: Here's Why - Yahoo Finance",
+            "time": "Thu, 24 Dec 2026 21:50:03 GMT",
+            "source": "Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMW5SN19KVUEzS28wQXFyNEhBalZHM3pGQ241MXF2TXh3b2tKaFR4TVUwQTBOeUIxYTg3WlFfUHgyNWNMMnpBUmZycG8ySW14aXpWUjBoRkR1U0dCb19za1BHWVVMaW5TeC14UnlYY0JmMll3dXBDV0JycXRLYjNncTB6WUxmd0luMHgxekxncW42cnh2YWtJMnk5TTFEQQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMW5SN19KVUEzS28wQXFyNEhBalZHM3pGQ241MXF2TXh3b2tKaFR4TVUwQTBOeUIxYTg3WlFfUHgyNWNMMnpBUmZycG8ySW14aXpWUjBoRkR1U0dCb19za1BHWVVMaW5TeC14UnlYY0JmMll3dXBDV0JycXRLYjNncTB6WUxmd0luMHgxekxncW42cnh2YWtJMnk5TTFEQQ?oc=5",
             "ticker": "AAL",
             "tickers": [
               "AAL"
@@ -11483,7 +11474,7 @@
         }
       ],
       "is_cached": false,
-      "cached_at": 1798241191.6063073,
+      "cached_at": 1798276836.5989795,
       "cache_age_seconds": 0.0
     }
   },
@@ -44981,6 +44972,25 @@
   "news": {
     "TSLA": [
       {
+        "title": "Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger",
+        "headline": "Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger",
+        "summary": "Quick Read Elon Musk\u2019s net worth is approaching $1 trillion again as investors look past uncertainty surrounding a potential Tesla-SpaceX merger and refocus on the value of his business empire. The rebound highlights how closely Musk\u2019s fortune is tied to...",
+        "time": "2026-12-26T02:30:07+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-net-worth-nears-023007112.html?.tsrc=rss",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-net-worth-nears-023007112.html?.tsrc=rss",
+        "ticker": "TSLA",
+        "tickers": [
+          "TSLA"
+        ],
+        "tags": [
+          "deal"
+        ]
+      },
+      {
         "title": "\u2018We Could See Deal Talks Resume After the New Year,\u2019 Says The Future Fund\u2019s Gary Black of a SpaceX Merger. Tesla Is Up 9% in a Week",
         "headline": "\u2018We Could See Deal Talks Resume After the New Year,\u2019 Says The Future Fund\u2019s Gary Black of a SpaceX Merger. Tesla Is Up 9% in a Week",
         "summary": "Tesla and SpaceX walked away from the table once over valuation, yet one prominent bull now says a richer premium could pull them back. Why are traders betting on a second round, and what could go wrong for shareholders?",
@@ -45016,22 +45026,6 @@
         ],
         "tags": [
           "capital"
-        ]
-      },
-      {
-        "title": "TSLA Stock Quote Price and Forecast - CNN",
-        "headline": "TSLA Stock Quote Price and Forecast - CNN",
-        "time": "Thu, 24 Dec 2026 20:07:28 GMT",
-        "source": "CNN",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qejEtbzhHOHJnMXJRWUVEbUxyUFF0RnJuNEtEN0U4Mk4wTlIycHNTejNyYTJYQlRDMFRCMllMcGJtNV81S0RNME9IZFBSZkRJ?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qejEtbzhHOHJnMXJRWUVEbUxyUFF0RnJuNEtEN0U4Mk4wTlIycHNTejNyYTJYQlRDMFRCMllMcGJtNV81S0RNME9IZFBSZkRJ?oc=5",
-        "ticker": "TSLA",
-        "tickers": [
-          "TSLA"
-        ],
-        "tags": [
-          "live-news",
-          "TSLA"
         ]
       },
       {
@@ -45075,6 +45069,22 @@
         ]
       },
       {
+        "title": "TSLA Stock On Track For Worst Week In 4 Months: Wells Fargo Says Tesla Will Make $9 Per Robotaxi Trip In Future - Stocktwits",
+        "headline": "TSLA Stock On Track For Worst Week In 4 Months: Wells Fargo Says Tesla Will Make $9 Per Robotaxi Trip In Future - Stocktwits",
+        "time": "Fri, 25 Dec 2026 16:38:35 GMT",
+        "source": "Stocktwits",
+        "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNY2hwY1BZV0NUNmRad1dqSmVKZWNITmZ5MWdneXpLdnJMaENkTXFyUy1NQ05oUk81d2xCTC1aYzZtM3pLZ3dQMkdOQW1FSUo3ODdETDRFUC05bU9QMW05Y0xPQ1dfZmZVdG10ZHJOcENMMlNYaGNWVXFTRFFvVDkzbW5pSTNBQndNdHNTSWgwY2gzZl9xV3NhNTUxUER3S0VDMzBpQmJuVFVTLUdBNTFhV2RCMDVadXl5eHJTM0lXRFQyWEJITzAyQmdyWElPSllzTkxESU5fT3RLMWI0MUczSi1LVzBkVnk2TUVpSVVwLWwxSkNfMm1uSHhlaEVrZVU5ZGJ3?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNY2hwY1BZV0NUNmRad1dqSmVKZWNITmZ5MWdneXpLdnJMaENkTXFyUy1NQ05oUk81d2xCTC1aYzZtM3pLZ3dQMkdOQW1FSUo3ODdETDRFUC05bU9QMW05Y0xPQ1dfZmZVdG10ZHJOcENMMlNYaGNWVXFTRFFvVDkzbW5pSTNBQndNdHNTSWgwY2gzZl9xV3NhNTUxUER3S0VDMzBpQmJuVFVTLUdBNTFhV2RCMDVadXl5eHJTM0lXRFQyWEJITzAyQmdyWElPSllzTkxESU5fT3RLMWI0MUczSi1LVzBkVnk2TUVpSVVwLWwxSkNfMm1uSHhlaEVrZVU5ZGJ3?oc=5",
+        "ticker": "TSLA",
+        "tickers": [
+          "TSLA"
+        ],
+        "tags": [
+          "live-news",
+          "TSLA"
+        ]
+      },
+      {
         "title": "Tesla Delivers First $29,990 Cybercab to Private Customer",
         "headline": "Tesla Delivers First $29,990 Cybercab to Private Customer",
         "summary": "Elon Musk's robotaxi ambitions move forward despite an ongoing federal safety investigation.",
@@ -45091,26 +45101,6 @@
         ],
         "tags": [
           "legal"
-        ]
-      },
-      {
-        "title": "Tesla Sells First Cybercab to a Private Buyer at $29,990 Plus Monthly Fee",
-        "headline": "Tesla Sells First Cybercab to a Private Buyer at $29,990 Plus Monthly Fee",
-        "summary": "Tesla rose 0.35% Thursday as a federal safety review of the two-seat vehicle continued.",
-        "time": "2026-12-24T17:27:55+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-sells-first-cybercab-private-172755759.html?.tsrc=rss",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-sells-first-cybercab-private-172755759.html?.tsrc=rss",
-        "ticker": "TSLA",
-        "tickers": [
-          "TSLA"
-        ],
-        "tags": [
-          "live-news",
-          "TSLA"
         ]
       },
       {
@@ -45132,22 +45122,19 @@
     ],
     "NVDA": [
       {
-        "title": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia",
-        "headline": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia",
-        "summary": "Nvidia built the chips that launched the AI boom, yet three companies that assemble and connect them left it far behind this year. One of them still looks cheap, and its CFO just warned about a margin squeeze.",
-        "time": "2026-12-25T18:17:22+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://247wallst.com/investing/2026/12/25/selling-ai-servers-beat-owning-nvidia-in-2026-hpe-dell-and-cisco-crushed-nvidia/?.tsrc=rss",
-        "link": "https://247wallst.com/investing/2026/12/25/selling-ai-servers-beat-owning-nvidia-in-2026-hpe-dell-and-cisco-crushed-nvidia/?.tsrc=rss",
+        "title": "Donald Trump's Investment Team Bought Nvidia Stock at Least 29 Times This Year Ahead of the President's Intervention to Get Jensen Huang Reinstated as CEO - Nasdaq",
+        "headline": "Donald Trump's Investment Team Bought Nvidia Stock at Least 29 Times This Year Ahead of the President's Intervention to Get Jensen Huang Reinstated as CEO - Nasdaq",
+        "time": "Wed, 23 Dec 2026 09:26:00 GMT",
+        "source": "Nasdaq",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcktSUlhfTnNSWlRwMzVPTlJYQUZjYnpZSjVMYkkxOVhBbEt2V1I2MlpqUUQ2ZXJkWVl6U2MxLVFYMnlaRGlLbUtOU3F4ak5yNkZJQmJkNWtLcEYxWE5nY2g5T183c0tNcmdFUUh1MEkzLWZrNDhUaDJwVU9LdW1VWGxzMjUxXzZBdjZyd2NmQkNKT2FJOEVkZDJYVjNmV1pVYmd6UHhuWWZqYm8tNFE3UHUwMHZsVEdTOWc?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcktSUlhfTnNSWlRwMzVPTlJYQUZjYnpZSjVMYkkxOVhBbEt2V1I2MlpqUUQ2ZXJkWVl6U2MxLVFYMnlaRGlLbUtOU3F4ak5yNkZJQmJkNWtLcEYxWE5nY2g5T183c0tNcmdFUUh1MEkzLWZrNDhUaDJwVU9LdW1VWGxzMjUxXzZBdjZyd2NmQkNKT2FJOEVkZDJYVjNmV1pVYmd6UHhuWWZqYm8tNFE3UHUwMHZsVEdTOWc?oc=5",
         "ticker": "NVDA",
         "tickers": [
           "NVDA"
         ],
         "tags": [
-          "people"
+          "live-news",
+          "NVDA"
         ]
       },
       {
@@ -45167,35 +45154,31 @@
         ]
       },
       {
-        "title": "Singapore Will Charge Megaspeed, Which Bought $4.8 Billion of Nvidia Chips. A Senator Wants Nvidia\u2019s Tax Answers by Jan",
-        "headline": "Singapore Will Charge Megaspeed, Which Bought $4.8 Billion of Nvidia Chips. A Senator Wants Nvidia\u2019s Tax Answers by Jan",
-        "summary": "Key TakeawaysMegaspeed is a Singapore cloud firm that bought $4. 8 billion of Nvidia chips from June 2024 to June 2025, according to a New York Times investigation.",
-        "time": "2026-12-25T18:36:31+00:00",
+        "title": "If Wall Street\u2019s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027",
+        "headline": "If Wall Street\u2019s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027",
+        "summary": "Raymond James\u2019 Simon Leopold has the Street\u2019s highest price target on Nvidia. His record on the stock tells a more complicated story.",
+        "time": "2026-12-26T01:20:02+00:00",
         "source": "Yahoo Finance",
         "kind": "headline",
         "items": [],
         "important": false,
-        "url": "https://www.tikr.com/blog/singapore-will-charge-megaspeed-which-bought-4-8-billion-of-nvidia-chips-a-senator-wants-nvidias-tax-answers-by-jan?ref=yahoofinance&tlnk=yf-261225-hjmxx3vh&.tsrc=rss",
-        "link": "https://www.tikr.com/blog/singapore-will-charge-megaspeed-which-bought-4-8-billion-of-nvidia-chips-a-senator-wants-nvidias-tax-answers-by-jan?ref=yahoofinance&tlnk=yf-261225-hjmxx3vh&.tsrc=rss",
+        "url": "https://www.fool.com/investing/2026/12/25/if-wall-streets-most-bullish-analyst-is-right-nvidia-will-be-an-8-4-trillion-company-by-the-end-of-2027/?.tsrc=rss",
+        "link": "https://www.fool.com/investing/2026/12/25/if-wall-streets-most-bullish-analyst-is-right-nvidia-will-be-an-8-4-trillion-company-by-the-end-of-2027/?.tsrc=rss",
         "ticker": "NVDA",
         "tickers": [
           "NVDA"
         ],
         "tags": [
-          "legal"
+          "analyst"
         ]
       },
       {
-        "title": "Dell Is the Real Winner in SpaceX\u2019s Reported $250 Billion Nvidia Order",
-        "headline": "Dell Is the Real Winner in SpaceX\u2019s Reported $250 Billion Nvidia Order",
-        "summary": "Key TakeawaysSpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027. Dell, which built servers for SpaceX\u2019s Colossus 1 alongside Super Micro, needs a big US buyer more than Nvidia does.",
-        "time": "2026-12-25T18:20:32+00:00",
+        "title": "Nvidia stock just added $700 billion in six days, and the bulls have a new argument - Yahoo Finance",
+        "headline": "Nvidia stock just added $700 billion in six days, and the bulls have a new argument - Yahoo Finance",
+        "time": "Mon, 21 Dec 2026 10:45:54 GMT",
         "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://www.tikr.com/blog/dell-is-the-real-winner-in-spacexs-reported-250-billion-nvidia-order?ref=yahoofinance&tlnk=yf-261225-wh23xgr5&.tsrc=rss",
-        "link": "https://www.tikr.com/blog/dell-is-the-real-winner-in-spacexs-reported-250-billion-nvidia-order?ref=yahoofinance&tlnk=yf-261225-wh23xgr5&.tsrc=rss",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTXdZdVVRWmRSd19pTFZacnlHOUJOa0lsM25WZGJFTjAzcHA0UlQxSk93U2daLUd4WlhndWl6YVc3MHVxQk0zMVRpZ3pwNHQ2WGJHbmlOd0NWWXBLVk9GOUp6eDlKT0FqLU1CNHZVdEpWWkpsM1lua19mSGhuTC00R0xoR0x3dUxDejJXbkp0MWNuc05QM25WYkFRRERQSXZUZm1ZY3ZQb3VXVG95ZFBybk8yU3UydEJ2a3JMT1NXU1lZQjB4V3FPcW9PRk1MWnhqTHVUTQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTXdZdVVRWmRSd19pTFZacnlHOUJOa0lsM25WZGJFTjAzcHA0UlQxSk93U2daLUd4WlhndWl6YVc3MHVxQk0zMVRpZ3pwNHQ2WGJHbmlOd0NWWXBLVk9GOUp6eDlKT0FqLU1CNHZVdEpWWkpsM1lua19mSGhuTC00R0xoR0x3dUxDejJXbkp0MWNuc05QM25WYkFRRERQSXZUZm1ZY3ZQb3VXVG95ZFBybk8yU3UydEJ2a3JMT1NXU1lZQjB4V3FPcW9PRk1MWnhqTHVUTQ?oc=5",
         "ticker": "NVDA",
         "tickers": [
           "NVDA"
@@ -45206,12 +45189,16 @@
         ]
       },
       {
-        "title": "Nvidia stock just added $700 billion in six days, and the bulls have a new argument - Yahoo Finance",
-        "headline": "Nvidia stock just added $700 billion in six days, and the bulls have a new argument - Yahoo Finance",
-        "time": "Mon, 21 Dec 2026 10:45:54 GMT",
+        "title": "Opinion: Chip Stocks Are \u201cWay Oversold\u201d Against the AI Build-Out, per Dan Ives. Time to Buy Nvidia?",
+        "headline": "Opinion: Chip Stocks Are \u201cWay Oversold\u201d Against the AI Build-Out, per Dan Ives. Time to Buy Nvidia?",
+        "summary": "Key TakeawaysOn Christmas Eve, Dan Ives called chip stocks \u201cway oversold. \u201d Days earlier, Dan Niles warned that estimates were likely too high, after selling all his Nvidia stock.",
+        "time": "2026-12-26T06:00:00+00:00",
         "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTXdZdVVRWmRSd19pTFZacnlHOUJOa0lsM25WZGJFTjAzcHA0UlQxSk93U2daLUd4WlhndWl6YVc3MHVxQk0zMVRpZ3pwNHQ2WGJHbmlOd0NWWXBLVk9GOUp6eDlKT0FqLU1CNHZVdEpWWkpsM1lua19mSGhuTC00R0xoR0x3dUxDejJXbkp0MWNuc05QM25WYkFRRERQSXZUZm1ZY3ZQb3VXVG95ZFBybk8yU3UydEJ2a3JMT1NXU1lZQjB4V3FPcW9PRk1MWnhqTHVUTQ?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTXdZdVVRWmRSd19pTFZacnlHOUJOa0lsM25WZGJFTjAzcHA0UlQxSk93U2daLUd4WlhndWl6YVc3MHVxQk0zMVRpZ3pwNHQ2WGJHbmlOd0NWWXBLVk9GOUp6eDlKT0FqLU1CNHZVdEpWWkpsM1lua19mSGhuTC00R0xoR0x3dUxDejJXbkp0MWNuc05QM25WYkFRRERQSXZUZm1ZY3ZQb3VXVG95ZFBybk8yU3UydEJ2a3JMT1NXU1lZQjB4V3FPcW9PRk1MWnhqTHVUTQ?oc=5",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://www.tikr.com/blog/opinion-chip-stocks-are-way-oversold-against-the-ai-build-out-per-dan-niles-time-to-buy-nvidia?ref=yahoofinance&tlnk=yf-261226-3h9pv462&.tsrc=rss",
+        "link": "https://www.tikr.com/blog/opinion-chip-stocks-are-way-oversold-against-the-ai-build-out-per-dan-niles-time-to-buy-nvidia?ref=yahoofinance&tlnk=yf-261226-3h9pv462&.tsrc=rss",
         "ticker": "NVDA",
         "tickers": [
           "NVDA"
@@ -45330,22 +45317,6 @@
         ]
       },
       {
-        "title": "AAPL Stock Quote Price and Forecast - CNN",
-        "headline": "AAPL Stock Quote Price and Forecast - CNN",
-        "time": "Thu, 24 Dec 2026 15:42:16 GMT",
-        "source": "CNN",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00U3JoRzhkckt5aVFxb1NVNnBndWhrcDM5N0NqUzZGUk8xQk04OF9jVWRULXh2RmlJaGpTS1FJWEREaUlNUnhfSHk2cm53NllX?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00U3JoRzhkckt5aVFxb1NVNnBndWhrcDM5N0NqUzZGUk8xQk04OF9jVWRULXh2RmlJaGpTS1FJWEREaUlNUnhfSHk2cm53NllX?oc=5",
-        "ticker": "AAPL",
-        "tickers": [
-          "AAPL"
-        ],
-        "tags": [
-          "live-news",
-          "AAPL"
-        ]
-      },
-      {
         "title": "Tech Tops 40% of the Market, Craig Johnson Says. That\u2019s \u201cOnly Happened One Other Time.\u201d Nvidia and Apple Should Worry",
         "headline": "Tech Tops 40% of the Market, Craig Johnson Says. That\u2019s \u201cOnly Happened One Other Time.\u201d Nvidia and Apple Should Worry",
         "summary": "Key TakeawaysPiper Sandler\u2019s Craig Johnson said tech has grown to more than 40% of the investable US market, a level he says it has reached only once before, in 2000. That concentration is a real risk for index holders, and the risk is biggest for Apple.",
@@ -45402,6 +45373,26 @@
         ]
       },
       {
+        "title": "Apple shoppers face a surprising deadline after Christmas",
+        "headline": "Apple shoppers face a surprising deadline after Christmas",
+        "summary": "Americans who received an iPhone, iPad or AirPods for Christmas could have considerably less time to return their gifts than they realize.",
+        "time": "2026-12-26T02:37:00+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://www.thestreet.com/technology/apple-shoppers-face-a-surprising-deadline-after-christmas?.tsrc=rss",
+        "link": "https://www.thestreet.com/technology/apple-shoppers-face-a-surprising-deadline-after-christmas?.tsrc=rss",
+        "ticker": "AAPL",
+        "tickers": [
+          "AAPL"
+        ],
+        "tags": [
+          "live-news",
+          "AAPL"
+        ]
+      },
+      {
         "title": "Apple Inc. (AAPL) Stock Price and Data - Business Insider",
         "headline": "Apple Inc. (AAPL) Stock Price and Data - Business Insider",
         "time": "Thu, 24 Dec 2026 21:00:01 GMT",
@@ -45420,22 +45411,6 @@
     ],
     "AMD": [
       {
-        "title": "AMD CEO Lisa Su Sold $16 Million of Stock Last Week. Shares Have Climbed 14% in a Week and Are Up 121% This Year - 24/7 Wall St.",
-        "headline": "AMD CEO Lisa Su Sold $16 Million of Stock Last Week. Shares Have Climbed 14% in a Week and Are Up 121% This Year - 24/7 Wall St.",
-        "time": "Wed, 23 Dec 2026 17:50:00 GMT",
-        "source": "24/7 Wall St.",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNY0xodWFjSFdIY0g4cFQwZ21scmlqS0t1endCSm1nNE4yRUh1UXUwS3F2X2k0ZzVRU3gtVDFWZ3RkYW52Sm5mSkNQZ2h3WjVDd2UycDVzdTZXQ2hvTmlUcGNsWEk3ZzJSQ1p1WlFLRVppWEVQVDNmbmJ3TDhYTDFpWHFTeGFqM2VidjFWbWFTMDh2WFY2eWdPdkNPblNaX05CaEV6RjZjbU1ZQTdRLVNiejhKal9EMGhibnlXanh5Z09FUXdpMVdkTDJLZk9JRkRkTF9RUno5cUpzMG1XcFhfRUZ4THFHNEk?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNY0xodWFjSFdIY0g4cFQwZ21scmlqS0t1endCSm1nNE4yRUh1UXUwS3F2X2k0ZzVRU3gtVDFWZ3RkYW52Sm5mSkNQZ2h3WjVDd2UycDVzdTZXQ2hvTmlUcGNsWEk3ZzJSQ1p1WlFLRVppWEVQVDNmbmJ3TDhYTDFpWHFTeGFqM2VidjFWbWFTMDh2WFY2eWdPdkNPblNaX05CaEV6RjZjbU1ZQTdRLVNiejhKal9EMGhibnlXanh5Z09FUXdpMVdkTDJLZk9JRkRkTF9RUno5cUpzMG1XcFhfRUZ4THFHNEk?oc=5",
-        "ticker": "AMD",
-        "tickers": [
-          "AMD"
-        ],
-        "tags": [
-          "live-news",
-          "AMD"
-        ]
-      },
-      {
         "title": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning",
         "headline": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning",
         "summary": "One green session did not erase deeper doubts.",
@@ -45452,22 +45427,6 @@
         ],
         "tags": [
           "people"
-        ]
-      },
-      {
-        "title": "AMD Stock $481: Chip-Bill Week Erases a Third of the Rally - FinanceFeeds",
-        "headline": "AMD Stock $481: Chip-Bill Week Erases a Third of the Rally - FinanceFeeds",
-        "time": "Fri, 25 Dec 2026 19:28:24 GMT",
-        "source": "FinanceFeeds",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPXzBvclVJMVV1bngyZEk0VHJVaFZfX3A4Y1hwNUZRMVhkYkw0VmxzNzktSnR2QjhHYm5qMV8xRGRuSHdCaDgzLW4yVGxObUhFbU1Xd05wZ3FjUE9uUHFZQVVLR2RCZmlQNmEwQjktMkNGNmdOVEtidmhwLXg3emhMWWkxTFlHd3puenlfa3NleEpHUUIxeFpHV2ZQZHhEMlBWSE1B?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPXzBvclVJMVV1bngyZEk0VHJVaFZfX3A4Y1hwNUZRMVhkYkw0VmxzNzktSnR2QjhHYm5qMV8xRGRuSHdCaDgzLW4yVGxObUhFbU1Xd05wZ3FjUE9uUHFZQVVLR2RCZmlQNmEwQjktMkNGNmdOVEtidmhwLXg3emhMWWkxTFlHd3puenlfa3NleEpHUUIxeFpHV2ZQZHhEMlBWSE1B?oc=5",
-        "ticker": "AMD",
-        "tickers": [
-          "AMD"
-        ],
-        "tags": [
-          "live-news",
-          "AMD"
         ]
       },
       {
@@ -45561,6 +45520,38 @@
           "live-news",
           "AMD"
         ]
+      },
+      {
+        "title": "Investing in AMD Stock: You Might Face These Obstacles - Thomasville Times-Enterprise",
+        "headline": "Investing in AMD Stock: You Might Face These Obstacles - Thomasville Times-Enterprise",
+        "time": "Tue, 22 Dec 2026 19:30:10 GMT",
+        "source": "Thomasville Times-Enterprise",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWFBReFpFME5ObXVtcl9LRERjVThrUjNReW5MVm5WVlpqb2hXX1NXc2FkdHBQejVtYTFSbzc0TXV3TUpKSkJBT3JUcmFuMVE2M1lTM1kyaWJjeVRhODdXcERTZ01pRy1nZWVkakVITlY3bHlEbEpPVlF6NWptUjczS1NhR2xEaEcwVVpSdG1pUk9ZUnR0OUtLOVJROW5WMk1G?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWFBReFpFME5ObXVtcl9LRERjVThrUjNReW5MVm5WVlpqb2hXX1NXc2FkdHBQejVtYTFSbzc0TXV3TUpKSkJBT3JUcmFuMVE2M1lTM1kyaWJjeVRhODdXcERTZ01pRy1nZWVkakVITlY3bHlEbEpPVlF6NWptUjczS1NhR2xEaEcwVVpSdG1pUk9ZUnR0OUtLOVJROW5WMk1G?oc=5",
+        "ticker": "AMD",
+        "tickers": [
+          "AMD"
+        ],
+        "tags": [
+          "live-news",
+          "AMD"
+        ]
+      },
+      {
+        "title": "Micron Just Delivered Incredible News for AMD and Intel Stock Investors for 2027 - The Motley Fool",
+        "headline": "Micron Just Delivered Incredible News for AMD and Intel Stock Investors for 2027 - The Motley Fool",
+        "time": "Tue, 22 Dec 2026 09:06:01 GMT",
+        "source": "The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeW11NFhoWkFNbE5kVk9iMmFDOEwxdlVLZWhMdGFfZHJER2IwSDJkUEc5SVl1a0dTZXd3b3YwTjBVRkdkaEZBVUdVQlVidWFmdXp0R293ZXZiSl8ySENxZlB4OXZfSWwwaDR5aktWTFVQTC1BX0dWVEZGX3JvYWNMOXNkZHk2a2FGbU9jMllmeHc3WUtTOUFfRy04dDJMUTRRay1Mbk5QMUt1Z0RSZUdZRU5KQlF5RHJpTHc4bzZEREQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeW11NFhoWkFNbE5kVk9iMmFDOEwxdlVLZWhMdGFfZHJER2IwSDJkUEc5SVl1a0dTZXd3b3YwTjBVRkdkaEZBVUdVQlVidWFmdXp0R293ZXZiSl8ySENxZlB4OXZfSWwwaDR5aktWTFVQTC1BX0dWVEZGX3JvYWNMOXNkZHk2a2FGbU9jMllmeHc3WUtTOUFfRy04dDJMUTRRay1Mbk5QMUt1Z0RSZUdZRU5KQlF5RHJpTHc4bzZEREQ?oc=5",
+        "ticker": "AMD",
+        "tickers": [
+          "AMD"
+        ],
+        "tags": [
+          "live-news",
+          "AMD"
+        ]
       }
     ],
     "PLTR": [
@@ -45584,16 +45575,12 @@
         ]
       },
       {
-        "title": "Palantir Stock Flashing Can't-Miss Signal To Start 2027",
-        "headline": "Palantir Stock Flashing Can't-Miss Signal To Start 2027",
-        "summary": "Palantir stock has a fan in J.P. Morgan, and could test all-time highs soon",
-        "time": "2026-12-23T20:48:42+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-flashing-cant-miss-204842390.html?.tsrc=rss",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-flashing-cant-miss-204842390.html?.tsrc=rss",
+        "title": "PLTR Stock Quote Price and Forecast - CNN",
+        "headline": "PLTR Stock Quote Price and Forecast - CNN",
+        "time": "Wed, 23 Dec 2026 21:19:11 GMT",
+        "source": "CNN",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OczhoclROTzRScHYxdzFkV05RZk5ValVkQmo2TEx5NUxIaGN3X1dXZ2d5SlJ5V3BTS3JsdEF1N0czV256MVhWUU9rUjlXRWJO?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OczhoclROTzRScHYxdzFkV05RZk5ValVkQmo2TEx5NUxIaGN3X1dXZ2d5SlJ5V3BTS3JsdEF1N0czV256MVhWUU9rUjlXRWJO?oc=5",
         "ticker": "PLTR",
         "tickers": [
           "PLTR"
@@ -45610,6 +45597,22 @@
         "source": "TradingView",
         "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONmVtYVVjSUFHZjlnSkd5UGNfWFBHdTJxRWRNSFdsQmtqZ0hpeVhEVE0wemZUWjU0ZDQtQlg5QjhNUWlrU1BUUVBFbkQxSEUwUE8yemdXWjh3VEk0eWpQTTFXZHU5VE1EWVZ3c2dtcXBDZUZaQjZSQ0VBOS1oX3MxLVozRVdBT1djNmFhbE1HdFNfZkpMVWM4bnA3b3hkWEtoaWhtblQ3cHdiZDF5YUN4eHkzTURWVnZrR2stbTdCSkVXMkV6ZDQwY08xaFNHLVRWNFhLTHBGTm5KRkdlWEtxaFc4Z2pIZw?oc=5",
         "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONmVtYVVjSUFHZjlnSkd5UGNfWFBHdTJxRWRNSFdsQmtqZ0hpeVhEVE0wemZUWjU0ZDQtQlg5QjhNUWlrU1BUUVBFbkQxSEUwUE8yemdXWjh3VEk0eWpQTTFXZHU5VE1EWVZ3c2dtcXBDZUZaQjZSQ0VBOS1oX3MxLVozRVdBT1djNmFhbE1HdFNfZkpMVWM4bnA3b3hkWEtoaWhtblQ3cHdiZDF5YUN4eHkzTURWVnZrR2stbTdCSkVXMkV6ZDQwY08xaFNHLVRWNFhLTHBGTm5KRkdlWEtxaFc4Z2pIZw?oc=5",
+        "ticker": "PLTR",
+        "tickers": [
+          "PLTR"
+        ],
+        "tags": [
+          "live-news",
+          "PLTR"
+        ]
+      },
+      {
+        "title": "Palantir Stock Flashing Can't-Miss Signal To Start 2027 - Schaeffer's Investment Research",
+        "headline": "Palantir Stock Flashing Can't-Miss Signal To Start 2027 - Schaeffer's Investment Research",
+        "time": "Wed, 23 Dec 2026 08:48:42 GMT",
+        "source": "Schaeffer's Investment Research",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVnE5aVNKUVkwRHhydWFUTkJLd19qTklIT2U3WWFhTkFseW14QmhJM0R6WkpGSE54MEVGamRZTVFBTjlvaVF6VVRMT29LSHhaQ1FqWm5QOVpHZXhsNnRvRHBVRWZQQWJMcEk1cFJycFI1VDNxcjBVOElULUlPckJmRTJOeEFTcXo3YzNGZzFfcHFmV3BQMlZST0ZzVVhmMVpBN3pnWEdRVF9jU0dpSHduY0UxbWl6a2FL?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVnE5aVNKUVkwRHhydWFUTkJLd19qTklIT2U3WWFhTkFseW14QmhJM0R6WkpGSE54MEVGamRZTVFBTjlvaVF6VVRMT29LSHhaQ1FqWm5QOVpHZXhsNnRvRHBVRWZQQWJMcEk1cFJycFI1VDNxcjBVOElULUlPckJmRTJOeEFTcXo3YzNGZzFfcHFmV3BQMlZST0ZzVVhmMVpBN3pnWEdRVF9jU0dpSHduY0UxbWl6a2FL?oc=5",
         "ticker": "PLTR",
         "tickers": [
           "PLTR"
@@ -45686,26 +45689,6 @@
         "important": false,
         "url": "https://www.fool.com/coverage/better-buy/2026/12/25/servicenow-vs-palantir-which-ai-software-stock-is-a-better-investment-for-2027/?.tsrc=rss",
         "link": "https://www.fool.com/coverage/better-buy/2026/12/25/servicenow-vs-palantir-which-ai-software-stock-is-a-better-investment-for-2027/?.tsrc=rss",
-        "ticker": "PLTR",
-        "tickers": [
-          "PLTR"
-        ],
-        "tags": [
-          "live-news",
-          "PLTR"
-        ]
-      },
-      {
-        "title": "PD or PLTR: Which Is the Better Value Stock Right Now?",
-        "headline": "PD or PLTR: Which Is the Better Value Stock Right Now?",
-        "summary": "PD vs. PLTR: Which Stock Is the Better Value Option?",
-        "time": "2026-12-25T15:40:03+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://finance.yahoo.com/markets/stocks/articles/pd-pltr-better-value-stock-154003746.html?.tsrc=rss",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/pd-pltr-better-value-stock-154003746.html?.tsrc=rss",
         "ticker": "PLTR",
         "tickers": [
           "PLTR"
@@ -45833,16 +45816,12 @@
         ]
       },
       {
-        "title": "Here is What to Know Beyond Why SoFi Technologies, Inc. (SOFI) is a Trending Stock",
-        "headline": "Here is What to Know Beyond Why SoFi Technologies, Inc. (SOFI) is a Trending Stock",
-        "summary": "Recently, Zacks.com users have been paying close attention to SoFi Technologies (SOFI). This makes it worthwhile to examine what the stock has in store.",
-        "time": "2026-12-25T13:00:05+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-sofi-technologies-130005186.html?.tsrc=rss",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-sofi-technologies-130005186.html?.tsrc=rss",
+        "title": "Prediction: A $10,000 Investment in SoFi Stock Will Be Worth This Much in 2031 - The Globe and Mail",
+        "headline": "Prediction: A $10,000 Investment in SoFi Stock Will Be Worth This Much in 2031 - The Globe and Mail",
+        "time": "Mon, 21 Dec 2026 08:00:00 GMT",
+        "source": "The Globe and Mail",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaUdDZm9PUklXNXYzNDc5SUp6a0NnNDgtZjhzV2prX0EycXhaNXZZbUNlM3pSZjFrTFRibk93SUFyN1hqWktBSEhXNG5mVnVhWEx6OW5qV0J1QUtoMlJ0T1VaMHVRNUpMVV9XTkRKWmhDUE10MTcyZnRyQ3loeTd6MTRZb3R6THdWNUJuQ3FOR01xTnRTeTU0ZHNaVXNUbXo4WnBwRk91azVMME5sWFJVSUdDVXdEd1c2WlVpRW5oRXBDTUpOQ19Ha3daREVPRnR2S3hOd3ZzdTd2bk1IVFc4cVRvdXdaT2RYdEtweXJIeVFsdw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaUdDZm9PUklXNXYzNDc5SUp6a0NnNDgtZjhzV2prX0EycXhaNXZZbUNlM3pSZjFrTFRibk93SUFyN1hqWktBSEhXNG5mVnVhWEx6OW5qV0J1QUtoMlJ0T1VaMHVRNUpMVV9XTkRKWmhDUE10MTcyZnRyQ3loeTd6MTRZb3R6THdWNUJuQ3FOR01xTnRTeTU0ZHNaVXNUbXo4WnBwRk91azVMME5sWFJVSUdDVXdEd1c2WlVpRW5oRXBDTUpOQ19Ha3daREVPRnR2S3hOd3ZzdTd2bk1IVFc4cVRvdXdaT2RYdEtweXJIeVFsdw?oc=5",
         "ticker": "SOFI",
         "tickers": [
           "SOFI"
@@ -45853,12 +45832,16 @@
         ]
       },
       {
-        "title": "SoFi Was in the Penalty Box This Year. Here\u2019s What SOFI Stock Investors Can Expect in 2027. - Barchart.com",
-        "headline": "SoFi Was in the Penalty Box This Year. Here\u2019s What SOFI Stock Investors Can Expect in 2027. - Barchart.com",
-        "time": "Tue, 22 Dec 2026 15:36:46 GMT",
-        "source": "Barchart.com",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQm1DSGdoczNlZ2ZZMnpzT05xeHpGOHlqalUycEZwYmluQnZValJ6YVJzM0xUNkNsMEVreTVlNm9vQU8zMUVXb0xFRlBycDR5UHQ0VURWb3owZFU3UFAwNjFPc1dqaWRRSzY0U0ttUk5yZHlpWExJWTBqekd3M3dBSG9EOG02WEVuWVhxZGJpbjF6VGpxVk9Ic0VHZWJlOVdXdGM5TXJNV0JBVXN4cThFVkg5c3JrdHI4WUFOVWhyR3plSERJVG5aVGZ0VU0?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQm1DSGdoczNlZ2ZZMnpzT05xeHpGOHlqalUycEZwYmluQnZValJ6YVJzM0xUNkNsMEVreTVlNm9vQU8zMUVXb0xFRlBycDR5UHQ0VURWb3owZFU3UFAwNjFPc1dqaWRRSzY0U0ttUk5yZHlpWExJWTBqekd3M3dBSG9EOG02WEVuWVhxZGJpbjF6VGpxVk9Ic0VHZWJlOVdXdGM5TXJNV0JBVXN4cThFVkg5c3JrdHI4WUFOVWhyR3plSERJVG5aVGZ0VU0?oc=5",
+        "title": "Here is What to Know Beyond Why SoFi Technologies, Inc. (SOFI) is a Trending Stock",
+        "headline": "Here is What to Know Beyond Why SoFi Technologies, Inc. (SOFI) is a Trending Stock",
+        "summary": "Recently, Zacks.com users have been paying close attention to SoFi Technologies (SOFI). This makes it worthwhile to examine what the stock has in store.",
+        "time": "2026-12-25T13:00:05+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-sofi-technologies-130005186.html?.tsrc=rss",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-sofi-technologies-130005186.html?.tsrc=rss",
         "ticker": "SOFI",
         "tickers": [
           "SOFI"
@@ -45926,6 +45909,22 @@
         ]
       },
       {
+        "title": "GameStop Corp. Class A (GME) Stock Price and Data - Business Insider",
+        "headline": "GameStop Corp. Class A (GME) Stock Price and Data - Business Insider",
+        "time": "Thu, 24 Dec 2026 22:14:50 GMT",
+        "source": "Business Insider",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEaGtSUnBrT2k2NE5kRC1JX1dPWUg3Q3FWMF9wdUdGbTMxaE1OMk9fRDZoanJOTVJlUTlRVGd3QnphT0JzREd6VWg3aG83OXZYaDlVR2FmY2VIQ0t5MGNUTHpfRTVzM28?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEaGtSUnBrT2k2NE5kRC1JX1dPWUg3Q3FWMF9wdUdGbTMxaE1OMk9fRDZoanJOTVJlUTlRVGd3QnphT0JzREd6VWg3aG83OXZYaDlVR2FmY2VIQ0t5MGNUTHpfRTVzM28?oc=5",
+        "ticker": "GME",
+        "tickers": [
+          "GME"
+        ],
+        "tags": [
+          "live-news",
+          "GME"
+        ]
+      },
+      {
         "title": "Why GameStop (GME) Stock Is Up Today - Quiver Quantitative",
         "headline": "Why GameStop (GME) Stock Is Up Today - Quiver Quantitative",
         "time": "Thu, 24 Dec 2026 18:32:00 GMT",
@@ -45974,28 +45973,12 @@
         ]
       },
       {
-        "title": "GME Mar 2027 41.000 call (GME270319C00041000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "headline": "GME Mar 2027 41.000 call (GME270319C00041000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "time": "Wed, 23 Dec 2026 13:23:01 GMT",
+        "title": "GME Feb 2027 20.000 put (GME270219P00020000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "headline": "GME Feb 2027 20.000 put (GME270219P00020000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "time": "Wed, 23 Dec 2026 13:16:31 GMT",
         "source": "Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuQV9ROGFwcEl1Zzc1aVRIWlNzNnAzV3R0NEY2UjB1NlQ3MXV2WkpJRXN3bm5KSzBJTW5zeFZ0RG9sMjVYYmFNd19kUDk0enIyRWEzVnBlcFpuTTdNbERBRHF4MTU?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuQV9ROGFwcEl1Zzc1aVRIWlNzNnAzV3R0NEY2UjB1NlQ3MXV2WkpJRXN3bm5KSzBJTW5zeFZ0RG9sMjVYYmFNd19kUDk0enIyRWEzVnBlcFpuTTdNbERBRHF4MTU?oc=5",
-        "ticker": "GME",
-        "tickers": [
-          "GME"
-        ],
-        "tags": [
-          "live-news",
-          "GME"
-        ]
-      },
-      {
-        "title": "GME Jun 2027 26.000 put (GME270617P00026000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "headline": "GME Jun 2027 26.000 put (GME270617P00026000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "time": "Tue, 22 Dec 2026 19:41:24 GMT",
-        "source": "Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9faW1nSlFmdEU2ajBnOU1rTjh2RXR2Z1hvVGplallnMXJTS1VZbUMzSlcyTklEWUpoUnZFUkp0SVZFMzhSR3o5V1VodndteC03N2xqZ0ZNMFhNTE1OUjljR3VIcVY?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9faW1nSlFmdEU2ajBnOU1rTjh2RXR2Z1hvVGplallnMXJTS1VZbUMzSlcyTklEWUpoUnZFUkp0SVZFMzhSR3o5V1VodndteC03N2xqZ0ZNMFhNTE1OUjljR3VIcVY?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE81VVRvcVpNQWtKMEdjcUpXdmpNdGJHVHA5WUNZYmtnem1WbDFwSm4ycG05QkhHNkhyTTdMQVU2VkljRjk0dl8tcVNsV3cyZF9xVXZWRm1oS3pzZVRxWGQ4cE1XaVg?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE81VVRvcVpNQWtKMEdjcUpXdmpNdGJHVHA5WUNZYmtnem1WbDFwSm4ycG05QkhHNkhyTTdMQVU2VkljRjk0dl8tcVNsV3cyZF9xVXZWRm1oS3pzZVRxWGQ4cE1XaVg?oc=5",
         "ticker": "GME",
         "tickers": [
           "GME"
@@ -46082,12 +46065,12 @@
         ]
       },
       {
-        "title": "100-hour workweeks and a $263 billion gamble. Inside Oracle's AI blitz - Business Insider",
-        "headline": "100-hour workweeks and a $263 billion gamble. Inside Oracle's AI blitz - Business Insider",
-        "time": "Mon, 21 Dec 2026 10:36:00 GMT",
-        "source": "Business Insider",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPczN4SDJjM2RiSTBROUJEX0U0UklDNGt5aUwxVmhtV3VxcVlSbWNzMFRUNVU5bGVTVlc1SWI0aUNTLTFVVERaSHFlaENBeE9OcC1oOHVNd1N5aWRFSWFCczVmRzRVRHNuMTRsR2xuLVhSMElEMjhmUWRWY2RweVYxU2kxZzctN1czQVdhbnVnSlFSc2wy?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPczN4SDJjM2RiSTBROUJEX0U0UklDNGt5aUwxVmhtV3VxcVlSbWNzMFRUNVU5bGVTVlc1SWI0aUNTLTFVVERaSHFlaENBeE9OcC1oOHVNd1N5aWRFSWFCczVmRzRVRHNuMTRsR2xuLVhSMElEMjhmUWRWY2RweVYxU2kxZzctN1czQVdhbnVnSlFSc2wy?oc=5",
+        "title": "Oracle Stock Rides A 7-Day Winning Streak To A 25% Gain - Trefis",
+        "headline": "Oracle Stock Rides A 7-Day Winning Streak To A 25% Gain - Trefis",
+        "time": "Tue, 22 Dec 2026 09:00:38 GMT",
+        "source": "Trefis",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFh0QkowNXdGVHlaLXlYQVI5cElpdVgyOE14bnVrOTdEcjA5TUxhbUJ4MlhpOGRSSFE3ZXRPWUZUQ2pyNEZDZGM2NGRpTEpLUXUzNkVoT3ZmdHl6YmJ3aEVvTHJLTE95TnlLLWV3c1JFZ1ZWMnExTFROVmo2cXVRaHRNc2w0SlFmQzY3eXh6TzJRcDQ4X082UkNzNS0yWlhqSTNZTEthNUpSUTFGMF83bV9XWHBVdw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFh0QkowNXdGVHlaLXlYQVI5cElpdVgyOE14bnVrOTdEcjA5TUxhbUJ4MlhpOGRSSFE3ZXRPWUZUQ2pyNEZDZGM2NGRpTEpLUXUzNkVoT3ZmdHl6YmJ3aEVvTHJLTE95TnlLLWV3c1JFZ1ZWMnExTFROVmo2cXVRaHRNc2w0SlFmQzY3eXh6TzJRcDQ4X082UkNzNS0yWlhqSTNZTEthNUpSUTFGMF83bV9XWHBVdw?oc=5",
         "ticker": "ORCL",
         "tickers": [
           "ORCL"
@@ -46098,12 +46081,12 @@
         ]
       },
       {
-        "title": "6 Green Days In A Row: Oracle Stock Is Up 25% - Trefis",
-        "headline": "6 Green Days In A Row: Oracle Stock Is Up 25% - Trefis",
-        "time": "Sat, 19 Dec 2026 08:35:14 GMT",
-        "source": "Trefis",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOEF5a09YSUdiY0ZpYWRJUF9NaUJRLUFEN1M5Q1k3WktEX0I2eGlINUVUakQ0X25tSjJqaDNVekhlOE9uUEZVMjRmUFFRVF9uNkViNy1DRmNxbmMxNnB5cW5tSjZjbmN3MFlyQ0g4ZDdkcVNKd2J5RVFVZ0FNUjBIS3lnTnJzdkx1eE9GdkFfSUxpVGhxN1Fjc0lHSDhVN3dLMW5HZkUySQ?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOEF5a09YSUdiY0ZpYWRJUF9NaUJRLUFEN1M5Q1k3WktEX0I2eGlINUVUakQ0X25tSjJqaDNVekhlOE9uUEZVMjRmUFFRVF9uNkViNy1DRmNxbmMxNnB5cW5tSjZjbmN3MFlyQ0g4ZDdkcVNKd2J5RVFVZ0FNUjBIS3lnTnJzdkx1eE9GdkFfSUxpVGhxN1Fjc0lHSDhVN3dLMW5HZkUySQ?oc=5",
+        "title": "100-hour workweeks and a $263 billion gamble. Inside Oracle's AI blitz - Business Insider",
+        "headline": "100-hour workweeks and a $263 billion gamble. Inside Oracle's AI blitz - Business Insider",
+        "time": "Mon, 21 Dec 2026 10:36:00 GMT",
+        "source": "Business Insider",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPczN4SDJjM2RiSTBROUJEX0U0UklDNGt5aUwxVmhtV3VxcVlSbWNzMFRUNVU5bGVTVlc1SWI0aUNTLTFVVERaSHFlaENBeE9OcC1oOHVNd1N5aWRFSWFCczVmRzRVRHNuMTRsR2xuLVhSMElEMjhmUWRWY2RweVYxU2kxZzctN1czQVdhbnVnSlFSc2wy?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPczN4SDJjM2RiSTBROUJEX0U0UklDNGt5aUwxVmhtV3VxcVlSbWNzMFRUNVU5bGVTVlc1SWI0aUNTLTFVVERaSHFlaENBeE9OcC1oOHVNd1N5aWRFSWFCczVmRzRVRHNuMTRsR2xuLVhSMElEMjhmUWRWY2RweVYxU2kxZzctN1czQVdhbnVnSlFSc2wy?oc=5",
         "ticker": "ORCL",
         "tickers": [
           "ORCL"
@@ -46193,6 +46176,26 @@
         ],
         "tags": [
           "people"
+        ]
+      },
+      {
+        "title": "Coinbase says platform bug let attackers take corporate cash as analysts trace $80M",
+        "headline": "Coinbase says platform bug let attackers take corporate cash as analysts trace $80M",
+        "summary": "Coinbase said on Friday a patched platform bug let attackers take a small amount of its corporate cash, on the day analysts flagged roughly $80 million in withdrawals from the exchange.\u201cThere was no access to Coinbase systems or accounts. A small amount of Coinbase corporate cash was taken through a ...",
+        "time": "2026-12-26T08:16:00+00:00",
+        "source": "Yahoo Finance",
+        "kind": "headline",
+        "items": [],
+        "important": false,
+        "url": "https://cryptonews.com/news/coinbase-corporate-cash-stolen-platform-bug/?.tsrc=rss",
+        "link": "https://cryptonews.com/news/coinbase-corporate-cash-stolen-platform-bug/?.tsrc=rss",
+        "ticker": "COIN",
+        "tickers": [
+          "COIN"
+        ],
+        "tags": [
+          "live-news",
+          "COIN"
         ]
       },
       {
@@ -46287,26 +46290,6 @@
         ],
         "tags": [
           "analyst"
-        ]
-      },
-      {
-        "title": "Has Coinbase Global (COIN) Fallen Far Enough To Justify Its Sales Value?",
-        "headline": "Has Coinbase Global (COIN) Fallen Far Enough To Justify Its Sales Value?",
-        "summary": "Coinbase Global has seen its share price fall 60.4% over the past five years, even as the business keeps pushing into areas like staking, tokenized stocks and stablecoins. With the stock last closing at US$101.72, the question for investors is whether that price lines up with the sales the company is generating today and what those sales could reasonably support. A 60.4% share price decline over five years puts the spotlight squarely on whether Coinbase\u2019s current revenue base and trajectory...",
-        "time": "2026-12-24T22:10:28+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://finance.yahoo.com/markets/stocks/articles/coinbase-global-coin-fallen-far-221028285.html?.tsrc=rss",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/coinbase-global-coin-fallen-far-221028285.html?.tsrc=rss",
-        "ticker": "COIN",
-        "tickers": [
-          "COIN"
-        ],
-        "tags": [
-          "live-news",
-          "COIN"
         ]
       }
     ],
@@ -46588,16 +46571,12 @@
         ]
       },
       {
-        "title": "Agility Robotics (AGLT) Moves Digit Into Commercial Deployments Ahead Of SPAC Listing",
-        "headline": "Agility Robotics (AGLT) Moves Digit Into Commercial Deployments Ahead Of SPAC Listing",
-        "summary": "Agility Robotics (NasdaqGM:AGLT) is moving its Digit humanoid robots from pilots into commercial deployments in logistics and automotive manufacturing. Customers such as Amazon and GXO are shifting to longer term Digit subscriptions that focus on warehouse and logistics workflows. The business plans to list via a SPAC transaction, adding a new potential route for investors to gain exposure to humanoid robotics. The shift of Digit into real world logistics and manufacturing work is important,...",
-        "time": "2026-12-23T05:11:20+00:00",
-        "source": "Yahoo Finance",
-        "kind": "headline",
-        "items": [],
-        "important": false,
-        "url": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-moves-digit-051120928.html?.tsrc=rss",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-moves-digit-051120928.html?.tsrc=rss",
+        "title": "Agility Robotics (AGLT) Stock Price, News & Analysis - 24/7 Wall St.",
+        "headline": "Agility Robotics (AGLT) Stock Price, News & Analysis - 24/7 Wall St.",
+        "time": "Tue, 22 Dec 2026 17:58:21 GMT",
+        "source": "24/7 Wall St.",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xZ2U1ZlEtbmZjR0VTVUxBdnl2cG1TSi1hc0xkYmF6SGtqMTU2LUtWWUlpYUVmdElGb2M4MF9fenBaS0RDb2p4aDV4UGNCZw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xZ2U1ZlEtbmZjR0VTVUxBdnl2cG1TSi1hc0xkYmF6SGtqMTU2LUtWWUlpYUVmdElGb2M4MF9fenBaS0RDb2p4aDV4UGNCZw?oc=5",
         "ticker": "AGLT",
         "tickers": [
           "AGLT"
@@ -46737,12 +46716,12 @@
         ]
       },
       {
-        "title": "Airline Stocks To Watch And Industry News - Investor's Business Daily",
-        "headline": "Airline Stocks To Watch And Industry News - Investor's Business Daily",
-        "time": "Thu, 24 Dec 2026 17:32:00 GMT",
-        "source": "Investor's Business Daily",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ2ppTDltS1hYd2d6YnpwU0kwRkhQQzhYa2dQTHJMMWg4ZkYzM1J4VVBBcms2NThlWkptTV9lRlhpM29MVFR1bGZGa0hrZFhyaWZfSlp3OXVSaVIwZy0tQU13ZDc1OS05aFNsM3ZjelFSdlNGekF1LVM5TEc0RUNoRXhEbnY2XzdGbUEyWXZUZjhROWhpY0JHYWdqR25QeUYyaXVMMlN0bDI?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ2ppTDltS1hYd2d6YnpwU0kwRkhQQzhYa2dQTHJMMWg4ZkYzM1J4VVBBcms2NThlWkptTV9lRlhpM29MVFR1bGZGa0hrZFhyaWZfSlp3OXVSaVIwZy0tQU13ZDc1OS05aFNsM3ZjelFSdlNGekF1LVM5TEc0RUNoRXhEbnY2XzdGbUEyWXZUZjhROWhpY0JHYWdqR25QeUYyaXVMMlN0bDI?oc=5",
+        "title": "Allstate (ALL) Laps the Stock Market: Here's Why - Yahoo Finance",
+        "headline": "Allstate (ALL) Laps the Stock Market: Here's Why - Yahoo Finance",
+        "time": "Thu, 24 Dec 2026 21:50:03 GMT",
+        "source": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMW5SN19KVUEzS28wQXFyNEhBalZHM3pGQ241MXF2TXh3b2tKaFR4TVUwQTBOeUIxYTg3WlFfUHgyNWNMMnpBUmZycG8ySW14aXpWUjBoRkR1U0dCb19za1BHWVVMaW5TeC14UnlYY0JmMll3dXBDV0JycXRLYjNncTB6WUxmd0luMHgxekxncW42cnh2YWtJMnk5TTFEQQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMW5SN19KVUEzS28wQXFyNEhBalZHM3pGQ241MXF2TXh3b2tKaFR4TVUwQTBOeUIxYTg3WlFfUHgyNWNMMnpBUmZycG8ySW14aXpWUjBoRkR1U0dCb19za1BHWVVMaW5TeC14UnlYY0JmMll3dXBDV0JycXRLYjNncTB6WUxmd0luMHgxekxncW42cnh2YWtJMnk5TTFEQQ?oc=5",
         "ticker": "AAL",
         "tickers": [
           "AAL"
