@@ -1,10 +1,10 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-29T10:21:21Z",
+  "created_at": "2026-12-29T20:35:10Z",
   "mode": "daily",
   "as_of": "2026-12-28 close",
   "universe": 5902,
-  "scanned": 61,
+  "scanned": 53,
   "failed": 0,
   "source": "yahoo",
   "filters": {
@@ -14,21 +14,6 @@
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
   "hits": [
     {
-      "symbol": "META",
-      "setups": [
-        "bull_flag"
-      ],
-      "price": 729.11,
-      "close_date": "2026-12-28",
-      "rsi": 65.5,
-      "volume": 8686036,
-      "signal": "HOLD",
-      "signal_label": "MONITOR",
-      "signal_color": "amber",
-      "approved": false,
-      "approval_note": "Awaiting confirmed 15m breakout trigger"
-    },
-    {
       "symbol": "AVGO",
       "setups": [
         "breakout_20d",
@@ -37,12 +22,27 @@
       "price": 404.12,
       "close_date": "2026-12-28",
       "rsi": 67.7,
-      "volume": 15261755,
+      "volume": 9004596,
       "signal": "BUY",
       "signal_label": "BUY (BREAKOUT 20D)",
       "signal_color": "jade",
       "approved": true,
       "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
+    },
+    {
+      "symbol": "META",
+      "setups": [
+        "bull_flag"
+      ],
+      "price": 729.11,
+      "close_date": "2026-12-28",
+      "rsi": 65.5,
+      "volume": 3956177,
+      "signal": "HOLD",
+      "signal_label": "MONITOR",
+      "signal_color": "amber",
+      "approved": false,
+      "approval_note": "Awaiting confirmed 15m breakout trigger"
     },
     {
       "symbol": "INTC",
@@ -52,7 +52,7 @@
       "price": 58.44,
       "close_date": "2026-12-28",
       "rsi": 48.3,
-      "volume": 70384115,
+      "volume": 40173469,
       "signal": "BUY",
       "signal_label": "BUY (RECLAIM MA20)",
       "signal_color": "jade",
@@ -67,7 +67,7 @@
       "price": 206.82,
       "close_date": "2026-12-28",
       "rsi": 67.3,
-      "volume": 11763182,
+      "volume": 8271357,
       "signal": "HOLD",
       "signal_label": "MONITOR",
       "signal_color": "amber",
@@ -82,7 +82,7 @@
       "price": 117.71,
       "close_date": "2026-12-28",
       "rsi": 55.3,
-      "volume": 15461955,
+      "volume": 11301766,
       "signal": "HOLD",
       "signal_label": "MONITOR",
       "signal_color": "amber",
@@ -97,7 +97,7 @@
       "price": 156.03,
       "close_date": "2026-12-28",
       "rsi": 26.7,
-      "volume": 6565023,
+      "volume": 4415630,
       "signal": "HOLD",
       "signal_label": "MONITOR",
       "signal_color": "amber",
@@ -112,7 +112,7 @@
       "price": 293.21,
       "close_date": "2026-12-28",
       "rsi": 57.9,
-      "volume": 3445210,
+      "volume": 1223061,
       "signal": "BUY",
       "signal_label": "BUY (BREAKOUT 20D)",
       "signal_color": "jade",
@@ -127,7 +127,7 @@
       "price": 36.48,
       "close_date": "2026-12-28",
       "rsi": 50.6,
-      "volume": 4053824,
+      "volume": 2582099,
       "signal": "BUY",
       "signal_label": "BUY (RECLAIM MA20)",
       "signal_color": "jade",
