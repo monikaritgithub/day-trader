@@ -1,6 +1,40 @@
 {
   "trades": [
     {
+      "id": "TRD-1798755631",
+      "timestamp_nzdt": "2027-01-01 11:20:31 AM NZDT",
+      "timestamp_et": "2026-12-31 05:20:31 PM ET",
+      "symbol": "ABSI",
+      "side": "SELL",
+      "shares": 0.999,
+      "price": 7.8,
+      "cost": 7.89,
+      "tiger_fee": 0.08,
+      "proceeds": 7.71,
+      "realized_pnl": -0.18,
+      "realized_pnl_pct": -2.28,
+      "status": "CLOSED",
+      "exit_reason": "09:55 Flat-by-Close Rule",
+      "notes": "Liquidated 0.9990 shares @ $7.80 (Net: $7.71, Tiger Fee: $0.08)"
+    },
+    {
+      "id": "TRD-1798755631",
+      "timestamp_nzdt": "2027-01-01 11:20:31 AM NZDT",
+      "timestamp_et": "2026-12-31 05:20:31 PM ET",
+      "symbol": "ACN",
+      "side": "SELL",
+      "shares": 0.107,
+      "price": 234.04,
+      "cost": 25.25,
+      "tiger_fee": 0.25,
+      "proceeds": 24.79,
+      "realized_pnl": -0.46,
+      "realized_pnl_pct": -1.82,
+      "status": "CLOSED",
+      "exit_reason": "09:55 Flat-by-Close Rule",
+      "notes": "Liquidated 0.1070 shares @ $234.04 (Net: $24.79, Tiger Fee: $0.25)"
+    },
+    {
       "id": "TRD-1798748543",
       "timestamp_nzdt": "2027-01-01 09:22:23 AM NZDT",
       "timestamp_et": "2026-12-31 03:22:23 PM ET",
