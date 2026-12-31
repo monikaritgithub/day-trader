@@ -1,4 +1,37 @@
 {
-  "cash": 189.65,
-  "positions": []
+  "cash": 156.51,
+  "positions": [
+    {
+      "ticker": "ACN",
+      "shares": 0.107,
+      "lots": [
+        {
+          "id": "ACN-1798748541",
+          "date": "2026-12-31",
+          "shares": 0.107,
+          "cost": 25.25,
+          "entry_price": 233.68,
+          "stop_price": 231.21,
+          "target_price": 240.05,
+          "tiger_fee": 0.25
+        }
+      ]
+    },
+    {
+      "ticker": "ABSI",
+      "shares": 0.999,
+      "lots": [
+        {
+          "id": "ABSI-1798748543",
+          "date": "2026-12-31",
+          "shares": 0.999,
+          "cost": 7.89,
+          "entry_price": 7.82,
+          "stop_price": 7.65,
+          "target_price": 8.13,
+          "tiger_fee": 0.08
+        }
+      ]
+    }
+  ]
 }

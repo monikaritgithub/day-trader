@@ -1,6 +1,40 @@
 {
   "trades": [
     {
+      "id": "TRD-1798748543",
+      "timestamp_nzdt": "2027-01-01 09:22:23 AM NZDT",
+      "timestamp_et": "2026-12-31 03:22:23 PM ET",
+      "symbol": "ABSI",
+      "side": "BUY",
+      "shares": 0.999,
+      "price": 7.82,
+      "cost": 7.89,
+      "tiger_fee": 0.08,
+      "proceeds": 0.0,
+      "realized_pnl": 0.0,
+      "realized_pnl_pct": 0.0,
+      "status": "OPEN",
+      "exit_reason": null,
+      "notes": "Auto 15m ORB Entry at $7.82 (Midpoint Stop: $7.65, Target: $8.13)"
+    },
+    {
+      "id": "TRD-1798748541",
+      "timestamp_nzdt": "2027-01-01 09:22:21 AM NZDT",
+      "timestamp_et": "2026-12-31 03:22:21 PM ET",
+      "symbol": "ACN",
+      "side": "BUY",
+      "shares": 0.107,
+      "price": 233.68,
+      "cost": 25.25,
+      "tiger_fee": 0.25,
+      "proceeds": 0.0,
+      "realized_pnl": 0.0,
+      "realized_pnl_pct": 0.0,
+      "status": "OPEN",
+      "exit_reason": null,
+      "notes": "Auto 15m ORB Entry at $233.68 (Midpoint Stop: $231.21, Target: $240.05)"
+    },
+    {
       "id": "TRD-1798062007",
       "timestamp_nzdt": "2026-12-24 10:40:07 AM NZDT",
       "timestamp_et": "2026-12-23 04:40:07 PM ET",

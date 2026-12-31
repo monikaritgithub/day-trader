@@ -1,153 +1,110 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-31T10:04:45Z",
-  "mode": "daily",
-  "as_of": "2026-12-30 close",
+  "created_at": "2026-12-31T20:21:51Z",
+  "mode": "orb",
+  "as_of": "2026-12-31 15:21 ET",
   "universe": 5902,
-  "scanned": 69,
+  "scanned": 35,
   "failed": 0,
+  "unconfirmed": 0,
   "source": "yahoo",
+  "or_minutes": 15,
+  "interval": "5m",
   "filters": {
     "min_price": 5.0,
-    "min_volume": 1000000
+    "min_volume": 0
   },
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
   "hits": [
     {
-      "symbol": "META",
+      "symbol": "ACN",
       "setups": [
-        "bull_flag"
+        "orb"
       ],
-      "price": 705.19,
-      "close_date": "2026-12-30",
-      "rsi": 56.9,
-      "volume": 10554135,
-      "signal": "HOLD",
-      "signal_label": "MONITOR",
-      "signal_color": "amber",
-      "approved": false,
-      "approval_note": "Awaiting confirmed 15m breakout trigger"
-    },
-    {
-      "symbol": "AVGO",
-      "setups": [
-        "bull_flag"
-      ],
-      "price": 393.69,
-      "close_date": "2026-12-30",
-      "rsi": 62.5,
-      "volume": 16362770,
-      "signal": "HOLD",
-      "signal_label": "MONITOR",
-      "signal_color": "amber",
-      "approved": false,
-      "approval_note": "Awaiting confirmed 15m breakout trigger"
-    },
-    {
-      "symbol": "AMD",
-      "setups": [
-        "bull_flag"
-      ],
-      "price": 473.05,
-      "close_date": "2026-12-30",
-      "rsi": 50.1,
-      "volume": 12925713,
-      "signal": "HOLD",
-      "signal_label": "MONITOR",
-      "signal_color": "amber",
-      "approved": false,
-      "approval_note": "Awaiting confirmed 15m breakout trigger"
-    },
-    {
-      "symbol": "PLTR",
-      "setups": [
-        "breakout_20d",
-        "bull_flag"
-      ],
-      "price": 212.92,
-      "close_date": "2026-12-30",
-      "rsi": 70.7,
-      "volume": 21407427,
+      "price": 233.42,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 232.0,
+      "or_low": 230.43,
+      "pct_over": 0.61,
       "signal": "BUY",
-      "signal_label": "BUY (BREAKOUT 20D)",
+      "signal_label": "BUY (ORB)",
       "signal_color": "jade",
       "approved": true,
       "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
     },
     {
-      "symbol": "ABT",
+      "symbol": "ADP",
       "setups": [
-        "breakout_20d"
+        "orb"
       ],
-      "price": 111.44,
-      "close_date": "2026-12-30",
-      "rsi": 64.7,
-      "volume": 9937923,
+      "price": 321.14,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 321.01,
+      "or_low": 319.04,
+      "pct_over": 0.04,
       "signal": "BUY",
-      "signal_label": "BUY (BREAKOUT 20D)",
+      "signal_label": "BUY (ORB)",
       "signal_color": "jade",
       "approved": true,
       "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
     },
     {
-      "symbol": "CRM",
+      "symbol": "ABSI",
       "setups": [
-        "oversold"
+        "orb"
       ],
-      "price": 152.95,
-      "close_date": "2026-12-30",
-      "rsi": 24.9,
-      "volume": 6810294,
-      "signal": "HOLD",
-      "signal_label": "MONITOR",
-      "signal_color": "amber",
-      "approved": false,
-      "approval_note": "Awaiting confirmed 15m breakout trigger"
-    },
-    {
-      "symbol": "AAL",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 12.37,
-      "close_date": "2026-12-30",
-      "rsi": 49.7,
-      "volume": 35424835,
+      "price": 7.77,
+      "at": "2:55 PM",
+      "bar_start": "14:50",
+      "bar_index": 64,
+      "or_high": 7.72,
+      "or_low": 7.58,
+      "pct_over": 0.65,
       "signal": "BUY",
-      "signal_label": "BUY (RECLAIM MA20)",
+      "signal_label": "BUY (ORB)",
       "signal_color": "jade",
       "approved": true,
       "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
     },
     {
-      "symbol": "RIVN",
+      "symbol": "NFLX",
       "setups": [
-        "bull_flag"
+        "orb"
       ],
-      "price": 12.73,
-      "close_date": "2026-12-30",
-      "rsi": 53.0,
-      "volume": 25618808,
-      "signal": "HOLD",
-      "signal_label": "MONITOR",
-      "signal_color": "amber",
-      "approved": false,
-      "approval_note": "Awaiting confirmed 15m breakout trigger"
+      "price": 62.26,
+      "at": "3:10 PM",
+      "bar_start": "15:05",
+      "bar_index": 67,
+      "or_high": 62.2,
+      "or_low": 61.85,
+      "pct_over": 0.1,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
     },
     {
-      "symbol": "ADEA",
+      "symbol": "ADBE",
       "setups": [
-        "bull_flag"
+        "orb"
       ],
-      "price": 17.47,
-      "close_date": "2026-12-30",
-      "rsi": 54.3,
-      "volume": 1166799,
-      "signal": "HOLD",
-      "signal_label": "MONITOR",
-      "signal_color": "amber",
-      "approved": false,
-      "approval_note": "Awaiting confirmed 15m breakout trigger"
+      "price": 202.12,
+      "at": "3:20 PM",
+      "bar_start": "15:15",
+      "bar_index": 69,
+      "or_high": 202.11,
+      "or_low": 200.31,
+      "pct_over": 0.01,
+      "signal": "BUY",
+      "signal_label": "BUY (ORB)",
+      "signal_color": "jade",
+      "approved": true,
+      "approval_note": "Approved: Setup geometry & liquidity ($5+) verified"
     }
   ],
   "universe_cursor": 200
